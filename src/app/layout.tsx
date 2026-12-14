@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "GATE EC PYQ Indexer — Easy / Medium / Difficult",
-  description: "LaTeX-parsed GATE EC PYQs with diagrams, topicwise tags, and manual difficulty indexing.",
+  title: "GATE EC — PYQ & Test Platform",
+  description: "Topicwise GATE EC PYQ archive, difficulty tagging, and full 3-hour year-wise test series.",
 };
 
 export default function RootLayout({
