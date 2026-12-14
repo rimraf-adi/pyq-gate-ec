@@ -102,10 +102,21 @@ export function TestSolver({
     if (attRes.ok) setAttempts((await attRes.json()) as TestAttempt[]);
   };
 
-  const [subject, setSubject] = useState("all");
-  const [chapter, setChapter] = useState("all");
-  const [topic, setTopic] = useState("all");
-  const [diffFilter, setDiffFilter] = useState("all");
+  const [selectedSubjects, setSelectedSubjects] = useState<string[]>([]);
+  const [selectedChapters, setSelectedChapters] = useState<string[]>([]);
+  const [selectedTopics, setSelectedTopics] = useState<string[]>([]);
+  const [topicSearch, setTopicSearch] = useState("");
+  const [selectedDiffs, setSelectedDiffs] = useState<Array<"easy" | "medium" | "difficult" | "unindexed">>([
+    "easy",
+    "medium",
+    "difficult",
+    "unindexed",
+  ]);
+  const [selectedStatuses, setSelectedStatuses] = useState<Array<"unattempted" | "wrong" | "correct">>([
+    "unattempted",
+    "wrong",
+    "correct",
+  ]);
   const [qCount, setQCount] = useState(15);
   const [minutes, setMinutes] = useState(30);
   const [testTitle, setTestTitle] = useState("Custom GATE EC Practice Test");
@@ -151,39 +162,65 @@ export function TestSolver({
   );
 
   const chapters = useMemo(() => {
-    const base = subject === "all" ? questions : questions.filter((q) => q.subject === subject);
+    const base =
+      selectedSubjects.length === 0
+        ? questions
+        : questions.filter((q) => selectedSubjects.includes(q.subject));
     return Array.from(new Set(base.map((q) => q.chapter))).sort();
-  }, [questions, subject]);
+  }, [questions, selectedSubjects]);
 
   const topics = useMemo(() => {
     const base = questions.filter(
       (q) =>
-        (subject === "all" || q.subject === subject) &&
-        (chapter === "all" || q.chapter === chapter)
+        (selectedSubjects.length === 0 || selectedSubjects.includes(q.subject)) &&
+        (selectedChapters.length === 0 || selectedChapters.includes(q.chapter))
     );
     const set = new Set<string>();
     for (const q of base) {
       for (const t of q.topics ?? []) set.add(t);
     }
     return Array.from(set).sort();
-  }, [questions, subject, chapter]);
+  }, [questions, selectedSubjects, selectedChapters]);
+
+  // Compute latest attempt status per question for the active profile
+  const statusByUid = useMemo(() => {
+    const map = new Map<string, "unattempted" | "wrong" | "correct">();
+    const qByUid = new Map(questions.map((q) => [q.uid, q]));
+    // attempts is newest-first; iterate oldest-to-newest so latest attempt wins
+    for (let i = attempts.length - 1; i >= 0; i--) {
+      const att = attempts[i];
+      for (const [uid, resp] of Object.entries(att.responses || {})) {
+        if (!resp.response?.trim() && resp.selfCorrect == null) continue;
+        const q = qByUid.get(uid);
+        if (!q) continue;
+        const g = gradeQuestion(q, resp);
+        if (g !== null) {
+          map.set(uid, g > 0 ? "correct" : "wrong");
+        }
+      }
+    }
+    return map;
+  }, [attempts, questions]);
 
   const pool = useMemo(() => {
     return questions.filter((q) => {
-      if (subject !== "all" && q.subject !== subject) return false;
-      if (chapter !== "all" && q.chapter !== chapter) return false;
-      if (topic !== "all" && !(q.topics ?? []).includes(topic)) return false;
-      const d = indexMap[q.uid]?.difficulty;
-      if (diffFilter === "unindexed" && d) return false;
-      if (
-        (diffFilter === "easy" || diffFilter === "medium" || diffFilter === "difficult") &&
-        d !== diffFilter
-      ) {
+      if (selectedSubjects.length > 0 && !selectedSubjects.includes(q.subject)) return false;
+      if (selectedChapters.length > 0 && !selectedChapters.includes(q.chapter)) return false;
+      if (selectedTopics.length > 0 && !(q.topics ?? []).some((t) => selectedTopics.includes(t))) {
         return false;
       }
+      const d = indexMap[q.uid]?.difficulty ?? "unindexed";
+      if (!selectedDiffs.includes(d)) return false;
+
+      const st = statusByUid.get(q.uid) ?? "unattempted";
+      if (!selectedStatuses.includes(st)) return false;
       return true;
     });
-  }, [questions, subject, chapter, topic, diffFilter, indexMap]);
+  }, [questions, selectedSubjects, selectedChapters, selectedTopics, selectedDiffs, selectedStatuses, statusByUid, indexMap]);
+
+  const toggleArr = <T,>(arr: T[], val: T, setter: React.Dispatch<React.SetStateAction<T[]>>) => {
+    setter(arr.includes(val) ? arr.filter((x) => x !== val) : [...arr, val]);
+  };
 
   const persistAttempt = useCallback(async (attempt: TestAttempt) => {
     setAttempts((prev) => {
@@ -510,76 +547,199 @@ export function TestSolver({
                   />
                 </div>
 
-                <div>
-                  <label className="mb-1 block font-mono text-xs font-semibold text-neutral-600">
-                    Subject
-                  </label>
-                  <select
-                    value={subject}
-                    onChange={(e) => {
-                      setSubject(e.target.value);
-                      setChapter("all");
-                      setTopic("all");
-                    }}
-                    className="w-full border border-neutral-300 bg-white px-3 py-2 text-sm"
-                  >
-                    <option value="all">All Subjects</option>
-                    {subjects.map((s) => (
-                      <option key={s} value={s}>{s}</option>
-                    ))}
-                  </select>
+                {/* Subjects Checkboxes */}
+                <div className="sm:col-span-2">
+                  <div className="mb-1.5 flex items-center justify-between">
+                    <label className="font-mono text-xs font-semibold text-neutral-600">
+                      Subjects ({selectedSubjects.length === 0 ? "All" : `${selectedSubjects.length} selected`})
+                    </label>
+                    {selectedSubjects.length > 0 && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setSelectedSubjects([]);
+                          setSelectedChapters([]);
+                          setSelectedTopics([]);
+                        }}
+                        className="cursor-pointer font-mono text-[11px] text-neutral-500 underline hover:text-black"
+                      >
+                        Reset (All)
+                      </button>
+                    )}
+                  </div>
+                  <div className="grid max-h-36 grid-cols-1 gap-1.5 overflow-y-auto border border-neutral-200 p-2.5 sm:grid-cols-2">
+                    {subjects.map((s) => {
+                      const checked = selectedSubjects.includes(s);
+                      return (
+                        <label
+                          key={s}
+                          className="flex cursor-pointer items-center gap-2 text-xs text-black"
+                        >
+                          <input
+                            type="checkbox"
+                            checked={checked}
+                            onChange={() => {
+                              toggleArr(selectedSubjects, s, setSelectedSubjects);
+                              setSelectedChapters([]);
+                              setSelectedTopics([]);
+                            }}
+                            className="accent-black"
+                          />
+                          <span className="truncate">{s}</span>
+                        </label>
+                      );
+                    })}
+                  </div>
                 </div>
 
-                <div>
-                  <label className="mb-1 block font-mono text-xs font-semibold text-neutral-600">
-                    Chapter
-                  </label>
-                  <select
-                    value={chapter}
-                    onChange={(e) => {
-                      setChapter(e.target.value);
-                      setTopic("all");
-                    }}
-                    className="w-full border border-neutral-300 bg-white px-3 py-2 text-sm"
-                  >
-                    <option value="all">All Chapters</option>
-                    {chapters.map((c) => (
-                      <option key={c} value={c}>{c}</option>
-                    ))}
-                  </select>
+                {/* Chapters Checkboxes */}
+                <div className="sm:col-span-2">
+                  <div className="mb-1.5 flex items-center justify-between">
+                    <label className="font-mono text-xs font-semibold text-neutral-600">
+                      Chapters ({selectedChapters.length === 0 ? "All" : `${selectedChapters.length} selected`})
+                    </label>
+                    {selectedChapters.length > 0 && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setSelectedChapters([]);
+                          setSelectedTopics([]);
+                        }}
+                        className="cursor-pointer font-mono text-[11px] text-neutral-500 underline hover:text-black"
+                      >
+                        Reset (All)
+                      </button>
+                    )}
+                  </div>
+                  <div className="grid max-h-36 grid-cols-1 gap-1.5 overflow-y-auto border border-neutral-200 p-2.5 sm:grid-cols-2">
+                    {chapters.map((c) => {
+                      const checked = selectedChapters.includes(c);
+                      return (
+                        <label
+                          key={c}
+                          className="flex cursor-pointer items-center gap-2 text-xs text-black"
+                        >
+                          <input
+                            type="checkbox"
+                            checked={checked}
+                            onChange={() => {
+                              toggleArr(selectedChapters, c, setSelectedChapters);
+                              setSelectedTopics([]);
+                            }}
+                            className="accent-black"
+                          />
+                          <span className="truncate">{c}</span>
+                        </label>
+                      );
+                    })}
+                  </div>
                 </div>
 
-                <div>
-                  <label className="mb-1 block font-mono text-xs font-semibold text-neutral-600">
-                    Topic Tag
-                  </label>
-                  <select
-                    value={topic}
-                    onChange={(e) => setTopic(e.target.value)}
-                    className="w-full border border-neutral-300 bg-white px-3 py-2 text-sm"
-                  >
-                    <option value="all">All Topics</option>
-                    {topics.map((t) => (
-                      <option key={t} value={t}>{t}</option>
-                    ))}
-                  </select>
+                {/* Topic Tags Checkboxes */}
+                <div className="sm:col-span-2">
+                  <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
+                    <label className="font-mono text-xs font-semibold text-neutral-600">
+                      Topic Tags ({selectedTopics.length === 0 ? "All" : `${selectedTopics.length} selected`})
+                    </label>
+                    <div className="flex items-center gap-2">
+                      <input
+                        type="text"
+                        value={topicSearch}
+                        onChange={(e) => setTopicSearch(e.target.value)}
+                        placeholder="Filter tags..."
+                        className="w-36 border border-neutral-300 px-2 py-0.5 text-xs focus:border-black focus:outline-none"
+                      />
+                      {selectedTopics.length > 0 && (
+                        <button
+                          type="button"
+                          onClick={() => setSelectedTopics([])}
+                          className="cursor-pointer font-mono text-[11px] text-neutral-500 underline hover:text-black"
+                        >
+                          Reset
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                  <div className="grid max-h-36 grid-cols-1 gap-1.5 overflow-y-auto border border-neutral-200 p-2.5 sm:grid-cols-2">
+                    {topics
+                      .filter(
+                        (t) =>
+                          !topicSearch.trim() ||
+                          t.toLowerCase().includes(topicSearch.trim().toLowerCase())
+                      )
+                      .map((t) => {
+                        const checked = selectedTopics.includes(t);
+                        return (
+                          <label
+                            key={t}
+                            className="flex cursor-pointer items-center gap-2 text-xs text-black"
+                          >
+                            <input
+                              type="checkbox"
+                              checked={checked}
+                              onChange={() => toggleArr(selectedTopics, t, setSelectedTopics)}
+                              className="accent-black"
+                            />
+                            <span className="truncate">{t}</span>
+                          </label>
+                        );
+                      })}
+                  </div>
                 </div>
 
+                {/* Difficulty Checkboxes */}
                 <div>
-                  <label className="mb-1 block font-mono text-xs font-semibold text-neutral-600">
-                    Difficulty Filter
+                  <label className="mb-1.5 block font-mono text-xs font-semibold text-neutral-600">
+                    Difficulty
                   </label>
-                  <select
-                    value={diffFilter}
-                    onChange={(e) => setDiffFilter(e.target.value)}
-                    className="w-full border border-neutral-300 bg-white px-3 py-2 text-sm"
-                  >
-                    <option value="all">All</option>
-                    <option value="easy">Easy only</option>
-                    <option value="medium">Medium only</option>
-                    <option value="difficult">Difficult only</option>
-                    <option value="unindexed">Unindexed only</option>
-                  </select>
+                  <div className="flex flex-wrap gap-3 border border-neutral-200 p-2.5">
+                    {(["easy", "medium", "difficult", "unindexed"] as const).map((d) => (
+                      <label
+                        key={d}
+                        className="flex cursor-pointer items-center gap-1.5 text-xs capitalize text-black"
+                      >
+                        <input
+                          type="checkbox"
+                          checked={selectedDiffs.includes(d)}
+                          onChange={() => toggleArr(selectedDiffs, d, setSelectedDiffs)}
+                          className="accent-black"
+                        />
+                        {d}
+                      </label>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Attempt Status Checkboxes */}
+                <div>
+                  <div className="mb-1.5 flex items-center justify-between">
+                    <label className="font-mono text-xs font-semibold text-neutral-600">
+                      Attempt Status
+                    </label>
+                    <button
+                      type="button"
+                      onClick={() => setSelectedStatuses(["unattempted", "wrong"])}
+                      className="cursor-pointer font-mono text-[11px] text-black underline hover:opacity-70"
+                    >
+                      Only Wrong / Unattempted
+                    </button>
+                  </div>
+                  <div className="flex flex-wrap gap-3 border border-neutral-200 p-2.5">
+                    {(["unattempted", "wrong", "correct"] as const).map((st) => (
+                      <label
+                        key={st}
+                        className="flex cursor-pointer items-center gap-1.5 text-xs capitalize text-black"
+                      >
+                        <input
+                          type="checkbox"
+                          checked={selectedStatuses.includes(st)}
+                          onChange={() => toggleArr(selectedStatuses, st, setSelectedStatuses)}
+                          className="accent-black"
+                        />
+                        {st}
+                      </label>
+                    ))}
+                  </div>
                 </div>
 
                 <div>
