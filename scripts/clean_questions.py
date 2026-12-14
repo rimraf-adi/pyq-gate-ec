@@ -71,6 +71,17 @@ COMM_ONLY_KW = [
 ]
 
 
+LATEX_CMDS = (
+    r"ge|le|neq|approx|equiv|sim|simeq|cong|propto|times|div|pm|mp|cdot|circ|"
+    r"infty|partial|nabla|int|iint|iiint|oint|sum|prod|sqrt|frac|"
+    r"Rightarrow|Leftarrow|Leftrightarrow|to|leftarrow|leftrightarrow|mapsto|"
+    r"in|notin|subset|subseteq|supset|supseteq|cup|cap|emptyset|forall|exists|neg|land|lor|oplus|otimes|"
+    r"angle|perp|parallel|triangle|ell|hbar|Omega|mu|alpha|beta|gamma|delta|epsilon|varepsilon|"
+    r"zeta|eta|theta|vartheta|iota|kappa|lambda|nu|xi|pi|varpi|rho|varrho|sigma|varsigma|"
+    r"tau|upsilon|phi|varphi|chi|psi|omega|Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi"
+)
+
+
 def clean_latex_str(s: str) -> str:
     if not s:
         return s
@@ -79,19 +90,28 @@ def clean_latex_str(s: str) -> str:
     s = re.sub(r"[\x00-\x08\x0b-\x1f\ufffd☒ª®]", "", s)
     # Fix soft hyphens across line breaks
     s = re.sub(r"([a-zA-Z])-\n([a-zA-Z])", r"\1\2", s)
-    # Fix broken bare \sqrt without braces before a digit/letter or \frac{\sqrt}{...}
+    # Fix glued LaTeX commands like \geR_b or \genf_s -> \ge R_b, \ge nf_s
+    s = re.sub(rf"\\({LATEX_CMDS})([A-Za-z])", r"\\\1 \2", s)
+    # Fix broken bare \sqrt without braces or \frac{\sqrt}{...}
     s = re.sub(r"\\frac\{\\sqrt\}\{([^}]*)\}", r"\\sqrt{\1}", s)
     s = re.sub(r"\\sqrt(?!\s*[\{\[])\b", r"\\sqrt{}", s)
     # Ensure spaces around $...$ when adjacent to word chars
     s = re.sub(r"([A-Za-z0-9])(\$[^$]+\$)", r"\1 \2", s)
     s = re.sub(r"(\$[^$]+\$)([A-Za-z0-9])", r"\1 \2", s)
-    # Balance $ per line so an unclosed $ never bleeds into prose
+    # Balance $ per line; if a line has bare \frac or \ge outside $...$, wrap math segments cleanly
     fixed_lines = []
     for line in s.splitlines():
         if line.count("$") % 2 != 0:
-            # Remove the last dangling $ on that line
-            idx = line.rfind("$")
-            line = line[:idx] + line[idx + 1:]
+            # If line has \frac or \ge etc., try closing $ at end if odd $ is near start, else strip
+            first_idx = line.find("$")
+            last_idx = line.rfind("$")
+            if first_idx == last_idx and ("\\frac" in line or "\\ge" in line or "\\le" in line):
+                line = line + "$"
+            else:
+                line = line[:last_idx] + line[last_idx + 1:]
+        # If line has \frac{...}{...} completely outside $...$, wrap the equation line in $...$
+        if "$" not in line and re.search(r"\\(?:frac|ge|le|times|sqrt|sum|int)\b", line):
+            line = f"${line}$"
         fixed_lines.append(line)
     s = "\n".join(fixed_lines)
     # Collapse excessive blank lines
