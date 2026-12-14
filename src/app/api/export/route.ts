@@ -1,7 +1,8 @@
-import { NextResponse } from "next/server";
+import { NextRequest, NextResponse } from "next/server";
 import fs from "fs/promises";
 import path from "path";
-import type { PyqIndexMap, PyqQuestion } from "@/types/pyq";
+import { readProfileIndex, readProfilesState } from "@/lib/profiles";
+import type { PyqQuestion } from "@/types/pyq";
 
 function csvEscape(v: string): string {
   if (/[",\n]/.test(v)) {
@@ -10,17 +11,12 @@ function csvEscape(v: string): string {
   return v;
 }
 
-export async function GET() {
+export async function GET(req: NextRequest) {
   const qPath = path.join(process.cwd(), "data", "questions.json");
-  const idxPath = path.join(process.cwd(), "data", "index.json");
-
   const questions = JSON.parse(await fs.readFile(qPath, "utf-8")) as PyqQuestion[];
-  let index: PyqIndexMap = {};
-  try {
-    index = JSON.parse(await fs.readFile(idxPath, "utf-8")) as PyqIndexMap;
-  } catch {
-    index = {};
-  }
+  const state = await readProfilesState();
+  const profileId = req.nextUrl.searchParams.get("profileId") || state.activeProfileId;
+  const index = await readProfileIndex(profileId);
 
   const header = ["uid", "id", "subject", "chapter", "topics", "year", "type", "marks", "difficulty", "bookmarked", "note"];
   const rows = [header.join(",")];
@@ -49,7 +45,7 @@ export async function GET() {
   return new NextResponse(rows.join("\n"), {
     headers: {
       "Content-Type": "text/csv; charset=utf-8",
-      "Content-Disposition": 'attachment; filename="gate-ec-pyq-index.csv"',
+      "Content-Disposition": `attachment; filename="gate-ec-${profileId}-index.csv"`,
     },
   });
 }

@@ -15,11 +15,13 @@ import {
   Tag,
 } from "lucide-react";
 import { LatexRenderer } from "./LatexRenderer";
-import type { Difficulty, PyqIndexMap, PyqQuestion } from "@/types/pyq";
+import { ProfileSwitcher } from "./ProfileSwitcher";
+import type { Difficulty, ProfilesState, PyqIndexMap, PyqQuestion } from "@/types/pyq";
 
 interface PyqIndexerProps {
   questions: PyqQuestion[];
   initialIndex: PyqIndexMap;
+  initialProfilesState: ProfilesState;
 }
 
 const DIFF_META: Record<
@@ -46,8 +48,17 @@ const DIFF_META: Record<
   },
 };
 
-export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
+export function PyqIndexer({ questions, initialIndex, initialProfilesState }: PyqIndexerProps) {
+  const [profilesState, setProfilesState] = useState<ProfilesState>(initialProfilesState);
   const [indexMap, setIndexMap] = useState<PyqIndexMap>(initialIndex);
+
+  const handleProfileChange = async (next: ProfilesState) => {
+    setProfilesState(next);
+    const res = await fetch(`/api/index?profileId=${encodeURIComponent(next.activeProfileId)}`);
+    if (res.ok) {
+      setIndexMap((await res.json()) as PyqIndexMap);
+    }
+  };
   const [stage, setStage] = useState<"landing" | "explore" | "questions">("landing");
   const [topicQuery, setTopicQuery] = useState("");
   const [search, setSearch] = useState("");
@@ -184,7 +195,7 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
         await fetch("/api/index", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ uid, ...patch }),
+          body: JSON.stringify({ uid, profileId: profilesState.activeProfileId, ...patch }),
         });
       } finally {
         setSavingUid(null);
@@ -245,8 +256,12 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
             <Link href="/test" className="text-neutral-600 hover:text-black">
               Test Series
             </Link>
+            <ProfileSwitcher
+              profilesState={profilesState}
+              onProfileChange={(next) => void handleProfileChange(next)}
+            />
             <a
-              href="/api/export"
+              href={`/api/export?profileId=${encodeURIComponent(profilesState.activeProfileId)}`}
               className="border border-neutral-300 px-3 py-1.5 text-black transition hover:border-black"
             >
               Export CSV
@@ -579,8 +594,12 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
             <Play className="h-3.5 w-3.5" />
             Test Series
           </Link>
+          <ProfileSwitcher
+            profilesState={profilesState}
+            onProfileChange={(next) => void handleProfileChange(next)}
+          />
           <a
-            href="/api/export"
+            href={`/api/export?profileId=${encodeURIComponent(profilesState.activeProfileId)}`}
             className="flex items-center gap-1.5 border border-neutral-300 bg-white px-3 py-1.5 text-xs font-semibold text-black hover:border-black"
           >
             <Download className="h-3.5 w-3.5" />

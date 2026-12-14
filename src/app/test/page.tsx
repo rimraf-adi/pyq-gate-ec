@@ -1,24 +1,32 @@
 import fs from "fs/promises";
 import path from "path";
 import { TestSolver } from "@/components/TestSolver";
-import type { PyqIndexMap, PyqQuestion, TestAttempt } from "@/types/pyq";
+import {
+  readProfileAttempts,
+  readProfileIndex,
+  readProfilesState,
+} from "@/lib/profiles";
+import type { PyqQuestion } from "@/types/pyq";
 
 export const dynamic = "force-dynamic";
 
-async function readJson<T>(relPath: string, fallback: T): Promise<T> {
+async function loadQuestions(): Promise<PyqQuestion[]> {
   try {
-    const raw = await fs.readFile(path.join(process.cwd(), relPath), "utf-8");
-    return JSON.parse(raw) as T;
+    const raw = await fs.readFile(path.join(process.cwd(), "data", "questions.json"), "utf-8");
+    return JSON.parse(raw) as PyqQuestion[];
   } catch {
-    return fallback;
+    return [];
   }
 }
 
 export default async function TestPage() {
-  const [questions, initialIndex, initialAttempts] = await Promise.all([
-    readJson<PyqQuestion[]>("data/questions.json", []),
-    readJson<PyqIndexMap>("data/index.json", {}),
-    readJson<TestAttempt[]>("data/attempts.json", []),
+  const [questions, profilesState] = await Promise.all([
+    loadQuestions(),
+    readProfilesState(),
+  ]);
+  const [initialIndex, initialAttempts] = await Promise.all([
+    readProfileIndex(profilesState.activeProfileId),
+    readProfileAttempts(profilesState.activeProfileId),
   ]);
 
   return (
@@ -26,6 +34,7 @@ export default async function TestPage() {
       questions={questions}
       initialIndex={initialIndex}
       initialAttempts={initialAttempts}
+      initialProfilesState={profilesState}
     />
   );
 }

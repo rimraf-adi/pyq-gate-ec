@@ -14,8 +14,10 @@ import {
   XCircle,
 } from "lucide-react";
 import { LatexRenderer } from "./LatexRenderer";
+import { ProfileSwitcher } from "./ProfileSwitcher";
 import type {
   Difficulty,
+  ProfilesState,
   PyqIndexMap,
   PyqQuestion,
   QuestionAttempt,
@@ -26,6 +28,7 @@ interface TestSolverProps {
   questions: PyqQuestion[];
   initialIndex: PyqIndexMap;
   initialAttempts: TestAttempt[];
+  initialProfilesState: ProfilesState;
 }
 
 type Phase = "setup" | "running" | "review";
@@ -76,11 +79,28 @@ function gradeQuestion(q: PyqQuestion, resp: QuestionAttempt | undefined): numbe
   return null;
 }
 
-export function TestSolver({ questions, initialIndex, initialAttempts }: TestSolverProps) {
+export function TestSolver({
+  questions,
+  initialIndex,
+  initialAttempts,
+  initialProfilesState,
+}: TestSolverProps) {
   const [phase, setPhase] = useState<Phase>("setup");
   const [setupMode, setSetupMode] = useState<"year" | "custom">("year");
+  const [profilesState, setProfilesState] = useState<ProfilesState>(initialProfilesState);
   const [indexMap, setIndexMap] = useState<PyqIndexMap>(initialIndex);
   const [attempts, setAttempts] = useState<TestAttempt[]>(initialAttempts);
+
+  const handleProfileChange = async (next: ProfilesState) => {
+    setProfilesState(next);
+    const pid = encodeURIComponent(next.activeProfileId);
+    const [idxRes, attRes] = await Promise.all([
+      fetch(`/api/index?profileId=${pid}`),
+      fetch(`/api/attempts?profileId=${pid}`),
+    ]);
+    if (idxRes.ok) setIndexMap((await idxRes.json()) as PyqIndexMap);
+    if (attRes.ok) setAttempts((await attRes.json()) as TestAttempt[]);
+  };
 
   const [subject, setSubject] = useState("all");
   const [chapter, setChapter] = useState("all");
@@ -168,9 +188,9 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
     await fetch("/api/attempts", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(attempt),
+      body: JSON.stringify({ ...attempt, profileId: profilesState.activeProfileId }),
     });
-  }, []);
+  }, [profilesState.activeProfileId]);
 
   const submitTest = useCallback(async () => {
     const maxScore = activeQs.reduce((acc, q) => acc + parseMarks(q.marks), 0);
@@ -284,7 +304,7 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
     await fetch("/api/index", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ uid, difficulty: diff }),
+      body: JSON.stringify({ uid, profileId: profilesState.activeProfileId, difficulty: diff }),
     });
   };
 
@@ -375,13 +395,19 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
             Timed GATE interface · MCQ / MSQ / NAT · Git-saved attempt history
           </p>
         </div>
-        <Link
-          href="/"
-          className="flex items-center gap-1.5 border border-neutral-300 bg-white px-3 py-1.5 text-xs font-semibold text-black hover:border-black"
-        >
-          <LayoutList className="h-3.5 w-3.5" />
-          PYQ Indexer
-        </Link>
+        <div className="flex items-center gap-2">
+          <ProfileSwitcher
+            profilesState={profilesState}
+            onProfileChange={(next) => void handleProfileChange(next)}
+          />
+          <Link
+            href="/"
+            className="flex items-center gap-1.5 border border-neutral-300 bg-white px-3 py-1.5 text-xs font-semibold text-black hover:border-black"
+          >
+            <LayoutList className="h-3.5 w-3.5" />
+            PYQ Explorer
+          </Link>
+        </div>
       </header>
 
       {phase === "setup" && (

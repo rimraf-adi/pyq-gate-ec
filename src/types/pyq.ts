@@ -53,3 +53,14 @@ export interface TestAttempt {
   score: number | null;
   maxScore: number;
 }
+
+export interface Profile {
+  id: string;
+  name: string;
+  createdAt: string;
+}
+
+export interface ProfilesState {
+  activeProfileId: string;
+  profiles: Profile[];
+}
