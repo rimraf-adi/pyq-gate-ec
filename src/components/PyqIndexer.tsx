@@ -255,9 +255,6 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
         </nav>
 
         <main className="mx-auto flex w-full max-w-2xl flex-col items-center px-6 py-20 text-center">
-          <div className="mb-5 border border-neutral-300 px-3 py-1 font-mono text-[11px] uppercase tracking-widest text-neutral-600">
-            LaTeX · Diagrams · Git-Backed
-          </div>
           <h1 className="text-4xl font-bold tracking-tight text-black sm:text-5xl">
             GATE EC PYQs,
             <span className="block text-neutral-500">indexed with precision.</span>
