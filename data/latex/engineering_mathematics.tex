@@ -1,0 +1,2130 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,graphicx}
+\title{GATE EC — Engineering Mathematics PYQs}
+\begin{document}
+\maketitle
+
+\section{Linear Algebra}
+
+\subsection*{Q1.26.1 (MSQ, 2026, 1M) — [Determinant, Matrix Invertibility]}
+Consider the matrix $M = \begin{bmatrix} 2 & 1 & 1 \\ 1 & 3 & 0 \\ -1 & a & b \end{bmatrix}$. Which of the following options is/are TRUE if $\det(M) \neq 0$?
+\begin{enumerate}
+  \item[\textbf{A.}] $a = -\frac{1}{2}$ and $b = -\frac{1}{2}$
+  \item[\textbf{B.}] $a = \frac{1}{2}$ and $b = \frac{1}{2}$
+  \item[\textbf{C.}] $a = -3$ and $b = 0$
+  \item[\textbf{D.}] $a = \frac{1}{2}$ and $b = -3$
+\end{enumerate}
+
+\subsection*{Q1.25.1 (MCQ, 2025, 1M) — [Rank of Matrix, Row Echelon Form]}
+Consider the matrix $A$ below:
+$$A = \begin{bmatrix} 2 & 3 & 4 & 5 \\ 0 & 6 & 7 & 8 \\ 0 & 0 & \alpha & \beta \\ 0 & 0 & 0 & \gamma \end{bmatrix}$$
+For which of the following combinations of $\alpha$, $\beta$, and $\gamma$, is the rank of $A$ at least three?
+(i) $\alpha = 0$ and $\beta = \gamma \neq 0$.
+(ii) $\alpha = \beta = \gamma = 0$.
+(iii) $\beta = \gamma = 0$ and $\alpha \neq 0$.
+(iv) $\alpha = \beta = \gamma \neq 0$.
+\begin{enumerate}
+  \item[\textbf{A.}] Only (i), (iii), and (iv)
+  \item[\textbf{B.}] Only (iv)
+  \item[\textbf{C.}] Only (ii)
+  \item[\textbf{D.}] Only (i) and (iii)
+\end{enumerate}
+
+\subsection*{Q1.25.2 (NAT, 2025, 2M) — [Vector Norm, Least Squares, Optimization]}
+Consider the vectors
+$$\mathbf{a} = \begin{bmatrix} 1 \\ 1 \end{bmatrix}, \quad \mathbf{b} = \begin{bmatrix} 0 \\ 3\sqrt{2} \end{bmatrix}.$$
+For real-valued scalar variable $x$, the value of
+$$\min_{x} \|\mathbf{a}x - \mathbf{b}\|_2$$
+is ________ (rounded off to two decimal places).
+$\|\cdot\|_2$ denotes the Euclidean norm, i.e., for $\mathbf{y} = \begin{bmatrix} y_1 \\ y_2 \end{bmatrix}$, $\|\mathbf{y}\|_2 = \sqrt{y_1^2 + y_2^2}$.
+
+\subsection*{Q1.24.1 (NAT, 2024, 1M) — [Vector Space, Basis & Linear Independence, Determinant]}
+Let $\mathbb{R}$ and $\mathbb{R}^3$ denote the set of real numbers and the three dimensional vector space over it, respectively. The value of $\alpha$ for which the set of vectors
+$$\{[2 \quad -3 \quad \alpha], \quad [3 \quad -1 \quad 3], \quad [1 \quad -5 \quad 7]\}$$
+does not form a basis of $\mathbb{R}^3$ is ________.
+
+\subsection*{Q1.24.2 (MSQ, 2024, 2M) — [Eigenvalues & Eigenvectors, 2x2 Matrix]}
+Consider the matrix $\begin{bmatrix} 1 & k \\ 2 & 1 \end{bmatrix}$, where $k$ is a positive real number. Which of the following vectors is/are eigenvector(s) of this matrix?
+\begin{enumerate}
+  \item[\textbf{A.}] $\begin{bmatrix} 1 \\ -\sqrt{2/k} \end{bmatrix}$
+  \item[\textbf{B.}] $\begin{bmatrix} 1 \\ \sqrt{2/k} \end{bmatrix}$
+  \item[\textbf{C.}] $\begin{bmatrix} \sqrt{2k} \\ 1 \end{bmatrix}$
+  \item[\textbf{D.}] $\begin{bmatrix} \sqrt{2k} \\ -1 \end{bmatrix}$
+\end{enumerate}
+
+\subsection*{Q1.23.1 (MCQ, 2023, 1M) — [Similarity Transformation, Eigenvalues & Eigenvectors]}
+Let the sets of eigenvalues and eigenvectors of a matrix $B$ be $\{\lambda_k \mid 1 \leq k \leq n\}$ and $\{v_k \mid 1 \leq k \leq n\}$, respectively. For any invertible matrix $P$, the sets of eigenvalues and eigenvectors of the matrix $A$, where $B = P^{-1}AP$, respectively, are
+\begin{enumerate}
+  \item[\textbf{A.}] $\{\lambda_k \det(A) \mid 1 \leq k \leq n\}$ and $\{Pv_k \mid 1 \leq k \leq n\}$
+  \item[\textbf{B.}] $\{\lambda_k \mid 1 \leq k \leq n\}$ and $\{v_k \mid 1 \leq k \leq n\}$
+  \item[\textbf{C.}] $\{\lambda_k \mid 1 \leq k \leq n\}$ and $\{Pv_k \mid 1 \leq k \leq n\}$
+  \item[\textbf{D.}] $\{\lambda_k \mid 1 \leq k \leq n\}$ and $\{P^{-1}v_k \mid 1 \leq k \leq n\}$
+\end{enumerate}
+
+\subsection*{Q1.23.2 (MCQ, 2023, 2M) — [Trace of Matrix, Outer Product]}
+Let $x$ be an $n \times 1$ real column vector with length $l = \sqrt{x^T x}$. The trace of the matrix $P = xx^T$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $l^2$
+  \item[\textbf{B.}] $\frac{l^2}{4}$
+  \item[\textbf{C.}] $l$
+  \item[\textbf{D.}] $\frac{l^2}{2}$
+\end{enumerate}
+
+\subsection*{Q1.22.1 (MCQ, 2022, 1M) — [System of Linear Equations, Consistency & Rank]}
+Consider a system of linear equations $Ax = b$, where
+$$A = \begin{bmatrix} 1 & -\sqrt{2} & 3 \\ -1 & \sqrt{2} & -3 \end{bmatrix}, \quad b = \begin{bmatrix} 1 \\ 3 \end{bmatrix}.$$
+This system of equations admits ________.
+\begin{enumerate}
+  \item[\textbf{A.}] a unique solution for $x$
+  \item[\textbf{B.}] infinitely many solutions for $x$
+  \item[\textbf{C.}] no solutions for $x$
+  \item[\textbf{D.}] exactly two solutions for $x$
+\end{enumerate}
+
+\subsection*{Q1.22.2 (MCQ, 2022, 2M) — [Eigenvalues & Eigenvectors, Orthogonal Vectors, Spectral Decomposition]}
+Let $\alpha, \beta$ be two non-zero real numbers and $v_1, v_2$ be two non-zero real vectors of size $3 \times 1$. Suppose that $v_1$ and $v_2$ satisfy $v_1^T v_2 = 0$, $v_1^T v_1 = 1$, and $v_2^T v_2 = 1$.
+Let $A$ be the $3 \times 3$ matrix given by:
+$$A = \alpha v_1 v_1^T + \beta v_2 v_2^T$$
+The eigenvalues of $A$ are ________.
+\begin{enumerate}
+  \item[\textbf{A.}] $0, \alpha, \beta$
+  \item[\textbf{B.}] $0, \alpha + \beta, \alpha - \beta$
+  \item[\textbf{C.}] $0, \frac{\alpha + \beta}{2}, \sqrt{\alpha\beta}$
+  \item[\textbf{D.}] $0, 0, \sqrt{\alpha^2 + \beta^2}$
+\end{enumerate}
+
+\subsection*{Q1.21.1 (NAT, 2021, 1M) — [Linear Dependence, Determinant]}
+If the vectors $(1.0, -1.0, 2.0)$, $(7.0, 3.0, x)$ and $(2.0, 3.0, 1.0)$ in $\mathbb{R}^3$ are linearly dependent, the value of $x$ is ________.
+
+\subsection*{Q1.21.2 (NAT, 2021, 2M) — [Eigenvalues & Eigenvectors, Repeated Eigenvalues, Characteristic Equation]}
+A real $2 \times 2$ non-singular matrix $A$ with repeated eigenvalue is given as
+$$\mathbf{A} = \begin{bmatrix} x & -3.0 \\ 3.0 & 4.0 \end{bmatrix}$$
+where $x$ is a real positive number. The value of $x$ (rounded off to one decimal place) is ________.
+
+\subsection*{Q1.20.1 (MCQ, 2020, 1M) — [Vector Space, Span & Basis, Linear Independence]}
+If $\mathbf{v}_1, \mathbf{v}_2, \dots, \mathbf{v}_6$ are six vectors in $\mathbb{R}^4$, which one of the following statements is FALSE?
+\begin{enumerate}
+  \item[\textbf{A.}] It is not necessary that these vectors span $\mathbb{R}^4$.
+  \item[\textbf{B.}] These vectors are not linearly independent.
+  \item[\textbf{C.}] Any four of these vectors form a basis for $\mathbb{R}^4$.
+  \item[\textbf{D.}] If $\{\mathbf{v}_1, \mathbf{v}_3, \mathbf{v}_5, \mathbf{v}_6\}$ spans $\mathbb{R}^4$, then it forms a basis for $\mathbb{R}^4$.
+\end{enumerate}
+
+\subsection*{Q1.20.2 (MCQ, 2020, 2M) — [System of Linear Equations, Consistency Condition]}
+Consider the following system of linear equations.
+$$x_1 + 2x_2 = b_1; \quad 2x_1 + 4x_2 = b_2;$$
+$$3x_1 + 7x_2 = b_3; \quad 3x_1 + 9x_2 = b_4$$
+Which one of the following conditions ensures that a solution exists for the above system?
+\begin{enumerate}
+  \item[\textbf{A.}] $b_2 = 2b_1$ and $6b_1 - 3b_3 + b_4 = 0$
+  \item[\textbf{B.}] $b_3 = 2b_1$ and $6b_1 - 3b_3 + b_4 = 0$
+  \item[\textbf{C.}] $b_2 = 2b_1$ and $3b_1 - 6b_3 + b_4 = 0$
+  \item[\textbf{D.}] $b_3 = 2b_1$ and $3b_1 - 6b_3 + b_4 = 0$
+\end{enumerate}
+
+\subsection*{Q1.19.1 (NAT, 2019, 1M) — [Eigenvalues & Eigenvectors, Upper Triangular Matrix]}
+The number of distinct eigenvalues of the matrix
+$$A = \begin{bmatrix} 2 & 2 & 3 & 3 \\ 0 & 1 & 1 & 1 \\ 0 & 0 & 3 & 3 \\ 0 & 0 & 0 & 2 \end{bmatrix}$$
+is equal to ________.
+
+\subsection*{Q1.18.1 (MCQ, 2018, 1M) — [Eigenvalues & Eigenvectors, Diagonalizability, Invertibility]}
+Let $M$ be a real $4 \times 4$ matrix. Consider the following statements:
+**S1:** $M$ has 4 linearly independent eigenvectors.
+**S2:** $M$ has 4 distinct eigenvalues.
+**S3:** $M$ is non-singular (invertible).
+Which one among the following is TRUE?
+\begin{enumerate}
+  \item[\textbf{A.}] S1 implies S2
+  \item[\textbf{B.}] S1 implies S3
+  \item[\textbf{C.}] S2 implies S1
+  \item[\textbf{D.}] S3 implies S2
+\end{enumerate}
+
+\subsection*{Q1.18.2 (NAT, 2018, 1M) — [Homogeneous Linear System, Determinant]}
+Consider matrix $A = \begin{bmatrix} k & 2k \\ k^2 - k & k^2 \end{bmatrix}$ and vector $x = \begin{bmatrix} x_1 \\ x_2 \end{bmatrix}$.
+The number of distinct real values of $k$ for which the equation $Ax = 0$ has infinitely many solutions is ________.
+
+\subsection*{Q1.17.1 (NAT, 2017, 1M) — [Rank of Matrix, Row Reduction]}
+The rank of the matrix
+$$\begin{bmatrix} 1 & -1 & 0 & 0 & 0 \\ 0 & 0 & 1 & -1 & 0 \\ 0 & 1 & -1 & 0 & 0 \\ -1 & 0 & 0 & 0 & 1 \\ 0 & 0 & 0 & 1 & -1 \end{bmatrix}$$
+is ________.
+
+\subsection*{Q1.17.2 (MCQ, 2017, 1M) — [Eigenvalues & Eigenvectors, Row Sum Property]}
+Consider the $5 \times 5$ matrix
+$$A = \begin{bmatrix} 1 & 2 & 3 & 4 & 5 \\ 5 & 1 & 2 & 3 & 4 \\ 4 & 5 & 1 & 2 & 3 \\ 3 & 4 & 5 & 1 & 2 \\ 2 & 3 & 4 & 5 & 1 \end{bmatrix}.$$
+It is given that $A$ has only one real eigenvalue. Then the real eigenvalue of $A$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $-2.5$
+  \item[\textbf{B.}] $0$
+  \item[\textbf{C.}] $15$
+  \item[\textbf{D.}] $25$
+\end{enumerate}
+
+\subsection*{Q1.17.3 (MCQ, 2017, 1M) — [Rank of Matrix, Linear Dependence]}
+The rank of the matrix $M = \begin{bmatrix} 5 & 10 & 10 \\ 1 & 0 & 2 \\ 3 & 6 & 6 \end{bmatrix}$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $0$
+  \item[\textbf{B.}] $1$
+  \item[\textbf{C.}] $2$
+  \item[\textbf{D.}] $3$
+\end{enumerate}
+
+\subsection*{Q1.16.1 (MCQ, 2016, 1M) — [Matrix Inverse, Matrix Powers]}
+Let $M^4 = I$ (where $I$ denotes the identity matrix) and $M \neq I$, $M^2 \neq I$ and $M^3 \neq I$. Then, for any natural number $k$, $M^{-1}$ equals:
+\begin{enumerate}
+  \item[\textbf{A.}] $M^{4k+1}$
+  \item[\textbf{B.}] $M^{4k+2}$
+  \item[\textbf{C.}] $M^{4k+3}$
+  \item[\textbf{D.}] $M^{4k}$
+\end{enumerate}
+
+\subsection*{Q1.16.2 (NAT, 2016, 1M) — [Eigenvalues & Eigenvectors, Determinant]}
+The value of $x$ for which the matrix
+$$A = \begin{bmatrix} 3 & 2 & 4 \\ 9 & 7 & 13 \\ -6 & -4 & -9 + x \end{bmatrix}$$
+has zero as an eigenvalue is ________.
+
+\subsection*{Q1.16.3 (NAT, 2016, 2M) — [Determinant, Trace of Matrix]}
+The matrix $A = \begin{bmatrix} a & 0 & 3 & 7 \\ 2 & 5 & 1 & 3 \\ 0 & 0 & 2 & 4 \\ 0 & 0 & 0 & b \end{bmatrix}$ has $\det(A) = 100$ and $\text{trace}(A) = 14$. The value of $|a - b|$ is ________.
+
+\subsection*{Q1.16.4 (MCQ, 2016, 1M) — [Eigenvalues & Eigenvectors, Complex Eigenvalues]}
+Consider a $2 \times 2$ square matrix
+$$\mathbf{A} = \begin{bmatrix} \sigma & x \\ \omega & \sigma \end{bmatrix},$$
+where $x$ is unknown. If the eigenvalues of the matrix $\mathbf{A}$ are $(\sigma + j\omega)$ and $(\sigma - j\omega)$, then $x$ is equal to
+\begin{enumerate}
+  \item[\textbf{A.}] $+j\omega$
+  \item[\textbf{B.}] $-j\omega$
+  \item[\textbf{C.}] $+\omega$
+  \item[\textbf{D.}] $-\omega$
+\end{enumerate}
+
+\subsection*{Q1.16.5 (MCQ, 2016, 2M) — [Orthogonal Basis, Vector Projection]}
+If the vectors $e_1 = (1, 0, 2)$, $e_2 = (0, 1, 0)$ and $e_3 = (-2, 0, 1)$ form an orthogonal basis of the three-dimensional real space $\mathbb{R}^3$, then the vector $u = (4, 3, -3) \in \mathbb{R}^3$ can be expressed as
+\begin{enumerate}
+  \item[\textbf{A.}] $u = -\frac{2}{5}e_1 - 3e_2 - \frac{11}{5}e_3$
+  \item[\textbf{B.}] $u = -\frac{2}{5}e_1 - 3e_2 + \frac{11}{5}e_3$
+  \item[\textbf{C.}] $u = -\frac{2}{5}e_1 + 3e_2 + \frac{11}{5}e_3$
+  \item[\textbf{D.}] $u = -\frac{2}{5}e_1 + 3e_2 - \frac{11}{5}e_3$
+\end{enumerate}
+
+\subsection*{Q1.15.1 (NAT, 2015, 1M) — [System of Linear Equations, Infinitely Many Solutions]}
+Consider a system of linear equations:
+$$x - 2y + 3z = -1,$$
+$$x - 3y + 4z = 1, \text{ and}$$
+$$-2x + 4y - 6z = k.$$
+The value of $k$ for which the system has infinitely many solutions is ________.
+
+\subsection*{Q1.15.2 (NAT, 2015, 1M) — [Eigenvalues & Eigenvectors]}
+The value of $p$ such that the vector $\begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix}$ is an eigenvector of the matrix $\begin{bmatrix} 4 & 1 & 2 \\ p & 2 & 1 \\ 14 & -4 & 10 \end{bmatrix}$ is ________.
+
+\subsection*{Q1.15.3 (MCQ, 2015, 1M) — [Hermitian Matrix, Eigenvalues & Eigenvectors]}
+The value of $x$ for which all the eigen-values of the matrix given below are real is
+$$\begin{bmatrix} 10 & 5 + j & 4 \\ x & 20 & 2 \\ 4 & 2 & -10 \end{bmatrix}$$
+\begin{enumerate}
+  \item[\textbf{A.}] $5 + j$
+  \item[\textbf{B.}] $5 - j$
+  \item[\textbf{C.}] $1 - 5j$
+  \item[\textbf{D.}] $1 + 5j$
+\end{enumerate}
+
+\subsection*{Q1.15.4 (MCQ, 2015, 1M) — [Determinant, Matrix Transpose & Inverse]}
+For $A = \begin{bmatrix} 1 & \tan x \\ -\tan x & 1 \end{bmatrix}$, the determinant of $A^T A^{-1}$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $\sec^2 x$
+  \item[\textbf{B.}] $\cos 4x$
+  \item[\textbf{C.}] $1$
+  \item[\textbf{D.}] $0$
+\end{enumerate}
+
+\subsection*{Q1.14.1 (NAT, 2014, 1M) — [Eigenvalues & Eigenvectors, Involutory Matrix]}
+A real $(4 \times 4)$ matrix $A$ satisfies the equation $A^2 = I$, where $I$ is the $(4 \times 4)$ identity matrix. The positive eigen value of $A$ is ________.
+
+\subsection*{Q1.14.2 (MCQ, 2014, 1M) — [Matrix Properties, Matrix Multiplication, Transpose]}
+For matrices of same dimension $M$, $N$ and scalar $c$, which one of these properties DOES NOT ALWAYS hold?
+\begin{enumerate}
+  \item[\textbf{A.}] $(M^T)^T = M$
+  \item[\textbf{B.}] $(cM)^T = c(M)^T$
+  \item[\textbf{C.}] $(M + N)^T = M^T + N^T$
+  \item[\textbf{D.}] $MN = NM$
+\end{enumerate}
+
+\subsection*{Q1.14.3 (NAT, 2014, 2M) — [Determinant, Permutation Matrix]}
+Consider the matrix
+$$J_6 = \begin{bmatrix} 0 & 0 & 0 & 0 & 0 & 1 \\ 0 & 0 & 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 & 0 & 0 \\ 1 & 0 & 0 & 0 & 0 & 0 \end{bmatrix}$$
+which is obtained by reversing the order of the columns of the identity matrix $I_6$. Let $P = I_6 + \alpha J_6$, where $\alpha$ is a non-negative real number. The value of $\alpha$ for which $\det(P) = 0$ is ________.
+
+\subsection*{Q1.14.4 (NAT, 2014, 1M) — [Determinant, Matrix Multiplication]}
+The determinant of matrix $A$ is 5 and the determinant of matrix $B$ is 40. The determinant of matrix $AB$ is ________.
+
+\subsection*{Q1.14.5 (MCQ, 2014, 2M) — [System of Linear Equations, Rank & Determinant]}
+The system of linear equations
+$$\begin{pmatrix} 2 & 1 & 3 \\ 3 & 0 & 1 \\ 1 & 2 & 5 \end{pmatrix} \begin{pmatrix} a \\ b \\ c \end{pmatrix} = \begin{pmatrix} 5 \\ -4 \\ 14 \end{pmatrix} \text{ has}$$
+\begin{enumerate}
+  \item[\textbf{A.}] a unique solution
+  \item[\textbf{B.}] infinitely many solutions
+  \item[\textbf{C.}] no solution
+  \item[\textbf{D.}] exactly two solutions
+\end{enumerate}
+
+\subsection*{Q1.14.6 (NAT, 2014, 2M) — [Symmetric Matrix, Trace & Determinant, Optimization]}
+The maximum value of the determinant among all $2 \times 2$ real symmetric matrices with trace 14 is ________.
+
+\subsection*{Q1.14.7 (MCQ, 2014, 2M) — [Matrix Properties, Eigenvalues, Principal Minors]}
+Which one of the following statements is NOT true for a square matrix $A$?
+\begin{enumerate}
+  \item[\textbf{A.}] If $A$ is upper triangular, the eigenvalues of $A$ are the diagonal elements of it
+  \item[\textbf{B.}] If $A$ is real symmetric, the eigenvalues of $A$ are always real and positive
+  \item[\textbf{C.}] If $A$ is real, the eigenvalues of $A$ and $A^T$ are always the same
+  \item[\textbf{D.}] If all the principal minors of $A$ are positive, all the eigenvalues of $A$ are also positive
+\end{enumerate}
+
+\subsection*{Q1.13.1 (MCQ, 2013, 1M) — [Eigenvalues & Eigenvectors, Symmetric Matrix]}
+The minimum eigenvalue of the following matrix is
+$$\begin{bmatrix} 3 & 5 & 2 \\ 5 & 12 & 7 \\ 2 & 7 & 5 \end{bmatrix}$$
+\begin{enumerate}
+  \item[\textbf{A.}] $0$
+  \item[\textbf{B.}] $1$
+  \item[\textbf{C.}] $2$
+  \item[\textbf{D.}] $3$
+\end{enumerate}
+
+\subsection*{Q1.13.2 (MCQ, 2013, 2M) — [Determinant, Sylvester's Determinant Identity]}
+Let $A$ be an $m \times n$ matrix and $B$ an $n \times m$ matrix. It is given that $\text{determinant }(I_m + AB) = \text{determinant }(I_n + BA)$, where $I_k$ is the $k \times k$ identity matrix. Using the above property, the determinant of the matrix given below is
+$$\begin{bmatrix} 2 & 1 & 1 & 1 \\ 1 & 2 & 1 & 1 \\ 1 & 1 & 2 & 1 \\ 1 & 1 & 1 & 2 \end{bmatrix}$$
+\begin{enumerate}
+  \item[\textbf{A.}] $2$
+  \item[\textbf{B.}] $5$
+  \item[\textbf{C.}] $8$
+  \item[\textbf{D.}] $16$
+\end{enumerate}
+
+\subsection*{Q1.12.1 (MCQ, 2012, 2M) — [Cayley-Hamilton Theorem, Matrix Polynomial]}
+Given that
+$$A = \begin{bmatrix} -5 & -3 \\ 2 & 0 \end{bmatrix} \text{ and } I = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}, \text{ the value of } A^3 \text{ is}$$
+\begin{enumerate}
+  \item[\textbf{A.}] $15A + 12I$
+  \item[\textbf{B.}] $19A + 30I$
+  \item[\textbf{C.}] $17A + 15I$
+  \item[\textbf{D.}] $17A + 21I$
+\end{enumerate}
+
+\subsection*{Q1.11.1 (MCQ, 2011, 2M) — [System of Linear Equations, No Solution]}
+The system of equations
+$$x + y + z = 6$$
+$$x + 4y + 6z = 20$$
+$$x + 4y + \lambda z = \mu$$
+has NO solution for values of $\lambda$ and $\mu$ given by
+\begin{enumerate}
+  \item[\textbf{A.}] $\lambda = 6, \mu = 20$
+  \item[\textbf{B.}] $\lambda = 6, \mu \neq 20$
+  \item[\textbf{C.}] $\lambda \neq 6, \mu = 20$
+  \item[\textbf{D.}] $\lambda \neq 6, \mu \neq 20$
+\end{enumerate}
+
+\subsection*{Q1.10.1 (MCQ, 2010, 1M) — [Skew-Symmetric Matrix, Eigenvalues & Eigenvectors]}
+The eigenvalues of a skew-symmetric matrix are
+\begin{enumerate}
+  \item[\textbf{A.}] always zero
+  \item[\textbf{B.}] always pure imaginary
+  \item[\textbf{C.}] either zero or pure imaginary
+  \item[\textbf{D.}] always real
+\end{enumerate}
+
+\subsection*{Q1.09.1 (MCQ, 2009, 2M) — [Eigenvalues & Eigenvectors, Complex Eigenvalues]}
+The eigen values of the following matrix are
+$$\begin{bmatrix} -1 & 3 & 5 \\ -3 & -1 & 6 \\ 0 & 0 & 3 \end{bmatrix}$$
+\begin{enumerate}
+  \item[\textbf{A.}] $3, 3 + 5j, 6 - j$
+  \item[\textbf{B.}] $-6 + 5j, 3 + j, 3 - j$
+  \item[\textbf{C.}] $3 + j, 3 - j, 5 + j$
+  \item[\textbf{D.}] $3, -1 + 3j, -1 - 3j$
+\end{enumerate}
+
+\subsection*{Q1.08.1 (MCQ, 2008, 1M) — [Eigenvalues & Eigenvectors, Determinant]}
+All the four entries of the $2 \times 2$ matrix $P = \begin{bmatrix} p_{11} & p_{12} \\ p_{21} & p_{22} \end{bmatrix}$ are nonzero, and one of its eigenvalues is zero. Which of the following statements is true?
+\begin{enumerate}
+  \item[\textbf{A.}] $p_{11}p_{22} - p_{12}p_{21} = 1$
+  \item[\textbf{B.}] $p_{11}p_{22} - p_{12}p_{21} = -1$
+  \item[\textbf{C.}] $p_{11}p_{22} - p_{12}p_{21} = 0$
+  \item[\textbf{D.}] $p_{11}p_{22} + p_{12}p_{21} = 0$
+\end{enumerate}
+
+\subsection*{Q1.08.2 (MCQ, 2008, 1M) — [System of Linear Equations, Parallel Lines]}
+The system of linear equations
+$$4x + 2y = 7$$
+$$2x + y = 6$$
+has
+\begin{enumerate}
+  \item[\textbf{A.}] a unique solution
+  \item[\textbf{B.}] no solution
+  \item[\textbf{C.}] an infinite number of solutions
+  \item[\textbf{D.}] exactly two distinct solutions
+\end{enumerate}
+
+\subsection*{Q1.06.1 (MCQ, 2006, 1M) — [Rank of Matrix]}
+The rank of the matrix $\begin{bmatrix} 1 & 1 & 1 \\ 1 & -1 & 0 \\ 1 & 1 & 1 \end{bmatrix}$ is:
+\begin{enumerate}
+  \item[\textbf{A.}] $0$
+  \item[\textbf{B.}] $1$
+  \item[\textbf{C.}] $2$
+  \item[\textbf{D.}] $3$
+\end{enumerate}
+
+\subsection*{Q1.06.2 (MCQ, 2006, 2M) — [Eigenvalues & Eigenvectors, Matrix Reconstruction, Diagonalization]}
+The eigenvalues and the corresponding eigenvectors of a $2 \times 2$ matrix are given by
+
+| Eigenvalue | Eigenvector |
+| :--- | :--- |
+| $\lambda_1 = 8$ | $v_1 = \begin{bmatrix} 1 \\ 1 \end{bmatrix}$ |
+| $\lambda_2 = 4$ | $v_2 = \begin{bmatrix} 1 \\ -1 \end{bmatrix}$ |
+
+The matrix is:
+\begin{enumerate}
+  \item[\textbf{A.}] $\begin{bmatrix} 6 & 2 \\ 2 & 6 \end{bmatrix}$
+  \item[\textbf{B.}] $\begin{bmatrix} 4 & 6 \\ 6 & 4 \end{bmatrix}$
+  \item[\textbf{C.}] $\begin{bmatrix} 2 & 4 \\ 4 & 2 \end{bmatrix}$
+  \item[\textbf{D.}] $\begin{bmatrix} 4 & 8 \\ 8 & 4 \end{bmatrix}$
+\end{enumerate}
+
+\subsection*{Q1.06.3 (MCQ, 2006, 2M) — [Eigenvalues & Eigenvectors]}
+For the matrix $\begin{bmatrix} 4 & 2 \\ 2 & 4 \end{bmatrix}$ the eigenvalue corresponding to the eigenvector $\begin{bmatrix} 101 \\ 101 \end{bmatrix}$ is:
+\begin{enumerate}
+  \item[\textbf{A.}] $2$
+  \item[\textbf{B.}] $4$
+  \item[\textbf{C.}] $6$
+  \item[\textbf{D.}] $8$
+\end{enumerate}
+
+\subsection*{Q1.05.1 (MCQ, 2005, 2M) — [Matrix Inverse, Orthogonal Rows]}
+Given the matrix $A = \begin{bmatrix} 1 & 1 & 1 & 1 \\ 1 & 1 & -1 & -1 \\ 1 & -1 & 0 & 0 \\ 0 & 0 & 1 & -1 \end{bmatrix}$, $[AA^T]^{-1}$ is:
+\begin{enumerate}
+  \item[\textbf{A.}] $\begin{bmatrix} \frac{1}{4} & 0 & 0 & 0 \\ 0 & \frac{1}{4} & 0 & 0 \\ 0 & 0 & \frac{1}{2} & 0 \\ 0 & 0 & 0 & \frac{1}{2} \end{bmatrix}$
+  \item[\textbf{B.}] $\begin{bmatrix} \frac{1}{2} & 0 & 0 & 0 \\ 0 & \frac{1}{2} & 0 & 0 \\ 0 & 0 & \frac{1}{2} & 0 \\ 0 & 0 & 0 & \frac{1}{2} \end{bmatrix}$
+  \item[\textbf{C.}] $\begin{bmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{bmatrix}$
+  \item[\textbf{D.}] $\begin{bmatrix} \frac{1}{4} & 0 & 0 & 0 \\ 0 & \frac{1}{4} & 0 & 0 \\ 0 & 0 & \frac{1}{4} & 0 \\ 0 & 0 & 0 & \frac{1}{4} \end{bmatrix}$
+\end{enumerate}
+
+\subsection*{Q1.05.2 (MCQ, 2005, 2M) — [Eigenvalues & Eigenvectors]}
+Given the matrix $\begin{bmatrix} -4 & 2 \\ 4 & 3 \end{bmatrix}$, the eigen vector is
+\begin{enumerate}
+  \item[\textbf{A.}] $\begin{bmatrix} 3 \\ 2 \end{bmatrix}$
+  \item[\textbf{B.}] $\begin{bmatrix} 4 \\ 3 \end{bmatrix}$
+  \item[\textbf{C.}] $\begin{bmatrix} 2 \\ -1 \end{bmatrix}$
+  \item[\textbf{D.}] $\begin{bmatrix} -1 \\ 2 \end{bmatrix}$
+\end{enumerate}
+
+\subsection*{Q1.00.1 (MCQ, 2000, 1M) — [Eigenvalues & Eigenvectors, Triangular Matrix]}
+The eigen values of the matrix $\begin{bmatrix} 2 & -1 & 0 & 0 \\ 0 & 3 & 0 & 0 \\ 0 & 0 & -2 & 0 \\ 0 & 0 & -1 & 4 \end{bmatrix}$ are
+\begin{enumerate}
+  \item[\textbf{A.}] 2, -2, 1, -1
+  \item[\textbf{B.}] 2, 3, -2, 4
+  \item[\textbf{C.}] 2, 3, 1, 4
+  \item[\textbf{D.}] None of the above
+\end{enumerate}
+
+\subsection*{Q1.98.1 (MCQ, 1998, 1M) — [Eigenvalues & Eigenvectors, Permutation Matrix]}
+The eigen values of the matrix $\mathbf{A} = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ are
+\begin{enumerate}
+  \item[\textbf{A.}] 1, 1
+  \item[\textbf{B.}] -1, -1
+  \item[\textbf{C.}] $j, -j$
+  \item[\textbf{D.}] 1, -1
+\end{enumerate}
+
+\subsection*{Q1.94.1 (MCQ, 1994, 1M) — [Rank of Matrix, Rectangular Matrix]}
+The rank of $(m \times n)$ matrix $(m < n)$ cannot be more than
+\begin{enumerate}
+  \item[\textbf{A.}] $m$
+  \item[\textbf{B.}] $n$
+  \item[\textbf{C.}] $mn$
+  \item[\textbf{D.}] None
+\end{enumerate}
+
+\subsection*{Q1.94.2 (MCQ, 1994, 2M) — [System of Linear Equations, Consistency & Rank]}
+The following system of equations
+$$x_1 + x_2 + x_3 = 3$$
+$$x_1 - x_3 = 0$$
+$$x_1 - x_2 + x_3 = 1$$
+has
+\begin{enumerate}
+  \item[\textbf{A.}] Unique solution
+  \item[\textbf{B.}] No solution
+  \item[\textbf{C.}] Infinite number of solutions
+  \item[\textbf{D.}] Only one solution
+\end{enumerate}
+
+\section{Calculus}
+
+\subsection*{Q2.26.1 (NAT, 2026, 2M) — [Double Integral, Area Integration, Change of Variables]}
+Consider the square region $R$ in the $X$-$Y$ plane as shown with the dark shading in the Figure. The value of $\iint_R (x^2 + y^2 - 1)\,dx\,dy$ is ________.
+(rounded off to two decimal places)
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_052_fig_1.png}\end{center}
+
+\subsection*{Q2.26.2 (MCQ, 2026, 2M) — [Infinite Series, Convergence Tests, Ratio Test]}
+Consider the two series, $S_A$ and $S_B$, where
+$$S_A = \sum_{n=1}^{\infty} \frac{n^2}{2^n}$$
+$$S_B = 1 + \frac{1}{2} + \frac{1}{8} + \frac{1}{16} + \frac{1}{64} + \frac{1}{128} + \frac{1}{512} + \cdots$$
+Which of the following statements is correct for the two given series?
+\begin{enumerate}
+  \item[\textbf{A.}] Both $S_A$ and $S_B$ converge.
+  \item[\textbf{B.}] Neither $S_A$ nor $S_B$ converges.
+  \item[\textbf{C.}] $S_A$ converges but $S_B$ does not converge.
+  \item[\textbf{D.}] $S_B$ converges but $S_A$ does not converge.
+\end{enumerate}
+
+\subsection*{Q2.25.1 (MSQ, 2025, 1M) — [Maxima & Minima, Local & Global Extrema, Polynomials]}
+Consider the function $f: \mathbb{R} \to \mathbb{R}$ defined as
+$$f(x) = 2x^3 - 3x^2 - 12x + 1$$
+Which of the following statements is/are correct? (Here, $\mathbb{R}$ is the set of real numbers.)
+\begin{enumerate}
+  \item[\textbf{A.}] $f$ has no global maximizer
+  \item[\textbf{B.}] $f$ has no global minimizer
+  \item[\textbf{C.}] $x = -1$ is a local minimizer of $f$
+  \item[\textbf{D.}] $x = 2$ is a local maximizer of $f$
+\end{enumerate}
+
+\subsection*{Q2.25.2 (MCQ, 2025, 1M) — [Infinite Series, Convergence Tests, p-Series]}
+Consider the following series:
+(i) $\sum_{n=1}^{\infty} \frac{1}{\sqrt{n}}$
+(ii) $\sum_{n=1}^{\infty} \frac{1}{n(n+1)}$
+(iii) $\sum_{n=1}^{\infty} \frac{1}{n!}$
+Choose the correct option.
+\begin{enumerate}
+  \item[\textbf{A.}] Only (ii) converges
+  \item[\textbf{B.}] Only (ii) and (iii) converge
+  \item[\textbf{C.}] Only (iii) converges
+  \item[\textbf{D.}] All three converge
+\end{enumerate}
+
+\subsection*{Q2.25.3 (MSQ, 2025, 2M) — [Definite Integral, Integral Bounds, Mean Value Theorem]}
+Consider a non-negative function $f(x)$ which is continuous and bounded over the interval $[2, 8]$. Let $M$ and $m$ denote, respectively, the maximum and the minimum values of $f(x)$ over the interval.
+Among the combinations of $\alpha$ and $\beta$ given below, choose the one(s) for which the inequality
+$$\beta \leq \int_2^8 f(x)\,dx \leq \alpha$$
+is guaranteed to hold.
+\begin{enumerate}
+  \item[\textbf{A.}] $\beta = 5m, \alpha = 7M$
+  \item[\textbf{B.}] $\beta = 6m, \alpha = 5M$
+  \item[\textbf{C.}] $\beta = 7m, \alpha = 6M$
+  \item[\textbf{D.}] $\beta = 7m, \alpha = 5M$
+\end{enumerate}
+
+\subsection*{Q2.23.1 (MCQ, 2023, 2M) — [Vector Projection, Optimization, Least Squares]}
+Let $v_1 = \begin{bmatrix} 1 \\ 2 \\ 0 \end{bmatrix}$ and $v_2 = \begin{bmatrix} 2 \\ 1 \\ 3 \end{bmatrix}$ be two vectors. The value of the coefficient $\alpha$ in the expression $v_1 = \alpha v_2 + e$, which minimizes the length of the error vector $e$, is
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{7}{2}$
+  \item[\textbf{B.}] $\frac{-2}{7}$
+  \item[\textbf{C.}] $\frac{2}{7}$
+  \item[\textbf{D.}] $\frac{-7}{2}$
+\end{enumerate}
+
+\subsection*{Q2.22.1 (MCQ, 2022, 2M) — [Maxima & Minima, Closed Interval Optimization]}
+The function $f(x) = 8 \log_e x - x^2 + 3$ attains its minimum over the interval $[1, e]$ at $x =$ ________. (Here $\log_e x$ is the natural logarithm of $x$.)
+\begin{enumerate}
+  \item[\textbf{A.}] $2$
+  \item[\textbf{B.}] $1$
+  \item[\textbf{C.}] $e$
+  \item[\textbf{D.}] $\frac{1 + e}{2}$
+\end{enumerate}
+
+\subsection*{Q2.22.2 (NAT, 2022, 2M) — [Double Integral, Region of Integration]}
+The value of the integral $\iint_D 3(x^2 + y^2)\,dx\,dy$, where $D$ is the shaded triangular region shown in the diagram, is ________ (rounded off to the nearest integer).
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_053_fig_1.png}\end{center}
+
+\subsection*{Q2.20.1 (NAT, 2020, 2M) — [Triple Integral, Volume Integration]}
+For the solid $S$ shown below, the value of $\iiint_S x\,dx\,dy\,dz$ (rounded off to two decimal places) is ________
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_053_fig_2.png}\end{center}
+
+\subsection*{Q2.20.2 (MCQ, 2020, 1M) — [Partial Derivatives, Multivariable Calculus]}
+The partial derivative of the following function
+$$f(x, y, z) = e^{1 - x \cos y} + xz e^{-\frac{1}{(1 + y^2)}}$$
+With respect to $x$ at the point $(1, 0, e)$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $1$
+  \item[\textbf{B.}] $0$
+  \item[\textbf{C.}] $\frac{1}{e}$
+  \item[\textbf{D.}] $-1$
+\end{enumerate}
+
+\subsection*{Q2.19.1 (NAT, 2019, 2M) — [Double Integral, Change of Order of Integration]}
+The value of the integral $\int_0^\pi \int_y^\pi \frac{\sin x}{x}\,dx\,dy$, is equal to ________.
+
+\subsection*{Q2.19.2 (MCQ, 2019, 2M) — [Mean Value Theorem, Inequalities, Differentiability]}
+Consider a differentiable function $f(x)$ on the set of real numbers such that $f(-1) = 0$ and $|f'(x)| \leq 2$. Given these conditions, which one of the following inequalities is necessarily true for all $x \in [-2, 2]$?
+\begin{enumerate}
+  \item[\textbf{A.}] $f(x) \leq \frac{1}{2}|x + 1|$
+  \item[\textbf{B.}] $f(x) \leq \frac{1}{2}|x|$
+  \item[\textbf{C.}] $f(x) \leq 2|x + 1|$
+  \item[\textbf{D.}] $f(x) \leq 2|x|$
+\end{enumerate}
+
+\subsection*{Q2.18.1 (MCQ, 2018, 2M) — [Partial Derivatives, Multivariable Calculus]}
+Let $f(x, y) = \frac{ax^2 + by^2}{xy}$, where $a$ and $b$ are constants. If $\frac{\partial f}{\partial x} = \frac{\partial f}{\partial y}$ at $x = 1$ and $y = 2$, then the relation between $a$ and $b$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $a = \frac{b}{4}$
+  \item[\textbf{B.}] $a = \frac{b}{2}$
+  \item[\textbf{C.}] $a = 2b$
+  \item[\textbf{D.}] $a = 4b$
+\end{enumerate}
+
+\subsection*{Q2.18.2 (NAT, 2018, 1) — [Taylor Series, Definite Integrals, Power Series Expansion]}
+Taylor series expansion of $f(x) = \int_{0}^{x} e^{-\left(\frac{t^2}{2}\right)} dt$ around $x = 0$ has the form $f(x) = a_0 + a_1 x + a_2 x^2 + \dots$. The coefficient $a_2$ (correct to two decimal places) is equal to ____
+
+\subsection*{Q2.18.3 (NAT, 2018, 2) — [Partial Derivatives, Implicit Differentiation, Multivariable Calculus]}
+Let $r = x^2 + y - z$ and $z^3 - xy + yz + y^3 = 1$. Assume that $x$ and $y$ are independent variables. At $(x, y, z) = (2, -1, 1)$, the value (correct to two decimal places) of $\frac{\partial r}{\partial x}$ is ____
+
+\subsection*{Q2.17.1 (NAT, 2017, 2) — [Maxima and Minima, Absolute Extrema, Differential Calculus]}
+The minimum value of the function $f(x) = \frac{1}{3}x(x^2 - 3)$ in the interval $-100 \le x \le 100$ occurs at $x = \text{____}$.
+
+\subsection*{Q2.17.2 (MCQ, 2017, 2) — [Double Integrals, Order of Integration, Fubini's Theorem]}
+The values of the integrals $\int_{0}^{1} \left(\int_{0}^{1} \frac{x - y}{(x + y)^3} dy\right) dx$ and $\int_{0}^{1} \left(\int_{0}^{1} \frac{x - y}{(x + y)^3} dx\right) dy$ are
+\begin{enumerate}
+  \item[\textbf{A.}] same and equal to $0.5$
+  \item[\textbf{B.}] same and equal to $-0.5$
+  \item[\textbf{C.}] $0.5$ and $-0.5$ respectively
+  \item[\textbf{D.}] $-0.5$ and $0.5$ respectively
+\end{enumerate}
+
+\subsection*{Q2.17.3 (MCQ, 2017, 2) — [Taylor Series, Maclaurin Series, Series Approximation]}
+Let $f(x) = e^{x + x^2}$ for real $x$. From among the following, choose the Taylor series approximation of $f(x)$ around $x = 0$, which includes all powers of $x$ less than or equal to $3$.
+\begin{enumerate}
+  \item[\textbf{A.}] $1 + x + x^2 + x^3$
+  \item[\textbf{B.}] $1 + x + \frac{3}{2}x^2 + x^3$
+  \item[\textbf{C.}] $1 + x + \frac{3}{2}x^2 + \frac{7}{6}x^3$
+  \item[\textbf{D.}] $1 + x + 3x^2 + 7x^3$
+\end{enumerate}
+
+\subsection*{Q2.17.4 (NAT, 2017, 2) — [Triple Integrals, Volume Integration, Cylindrical Coordinates]}
+A three dimensional region $R$ of the finite volume is described by $x^2 + y^2 \le z^3$, $0 \le z \le 1$. Where $x, y, z$ are real. The volume of $R$ (correct to two decimal places) is ____.
+
+\subsection*{Q2.16.1 (NAT, 2016, 1) — [Double Integrals, Polar Coordinates, Symmetry in Integration]}
+The integral $\frac{1}{2\pi} \iint_{D} (x + y + 10) dx dy$ where $D$ denotes the disc: $x^2 + y^2 \le 4$, evaluates to ____.
+
+\subsection*{Q2.16.2 (MCQ, 2016, 1) — [Monotonicity, First Derivative Test, Differential Calculus]}
+As $x$ varies from $-1$ to $3$, which of the following describes the behaviour of the function $f(x) = x^3 - 3x^2 + 1$?
+\begin{enumerate}
+  \item[\textbf{A.}] $f(x)$ increases monotonically
+  \item[\textbf{B.}] $f(x)$ increases, then decreases and increases again
+  \item[\textbf{C.}] $f(x)$ decreases, then increases and decreases again
+  \item[\textbf{D.}] $f(x)$ increases and then decreases
+\end{enumerate}
+
+\subsection*{Q2.16.3 (NAT, 2016, 2) — [Triple Integrals, Cylindrical Coordinates, Volume Integration]}
+The region specified by $\{(\rho, \phi, z) : 3 \le \rho \le 5, \frac{\pi}{8} \le \phi \le \frac{\pi}{4}, 3 \le z \le 4.5\}$ in cylindrical coordinates has volume of ____.
+
+\subsection*{Q2.16.4 (MCQ, 2016, 1) — [Continuity, Differentiability, Real Analysis]}
+Given the following statements about a function $f : \mathbb{R} \to \mathbb{R}$, select the right option:
+
+P: If $f(x)$ is continuous at $x = x_0$, then it is also differentiable at $x = x_0$
+Q: If $f(x)$ is continuous at $x = x_0$, then it may not be differentiable at $x = x_0$
+R: If $f(x)$ is differentiable at $x = x_0$, then it is also continuous at $x = x_0$
+\begin{enumerate}
+  \item[\textbf{A.}] P is true, Q is false, R is false
+  \item[\textbf{B.}] P is false, Q is true, R is true
+  \item[\textbf{C.}] P is false, Q is true, R is false
+  \item[\textbf{D.}] P is true, Q is false, R is true
+\end{enumerate}
+
+\subsection*{Q2.16.5 (NAT, 2016, 2) — [Improper Integrals, Definite Integrals, Integral Calculus]}
+The integral $\int_{0}^{1} \frac{dx}{\sqrt{(1 - x)}}$ is equal to ____.
+
+\subsection*{Q2.16.6 (MCQ, 2016, 1) — [Roots of Equations, Transcendental Equations, Graphical Analysis]}
+How many distinct values of $x$ satisfy the equation $\sin(x) = x/2$, where $x$ is in radians?
+\begin{enumerate}
+  \item[\textbf{A.}] $1$
+  \item[\textbf{B.}] $2$
+  \item[\textbf{C.}] $3$
+  \item[\textbf{D.}] $4$ or more
+\end{enumerate}
+
+\subsection*{Q2.16.7 (NAT, 2016, 1) — [Double Integrals, Volume Under a Surface, Integral Calculus]}
+A triangle in the $xy$-plane is bounded by the straight lines $2x = 3y$, $y = 0$ and $x = 3$. The volume above the triangle and under the plane $x + y + z = 6$ is ____.
+
+\subsection*{Q2.15.1 (NAT, 2015, 2) — [Maxima and Minima, Optimization, Conic Sections]}
+The maximum area (in square units) of a rectangle whose vertices lie on the ellipse $x^2 + 4y^2 = 1$ is ____.
+
+\subsection*{Q2.15.2 (NAT, 2015, 1) — [Improper Integrals, Sinc Integral, Fourier Transform]}
+The value of the integral $\int_{-\infty}^{\infty} 12\cos(2\pi t) \frac{\sin(4\pi t)}{4\pi t} dt$ is ____.
+
+\subsection*{Q2.15.3 (MCQ, 2015, 1) — [Mean Value Theorem, Lagrange's Mean Value Theorem, Differential Calculus]}
+A function $f(x) = 1 - x^2 + x^3$ is defined in the closed interval $[-1, 1]$. The value of $x$, in the open interval $(-1, 1)$ for which the mean value theorem is satisfied, is
+\begin{enumerate}
+  \item[\textbf{A.}] $-\frac{1}{2}$
+  \item[\textbf{B.}] $-\frac{1}{3}$
+  \item[\textbf{C.}] $\frac{1}{3}$
+  \item[\textbf{D.}] $\frac{1}{2}$
+\end{enumerate}
+
+\subsection*{Q2.15.4 (NAT, 2015, 1) — [Infinite Series, Arithmetico-Geometric Series, Convergence of Series]}
+The value of $\sum_{n=0}^{\infty} n\left(\frac{1}{2}\right)^n$ is ____.
+
+\subsection*{Q2.15.5 (MCQ, 2015, 1) — [Curve Sketching, Asymptotic Behaviour, Maxima and Minima]}
+Which one of the following graphs describes the following function? $f(x) = e^{-x}(x^2 + x + 1)$?
+\begin{enumerate}
+  \item[\textbf{A.}] 
+  \\\includegraphics[width=0.4\linewidth]{../../public/diagrams/maths/page_055_fig_1.png}
+  \item[\textbf{B.}] 
+  \\\includegraphics[width=0.4\linewidth]{../../public/diagrams/maths/page_055_fig_2.png}
+  \item[\textbf{C.}] 
+  \\\includegraphics[width=0.4\linewidth]{../../public/diagrams/maths/page_055_fig_2.png}
+  \item[\textbf{D.}] 
+  \\\includegraphics[width=0.4\linewidth]{../../public/diagrams/maths/page_055_fig_2.png}
+\end{enumerate}
+
+\subsection*{Q2.15.6 (MCQ, 2015, 1) — [Partial Derivatives, Level Curves, Multivariable Calculus]}
+The contour on the $x - y$ plane, where the partial derivative of $x^2 + y^2$ with respect to $y$ is equal to the partial derivative of $6y + 4x$ with respect to '$x$', is
+\begin{enumerate}
+  \item[\textbf{A.}] $y = 2$
+  \item[\textbf{B.}] $x = 2$
+  \item[\textbf{C.}] $x + y = 4$
+  \item[\textbf{D.}] $x - y = 0$
+\end{enumerate}
+
+\subsection*{Q2.14.1 (MCQ, 2014, 2) — [Taylor Series, Maclaurin Series, Trigonometric Series]}
+The Taylor series expansion of $3\sin x + 2\cos x$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $2 + 3x - x^2 - \frac{x^3}{2} + \dots$
+  \item[\textbf{B.}] $2 - 3x + x^2 - \frac{x^3}{2} + \dots$
+  \item[\textbf{C.}] $2 + 3x + x^2 + \frac{x^3}{2} + \dots$
+  \item[\textbf{D.}] $2 - 3x - x^2 + \frac{x^3}{2} + \dots$
+\end{enumerate}
+
+\subsection*{Q2.14.2 (NAT, 2014, 2) — [Double Integrals, Volume Under a Surface, Integral Calculus]}
+The volume under the surface $z(x, y) = x + y$ and above the triangle in the $xy$ plane defined by $\{0 \le y \le x \text{ and } 0 \le x \le 12\}$ is ____.
+
+\subsection*{Q2.14.3 (MCQ, 2014, 1) — [Maxima and Minima, Exponential Functions, Differential Calculus]}
+For $0 \le t < \infty$, the maximum value of the function $f(t) = e^{-t} - 2e^{-2t}$ occurs at
+\begin{enumerate}
+  \item[\textbf{A.}] $t = \log_e 4$
+  \item[\textbf{B.}] $t = \log_e 2$
+  \item[\textbf{C.}] $t = 0$
+  \item[\textbf{D.}] $t = \log_e 8$
+\end{enumerate}
+
+\subsection*{Q2.14.4 (MCQ, 2014, 1) — [Limits, Indeterminate Forms, Exponential Limit]}
+The value of $\lim_{x \to \infty} \left(1 + \frac{1}{x}\right)^x$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $\ln 2$
+  \item[\textbf{B.}] $1.0$
+  \item[\textbf{C.}] $e$
+  \item[\textbf{D.}] $\infty$
+\end{enumerate}
+
+\subsection*{Q2.14.5 (NAT, 2014, 1) — [Maxima and Minima, First Derivative Test, Logarithmic Functions]}
+The maximum value of the function $f(x) = \ln(1 + x) - x$ (where $x > -1$) occurs at $x = \text{____}$.
+
+\subsection*{Q2.14.6 (MCQ, 2014, 1) — [Infinite Series, Convergence of Series, Maclaurin Series]}
+The series $\sum_{n=0}^{\infty} \frac{1}{n!}$ converges to
+\begin{enumerate}
+  \item[\textbf{A.}] $2\ln 2$
+  \item[\textbf{B.}] $\sqrt{2}$
+  \item[\textbf{C.}] $2$
+  \item[\textbf{D.}] $e$
+\end{enumerate}
+
+\subsection*{Q2.14.7 (NAT, 2014, 2) — [Maxima and Minima, Absolute Extrema, Differential Calculus]}
+The maximum value of $f(x) = 2x^3 - 9x^2 + 12x - 3$ in the interval $0 \le x \le 3$ is ____.
+
+\subsection*{Q2.14.8 (MCQ, 2014, 2) — [Maxima and Minima, Optimization, Geometry & Trigonometry]}
+For a right angled triangle, if the sum of the lengths of the hypotenuse and a side is kept constant, in order to have maximum area of the triangle, the angle between the hypotenuse and the side is
+\begin{enumerate}
+  \item[\textbf{A.}] $12^\circ$
+  \item[\textbf{B.}] $36^\circ$
+  \item[\textbf{C.}] $60^\circ$
+  \item[\textbf{D.}] $45^\circ$
+\end{enumerate}
+
+\subsection*{Q2.14.9 (MCQ, 2014, 1) — [Partial Derivatives, Symmetry in Partial Derivatives, Multivariable Calculus]}
+If $z = xy\ln(xy)$, then
+\begin{enumerate}
+  \item[\textbf{A.}] $x\frac{\partial z}{\partial x} + y\frac{\partial z}{\partial y} = 0$
+  \item[\textbf{B.}] $y\frac{\partial z}{\partial x} = x\frac{\partial z}{\partial y}$
+  \item[\textbf{C.}] $x\frac{\partial z}{\partial x} = y\frac{\partial z}{\partial y}$
+  \item[\textbf{D.}] $y\frac{\partial z}{\partial x} + x\frac{\partial z}{\partial y} = 0$
+\end{enumerate}
+
+\subsection*{Q2.12.1 (MCQ, 2012, 2) — [Maxima and Minima, Absolute Extrema, Differential Calculus]}
+The maximum value of $f(x) = x^3 - 9x^2 + 24x + 5$ in the interval $[1, 6]$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $21$
+  \item[\textbf{B.}] $25$
+  \item[\textbf{C.}] $41$
+  \item[\textbf{D.}] $46$
+\end{enumerate}
+
+\subsection*{Q2.10.1 (MCQ, 2010, 2) — [Maxima and Minima, Logarithmic Differentiation, Second Derivative Test]}
+If $e^y = x^{1/x}$ then $y$ has a
+\begin{enumerate}
+  \item[\textbf{A.}] maximum at $x = e$
+  \item[\textbf{B.}] minimum at $x = e$
+  \item[\textbf{C.}] maximum at $x = e^{-1}$
+  \item[\textbf{D.}] minimum at $x = e^{-1}$
+\end{enumerate}
+
+\subsection*{Q2.09.1 (MCQ, 2009, 2) — [Taylor Series, Power Series Expansion, Trigonometric Series]}
+The Taylor series expansion of $\frac{\sin x}{x - \pi}$ at $x = \pi$ is given by
+\begin{enumerate}
+  \item[\textbf{A.}] $1 + \frac{(x - \pi)^2}{3!} + \dots$
+  \item[\textbf{B.}] $-1 - \frac{(x - \pi)^2}{3!} + \dots$
+  \item[\textbf{C.}] $1 - \frac{(x - \pi)^2}{3!} + \dots$
+  \item[\textbf{D.}] $-1 + \frac{(x - \pi)^2}{3!} + \dots$
+\end{enumerate}
+
+\subsection*{Q2.08.1 (MCQ, 2008, 1) — [Maxima and Minima, Hyperbolic Functions, AM-GM Inequality]}
+For real values of $x$, the minimum value of function $f(x) = e^x + e^{-x}$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $2$
+  \item[\textbf{B.}] $1$
+  \item[\textbf{C.}] $0.5$
+  \item[\textbf{D.}] $0$
+\end{enumerate}
+
+\subsection*{Q2.08.2 (MCQ, 2008, 1) — [Taylor Series, Odd and Even Functions, Maclaurin Series]}
+Which of the following function would have only odd powers of $x$ in its Taylor series expansion about the point $x = 0$?
+\begin{enumerate}
+  \item[\textbf{A.}] $\sin(x^3)$
+  \item[\textbf{B.}] $\sin(x^2)$
+  \item[\textbf{C.}] $\cos(x^3)$
+  \item[\textbf{D.}] $\cos(x^2)$
+\end{enumerate}
+
+\subsection*{Q2.08.3 (MCQ, 2008, 2) — [Taylor Series, Power Series Expansion, Higher Order Derivatives]}
+In the Taylor series expansion of $e^x + \sin x$ about the point $x = \pi$, the coefficient of $(x - \pi)^2$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $e^\pi$
+  \item[\textbf{B.}] $0.5 e^\pi$
+  \item[\textbf{C.}] $e^\pi + 1$
+  \item[\textbf{D.}] $e^\pi - 1$
+\end{enumerate}
+
+\subsection*{Q2.08.4 (MCQ, 2008, 2) — [Line Integrals, Path Integration, Integral Calculus]}
+The value of the integral of the function $g(x, y) = 4x^3 + 10y^4$ along the straight line segment from the point $(0, 0)$ to the point $(1, 2)$ in the $xy$-plane is
+\begin{enumerate}
+  \item[\textbf{A.}] $33$
+  \item[\textbf{B.}] $35$
+  \item[\textbf{C.}] $40$
+  \item[\textbf{D.}] $56$
+\end{enumerate}
+
+\subsection*{Q2.07.1 (MCQ, 2007, 1) — [Limits, Trigonometric Limits, L'Hopital's Rule]}
+$\lim_{\theta \to 0} \frac{\sin(\theta/2)}{\theta}$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $0.5$
+  \item[\textbf{B.}] $1$
+  \item[\textbf{C.}] $2$
+  \item[\textbf{D.}] $\text{not defined}$
+\end{enumerate}
+
+\subsection*{Q2.07.2 (MCQ, 2007, 2) — [Definite Integrals, Area Under Curve, Linear Functions]}
+The following plot shows a function $y$ which varies linearly with $x$. The value of the integral $I = \int_{1}^{2} y \, dx$ is
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_057_fig_1.png}\end{center}
+\begin{enumerate}
+  \item[\textbf{A.}] $1$
+  \item[\textbf{B.}] $2.5$
+  \item[\textbf{C.}] $4$
+  \item[\textbf{D.}] $5$
+\end{enumerate}
+
+\subsection*{Q2.07.3 (MCQ, 2007, 2) — [Taylor Series, Linear Approximation, Differential Calculus]}
+For the function $e^{-x}$, the linear approximation around $x = 2$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $(3 - x)e^{-2}$
+  \item[\textbf{B.}] $1 - x$
+  \item[\textbf{C.}] $[3 + 2\sqrt{2} - (1 + \sqrt{2})x]e^{-2}$
+  \item[\textbf{D.}] $e^{-2}$
+\end{enumerate}
+
+\subsection*{Q2.07.4 (MCQ, 2007, 2) — [Taylor Series, Hyperbolic Functions, Asymptotic Approximation]}
+For $|x| \ll 1$, $\coth(x)$ can be approximated as
+\begin{enumerate}
+  \item[\textbf{A.}] $x$
+  \item[\textbf{B.}] $x^2$
+  \item[\textbf{C.}] $\frac{1}{x}$
+  \item[\textbf{D.}] $\frac{1}{x^2}$
+\end{enumerate}
+
+\subsection*{Q2.07.5 (MCQ, 2007, 2) — [Maxima and Minima, Absolute Extrema, Quadratic Functions]}
+Consider the function $f(x) = x^2 - x - 2$. The maximum value of $f(x)$ in the closed interval $[-4, 4]$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $18$
+  \item[\textbf{B.}] $10$
+  \item[\textbf{C.}] $-2.25$
+  \item[\textbf{D.}] $\text{indeterminate}$
+\end{enumerate}
+
+\subsection*{Q2.05.1 (MCQ, 2005, 2) — [Improper Integrals, Gaussian Integral, Definite Integrals]}
+The value of the integral $I = \frac{1}{\sqrt{2\pi}} \int_{0}^{\infty} e^{-x^2/8} dx$ is ____.
+\begin{enumerate}
+  \item[\textbf{A.}] $1$
+  \item[\textbf{B.}] $\pi$
+  \item[\textbf{C.}] $2$
+  \item[\textbf{D.}] $2\pi$
+\end{enumerate}
+
+\section{Probability and Statistics}
+
+\subsection*{Q3.26.1 (MCQ, 2026, 2) — [Cross-Correlation, Expectation, Uniform Distribution, Normal Distribution]}
+Let $X, N, Y$ and $Z$ be random variables. The variables $X$ and $N$ are independent of each other. $X$ is uniformly distributed between $-1$ and $1$; $N$ follows Normal distribution with zero mean and unity variance. $Y$ and $Z$ are defined as, $Y = X + N$ and $Z = X^2 + N$. Which of the following pairs represents the values of the cross-correlations $R_{XY} = E[XY]$ and $R_{XZ} = E[XZ]$ (without normalization)?
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{1}{3}$ and $0$
+  \item[\textbf{B.}] $\frac{1}{3}$ and $\frac{1}{9}$
+  \item[\textbf{C.}] $\frac{1}{3}$ and $\frac{1}{3}$
+  \item[\textbf{D.}] $1$ and $0$
+\end{enumerate}
+
+\subsection*{Q3.25.1 (MCQ, 2025, 1) — [Combinatorial Probability, Sampling Without Replacement, Elementary Probability]}
+A pot contains two red balls and two blue balls. Two balls are drawn from this pot randomly without replacement. What is the probability that the two balls drawn have different colours?
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{2}{3}$
+  \item[\textbf{B.}] $\frac{1}{3}$
+  \item[\textbf{C.}] $\frac{1}{2}$
+  \item[\textbf{D.}] $1$
+\end{enumerate}
+
+\subsection*{Q3.25.2 (NAT, 2025, 2) — [Expectation, Discrete Random Variables, Linearity of Expectation]}
+Two fair dice (with faces labeled $1, 2, 3, 4, 5$, and $6$) are rolled. Let the random variable $X$ denote the sum of the outcomes obtained. The expectation of $X$ is ____ (rounded off to two decimal places).
+
+\subsection*{Q3.24.1 (NAT, 2024, 2) — [Joint Probability Distribution, Uniform Distribution, Continuous Random Variables]}
+Suppose $X$ and $Y$ are independent and identically distributed random variables that are distributed uniformly in the interval $[0, 1]$. The probability that $X \ge Y$ is ____.
+
+\subsection*{Q3.22.1 (NAT, 2022, 1) — [Descriptive Statistics, Median, Frequency Distribution]}
+The bar graph shows the frequency of the number of wickets taken in a match by a bowler in her career. For example, in $17$ of her matches, the bowler has taken $5$ wickets each. The median number of wickets taken by the bowler in a match is ____. (rounded off to one decimal place).
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_087_fig_1.png}\end{center}
+
+\subsection*{Q3.21.1 (MCQ, 2021, 1) — [Variance, Linear Transformation of Random Variables, Continuous Random Variables]}
+Two continuous random variables $X$ and $Y$ are related as
+$$Y = 2X + 3$$
+Let $\sigma_X^2$ and $\sigma_Y^2$ denote the variances of $X$ and $Y$, respectively. The variances are related as
+\begin{enumerate}
+  \item[\textbf{A.}] $\sigma_Y^2 = 2\sigma_X^2$
+  \item[\textbf{B.}] $\sigma_Y^2 = 4\sigma_X^2$
+  \item[\textbf{C.}] $\sigma_Y^2 = 5\sigma_X^2$
+  \item[\textbf{D.}] $\sigma_Y^2 = 25\sigma_X^2$
+\end{enumerate}
+
+\subsection*{Q3.21.2 (MCQ, 2021, 2) — [Conditional Probability, Bayes' Theorem, Total Probability]}
+A box contains the following three coins.
+
+I. A fair coin with head on one face and tail on the other face.
+II. A coin with heads on both the faces.
+III. A coin with tails on both the faces.
+
+A coin is picked randomly from the box and tossed. Out of the two remaining coins in the box, one coin is then picked randomly and tossed. If the first toss results in a head, the probability of getting a head in the second toss is
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{2}{5}$
+  \item[\textbf{B.}] $\frac{1}{3}$
+  \item[\textbf{C.}] $\frac{1}{2}$
+  \item[\textbf{D.}] $\frac{2}{3}$
+\end{enumerate}
+
+\subsection*{Q3.20.1 (NAT, 2020, 1) — [Expectation, Discrete Random Variables, Order Statistics]}
+The two sides of a fair coin are labelled as $0$ and $1$. The coin is tossed two times independently. Let $M$ and $N$ denote the labels corresponding to the outcomes of those tosses. For a random variable $X$, defined as $X = \min(M, N)$, the expected value of $E(X)$ (rounded off to two decimal places) is ____.
+
+\subsection*{Q3.20.2 (NAT, 2020, 2) — [Conditional Probability, Uniform Distribution, Transformation of Random Variables]}
+$X$ is a random variable with uniform probability density function in the interval $[-2, 10]$. For $Y = 2X - 6$, the conditional probability $P(Y \le 7 | X \ge 5)$ (rounded off to three decimal places) is ____.
+
+\subsection*{Q3.19.1 (NAT, 2019, 1) — [Expectation, Linearity of Expectation, Random Variables]}
+If $X$ and $Y$ are random variables such that $E[2X + Y] = 0$ and $E[X + 2Y] = 33$, then $E[X] + E[Y] = \text{____}$.
+
+\subsection*{Q3.19.2 (NAT, 2019, 1) — [Exponential Distribution, Memoryless Property, Conditional Probability]}
+Let $Z$ be an exponential random variable with mean $1$. That is, the cumulative distribution function of $Z$ is given by
+$$F_Z(x) = \begin{cases} 1 - e^{-x} & \text{if } x \ge 0 \\ 0 & \text{if } x < 0 \end{cases}$$
+Then $Pr(Z > 2 | Z > 1)$, rounded off to two decimal places, is equal to ____.
+
+\subsection*{Q3.18.1 (NAT, 2018, 1) — [Normal Distribution, Order Statistics, Symmetry in Probability]}
+Let $X_1, X_2, X_3$ and $X_4$ be independent normal random variables with zero mean and unit variance. The probability that $X_4$ is the smallest among the four is ____.
+
+\subsection*{Q3.17.1 (NAT, 2017, 1) — [Elementary Probability, Independent Events, Combinatorial Probability]}
+Three fair cubical dice are thrown simultaneously. The probability that all three dice have the same number of dots on the faces showing up is (up to third decimal place) ____.
+
+\subsection*{Q3.17.2 (NAT, 2017, 2) — [Geometric Distribution, Expectation, Discrete Random Variables]}
+Passengers try repeatedly to get a seat reservation in any train running between two stations until they are successful. If there is $40\%$ chance of getting reservation in any attempt by a passenger. Then the average number of attempts that passengers need to get a seat reserved is ____.
+
+\subsection*{Q3.16.1 (NAT, 2016, 1) — [Poisson Distribution, Moments, Mean and Variance]}
+The second moment of a Poisson-distributed random variable is $2$. The mean of the random variable is ____.
+
+\subsection*{Q3.16.2 (NAT, 2016, 2) — [Joint Probability Density Function, Continuous Random Variables, Double Integrals]}
+Two random variables $X$ and $Y$ are distributed according to
+$$f_{X,Y}(x, y) = \begin{cases} (x + y), & 0 \le x \le 1, 0 \le y \le 1 \\ 0, & \text{otherwise} \end{cases}$$
+The probability $P(X + Y \le 1)$ is ____.
+
+\subsection*{Q3.16.3 (NAT, 2016, 1) — [Geometric Distribution, Independent Events, Discrete Random Variables]}
+The probability of getting a "head" in a single toss of a biased coin is $0.3$. The coin is tossed repeatedly till a "head" is obtained. If the tosses are independent, then the probability of getting "head" for the first time in the fifth toss is ____.
+
+\subsection*{Q3.15.1 (MCQ, 2015, 1) — [Independent Events, Probability Axioms, Conditional Probability]}
+Suppose $A$ and $B$ are two independent events with probabilities $P(A) \ne 0$ and $P(B) \ne 0$. Let $\overline{A}$ and $\overline{B}$ be their complements. Which one of the following statements is FALSE?
+\begin{enumerate}
+  \item[\textbf{A.}] $P(A \cap B) = P(A)P(B)$
+  \item[\textbf{B.}] $P(A|B) = P(A)$
+  \item[\textbf{C.}] $P(A \cup B) = P(A) + P(B)$
+  \item[\textbf{D.}] $P(\overline{A} \cap \overline{B}) = P(\overline{A})P(\overline{B})$
+\end{enumerate}
+
+\subsection*{Q3.15.2 (NAT, 2015, 2) — [Expectation, Markov Chains, Discrete Random Variables]}
+Let the random variable $X$ represent the number of times a fair coin needs to be tossed till two consecutive heads appear for the first time. The expectation of $X$ is ____.
+
+\subsection*{Q3.15.3 (MCQ, 2015, 2) — [Discrete Random Variables, Bernoulli Distribution, Independent Events]}
+Let $X \in \{0, 1\}$ and $Y \in \{0, 1\}$ be two independent binary random variables. If $P(X = 0) = p$ and $P(Y = 0) = q$, then $P(X + Y \ge 1)$ is equal to
+\begin{enumerate}
+  \item[\textbf{A.}] $pq + (1 - p)(1 - q)$
+  \item[\textbf{B.}] $pq$
+  \item[\textbf{C.}] $p(1 - q)$
+  \item[\textbf{D.}] $1 - pq$
+\end{enumerate}
+
+\subsection*{Q3.15.4 (NAT, 2015, 2) — [Geometric Distribution, Expectation, Discrete Random Variables]}
+A fair die with faces $\{1, 2, 3, 4, 5, 6\}$ is thrown repeatedly till '$3$' is observed for the first time. Let $X$ denote the number of times the die is thrown. The expected value of $X$ is ____.
+
+\subsection*{Q3.15.5 (NAT, 2015, 2) — [Variance, Probability Density Function, Continuous Random Variables]}
+The variance of the random variable $X$ with probability density function $f(x) = \frac{1}{2}|x|e^{-|x|}$ is ____.
+
+\subsection*{Q3.14.1 (NAT, 2014, 1) — [Conditional Probability, Elementary Probability, Bayes' Theorem]}
+In a housing society, half of the families have a single child per family, while the remaining half have two children per family. The probability that a child picked at random, has a sibling is ____.
+
+\subsection*{Q3.14.2 (MCQ, 2014, 2) — [Variance, Jensen's Inequality, Moments]}
+Let $X$ be a real-valued random variable with $E[X]$ and $E[X^2]$ denoting the mean values of $X$ and $X^2$ respectively. The relation which always holds true is
+\begin{enumerate}
+  \item[\textbf{A.}] $(E[X])^2 > E[X^2]$
+  \item[\textbf{B.}] $E[X^2] \ge (E[X])^2$
+  \item[\textbf{C.}] $E[X^2] = (E[X])^2$
+  \item[\textbf{D.}] $E[X^2] > (E[X])^2$
+\end{enumerate}
+
+\subsection*{Q3.14.3 (NAT, 2014, 1) — [Expectation, Uniform Distribution, Continuous Random Variables]}
+Let $X$ be a random variable which is uniformly chosen from the set of positive numbers less than $100$. The expectation, $E[X]$, is ____.
+
+\subsection*{Q3.14.4 (MCQ, 2014, 1) — [Negative Binomial Distribution, Binomial Probability, Discrete Random Variables]}
+An unbiased coin is tossed an infinite number of times. The probability that the fourth head appears at the tenth toss is
+\begin{enumerate}
+  \item[\textbf{A.}] $0.067$
+  \item[\textbf{B.}] $0.073$
+  \item[\textbf{C.}] $0.082$
+  \item[\textbf{D.}] $0.091$
+\end{enumerate}
+
+\subsection*{Q3.14.5 (NAT, 2014, 2) — [Expectation, Geometric Distribution, Coupon Collector Problem]}
+A fair coin is tossed repeatedly till both head and tail appear at least once. The average number of tosses required is ____.
+
+\subsection*{Q3.14.6 (NAT, 2014, 2) — [Joint Probability Distribution, Uniform Distribution, Triple Integrals]}
+Let $X_1, X_2$ and $X_3$ be independent and identically distributed random variables with the uniform distribution on $[0, 1]$. The probability that $P\{X_1 + X_2 \le X_3\}$ is ____.
+
+\subsection*{Q3.14.7 (NAT, 2014, 1) — [Normal Distribution, Expectation, Folded Normal Distribution]}
+Let $X$ be a zero mean unit variance Gaussian random variable. $E[|X|]$ is equal to ____.
+
+\subsection*{Q3.14.8 (MCQ, 2014, 1) — [Poisson Process, Poisson Distribution, Random Processes]}
+If calls arrive at a telephone exchange such that the time of arrival of any call is independent of the time of arrival of earlier or future calls, the probability distribution function of the total number of calls in a fixed time interval will be
+\begin{enumerate}
+  \item[\textbf{A.}] Poisson
+  \item[\textbf{B.}] Gaussian
+  \item[\textbf{C.}] Exponential
+  \item[\textbf{D.}] Gamma
+\end{enumerate}
+
+\subsection*{Q3.14.9 (NAT, 2014, 2) — [Bayes' Theorem, Conditional Probability, Independent Events]}
+Parcels from sender S to receiver R pass sequentially through two post-offices. Each post-office has a probability $\frac{1}{5}$ of losing an incoming parcel, independently of all other parcels. Given that a parcel is lost, the probability that it was lost by the second post-office is ____.
+
+\subsection*{Q3.13.1 (MCQ, 2013, 2) — [Normal Distribution, Linear Combination of Random Variables, Symmetry in Probability]}
+Let $U$ and $V$ be two independent zero mean Gaussian random variables of variances $\frac{1}{4}$ and $\frac{1}{9}$ respectively. The probability $P(3V \ge 2U)$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{4}{9}$
+  \item[\textbf{B.}] $\frac{1}{2}$
+  \item[\textbf{C.}] $\frac{2}{3}$
+  \item[\textbf{D.}] $\frac{5}{9}$
+\end{enumerate}
+
+\subsection*{Q3.13.2 (MCQ, 2013, 2) — [Cumulative Distribution Function, Scaling of Random Variables, Random Variables]}
+Consider two identically distributed zero-mean random variables $U$ and $V$. Let the cumulative distribution functions of $U$ and $2V$ be $F(x)$ and $G(x)$ respectively. Then, for all values of $x$
+\begin{enumerate}
+  \item[\textbf{A.}] $F(x) - G(x) \le 0$
+  \item[\textbf{B.}] $F(x) - G(x) \ge 0$
+  \item[\textbf{C.}] $(F(x) - G(x)) \cdot x \le 0$
+  \item[\textbf{D.}] $(F(x) - G(x)) \cdot x \ge 0$
+\end{enumerate}
+
+\subsection*{Q3.12.1 (MCQ, 2012, 1) — [Order Statistics, Uniform Distribution, Independent Random Variables]}
+Two independent random variables $X$ and $Y$ are uniformly distributed in the interval $[-1, 1]$. The probability that $\max[X, Y]$ is less than $\frac{1}{2}$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{3}{4}$
+  \item[\textbf{B.}] $\frac{9}{16}$
+  \item[\textbf{C.}] $\frac{1}{4}$
+  \item[\textbf{D.}] $\frac{2}{3}$
+\end{enumerate}
+
+\subsection*{Q3.12.2 (MCQ, 2012, 2) — [Geometric Distribution, Infinite Geometric Series, Discrete Random Variables]}
+A fair coin is tossed till a head appears for the first time. The probability that the number of required tosses is odd, is
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{1}{3}$
+  \item[\textbf{B.}] $\frac{1}{2}$
+  \item[\textbf{C.}] $\frac{2}{3}$
+  \item[\textbf{D.}] $\frac{3}{4}$
+\end{enumerate}
+
+\subsection*{Q3.11.1 (MCQ, 2011, 2) — [Combinatorial Probability, Elementary Probability, Sample Space]}
+A fair dice is tossed two times. The probability that the second toss results in a value that is higher than the first toss is
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{2}{36}$
+  \item[\textbf{B.}] $\frac{2}{6}$
+  \item[\textbf{C.}] $\frac{5}{12}$
+  \item[\textbf{D.}] $\frac{1}{2}$
+\end{enumerate}
+
+\subsection*{Q3.10.1 (MCQ, 2010, 2) — [Binomial Distribution, Combinatorial Probability, Discrete Random Variables]}
+A fair coin is tossed independently four times. The probability of the event "the number of times heads show up is more than the number of times tails show up" is
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{1}{16}$
+  \item[\textbf{B.}] $\frac{1}{8}$
+  \item[\textbf{C.}] $\frac{1}{4}$
+  \item[\textbf{D.}] $\frac{5}{16}$
+\end{enumerate}
+
+\subsection*{Q3.09.1 (MCQ, 2009, 1) — [Independent Events, Binomial Probability, Elementary Probability]}
+A fair coin is tossed $10$ times. What is the probability that ONLY the first two tosses will yield heads?
+\begin{enumerate}
+  \item[\textbf{A.}] $\left(\frac{1}{2}\right)^2$
+  \item[\textbf{B.}] $^{10}C_2\left(\frac{1}{2}\right)^2$
+  \item[\textbf{C.}] $\left(\frac{1}{2}\right)^{10}$
+  \item[\textbf{D.}] $^{10}C_2\left(\frac{1}{2}\right)^{10}$
+\end{enumerate}
+
+\subsection*{Q3.09.2 (MCQ, 2009, 2) — [Conditional Probability, Discrete Random Variables, Independent Random Variables]}
+Consider two independent random variables $X$ and $Y$ with identical distributions. The variables $X$ and $Y$ take values $0$, $1$ and $2$ with probabilities $\frac{1}{2}$, $\frac{1}{4}$ and $\frac{1}{4}$ respectively. What is the conditional probability $P(X + Y = 2 | X - Y = 0)$?
+\begin{enumerate}
+  \item[\textbf{A.}] $0$
+  \item[\textbf{B.}] $\frac{1}{16}$
+  \item[\textbf{C.}] $\frac{1}{6}$
+  \item[\textbf{D.}] $1$
+\end{enumerate}
+
+\subsection*{Q3.09.3 (MCQ, 2009, 2) — [Mean and Variance, Discrete Random Variables, Probability Mass Function]}
+A discrete random variable $X$ takes values from $1$ to $5$ with probabilities as shown in the table. A student calculates the mean of $X$ as $3.5$ and her teacher calculates the variance of $X$ as $1.5$. Which of the following statements is true?
+
+| $k$ | $1$ | $2$ | $3$ | $4$ | $5$ |
+|---|---|---|---|---|---|
+| $P(X=k)$ | $0.1$ | $0.2$ | $0.4$ | $0.2$ | $0.1$ |
+\begin{enumerate}
+  \item[\textbf{A.}] Both the student and the teacher are right
+  \item[\textbf{B.}] Both the student and the teacher are wrong
+  \item[\textbf{C.}] The student is wrong but the teacher is right
+  \item[\textbf{D.}] The student is right but the teacher is wrong
+\end{enumerate}
+
+\subsection*{Q3.08.1 (MCQ, 2008, 2) — [Probability Density Function, Normalization of PDF, Continuous Random Variables]}
+$P_X(x) = M e^{-2|x|} + N e^{-3|x|}$ is the probability density function for the real random variable $X$, over the entire $x$ axis. $M$ and $N$ are both positive real numbers. The equation relating $M$ and $N$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $M + \frac{2}{3}N = 1$
+  \item[\textbf{B.}] $2M + \frac{1}{3}N = 1$
+  \item[\textbf{C.}] $M + N = 1$
+  \item[\textbf{D.}] $M + N = 3$
+\end{enumerate}
+
+\subsection*{Q3.07.1 (MCQ, 2007, 1) — [Variance, Expectation, Moments]}
+If $E$ denotes expectation, the variance of a random variable $X$ is given by
+\begin{enumerate}
+  \item[\textbf{A.}] $E[X^2] - E^2[X]$
+  \item[\textbf{B.}] $E[X^2] + E^2[X]$
+  \item[\textbf{C.}] $E[X^2]$
+  \item[\textbf{D.}] $E^2[X]$
+\end{enumerate}
+
+\subsection*{Q3.07.2 (MCQ, 2007, 2) — [Conditional Probability, Multiplication Rule of Probability, Elementary Probability]}
+An examination consists of two papers, Paper $1$ and Paper $2$. The probability of failing in Paper $1$ is $0.3$ and that in Paper $2$ is $0.2$. Given that a student has failed in Paper $2$, the probability of failing in Paper $1$ is $0.6$. The probability of a student failing in both the papers is
+\begin{enumerate}
+  \item[\textbf{A.}] $0.5$
+  \item[\textbf{B.}] $0.18$
+  \item[\textbf{C.}] $0.12$
+  \item[\textbf{D.}] $0.06$
+\end{enumerate}
+
+\subsection*{Q3.06.1 (MCQ, 2006, 1) — [Probability Density Function, Laplace Distribution, Normalization of PDF]}
+A probability density function is of the form
+$$p(x) = K e^{-\alpha |x|}, x \in (-\infty, \infty)$$
+The value of $K$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $0.5$
+  \item[\textbf{B.}] $1$
+  \item[\textbf{C.}] $0.5\alpha$
+  \item[\textbf{D.}] $\alpha$
+\end{enumerate}
+
+\subsection*{Q3.06.2 (MCQ, 2006, 2) — [Bayes' Theorem, Conditional Probability, Total Probability]}
+Three companies $X, Y$, and $Z$ supply computers to a university. The percentage of computers supplied by them and the probability of those being defective are tabulated below
+
+| Company | % of Computer Supplied | Probability of being supplied defective |
+|---|---|---|
+| $X$ | $60\%$ | $0.01$ |
+| $Y$ | $30\%$ | $0.02$ |
+| $Z$ | $10\%$ | $0.03$ |
+
+Given that a computer is defective, the probability that was supplied by $Y$ is
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_090_fig_1.png}\end{center}
+\begin{enumerate}
+  \item[\textbf{A.}] $0.1$
+  \item[\textbf{B.}] $0.2$
+  \item[\textbf{C.}] $0.3$
+  \item[\textbf{D.}] $0.4$
+\end{enumerate}
+
+\subsection*{Q3.06.3 (MCQ, 2006, 2) — [Transformation of Random Variables, Uniform Distribution, Probability Density Function]}
+A uniformly distributed random variable $X$ with probability density function
+$$f_X(x) = \frac{1}{10}[u(x + 5) - u(x - 5)]$$
+where $u(\cdot)$ is the unit step is passed through a transformation given in the figure below. The probability density function of the transformed random variable $Y$ would be
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_091_fig_1.png}\end{center}
+\begin{enumerate}
+  \item[\textbf{A.}] $f_y(y) = \frac{1}{5}[u(y + 2.5) - u(y - 2.5)]$
+  \item[\textbf{B.}] $f_y(y) = 0.5\delta(y) + 0.5\delta(y - 1)$
+  \item[\textbf{C.}] $f_y(y) = 0.25\delta(y + 2.5) + 0.25\delta(y - 2.5) + 0.5\delta(y)$
+  \item[\textbf{D.}] $f_y(y) = 0.25\delta(y + 2.5) + 0.25\delta(y - 2.5)] + \frac{1}{10}[u(y + 2.5) - u(y - 2.5)$
+\end{enumerate}
+
+\subsection*{Q3.05.1 (MCQ, 2005, 1) — [Discrete Probability, Independent Events, Dice Rolling]}
+A fair dice is rolled twice. The probability that an odd number will follow an even number is
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{1}{2}$
+  \item[\textbf{B.}] $\frac{1}{6}$
+  \item[\textbf{C.}] $\frac{1}{3}$
+  \item[\textbf{D.}] $\frac{1}{4}$
+\end{enumerate}
+
+\subsection*{Q3.04.1 (MCQ, 2004, 1) — [Cumulative Distribution Function, Mixed Random Variables, Point Probability]}
+The distribution function $F_x(x)$ of a random variable $X$ is shown in the figure. The probability that $X = 1$ is
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_091_fig_2.png}\end{center}
+\begin{enumerate}
+  \item[\textbf{A.}] zero
+  \item[\textbf{B.}] $0.25$
+  \item[\textbf{C.}] $0.55$
+  \item[\textbf{D.}] $0.30$
+\end{enumerate}
+
+\subsection*{Q3.03.1 (MCQ, 2003, 2) — [Uniform Distribution, Sum of Independent Random Variables, Joint Probability]}
+Let $X$ and $Y$ be two statistically independent random variables uniformly distributed in the ranges $(-1, 1)$ and $(-2, 1)$ respectively. Let $Z = X + Y$. Then the probability that $(z \le -1)$ is
+\begin{enumerate}
+  \item[\textbf{A.}] zero
+  \item[\textbf{B.}] $\frac{1}{6}$
+  \item[\textbf{C.}] $\frac{1}{3}$
+  \item[\textbf{D.}] $\frac{1}{12}$
+\end{enumerate}
+
+\subsection*{Q3.01.1 (MCQ, 2001, 1) — [Gaussian Distribution, Continuous Random Variables, Probability Density Function]}
+The PDF of a Gaussian random variable $X$ is given by
+$$P_x(x) = \frac{1}{3\sqrt{2\pi}} e^{\frac{-(x - 4)^2}{18}}.$$
+The probability of the event $(X = 4)$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{1}{2}$
+  \item[\textbf{B.}] $\frac{1}{3\sqrt{2\pi}}$
+  \item[\textbf{C.}] $0$
+  \item[\textbf{D.}] $\frac{1}{4}$
+\end{enumerate}
+
+\subsection*{Q3.93.1 (NAT, 1993, 2) — [Probability Density Function, Normalization Condition, Continuous Random Variables]}
+The function shown in figure, can represent a probability density function for $A$ ______
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_091_fig_3.png}\end{center}
+
+\subsection*{Q3.92.1 (MCQ, 1992, 2) — [Probability Density Function, Uniform Distribution, Mean and Variance]}
+For a random variable $X$ following the probability density function $p(x)$, shown in given figure the mean and the variance are, respectively,
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_092_fig_1.png}\end{center}
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{1}{2}$ and $\frac{2}{3}$
+  \item[\textbf{B.}] $1$ and $\frac{4}{3}$
+  \item[\textbf{C.}] $1$ and $\frac{2}{3}$
+  \item[\textbf{D.}] $2$ and $\frac{4}{3}$
+\end{enumerate}
+
+\subsection*{Q3.88.1 (MSQ, 1988, None) — [Mutually Exclusive Events, Axioms of Probability, Complement Rule]}
+Events $A$ and $B$ are mutually exclusive and have nonzero probability. Which of the following statement(s) are true?
+\begin{enumerate}
+  \item[\textbf{A.}] $P(A \cup B) = P(A) + P(B)$
+  \item[\textbf{B.}] $P(B^C) > P(A)$
+  \item[\textbf{C.}] $P(A \cap B) = P(A)P(B)$
+  \item[\textbf{D.}] $P(B^C) < P(A)$
+\end{enumerate}
+
+\section{Vector Calculus}
+
+\subsection*{Q4.26.1 (MCQ, 2026, 1) — [Gradient, Surface Normal Vector, Unit Normal]}
+A surface is given by $z^2 = 2x^2 - y^2$ and $\vec{n}$ and $-\vec{n}$ are unit normal vectors to the surface at the point $\vec{P} = \hat{i} + \sqrt{2}\,\hat{k}$.
+Which of the following vectors can be $\vec{n}$, where $\hat{i}$, $\hat{j}$ and $\hat{k}$ are the unit vectors along $x$, $y$ and $z$ axes, respectively?
+\begin{enumerate}
+  \item[\textbf{A.}] $\hat{i} - \sqrt{2}\,\hat{k}$
+  \item[\textbf{B.}] $\frac{2}{3}\hat{i} - \frac{1}{3}\hat{k}$
+  \item[\textbf{C.}] $\sqrt{2}\hat{i} - \sqrt{3}\hat{k}$
+  \item[\textbf{D.}] $\frac{\sqrt{2}\hat{i} - \hat{k}}{\sqrt{3}}$
+\end{enumerate}
+
+\subsection*{Q4.24.1 (MSQ, 2024, 1) — [Gauss Divergence Theorem, Continuity Equation, Surface and Volume Integrals]}
+Let $\rho(x, y, z, t)$ and $u(x, y, z, t)$ represent density and velocity, respectively, at a point $(x, y, z)$ and time $t$. Assume $\frac{\partial \rho}{\partial t}$ is continuous. Let $V$ be an arbitrary volume in space enclosed by the closed surface $S$ and $\hat{n}$ be the outward unit normal of $S$.
+Which of the following equations is/are equivalent to $\frac{\partial \rho}{\partial t} + \nabla \cdot (\rho u) = 0$?
+\begin{enumerate}
+  \item[\textbf{A.}] $\int_V \frac{\partial \rho}{\partial t}\,dv = -\oint_S \rho u \cdot \hat{n}\,ds$
+  \item[\textbf{B.}] $\int_V \frac{\partial \rho}{\partial t}\,dv = \oint_S \rho u \cdot \hat{n}\,ds$
+  \item[\textbf{C.}] $\int_V \frac{\partial \rho}{\partial t}\,dv = -\int_V \nabla \cdot (\rho u)\,dv$
+  \item[\textbf{D.}] $\int_V \frac{\partial \rho}{\partial t}\,dv = \int_V \nabla \cdot (\rho u)\,dv$
+\end{enumerate}
+
+\subsection*{Q4.24.2 (MSQ, 2024, 2) — [Conservative Vector Field, Path Independence, Line Integral, Curl]}
+Let $F_1$, $F_2$, and $F_3$ be functions of $(x, y, z)$. Suppose that for every given pair of points $A$ and $B$ in space, the line integral $\int_C (F_1 dx + F_2 dy + F_3 dz)$ evaluates to the same value along any path $C$ that starts at $A$ and ends at $B$. Then which of the following is/are true?
+\begin{enumerate}
+  \item[\textbf{A.}] For every closed path $\Gamma$, we have $\oint_\Gamma (F_1 dx + F_2 dy + F_3 dz) = 0$.
+  \item[\textbf{B.}] There exists a differentiable scalar function $f(x, y, z)$ such that
+$$F_1 = \frac{\partial f}{\partial x},\; F_2 = \frac{\partial f}{\partial y},\; F_3 = \frac{\partial f}{\partial z}.$$
+  \item[\textbf{C.}] $\frac{\partial F_1}{\partial x} + \frac{\partial F_2}{\partial y} + \frac{\partial F_3}{\partial z} = 0$.
+  \item[\textbf{D.}] $\frac{\partial F_3}{\partial y} = \frac{\partial F_2}{\partial z},\; \frac{\partial F_1}{\partial z} = \frac{\partial F_3}{\partial x},\; \frac{\partial F_2}{\partial x} = \frac{\partial F_1}{\partial y}$.
+\end{enumerate}
+
+\subsection*{Q4.23.1 (MCQ, 2023, 1) — [Vector Projection, Inner Product, Error Minimization]}
+Let $\mathbf{v}_1 = \begin{bmatrix} 1 \\ 2 \\ 0 \end{bmatrix}$ and $\mathbf{v}_2 = \begin{bmatrix} 2 \\ 1 \\ 3 \end{bmatrix}$ be two vectors. The value of the coefficient $\alpha$ in the expression $\mathbf{v}_1 = \alpha \mathbf{v}_2 + \mathbf{e}$, which minimizes the length of the error vector $\mathbf{e}$, is
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{7}{2}$
+  \item[\textbf{B.}] $-\frac{2}{7}$
+  \item[\textbf{C.}] $\frac{2}{7}$
+  \item[\textbf{D.}] $-\frac{7}{2}$
+\end{enumerate}
+
+\subsection*{Q4.23.2 (MCQ, 2023, 1) — [Directional Derivative, Gradient, Scalar Field]}
+The rate of increase, of a scalar field $f(x, y, z) = xyz$, in the direction $\mathbf{v} = (2, 1, 2)$ at a point $(0, 2, 1)$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{2}{3}$
+  \item[\textbf{B.}] $\frac{4}{3}$
+  \item[\textbf{C.}] $2$
+  \item[\textbf{D.}] $4$
+\end{enumerate}
+
+\subsection*{Q4.23.3 (MCQ, 2023, 2) — [Line Integral, Conservative Vector Field, Exact Differential]}
+The value of the line integral
+$$\int_P^Q \left(z^2\,dx + 3y^2\,dy + 2xz\,dz\right)$$
+along the straight line joining the points $P(1, 1, 2)$ and $Q(2, 3, 1)$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $20$
+  \item[\textbf{B.}] $24$
+  \item[\textbf{C.}] $29$
+  \item[\textbf{D.}] $-5$
+\end{enumerate}
+
+\subsection*{Q4.22.1 (MCQ, 2022, 1) — [Closed Line Integral, Green's Theorem, Conservative Vector Field]}
+Consider the two-dimensional vector field $\vec{F}(x, y) = x\vec{i} + y\vec{j}$, where $\vec{i}$ and $\vec{j}$ denote the unit vectors along the $x$-axis and the $y$-axis, respectively. A contour $C$ in the $x$-$y$ plane, as shown in the figure, is composed of two horizontal lines connected at the two ends by two semicircular arcs of unit radius. The contour is traversed in the counter-clockwise sense. The value of the closed path integral
+$$\oint_C \vec{F}(x, y) \cdot (dx\,\vec{i} + dy\,\vec{j})$$
+is ______.
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_132_fig_1.png}\end{center}
+\begin{enumerate}
+  \item[\textbf{A.}] $0$
+  \item[\textbf{B.}] $1$
+  \item[\textbf{C.}] $8 + 2\pi$
+  \item[\textbf{D.}] $-1$
+\end{enumerate}
+
+\subsection*{Q4.21.1 (MCQ, 2021, 1) — [Line Integral, Circular Arc Parameterization, Work Done]}
+The vector function $\mathbf{F}(\mathbf{r}) = -x\hat{i} + y\hat{j}$ is defined over a circular arc $C$ shown in the figure.
+The line integral of $\int_C \mathbf{F}(\mathbf{r}) \cdot d\mathbf{r}$ is
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_132_fig_2.png}\end{center}
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{1}{2}$
+  \item[\textbf{B.}] $\frac{1}{4}$
+  \item[\textbf{C.}] $\frac{1}{6}$
+  \item[\textbf{D.}] $\frac{1}{3}$
+\end{enumerate}
+
+\subsection*{Q4.20.1 (MCQ, 2020, 1) — [Solenoidal and Irrotational Fields, Vector Identities, Vector Laplacian]}
+For a vector field $\vec{A}$, which one of the following is FALSE?
+\begin{enumerate}
+  \item[\textbf{A.}] $\vec{A}$ is solenoidal if $\nabla \cdot \vec{A} = 0$.
+  \item[\textbf{B.}] $\nabla \times \vec{A}$ is another vector field.
+  \item[\textbf{C.}] $\vec{A}$ is irrotational if $\nabla^2 \vec{A} = 0$.
+  \item[\textbf{D.}] $\nabla \times (\nabla \times \vec{A}) = \nabla(\nabla \cdot \vec{A}) - \nabla^2 \vec{A}$.
+\end{enumerate}
+
+\subsection*{Q4.19.1 (MCQ, 2019, 2) — [Green's Theorem, Line Integral, Area of Region]}
+Consider the line integral
+$$\int_C (x\,dy - y\,dx)$$
+the integral being taken in a counterclockwise direction over the closed curve $C$ that forms the boundary of the region $R$ shown in the figure below. The region $R$ is the area enclosed by the union of a $2 \times 3$ rectangle and a semicircle of radius $1$. The line integral evaluates to
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_132_fig_3.png}\end{center}
+\begin{enumerate}
+  \item[\textbf{A.}] $6 + \pi/2$
+  \item[\textbf{B.}] $8 + \pi$
+  \item[\textbf{C.}] $12 + \pi$
+  \item[\textbf{D.}] $16 + 2\pi$
+\end{enumerate}
+
+\subsection*{Q4.17.1 (NAT, 2017, 2) — [Line Integral, Conservative Vector Field, Potential Function]}
+Let $I = \int_C (2z\,dx + 2y\,dy + 2x\,dz)$ where $x, y, z$ are real, and let $C$ be the straight line segment from point $A : (0, 2, 1)$ to point $B : (4, 1, -1)$. The value of $I$ is ______.
+
+\subsection*{Q4.17.2 (MCQ, 2017, 2) — [Irrotational Vector Field, Curl, Partial Derivatives]}
+If the vector function
+$$\vec{F} = \hat{a}_x(3y - k_1 z) + \hat{a}_y(k_2 x - 2z) - \hat{a}_z(k_3 y + z)$$
+is irrotational, then the values of the constants $k_1$, $k_2$ and $k_3$, respectively, are
+\begin{enumerate}
+  \item[\textbf{A.}] $0.3, -2.5, 0.5$
+  \item[\textbf{B.}] $0.0, 3.0, 2.0$
+  \item[\textbf{C.}] $0.3, 0.33, 0.5$
+  \item[\textbf{D.}] $4.0, 3.0, 2.0$
+\end{enumerate}
+
+\subsection*{Q4.17.3 (NAT, 2017, 1) — [Angle Between Planes, Normal Vectors, Dot Product]}
+The smaller angle (in degrees) between the planes $x + y + z = 1$ and $2x - y + 2z = 0$ is ______.
+
+\subsection*{Q4.16.1 (NAT, 2016, 2) — [Double Integral, Polar Coordinates, Symmetry]}
+The integral $\frac{1}{2\pi} \iint_D (x + y + 10)\,dx\,dy$, where $D$ denotes the disc: $x^2 + y^2 \le 4$ evaluates to ______.
+
+\subsection*{Q4.16.2 (NAT, 2016, 2) — [Green's Theorem, Closed Line Integral, Conservative Vector Field]}
+Suppose $C$ is the closed curve defined as the circle $x^2 + y^2 = 1$ with $C$ oriented anti-clockwise. The value of $\oint (xy^2\,dx + x^2 y\,dy)$ over the curve $C$ equals ______.
+
+\subsection*{Q4.15.1 (MCQ, 2015, 2) — [Divergence, Curl, Solenoidal and Irrotational Fields]}
+A vector $\vec{P}$ is given by
+$$\vec{P} = x^3 y\,\hat{a}_x - x^2 y^2\,\hat{a}_y - x^2 yz\,\hat{a}_z$$
+Which of the following statements is TRUE?
+\begin{enumerate}
+  \item[\textbf{A.}] $\vec{P}$ is solenoidal but not irrotational.
+  \item[\textbf{B.}] $\vec{P}$ is irrotational but not solenoidal.
+  \item[\textbf{C.}] $\vec{P}$ is neither solenoidal nor irrotational.
+  \item[\textbf{D.}] $\vec{P}$ is both solenoidal and irrotational.
+\end{enumerate}
+
+\subsection*{Q4.14.1 (NAT, 2014, 2) — [Divergence, Gradient, Radial Vector Identities]}
+If $\vec{r} = x\hat{a}_x + y\hat{a}_y + z\hat{a}_z$, and $|\vec{r}| = r$, then
+$$\operatorname{div}\left(r^2 \nabla(\ln r)\right) = \underline{\qquad}.$$
+
+\subsection*{Q4.14.2 (NAT, 2014, 1) — [Directional Derivative, Gradient, Partial Derivatives]}
+The directional derivative of
+$$f(x, y) = \frac{xy}{\sqrt{2}}(x + y)$$
+at $(1, 1)$ in the direction of the unit vector at an angle of $\frac{\pi}{4}$ with $y$-axis, is given by ______.
+
+\subsection*{Q4.14.3 (NAT, 2014, 2) — [Stokes' Theorem, Surface Integral, Curl]}
+Given $\vec{F} = z\hat{a}_x + x\hat{a}_y + y\hat{a}_z$. If $S$ represents the portion of the sphere
+$$x^2 + y^2 + z^2 = 1$$
+for $z \ge 0$, then
+$$\int_S (\nabla \times \vec{F}) \cdot d\vec{S}$$
+is ______.
+
+\subsection*{Q4.13.1 (MCQ, 2013, 1) — [Stokes' Theorem, Closed Line Integral, Open Surface Integral]}
+Consider a vector field $\vec{A}(\vec{r})$. The closed loop line integral $\oint \vec{A} \cdot d\vec{l}$ can be expressed as
+\begin{enumerate}
+  \item[\textbf{A.}] $\iint (\nabla \times \vec{A}) \cdot d\vec{s}$ over the closed surface bounded by the loop
+  \item[\textbf{B.}] $\iiint (\nabla \cdot \vec{A})\,dv$ over the closed volume bounded by the loop
+  \item[\textbf{C.}] $\iiint (\nabla \cdot \vec{A})\,dv$ over the open volume bounded by the loop
+  \item[\textbf{D.}] $\iint (\nabla \times \vec{A}) \cdot d\vec{s}$ over the open surface bounded by the loop
+\end{enumerate}
+
+\subsection*{Q4.13.2 (MCQ, 2013, 1) — [Divergence, Position Vector]}
+The divergence of the vector field $\vec{A} = x\hat{a}_x + y\hat{a}_y + z\hat{a}_z$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $0$
+  \item[\textbf{B.}] $1/3$
+  \item[\textbf{C.}] $1$
+  \item[\textbf{D.}] $3$
+\end{enumerate}
+
+\subsection*{Q4.12.1 (MCQ, 2012, 2) — [Divergence, Solenoidal Vector Field, Spherical Symmetry]}
+The direction of vector $\vec{A}$ is radially outward from the origin, with $|\vec{A}| = Kr^n$, where $r^2 = x^2 + y^2 + z^2$ and $K$ is constant. The value of $n$ for which $\nabla \cdot \vec{A} = 0$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $-2$
+  \item[\textbf{B.}] $2$
+  \item[\textbf{C.}] $1$
+  \item[\textbf{D.}] $0$
+\end{enumerate}
+
+\subsection*{Q4.11.1 (MCQ, 2011, 2) — [Gauss Divergence Theorem, Closed Surface Integral, Volume Integral]}
+Consider a closed surface $S$ surrounding a volume $V$. If $\vec{r}$ is the position vector of a point inside $S$, with $\hat{n}$ the unit normal on $S$, the value of the integral
+$$\oiint_S 5\vec{r} \cdot \hat{n}\,ds$$
+is
+\begin{enumerate}
+  \item[\textbf{A.}] $3V$
+  \item[\textbf{B.}] $5V$
+  \item[\textbf{C.}] $10V$
+  \item[\textbf{D.}] $15V$
+\end{enumerate}
+
+\subsection*{Q4.10.1 (MCQ, 2010, 2) — [Green's Theorem, Closed Line Integral, Rectangular Path]}
+If $\vec{A} = xy\,\hat{a}_x + x^2\,\hat{a}_y$, then $\oint_C \vec{A} \cdot d\vec{l}$ over the path shown in the figure is
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_134_fig_1.png}\end{center}
+\begin{enumerate}
+  \item[\textbf{A.}] $0$
+  \item[\textbf{B.}] $\frac{2}{\sqrt{3}}$
+  \item[\textbf{C.}] $1$
+  \item[\textbf{D.}] $2\sqrt{3}$
+\end{enumerate}
+
+\subsection*{Q4.08.1 (MCQ, 2008, 2) — [Line Integral, Path Independence, Exact Differential]}
+Consider points $P$ and $Q$ in the $x$-$y$ plane, with $P = (1, 0)$ and $Q = (0, 1)$. The line integral
+$$2 \int_P^Q (x\,dx + y\,dy)$$
+along the semicircle with the line segment $PQ$ as its diameter
+\begin{enumerate}
+  \item[\textbf{A.}] is $-1$
+  \item[\textbf{B.}] is $0$
+  \item[\textbf{C.}] is $1$
+  \item[\textbf{D.}] depends on the direction (clockwise or anti-clockwise) of the semicircle
+\end{enumerate}
+
+\subsection*{Q4.08.2 (MCQ, 2008, 2) — [Line Integral, Straight Line Parameterization, Scalar Function]}
+The value of the integral of the function $g(x, y) = 4x^3 + 10y^4$ along the straight line segment from the point $(0, 0)$ to the point $(1, 2)$ in the $x$-$y$ plane is
+\begin{enumerate}
+  \item[\textbf{A.}] $33$
+  \item[\textbf{B.}] $35$
+  \item[\textbf{C.}] $40$
+  \item[\textbf{D.}] $56$
+\end{enumerate}
+
+\subsection*{Q4.06.1 (MCQ, 2006, 1) — [Stokes' Theorem, Surface Integral, Curl]}
+$\iint (\nabla \times P) \cdot d\vec{s}$, where $P$ is a vector, is equal to
+\begin{enumerate}
+  \item[\textbf{A.}] $\oint P \cdot d\vec{l}$
+  \item[\textbf{B.}] $\oint \nabla \times \nabla \times P \cdot d\vec{l}$
+  \item[\textbf{C.}] $\oint \nabla \times P \cdot d\vec{l}$
+  \item[\textbf{D.}] $\iiint \nabla \cdot P\,dv$
+\end{enumerate}
+
+\subsection*{Q4.93.1 (NAT, 1993, 2) — [Gauss Divergence Theorem, Surface Integral, Unit Cube]}
+Given, $\vec{V} = x\cos^2 y\,\hat{i} + x^2 e^z\,\hat{j} + z\sin^2 y\,\hat{k}$ and $S$ the surface of a unit cube with one corner at the origin and edges parallel to the coordinate axes, the value of the integral $\iint_S \vec{V} \cdot \hat{n}\,dS$ is ______
+
+\section{Complex Variable}
+
+\subsection*{Q5.25.1 (MSQ, 2025, 2) — [Cauchy's Integral Theorem, Contour Integration, Singularities and Poles]}
+Which of the following statements involving contour integrals (evaluated counter-clockwise) on the unit circle $C$ in the complex plane is/are TRUE?
+\begin{enumerate}
+  \item[\textbf{A.}] $\oint_C e^z\,dz = 0$
+  \item[\textbf{B.}] $\oint_C z^n\,dz = 0$, where $n$ is an even integer
+  \item[\textbf{C.}] $\oint_C \cos z\,dz \ne 0$
+  \item[\textbf{D.}] $\oint_C \sec z\,dz \ne 0$
+\end{enumerate}
+
+\subsection*{Q5.24.1 (MCQ, 2024, 2) — [Residue Theorem, Contour Integration, Poles]}
+Let $z$ be a complex variable. If $f(z) = \frac{\sin(\pi z)}{z^2(z - 2)}$ and $C$ is the circle in the complex plane with $|z| = 3$ then $\oint_C f(z)\,dz$ is ______.
+\begin{enumerate}
+  \item[\textbf{A.}] $\pi^2 j$
+  \item[\textbf{B.}] $j\pi\left(\frac{1}{2} - \pi\right)$
+  \item[\textbf{C.}] $j\pi\left(\frac{1}{2} + \pi\right)$
+  \item[\textbf{D.}] $-\pi^2 j$
+\end{enumerate}
+
+\subsection*{Q5.23.1 (MCQ, 2023, 1) — [Roots of Complex Numbers, De Moivre's Theorem, Polar Form]}
+Let $w^4 = 16j$. Which of the following cannot be a value of $w$?
+\begin{enumerate}
+  \item[\textbf{A.}] $2e^{\frac{j2\pi}{8}}$
+  \item[\textbf{B.}] $2e^{\frac{j\pi}{8}}$
+  \item[\textbf{C.}] $2e^{\frac{j5\pi}{8}}$
+  \item[\textbf{D.}] $2e^{\frac{j9\pi}{8}}$
+\end{enumerate}
+
+\subsection*{Q5.23.2 (MCQ, 2023, 1) — [Cauchy's Integral Formula, Residue Theorem, Contour Integration]}
+The value of the contour integral, $\oint_C \left(\frac{z + 2}{z^2 + 2z + 2}\right) dz$, where the contour $C$ is $\left\{z : \left|z + 1 - \frac{3}{2}j\right| = 1\right\}$, taken in the counter clockwise direction, is
+\begin{enumerate}
+  \item[\textbf{A.}] $-\pi(1 + j)$
+  \item[\textbf{B.}] $\pi(1 + j)$
+  \item[\textbf{C.}] $\pi(1 - j)$
+  \item[\textbf{D.}] $-\pi(1 - j)$
+\end{enumerate}
+
+\subsection*{Q5.22.1 (NAT, 2022, 1) — [Residue Theorem, Contour Orientation, Simple Poles]}
+A simple closed path $C$ in the complex plane is shown in the figure. If
+$$\oint_C \frac{2^z}{z^2 - 1}\,dz = -i\pi A,$$
+where $i = \sqrt{-1}$, then the value of $A$ is ______ (rounded off to two decimal places).
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_153_fig_1.png}\end{center}
+
+\subsection*{Q5.21.1 (MCQ, 2021, 2) — [Residue Theorem, Contour Integration, Poles]}
+Consider the integral
+$$\oint_C \frac{\sin(x)}{x^2(x^2 + 4)}\,dx$$
+where $C$ is a counter-clockwise oriented circle defined as $|x - i| = 2$. The value of the integral is
+\begin{enumerate}
+  \item[\textbf{A.}] $-\frac{\pi}{8}\sin(2i)$
+  \item[\textbf{B.}] $\frac{\pi}{8}\sin(2i)$
+  \item[\textbf{C.}] $-\frac{\pi}{4}\sin(2i)$
+  \item[\textbf{D.}] $\frac{\pi}{4}\sin(2i)$
+\end{enumerate}
+
+\subsection*{Q5.19.1 (MCQ, 2019, 1) — [Analytic Functions, Entire Functions, Singularities]}
+Which one of the following functions is analytic over the entire complex plane?
+\begin{enumerate}
+  \item[\textbf{A.}] $\ln(z)$
+  \item[\textbf{B.}] $e^{1/z}$
+  \item[\textbf{C.}] $\frac{1}{1 - z}$
+  \item[\textbf{D.}] $\cos(z)$
+\end{enumerate}
+
+\subsection*{Q5.19.2 (NAT, 2019, 1) — [Laurent Series, Residue Theorem, Contour Integration]}
+The value of the contour integral
+$$\frac{1}{2\pi j} \oint \left(z + \frac{1}{z}\right)^2 dz$$
+evaluated over the unit circle $|z| = 1$ is ______.
+
+\subsection*{Q5.18.1 (NAT, 2018, 2) — [Residue Theorem, Figure-Eight Contour, Winding Number]}
+The contour $C$ given below is on the complex plane $z = x + jy$, where $j = \sqrt{-1}$. The value of the integral $\frac{1}{\pi j} \oint_C \frac{dz}{z^2 - 1}$ is ______.
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_154_fig_1.png}\end{center}
+
+\subsection*{Q5.17.1 (MCQ, 2017, 1) — [Residues, Simple and Multiple Poles, Complex Functions]}
+The residues of a function
+$$f(z) = \frac{1}{(z - 4)(z + 1)^3}$$
+are
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{-1}{27}$ and $\frac{-1}{125}$
+  \item[\textbf{B.}] $\frac{1}{125}$ and $\frac{-1}{125}$
+  \item[\textbf{C.}] $\frac{-1}{27}$ and $\frac{1}{5}$
+  \item[\textbf{D.}] $\frac{1}{125}$ and $\frac{-1}{5}$
+\end{enumerate}
+
+\subsection*{Q5.17.2 (MCQ, 2017, 1) — [Residue Theorem, Contour Integration, Simple Poles]}
+An integral $I$ over a counterclockwise circle $C$ is given by
+$$I = \oint_C \frac{z^2 - 1}{z^2 + 1} e^z\,dz.$$
+If $C$ is defined as $|z| = 3$, then the value of $I$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $-\pi i \sin(1)$
+  \item[\textbf{B.}] $-2\pi i \sin(1)$
+  \item[\textbf{C.}] $-3\pi i \sin(1)$
+  \item[\textbf{D.}] $-4\pi i \sin(1)$
+\end{enumerate}
+
+\subsection*{Q5.16.1 (NAT, 2016, 2) — [Cauchy's Integral Formula, Higher Order Poles, Contour Integration]}
+In the following integral, the contour $C$ encloses the points $2\pi j$ and $-2\pi j$
+$$-\frac{1}{2\pi} \oint_C \frac{\sin z}{(z - 2\pi j)^3}\,dz$$
+The value of the integral is ______
+
+\subsection*{Q5.16.2 (NAT, 2016, 1) — [Analytic Functions, Cauchy-Riemann Equations]}
+Consider the complex valued function $f(z) = 2z^3 + b|z|^3$ where $z$ is a complex variable. The value of $b$ for which the function $f(z)$ is analytic is ______.
+
+\subsection*{Q5.16.3 (MCQ, 2016, 2) — [Cauchy's Integral Formula, Cauchy's Integral Theorem, Contour Integration]}
+The values of the integral $\frac{1}{2\pi j} \oint_c \frac{e^z}{z - 2}\,dz$ along a closed contour $c$ in anti-clockwise direction for
+(i) The point $z_0 = 2$ inside the contour $c$, and
+(ii) The point $z_0 = 2$ outside the contour $c$,
+Respectively, are
+\begin{enumerate}
+  \item[\textbf{A.}] (i) $2.72$ (ii) $0$
+  \item[\textbf{B.}] (i) $7.39$ (ii) $0$
+  \item[\textbf{C.}] (i) $0$ (ii) $2.72$
+  \item[\textbf{D.}] (i) $0$ (ii) $7.39$
+\end{enumerate}
+
+\subsection*{Q5.15.1 (MCQ, 2015, 1) — [Analytic Functions, Residue Theorem, Cauchy's Integral Theorem]}
+Let $z = x + iy$ be a complex variable. Consider that contour integration is performed along the unit circle in anticlockwise direction. Which one of the following statements is NOT TRUE?
+\begin{enumerate}
+  \item[\textbf{A.}] The residue of $\frac{z}{z^2 - 1}$ at $z = 1$ is $1/2$
+  \item[\textbf{B.}] $\oint_C z^2\,dz = 0$
+  \item[\textbf{C.}] $\frac{1}{2\pi i} \oint_C \frac{1}{z}\,dz = 1$
+  \item[\textbf{D.}] $\bar{z}$ (complex conjugate of $z$) is an analytical function
+\end{enumerate}
+
+\subsection*{Q5.15.2 (MCQ, 2015, 1) — [Hermitian Matrix, Real Eigenvalues, Complex Matrices]}
+The value of $x$ for which all the eigen-values of the matrix given below are real is
+$$\begin{bmatrix} 10 & 5 + j & 4 \\ x & 20 & 2 \\ 4 & 2 & -10 \end{bmatrix}$$
+\begin{enumerate}
+  \item[\textbf{A.}] $5 + j$
+  \item[\textbf{B.}] $5 - j$
+  \item[\textbf{C.}] $1 - 5j$
+  \item[\textbf{D.}] $1 + 5j$
+\end{enumerate}
+
+\subsection*{Q5.15.3 (NAT, 2015, 1) — [Bilinear Transformation, Mobius Transformation, Complex Functions]}
+Let $f(z) = \frac{az + b}{cz + d}$. If $f(z_1) = f(z_2)$ for all $z_1 \ne z_2$, $a = 2$, $b = 4$ and $c = 5$, then $d$ should be equal to ______.
+
+\subsection*{Q5.15.4 (NAT, 2015, 2) — [Contour Integration, Non-Analytic Functions, Unit Circle Parameterization]}
+If $C$ denotes the counterclockwise unit circle, the value of the contour integral
+$$\frac{1}{2\pi j} \oint_C \operatorname{Re}\{z\}\,dz$$
+is ______.
+
+\subsection*{Q5.15.5 (MCQ, 2015, 1M) — [Contour Integration, Cauchy's Integral Formula, Laurent Series]}
+If $C$ is a circle of radius $r$ with centre $z_0$, in the complex $z$-plane and $n$ is a non-zero integer, then $\oint_C \frac{dz}{(z - z_0)^{n+1}}$ equals
+\begin{enumerate}
+  \item[\textbf{A.}] $2\pi nj$
+  \item[\textbf{B.}] $0$
+  \item[\textbf{C.}] $\frac{nj}{2\pi}$
+  \item[\textbf{D.}] $2\pi n$
+\end{enumerate}
+
+\subsection*{Q5.14.1 (MCQ, 2014, 2M) — [Analytic Functions, Cauchy-Riemann Equations, Harmonic Conjugates]}
+The real part of an analytic function $f(z)$ where $z = x + jy$ is given by $e^{-y}\cos(x)$. The imaginary part of $f(z)$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $e^{y}\cos(x)$
+  \item[\textbf{B.}] $e^{-y}\sin(x)$
+  \item[\textbf{C.}] $-e^{y}\sin(x)$
+  \item[\textbf{D.}] $-e^{-y}\sin(x)$
+\end{enumerate}
+
+\subsection*{Q5.14.2 (MCQ, 2014, 1M) — [Complex Functions, All-Pass System, Complex Conjugate]}
+For an all-pass system $H(z) = \frac{(z^{-1} - b)}{(1 - az^{-1})}$, where $|H(e^{-j\omega})| = 1$, for all $\omega$. If $\text{Re}(a) \neq 0$, $\text{Im}(a) \neq 0$, then $b$ equals
+\begin{enumerate}
+  \item[\textbf{A.}] $a$
+  \item[\textbf{B.}] $a^*$
+  \item[\textbf{C.}] $1/a^*$
+  \item[\textbf{D.}] $1/a$
+\end{enumerate}
+
+\subsection*{Q5.14.3 (NAT, 2014, 2M) — [Complex Rational Functions, Poles & Zeros, Unit Circle]}
+Let $H_1(z) = (1 - pz^{-1})^{-1}$, $H_2(z) = (1 - qz^{-1})^{-1}$, $H(z) = H_1(z) + rH_2(z)$. The quantities $p$, $q$, $r$ are real numbers. Consider $p = \frac{1}{2}$, $q = -\frac{1}{4}$, $|r| < 1$. If the zero of $H(z)$ lies on the unit circle, then $r = \underline{\hspace{2cm}}$
+
+\subsection*{Q5.12.1 (MCQ, 2012, 1M) — [Contour Integration, Residue Theorem, Poles & Singularities]}
+Given $f(z) = \frac{1}{z+1} - \frac{2}{z+3}$. If $C$ is a counterclockwise path in the $z$-plane such that $|z+1| = 1$, the value of $\frac{1}{2\pi j} \oint_C f(z)\,dz$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $-2$
+  \item[\textbf{B.}] $-1$
+  \item[\textbf{C.}] $1$
+  \item[\textbf{D.}] $2$
+\end{enumerate}
+
+\subsection*{Q5.11.1 (MCQ, 2011, 1M) — [Contour Integration, Cauchy's Integral Theorem, Poles & Singularities]}
+The value of the integral $\oint_C \frac{-3z+4}{(z^2+4z+5)}\,dz$ where $C$ is the circle $|z| = 1$ is given by
+\begin{enumerate}
+  \item[\textbf{A.}] $0$
+  \item[\textbf{B.}] $1/10$
+  \item[\textbf{C.}] $4/5$
+  \item[\textbf{D.}] $1$
+\end{enumerate}
+
+\subsection*{Q5.10.1 (MCQ, 2010, 2M) — [Residue Theorem, Simple Poles, Complex Functions]}
+The residues of a complex function $X(z) = \frac{1-2z}{z(z-1)(z-2)}$ at its poles are
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{1}{2}, -\frac{1}{2} \text{ and } 1$
+  \item[\textbf{B.}] $\frac{1}{2}, \frac{1}{2} \text{ and } -1$
+  \item[\textbf{C.}] $\frac{1}{2}, 1 \text{ and } -\frac{3}{2}$
+  \item[\textbf{D.}] $\frac{1}{2}, -1 \text{ and } \frac{3}{2}$
+\end{enumerate}
+
+\subsection*{Q5.09.1 (MCQ, 2009, 1M) — [Contour Integration, Residue Theorem, Laurent Series]}
+If $f(z) = c_0 + c_1 z^{-1}$, then $\oint_{\text{unit circle}} \frac{1+f(z)}{z}\,dz$ is given by
+\begin{enumerate}
+  \item[\textbf{A.}] $2\pi c_1$
+  \item[\textbf{B.}] $2\pi(1+c_0)$
+  \item[\textbf{C.}] $2\pi j c_1$
+  \item[\textbf{D.}] $2\pi j(1+c_0)$
+\end{enumerate}
+
+\subsection*{Q5.08.1 (MCQ, 2008, 1M) — [Complex Trigonometric Functions, Complex Equations, Periodicity]}
+The equation $\sin(z) = 10$ has
+\begin{enumerate}
+  \item[\textbf{A.}] no real or complex solution
+  \item[\textbf{B.}] exactly two distinct complex solutions
+  \item[\textbf{C.}] a unique solution
+  \item[\textbf{D.}] an infinite number of complex solutions
+\end{enumerate}
+
+\subsection*{Q5.08.2 (MCQ, 2008, 2M) — [Residue Theorem, Higher Order Poles, Complex Functions]}
+The residue of the function $f(z) = \frac{1}{(z+2)^2 (z-2)^2}$ at $z = 2$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $-\frac{1}{32}$
+  \item[\textbf{B.}] $-\frac{1}{16}$
+  \item[\textbf{C.}] $\frac{1}{16}$
+  \item[\textbf{D.}] $\frac{1}{32}$
+\end{enumerate}
+
+\subsection*{Q5.07.1 (MCQ, 2007, 2M) — [Contour Integration, Residue Theorem, Poles & Singularities]}
+If the semi-circular contour $D$ of radius $2$ is as shown in the figure, then the value of the integral $\oint_D \frac{1}{(s^2-1)}\,ds$ is
+\begin{center}\includegraphics[width=0.6\linewidth]{../../public/diagrams/maths/page_155_fig_1.png}\end{center}
+\begin{enumerate}
+  \item[\textbf{A.}] $j\pi$
+  \item[\textbf{B.}] $-j\pi$
+  \item[\textbf{C.}] $-\pi$
+  \item[\textbf{D.}] $\pi$
+\end{enumerate}
+
+\subsection*{Q5.06.1 (MCQ, 2006, 2M) — [Conformal Mapping, Complex Logarithm, Complex Plane Geometry]}
+For the function of a complex variable $W = \ln Z$ (where, $W = u + jv$ and $Z = x + jy$), then $u = \text{constant}$ lines get mapped in $Z$-plane as
+\begin{enumerate}
+  \item[\textbf{A.}] Set of radial straight lines
+  \item[\textbf{B.}] Set of concentric circles
+  \item[\textbf{C.}] Set of confocal hyperbolas
+  \item[\textbf{D.}] Set of confocal ellipses
+\end{enumerate}
+
+\subsection*{Q5.06.2 (MCQ, 2006, 2M) — [Contour Integration, Cauchy's Integral Formula, Residue Theorem]}
+The value of the constant integral $\oint_{|z-j|=2} \frac{1}{z^2+4}\,dz$ in positive sense is
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{j\pi}{2}$
+  \item[\textbf{B.}] $\frac{-\pi}{2}$
+  \item[\textbf{C.}] $\frac{-j\pi}{2}$
+  \item[\textbf{D.}] $\frac{\pi}{2}$
+\end{enumerate}
+
+\section{Differential Equations}
+
+\subsection*{Q6.26.1 (MCQ, 2026, 1M) — [System of Differential Equations, Matrix Exponential, Initial Value Problem]}
+Consider the differential equation $\dot{\vec{w}} = A\vec{w}$, with $\vec{w}(t = 0) = \begin{bmatrix} 1 \\ 1 \end{bmatrix}$.
+
+If $\vec{w}(t) = e^t \vec{u}_x + e^{-2t} \vec{u}_y$ be the solution to the equation where $\vec{u}_x$ and $\vec{u}_y$ are unit vectors along the positive $x$ and $y$ axes respectively, then which of the following options is the correct matrix representing $A$?
+\begin{enumerate}
+  \item[\textbf{A.}] $\begin{bmatrix} 1 & 0 \\ 0 & -2 \end{bmatrix}$
+  \item[\textbf{B.}] $\begin{bmatrix} -1 & 0 \\ 0 & 2 \end{bmatrix}$
+  \item[\textbf{C.}] $\begin{bmatrix} 0 & -2 \\ 1 & 0 \end{bmatrix}$
+  \item[\textbf{D.}] $\begin{bmatrix} 0 & 2 \\ -1 & 0 \end{bmatrix}$
+\end{enumerate}
+
+\subsection*{Q6.25.1 (NAT, 2025, 1M) — [Cauchy-Euler Equation, Second Order ODE, Maxima & Minima]}
+The function $y(t)$ satisfies $$t^2 y''(t) - 2ty'(t) + 2y(t) = 0,$$ where $y'(t)$ and $y''(t)$ denote the first and second derivatives of $y(t)$, respectively.
+
+Given $y'(0) = 1$ and $y'(1) = -1$, the maximum value of $y(t)$ over $[0, 1]$ is $\underline{\hspace{2cm}}$ (rounded off to two decimal places).
+
+\subsection*{Q6.24.1 (MCQ, 2024, 1M) — [Second Order Linear ODE, Complementary Function, Repeated Roots]}
+The general form of the complementary function of a differential equation is given by $y(t) = (At + B)e^{-2t}$, where $A$ and $B$ are real constants determined by the initial condition. The corresponding differential equation is $\underline{\hspace{2cm}}$.
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{d^2 y}{dt^2} + 4\frac{dy}{dt} + 4y = f(t)$
+  \item[\textbf{B.}] $\frac{d^2 y}{dt^2} + 4y = f(t)$
+  \item[\textbf{C.}] $\frac{d^2 y}{dt^2} + 3\frac{dy}{dt} + 2y = f(t)$
+  \item[\textbf{D.}] $\frac{d^2 y}{dt^2} + 5\frac{dy}{dt} + 6y = f(t)$
+\end{enumerate}
+
+\subsection*{Q6.22.1 (MSQ, 2022, 1M) — [Partial Differential Equations, Second Order PDE, Exponential Solutions]}
+Consider the following partial differential equation (PDE) $$a\frac{\partial^2 f(x, y)}{\partial x^2} + b\frac{\partial^2 f(x, y)}{\partial y^2} = f(x, y),$$ where $a$ and $b$ are distinct positive real numbers. Select the combination(s) of values of the real parameters $\xi$ and $\eta$ such that $f(x, y) = e^{(\xi x + \eta y)}$ is a solution of the given PDE.
+\begin{enumerate}
+  \item[\textbf{A.}] $\xi = \frac{1}{\sqrt{2a}}, \eta = \frac{1}{\sqrt{2b}}$
+  \item[\textbf{B.}] $\xi = \frac{1}{\sqrt{a}}, \eta = 0$
+  \item[\textbf{C.}] $\xi = 0, \eta = 0$
+  \item[\textbf{D.}] $\xi = \frac{1}{\sqrt{a}}, \eta = \frac{1}{\sqrt{b}}$
+\end{enumerate}
+
+\subsection*{Q6.21.1 (MCQ, 2021, 1M) — [Bernoulli's Differential Equation, Integrating Factor, First Order ODE]}
+Consider the differential equation given below. $$\frac{dy}{dx} + \frac{x}{1 - x^2}y = x\sqrt{y}$$ The integrating factor of the differential equation is
+\begin{enumerate}
+  \item[\textbf{A.}] $(1 - x^2)^{-3/4}$
+  \item[\textbf{B.}] $(1 - x^2)^{-1/4}$
+  \item[\textbf{C.}] $(1 - x^2)^{-3/2}$
+  \item[\textbf{D.}] $(1 - x^2)^{-1/2}$
+\end{enumerate}
+
+\subsection*{Q6.20.1 (MCQ, 2020, 1M) — [Partial Derivatives, Multivariable Calculus, Function Evaluation]}
+The partial derivative of the function $$f(x, y, z) = e^{1 - x\cos y} + xz e^{-1/(1+y^2)}$$ with respect to $x$ at the point $(1, 0, e)$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $-1$
+  \item[\textbf{B.}] $0$
+  \item[\textbf{C.}] $1$
+  \item[\textbf{D.}] $\frac{1}{e}$
+\end{enumerate}
+
+\subsection*{Q6.20.2 (MCQ, 2020, 1M) — [Second Order Linear ODE, Homogeneous ODE, Repeated Roots]}
+The general solution of $\frac{d^2 y}{dx^2} - 6\frac{dy}{dx} + 9y = 0$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $y = C_1 e^{3x} + C_2 e^{-3x}$
+  \item[\textbf{B.}] $y = (C_1 + C_2 x)e^{-3x}$
+  \item[\textbf{C.}] $y = (C_1 + C_2 x)e^{3x}$
+  \item[\textbf{D.}] $y = C_1 e^{3x}$
+\end{enumerate}
+
+\subsection*{Q6.20.3 (MCQ, 2020, 2M) — [First Order ODE, Variable Separable, Singular Solutions]}
+Which one of the following options contain two solutions of the differential equation $\frac{dy}{dx} = (y - 1)x$ ?
+\begin{enumerate}
+  \item[\textbf{A.}] $\ln|y - 1| = 0.5x^2 + C$ and $y = 1$
+  \item[\textbf{B.}] $\ln|y - 1| = 2x^2 + C$ and $y = 1$
+  \item[\textbf{C.}] $\ln|y - 1| = 0.5x^2 + C$ and $y = -1$
+  \item[\textbf{D.}] $\ln|y - 1| = 2x^2 + C$ and $y = -1$
+\end{enumerate}
+
+\subsection*{Q6.19.1 (MCQ, 2019, 1M) — [First Order ODE, Variable Separable, Family of Curves]}
+The families of curves represented by the solution of the equation $$\frac{dy}{dx} = -\left(\frac{x}{y}\right)^n$$ for $n = -1$ and $n = +1$, respectively, are
+\begin{enumerate}
+  \item[\textbf{A.}] Parabolas and Circles
+  \item[\textbf{B.}] Circles and Hyperbolas
+  \item[\textbf{C.}] Hyperbolas and Circles
+  \item[\textbf{D.}] Hyperbolas and Parabolas
+\end{enumerate}
+
+\subsection*{Q6.19.2 (NAT, 2019, 2M) — [Cauchy-Euler Equation, Second Order Homogeneous ODE, Boundary Value Problem]}
+Consider the homogeneous ordinary differential equation $$x^2 \frac{d^2 y}{dx^2} - 3x\frac{dy}{dx} + 3y = 0, \quad x > 0$$ with $y(x)$ as a general solution. Given that $y(1) = 1$ and $y(2) = 14$. The value of $y(1.5)$, rounded off to two decimal places, is $\underline{\hspace{2cm}}$
+
+\subsection*{Q6.18.1 (MCQ, 2018, 2M) — [First Order ODE, Homogeneous Differential Equations, Initial Value Problem]}
+A curve passes through the point $(x = 1, y = 0)$ and satisfies the differential equation $\frac{dy}{dx} = \frac{x^2 + y^2}{2y} + \frac{y}{x}$. The equation that describes the curve is
+\begin{enumerate}
+  \item[\textbf{A.}] $\ln\left(1 + \frac{y^2}{x^2}\right) = x - 1$
+  \item[\textbf{B.}] $\frac{1}{2}\ln\left(1 + \frac{y^2}{x^2}\right) = x - 1$
+  \item[\textbf{C.}] $\ln\left(1 + \frac{y}{x}\right) = x - 1$
+  \item[\textbf{D.}] $\frac{1}{2}\ln\left(1 + \frac{y}{x}\right) = x - 1$
+\end{enumerate}
+
+\subsection*{Q6.18.2 (NAT, 2018, 2M) — [Second Order Linear ODE, Initial Value Problem, Complex Roots]}
+The position of a particle $y(t)$ is described by the differential equation: $$\frac{d^2 y}{dt^2} = -\frac{dy}{dt} - \frac{5y}{4}.$$ The initial conditions are $y(0) = 1$ and $\left.\frac{dy}{dt}\right|_{t=0} = 0$. The position (accurate to two decimal places) of the particle at $t = \pi$ is $\underline{\hspace{2cm}}$
+
+\subsection*{Q6.17.1 (MCQ, 2017, 2M) — [First Order ODE, Substitution Method, Variable Separable]}
+Which one of the following is the general solution of the first order differential equation $$\frac{dy}{dx} = (x + y - 1)^2,$$ where $x, y$ are real?
+\begin{enumerate}
+  \item[\textbf{A.}] $y = 1 + x + \tan^{-1}(x + c)$, where $c$ is a constant
+  \item[\textbf{B.}] $y = 1 + x + \tan(x + c)$, where $c$ is a constant
+  \item[\textbf{C.}] $y = 1 - x + \tan^{-1}(x + c)$, where $c$ is a constant
+  \item[\textbf{D.}] $y = 1 - x + \tan(x + c)$, where $c$ is a constant
+\end{enumerate}
+
+\subsection*{Q6.17.2 (MCQ, 2017, 1M) — [Second Order Linear ODE, Homogeneous ODE, Characteristic Equation]}
+The general solution of the differential equation $$\frac{d^2 y}{dx^2} + 2\frac{dy}{dx} - 5y = 0$$ in terms of arbitrary constants $K_1$ and $K_2$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $K_1 e^{(-1+\sqrt{6})x} + K_2 e^{(-1-\sqrt{6})x}$
+  \item[\textbf{B.}] $K_1 e^{(-1+\sqrt{8})x} + K_2 e^{(-1-\sqrt{8})x}$
+  \item[\textbf{C.}] $K_1 e^{(-2+\sqrt{6})x} + K_2 e^{(-2-\sqrt{6})x}$
+  \item[\textbf{D.}] $K_1 e^{(-2+\sqrt{8})x} + K_2 e^{(-2-\sqrt{8})x}$
+\end{enumerate}
+
+\subsection*{Q6.16.1 (MCQ, 2016, 2M) — [Second Order Linear ODE, Initial Value Problem, Repeated Roots]}
+The particular solution of the Initial value problem given below is $$\frac{d^2 y}{dx^2} + 12\frac{dy}{dx} + 36y = 0$$ with $y(0) = 3$ and $\left.\frac{dy}{dx}\right|_{x=0} = -36$
+\begin{enumerate}
+  \item[\textbf{A.}] $(3 - 18x)e^{-6x}$
+  \item[\textbf{B.}] $(3 + 25x)e^{-6x}$
+  \item[\textbf{C.}] $(3 + 20x)e^{-6x}$
+  \item[\textbf{D.}] $(3 - 12x)e^{-6x}$
+\end{enumerate}
+
+\subsection*{Q6.15.1 (MCQ, 2015, 2M) — [Second Order Linear ODE, Initial Value Problem, Repeated Roots]}
+The solution of the differential equation $\frac{d^2 y}{dt^2} + 2\frac{dy}{dt} + y = 0$ with $y(0) = y'(0) = 1$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $(2 - t)e^{t}$
+  \item[\textbf{B.}] $(1 + 2t)e^{-t}$
+  \item[\textbf{C.}] $(2 + t)e^{-t}$
+  \item[\textbf{D.}] $(1 - 2t)e^{t}$
+\end{enumerate}
+
+\subsection*{Q6.15.2 (MCQ, 2015, 1M) — [First Order ODE, Variable Separable, Trigonometric Integration]}
+The general solution of the differential equation $\frac{dy}{dx} = \frac{1 + \cos 2y}{1 - \cos 2x}$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $\tan y - \cot x = c$ ($c$ is a constant)
+  \item[\textbf{B.}] $\tan x - \cot y = c$ ($c$ is a constant)
+  \item[\textbf{C.}] $\tan y + \cot x = c$ ($c$ is a constant)
+  \item[\textbf{D.}] $\tan x + \cot y = c$ ($c$ is a constant)
+\end{enumerate}
+
+\subsection*{Q6.15.3 (MCQ, 2015, 2M) — [First Order Linear ODE, Initial Value Problem, Integrating Factor]}
+Consider the differential equation $\frac{dx}{dt} = 10 - 0.2x$ with initial condition $x(0) = 1$. The response $x(t)$ for $t > 0$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $2 - e^{-0.2t}$
+  \item[\textbf{B.}] $2 - e^{0.2t}$
+  \item[\textbf{C.}] $50 - 49e^{-0.2t}$
+  \item[\textbf{D.}] $50 - 49e^{0.2t}$
+\end{enumerate}
+
+\subsection*{Q6.15.4 (NAT, 2015, 2M) — [Second Order Linear ODE, Boundary Value Problem, Characteristic Equation]}
+Consider the differential equation $$\frac{d^2 x(t)}{dt^2} + 3\frac{dx(t)}{dt} + 2x(t) = 0.$$ with $y(x)$ Given $x(0) = 20$ and $x(1) = 10/e$, where $e = 2.718$, the value of $x(2)$ is $\underline{\hspace{2cm}}$
+
+\subsection*{Q6.14.1 (MCQ, 2014, 1M) — [Second Order Linear ODE, Characteristic Equation, Repeated Roots]}
+If the characteristic equation of the differential equation $$\frac{d^2 y}{dx^2} + 2\alpha\frac{dy}{dx} + y = 0$$ has two equal roots, then the values of $\alpha$ are
+\begin{enumerate}
+  \item[\textbf{A.}] $\pm 1$
+  \item[\textbf{B.}] $0, 0$
+  \item[\textbf{C.}] $\pm j$
+  \item[\textbf{D.}] $\pm 1/2$
+\end{enumerate}
+
+\subsection*{Q6.14.2 (MCQ, 2014, 1M) — [Classification of ODEs, Linearity, Non-Homogeneous ODE]}
+Which ONE of the following is a linear non-homogeneous differential equation, where $x$ and $y$ are the independent and dependent variables respectively?
+\begin{enumerate}
+  \item[\textbf{A.}] $\frac{dy}{dx} + xy = e^{-x}$
+  \item[\textbf{B.}] $\frac{dy}{dx} + xy = 0$
+  \item[\textbf{C.}] $\frac{dy}{dx} + xy = e^{-y}$
+  \item[\textbf{D.}] $\frac{dy}{dx} + e^{-y} = 0$
+\end{enumerate}
+
+\subsection*{Q6.14.3 (MCQ, 2014, 1M) — [Partial Differential Equations, Partial Derivatives, Multivariable Calculus]}
+If $z = xy \ln(xy)$, then
+\begin{enumerate}
+  \item[\textbf{A.}] $x\frac{\partial z}{\partial x} + y\frac{\partial z}{\partial y} = 0$
+  \item[\textbf{B.}] $y\frac{\partial z}{\partial x} = x\frac{\partial z}{\partial y}$
+  \item[\textbf{C.}] $x\frac{\partial z}{\partial x} = y\frac{\partial z}{\partial y}$
+  \item[\textbf{D.}] $y\frac{\partial z}{\partial x} + x\frac{\partial z}{\partial y} = 0$
+\end{enumerate}
+
+\subsection*{Q6.14.4 (MCQ, 2014, 1M) — [Second Order Linear ODE, Homogeneous ODE, Repeated Roots]}
+If $a$ and $b$ are constants, the most general solution of the differential equation $$\frac{d^2 x}{dt^2} + 2\frac{dx}{dt} + x = 0$$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $ae^{-t}$
+  \item[\textbf{B.}] $ae^{-t} + bte^{-t}$
+  \item[\textbf{C.}] $ae^{t} + bte^{-t}$
+  \item[\textbf{D.}] $ae^{-2t}$
+\end{enumerate}
+
+\subsection*{Q6.14.5 (NAT, 2014, 2M) — [Second Order Linear ODE, Initial Value Problem, Repeated Roots]}
+With initial values $y(0) = y'(0) = 1$, the solution of the differential equation $$\frac{d^2 y}{dx^2} + 4\frac{dy}{dx} + 4y = 0$$ at $x = 1$ is $\underline{\hspace{2cm}}$.
+
+\subsection*{Q6.13.1 (MCQ, 2013, 2M) — [Linear ODE, Superposition Principle, Initial Value Problem]}
+A system is described by a linear, constant coefficient, ordinary, first order differential equation has an exact solution given by $y(t)$ for $t > 0$, when the forcing function is $x(t)$ and the initial condition is $y(0)$. If one wishes to modify the system so that the solution becomes $-2y(t)$ for $t > 0$, we need to
+\begin{enumerate}
+  \item[\textbf{A.}] change the initial condition to $-y(0)$ and the forcing function to $2x(t)$
+  \item[\textbf{B.}] change the initial condition to $2y(0)$ and the forcing function to $-x(t)$
+  \item[\textbf{C.}] change the initial condition to $j\sqrt{2}\,y(0)$ and the forcing function to $j\sqrt{2}\,x(t)$
+  \item[\textbf{D.}] change the initial condition to $-2y(0)$ and the forcing function to $-2x(t)$
+\end{enumerate}
+
+\subsection*{Q6.12.1 (MCQ, 2012, 1M) — [First Order Linear ODE, Integrating Factor, Initial Value Problem]}
+With initial condition $x(1) = 0.5$, the solution of the differential equation, $t\frac{dx}{dt} + x = t$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $x = t - \frac{1}{2}$
+  \item[\textbf{B.}] $x = t^2 - \frac{1}{2}$
+  \item[\textbf{C.}] $x = \frac{t^2}{2}$
+  \item[\textbf{D.}] $x = \frac{t}{2}$
+\end{enumerate}
+
+\subsection*{Q6.12.2 (MCQ, 2012, 2M) — [Second Order Linear ODE, Impulse Response, Initial Conditions]}
+Consider the differential equation $$\frac{d^2 y(t)}{dt^2} + 2\frac{dy(t)}{dt} + y(t) = \delta(t)$$ with $\left.y(t)\right|_{t=0^-} = -2$ and $\left.\frac{dy}{dt}\right|_{t=0^-} = 0$. The numerical value of $\left.\frac{dy}{dt}\right|_{t=0^+}$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $-2$
+  \item[\textbf{B.}] $-1$
+  \item[\textbf{C.}] $0$
+  \item[\textbf{D.}] $1$
+\end{enumerate}
+
+\subsection*{Q6.11.1 (MCQ, 2011, 1M) — [First Order ODE, Variable Separable, Initial Value Problem]}
+The solution of the differential equation $\frac{dy}{dx} = ky$, $y(0) = c$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $x = ce^{-ky}$
+  \item[\textbf{B.}] $x = ke^{cy}$
+  \item[\textbf{C.}] $y = ce^{kx}$
+  \item[\textbf{D.}] $y = ce^{-kx}$
+\end{enumerate}
+
+\subsection*{Q6.10.1 (MCQ, 2010, 1M) — [Second Order Linear ODE, Boundary Value Problem, Characteristic Equation]}
+A function $n(x)$ satisfies the differential equation $$\frac{d^2 n(x)}{dx^2} - \frac{n(x)}{L^2} = 0$$ where $L$ is a constant. The boundary conditions are: $n(0) = K$ and $n(\infty) = 0$. The solution of this equation is
+\begin{enumerate}
+  \item[\textbf{A.}] $n(x) = Ke^{x/L}$
+  \item[\textbf{B.}] $n(x) = Ke^{-x/\sqrt{L}}$
+  \item[\textbf{C.}] $n(x) = K^2 e^{-x/L}$
+  \item[\textbf{D.}] $n(x) = Ke^{-x/L}$
+\end{enumerate}
+
+\subsection*{Q6.09.1 (MCQ, 2009, 1M) — [Order & Degree of ODE, Differential Equations]}
+The order of the differential equation $$\frac{d^2 y}{dt^2} + \left(\frac{dy}{dt}\right)^3 + y^4 = e^{-t}$$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $1$
+  \item[\textbf{B.}] $2$
+  \item[\textbf{C.}] $3$
+  \item[\textbf{D.}] $4$
+\end{enumerate}
+
+\subsection*{Q6.09.2 (MCQ, 2009, 2M) — [First Order ODE, Variable Separable, Family of Curves]}
+Match each differential equation in Group I to its family of solution curves from Group II.
+
+**Group I**
+P. $\frac{dy}{dx} = \frac{y}{x}$
+Q. $\frac{dy}{dx} = -\frac{y}{x}$
+R. $\frac{dy}{dx} = \frac{x}{y}$
+S. $\frac{dy}{dx} = -\frac{x}{y}$
+
+**Group II**
+1. Circles
+2. Straight lines
+3. Hyperbolas
+\begin{enumerate}
+  \item[\textbf{A.}] P-2, Q-3, R-3, S-1
+  \item[\textbf{B.}] P-1, Q-3, R-2, S-1
+  \item[\textbf{C.}] P-2, Q-1, R-3, S-3
+  \item[\textbf{D.}] P-3, Q-2, R-1, S-2
+\end{enumerate}
+
+\subsection*{Q6.08.1 (MCQ, 2008, 1M) — [First Order Linear ODE, Initial Value Problem, Homogeneous ODE]}
+Which of the following is a solution of the differential equation $\frac{dx(t)}{dt} + 3x(t) = 0$ with initial condition $x(0) = 2$?
+\begin{enumerate}
+  \item[\textbf{A.}] $x(t) = 3e^{-t}$
+  \item[\textbf{B.}] $x(t) = 2e^{-3t}$
+  \item[\textbf{C.}] $-\frac{3}{2}t^2$
+  \item[\textbf{D.}] $3t^2$
+\end{enumerate}
+
+\subsection*{Q6.07.1 (MCQ, 2007, 2M) — [Second Order Linear ODE, Boundary Value Problem, Non-Homogeneous ODE]}
+The solution of the differential equation $k^2 \frac{d^2 y}{dx^2} = y - y_2$ under the boundary conditions (i) $y = y_1$ at $x = 0$ and (ii) $y = y_2$ at $x = \infty$, where $k$, $y_1$ and $y_2$ are constants, is
+\begin{enumerate}
+  \item[\textbf{A.}] $y = (y_1 - y_2)\exp(-x/k^2) + y_2$
+  \item[\textbf{B.}] $y = (y_2 - y_1)\exp(-x/k) + y_1$
+  \item[\textbf{C.}] $y = (y_1 - y_2)\sinh(x/k) + y_1$
+  \item[\textbf{D.}] $y = (y_1 - y_2)\exp(-x/k) + y_2$
+\end{enumerate}
+
+\subsection*{Q6.06.1 (MCQ, 2006, 1M) — [First Order Linear ODE, Impulse Response, Initial Value Problem]}
+A solution for the differential equation $\dot{x}(t) + 2x(t) = \delta(t)$ with initial condition $x(0^-) = 0$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $e^{-2t} u(t)$
+  \item[\textbf{B.}] $e^{2t} u(t)$
+  \item[\textbf{C.}] $e^{-t} u(t)$
+  \item[\textbf{D.}] $e^{t} u(t)$
+\end{enumerate}
+
+\subsection*{Q6.06.2 (MCQ, 2006, 2M) — [Second Order Linear ODE, Boundary Value Problem, Eigenfunctions]}
+For the differential equation $\frac{d^2 y}{dx^2} + k^2 y = 0$ the boundary conditions are (i) $y = 0$ for $x = 0$ and (ii) $y = 0$ for $x = a$.
+
+The form of non-zero solution of $y$ (where $m$ varies over all integers) are
+\begin{enumerate}
+  \item[\textbf{A.}] $y = \sum_m A_m \sin \frac{m\pi x}{a}$
+  \item[\textbf{B.}] $y = \sum_m A_m \cos \frac{m\pi x}{a}$
+  \item[\textbf{C.}] $y = \sum_m A_m x^{\frac{m\pi}{a}}$
+  \item[\textbf{D.}] $y = \sum_m A_m e^{\frac{-m\pi x}{a}}$
+\end{enumerate}
+
+\subsection*{Q6.05.1 (MCQ, 2005, 1M) — [Order & Degree of ODE, Differential Equations]}
+The following differential equation has $$3\left(\frac{d^2 y}{dx^2}\right) + 4\left(\frac{dy}{dx}\right)^3 + y^2 + 2 = x$$
+\begin{enumerate}
+  \item[\textbf{A.}] degree=2, order=1
+  \item[\textbf{B.}] degree=1, order=2
+  \item[\textbf{C.}] degree=4, order=3
+  \item[\textbf{D.}] degree=2, order=3
+\end{enumerate}
+
+\subsection*{Q6.05.2 (MCQ, 2005, 1M) — [Second Order Linear ODE, Homogeneous ODE, Characteristic Equation]}
+A solution of the following differential equation is given by $\frac{d^2 y}{dx^2} - 5\frac{dy}{dx} + 6y = 0$
+\begin{enumerate}
+  \item[\textbf{A.}] $y = e^{2x} + e^{-3x}$
+  \item[\textbf{B.}] $y = e^{2x} + e^{3x}$
+  \item[\textbf{C.}] $y = e^{-2x} + e^{3x}$
+  \item[\textbf{D.}] $y = e^{-2x} + e^{-3x}$
+\end{enumerate}
+
+\subsection*{Q6.94.1 (MCQ, 1994, 2M) — [Classification of ODEs, Linearity, Homogeneous ODE]}
+Match each of the items A, B and C with an appropriate item from 1, 2, 3, 4 and 5.
+
+(A) $a_1 \frac{d^2 y}{dx^2} + a_2 y\frac{dy}{dx} + a_3 y = a_4$
+(B) $a_1 \frac{d^3 y}{dx^3} + a_2 y = a_3$
+(C) $a_1 \frac{d^2 y}{dx^2} + a_2 x\frac{dy}{dx} + a_3 x^2 y = 0$
+
+1. Non-linear differential equation
+2. Linear differential equation with constant coefficient
+3. Linear homogeneous differential equation
+4. Non-linear homogeneous differential equation
+5. Non-linear first order differential equation
+\begin{enumerate}
+  \item[\textbf{A.}] A–1, B–2, C–3
+  \item[\textbf{B.}] A–3, B–4, C–2
+  \item[\textbf{C.}] A–2, B–5, C–3
+  \item[\textbf{D.}] A–3, B–1, C–2
+\end{enumerate}
+
+\section{Numerical Methods}
+
+\subsection*{Q7.17.1 (NAT, 2017, 2M) — [Newton-Raphson Method, Root Finding, Iterative Methods]}
+Starting with $x = 1$, the solution of the equation $x^3 + x = 1$, after two iterations of Newton-Raphson's method (up to two decimal places) is $\underline{\hspace{2cm}}$
+
+\subsection*{Q7.16.1 (NAT, 2016, 2M) — [Runge-Kutta Method, Numerical Solution of ODEs, Error Analysis]}
+Consider the first order initial value problem $y' = y + 2x - x^2$, $y(0) = 1$, $(0 \le x < \infty)$ with exact solution $y(x) = x^2 + e^x$. For $x = 0.1$, the percentage difference between the exact solution and the solution obtained using a single iteration of the second-order Runge-Kutta method with step-size $h = 0.1$ is $\underline{\hspace{2cm}}$
+
+\subsection*{Q7.16.2 (NAT, 2016, 2M) — [Euler Method, Numerical Stability, Numerical Solution of ODEs]}
+The ordinary differential equation $\frac{dx}{dt} = -3x + 2$, with $x(0) = 1$ is to be solved using the forward Euler method. The largest time step that can be used to solve the equation without making the numerical solution unstable is $\underline{\hspace{2cm}}$
+
+\subsection*{Q7.15.1 (NAT, 2015, 1M) — [Newton-Raphson Method, Root Finding, Iterative Methods]}
+The Newton-Raphson method is used to solve the equation $f(x) = x^3 - 5x^2 + 6x - 8 = 0$. Taking the initial guess as $x = 5$, the solution obtained at the end of the first iteration is $\underline{\hspace{2cm}}$ (rounded off to two decimal places).
+
+\subsection*{Q7.14.1 (MCQ, 2014, 1M) — [Numerical Integration, Root Finding, Numerical Solution of ODEs, Linear Systems]}
+Match the application to appropriate numerical method:
+
+**Applications**
+$P1$ Numerical integration
+$P2$ Solution to a transcendental equation
+$P3$ Solution to a system of linear equations
+$P4$ Solution to a differential equation
+
+**Numerical Method**
+$M1$ Newton-Raphson Method
+$M2$ Runge-Kutta Method
+$M3$ Simpson's 1/3-rule
+$M4$ Gauss Elimination Method
+\begin{enumerate}
+  \item[\textbf{A.}] $P1 - M3, P2 - M2, P3 - M4, P4 - M1$
+  \item[\textbf{B.}] $P1 - M3, P2 - M1, P3 - M4, P4 - M2$
+  \item[\textbf{C.}] $P1 - M4, P2 - M1, P3 - M3, P4 - M2$
+  \item[\textbf{D.}] $P1 - M2, P2 - M1, P3 - M3, P4 - M4$
+\end{enumerate}
+
+\subsection*{Q7.11.1 (MCQ, 2011, 1M) — [Newton-Raphson Method, Root Finding, Iterative Methods]}
+A numerical solution of the equation $f(x) = x + \sqrt{x} - 3 = 0$ can be obtained using Newton-Raphson method. If the starting value is $x = 2$ for the iteration, then the value of $x$ that is to be used in the next step is
+\begin{enumerate}
+  \item[\textbf{A.}] $0.306$
+  \item[\textbf{B.}] $0.739$
+  \item[\textbf{C.}] $1.694$
+  \item[\textbf{D.}] $2.306$
+\end{enumerate}
+
+\subsection*{Q7.10.1 (MCQ, 2010, 2M) — [Euler Method, Numerical Solution of ODEs, Initial Value Problem]}
+Consider a differential equation $\frac{dy(x)}{dx} - y(x) = x$ with initial condition $y(0) = 0$. Using Euler's first order method with a step size of $0.1$, then the value of $y(0.3)$ is
+\begin{enumerate}
+  \item[\textbf{A.}] $0.01$
+  \item[\textbf{B.}] $0.031$
+  \item[\textbf{C.}] $0.0631$
+  \item[\textbf{D.}] $0.1$
+\end{enumerate}
+
+\subsection*{Q7.08.1 (MCQ, 2008, 1M) — [Newton-Raphson Method, Root Finding, Recursion Relation]}
+The recursion relation to solve $x = e^{-x}$ using Newton-Raphson method is
+\begin{enumerate}
+  \item[\textbf{A.}] $x_{n+1} = e^{-x_n}$
+  \item[\textbf{B.}] $x_{n+1} = x_n - e^{-x_n}$
+  \item[\textbf{C.}] $x_{n+1} = \frac{(1+x_n)e^{-x_n}}{(1+e^{-x_n})}$
+  \item[\textbf{D.}] $x_{n+1} = \frac{x_n^2 - e^{-x_n}(1+x_n) - 1}{x_n - e^{-x_n}}$
+\end{enumerate}
+\end{document}

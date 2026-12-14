@@ -1,0 +1,55 @@
+export type Difficulty = "easy" | "medium" | "difficult";
+
+export interface PyqOption {
+  label: string;
+  text: string;
+  diagram: string | null;
+}
+
+export interface PyqQuestion {
+  uid: string;
+  id: string;
+  subject: string;
+  chapter: string;
+  topics: string[];
+  type: "MCQ" | "MSQ" | "NAT";
+  year: number;
+  marks: string | null;
+  page: number;
+  question_latex: string;
+  options: PyqOption[];
+  diagrams: string[];
+  answer?: string;
+  solution_latex?: string;
+  solution_diagrams?: string[];
+}
+
+export interface IndexEntry {
+  difficulty?: Difficulty;
+  note?: string;
+  bookmarked?: boolean;
+  updatedAt: string;
+}
+
+export type PyqIndexMap = Record<string, IndexEntry>;
+
+export interface QuestionAttempt {
+  uid: string;
+  response: string; // e.g. "A", "A,C", "0.5", or ""
+  markedForReview: boolean;
+  visited: boolean;
+  timeSpentSec: number;
+  selfCorrect?: boolean | null; // used when answer key isn't parsed yet
+}
+
+export interface TestAttempt {
+  id: string;
+  title: string;
+  createdAt: string;
+  durationSec: number;
+  timeUsedSec: number;
+  questionUids: string[];
+  responses: Record<string, QuestionAttempt>;
+  score: number | null;
+  maxScore: number;
+}

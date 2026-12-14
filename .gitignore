@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# Raw downloaded PDFs and intermediate page renders (too large for git)
+pdfs/
+parsed_pages/
+data/batches/
