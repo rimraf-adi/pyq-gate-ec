@@ -6,7 +6,6 @@ import {
   Bookmark,
   ChevronLeft,
   ChevronRight,
-  Download,
   Keyboard,
   LayoutList,
   Maximize2,
@@ -260,12 +259,6 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
               profilesState={profilesState}
               onProfileChange={(next) => void handleProfileChange(next)}
             />
-            <a
-              href={`/api/export?profileId=${encodeURIComponent(profilesState.activeProfileId)}`}
-              className="border border-neutral-300 px-3 py-1.5 text-black transition hover:border-black"
-            >
-              Export CSV
-            </a>
           </div>
         </nav>
 
@@ -603,13 +596,6 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
             profilesState={profilesState}
             onProfileChange={(next) => void handleProfileChange(next)}
           />
-          <a
-            href={`/api/export?profileId=${encodeURIComponent(profilesState.activeProfileId)}`}
-            className="flex items-center gap-1.5 border border-neutral-300 bg-white px-3 py-1.5 text-xs font-semibold text-black hover:border-black"
-          >
-            <Download className="h-3.5 w-3.5" />
-            CSV
-          </a>
         </div>
       </header>
 
