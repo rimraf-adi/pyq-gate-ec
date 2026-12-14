@@ -49,7 +49,6 @@ function formatTimer(sec: number): string {
 
 function gradeQuestion(q: PyqQuestion, resp: QuestionAttempt | undefined): number | null {
   if (!resp || !resp.response.trim()) return 0;
-  // Auto-grade if answer key exists
   if (q.answer !== undefined && q.answer !== "") {
     const m = parseMarks(q.marks);
     const userAns = resp.response.trim();
@@ -62,7 +61,6 @@ function gradeQuestion(q: PyqQuestion, resp: QuestionAttempt | undefined): numbe
       const k = keyAns.split(",").map((x) => x.trim().toUpperCase()).filter(Boolean).sort().join(",");
       return u === k ? m : 0;
     }
-    // NAT: exact or numeric tolerance
     const uNum = Number(userAns);
     const kNum = Number(keyAns);
     if (Number.isFinite(uNum) && Number.isFinite(kNum)) {
@@ -70,7 +68,6 @@ function gradeQuestion(q: PyqQuestion, resp: QuestionAttempt | undefined): numbe
     }
     return userAns === keyAns ? m : 0;
   }
-  // Self-graded fallback when answer key isn't parsed yet
   if (resp.selfCorrect === true) return parseMarks(q.marks);
   if (resp.selfCorrect === false) {
     const m = parseMarks(q.marks);
@@ -84,7 +81,6 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
   const [indexMap, setIndexMap] = useState<PyqIndexMap>(initialIndex);
   const [attempts, setAttempts] = useState<TestAttempt[]>(initialAttempts);
 
-  // Setup filters
   const [subject, setSubject] = useState("all");
   const [chapter, setChapter] = useState("all");
   const [topic, setTopic] = useState("all");
@@ -93,7 +89,6 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
   const [minutes, setMinutes] = useState(30);
   const [testTitle, setTestTitle] = useState("Custom GATE EC Practice Test");
 
-  // Active test state
   const [activeQs, setActiveQs] = useState<PyqQuestion[]>([]);
   const [curIdx, setCurIdx] = useState(0);
   const [responses, setResponses] = useState<Record<string, QuestionAttempt>>({});
@@ -118,29 +113,6 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
         return a.id.localeCompare(b.id);
       });
   }, [questions, selectedGateYear]);
-
-  const startYearGateTest = () => {
-    if (yearPool.length === 0) return;
-    const initResp: Record<string, QuestionAttempt> = {};
-    yearPool.forEach((q, idx) => {
-      initResp[q.uid] = {
-        uid: q.uid,
-        response: "",
-        markedForReview: false,
-        visited: idx === 0,
-        timeSpentSec: 0,
-      };
-    });
-    const dur = 180 * 60;
-    setTestTitle(`GATE EC ${selectedGateYear} — Full 3hr Paper`);
-    setActiveQs(yearPool);
-    setResponses(initResp);
-    setCurIdx(0);
-    setTotalDurationSec(dur);
-    setRemainingSec(dur);
-    setActiveAttemptId(`gate_${selectedGateYear}_${Date.now()}`);
-    setPhase("running");
-  };
 
   const subjects = useMemo(
     () => Array.from(new Set(questions.map((q) => q.subject))).sort(),
@@ -205,11 +177,8 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
     let allGraded = true;
     for (const q of activeQs) {
       const g = gradeQuestion(q, responses[q.uid]);
-      if (g === null) {
-        allGraded = false;
-      } else {
-        scoreSum += g;
-      }
+      if (g === null) allGraded = false;
+      else scoreSum += g;
     }
 
     const attempt: TestAttempt = {
@@ -228,7 +197,6 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
     setPhase("review");
   }, [activeQs, responses, activeAttemptId, testTitle, totalDurationSec, remainingSec, persistAttempt]);
 
-  // Timer tick
   useEffect(() => {
     if (phase !== "running") return;
     const t = setInterval(() => {
@@ -281,6 +249,29 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
     setTotalDurationSec(dur);
     setRemainingSec(dur);
     setActiveAttemptId(`test_${Date.now()}`);
+    setPhase("running");
+  };
+
+  const startYearGateTest = () => {
+    if (yearPool.length === 0) return;
+    const initResp: Record<string, QuestionAttempt> = {};
+    yearPool.forEach((q, idx) => {
+      initResp[q.uid] = {
+        uid: q.uid,
+        response: "",
+        markedForReview: false,
+        visited: idx === 0,
+        timeSpentSec: 0,
+      };
+    });
+    const dur = 180 * 60;
+    setTestTitle(`GATE EC ${selectedGateYear} — Full 3hr Paper`);
+    setActiveQs(yearPool);
+    setResponses(initResp);
+    setCurIdx(0);
+    setTotalDurationSec(dur);
+    setRemainingSec(dur);
+    setActiveAttemptId(`gate_${selectedGateYear}_${Date.now()}`);
     setPhase("running");
   };
 
@@ -374,55 +365,53 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-6">
-      <header className="mb-6 flex flex-wrap items-center justify-between gap-4">
+      <header className="mb-6 flex flex-wrap items-center justify-between gap-4 border-b border-neutral-200 pb-4">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900">
-            GATE EC Test Series Solver
-          </h1>
-          <p className="text-sm text-slate-600">
-            Timed GATE exam interface with MCQ / MSQ / NAT support, palette, and git-saved attempt history.
+          <Link href="/" className="font-mono text-base font-bold tracking-tight text-black hover:underline">
+            GATE EC // TEST SERIES
+          </Link>
+          <p className="text-xs text-neutral-500">
+            Timed GATE interface · MCQ / MSQ / NAT · Git-saved attempt history
           </p>
         </div>
-        <div className="flex items-center gap-2">
-          <Link
-            href="/"
-            className="flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50"
-          >
-            <LayoutList className="h-3.5 w-3.5" />
-            PYQ Indexer
-          </Link>
-        </div>
+        <Link
+          href="/"
+          className="flex items-center gap-1.5 border border-neutral-300 bg-white px-3 py-1.5 text-xs font-semibold text-black hover:border-black"
+        >
+          <LayoutList className="h-3.5 w-3.5" />
+          PYQ Indexer
+        </Link>
       </header>
 
       {phase === "setup" && (
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
           <div className="space-y-6 lg:col-span-2">
             {/* Year-wise Full 3hr GATE Test */}
-            <section className="rounded-xl border border-indigo-200 bg-gradient-to-br from-indigo-50/60 to-white p-5 shadow-xs">
+            <section className="border border-black bg-white p-5">
               <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
                 <div>
-                  <h2 className="text-base font-bold text-slate-900">
-                    Year-wise GATE EC Paper (Full 3hr / 180 min)
+                  <h2 className="text-base font-bold text-black">
+                    Year-wise GATE EC Paper (180 min)
                   </h2>
-                  <p className="text-xs text-slate-600">
-                    Simulate an official 180-minute GATE EC paper for any year using all parsed subjects.
+                  <p className="text-xs text-neutral-600">
+                    Full 3-hour simulation using all parsed questions for the selected GATE year.
                   </p>
                 </div>
-                <span className="rounded-md bg-indigo-100 px-2.5 py-1 text-xs font-semibold text-indigo-800">
-                  {yearPool.length} Qs · {yearPool.reduce((a, q) => a + parseMarks(q.marks), 0)} Marks
+                <span className="border border-neutral-300 px-2.5 py-1 font-mono text-xs font-semibold text-black">
+                  {yearPool.length} Qs · {yearPool.reduce((a, q) => a + parseMarks(q.marks), 0)}M
                 </span>
               </div>
               <div className="flex flex-wrap items-center gap-3">
                 <select
                   value={selectedGateYear}
                   onChange={(e) => setSelectedGateYear(Number(e.target.value))}
-                  className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-slate-800"
+                  className="border border-neutral-300 bg-white px-3 py-2 text-sm font-semibold text-black"
                 >
                   {years.map((y) => {
                     const cnt = questions.filter((q) => q.year === y).length;
                     return (
                       <option key={y} value={y}>
-                        GATE EC {y} ({cnt} Qs parsed)
+                        GATE EC {y} ({cnt} Qs)
                       </option>
                     );
                   })}
@@ -431,7 +420,7 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
                   type="button"
                   disabled={yearPool.length === 0}
                   onClick={startYearGateTest}
-                  className="flex cursor-pointer items-center gap-2 rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800 disabled:opacity-40"
+                  className="flex cursor-pointer items-center gap-2 bg-black px-4 py-2 text-sm font-semibold text-white hover:bg-neutral-800 disabled:opacity-40"
                 >
                   <Play className="h-4 w-4" />
                   Start 3hr GATE {selectedGateYear}
@@ -440,152 +429,164 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
             </section>
 
             {/* Custom Practice Test */}
-            <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
-            <h2 className="mb-4 text-base font-bold text-slate-900">Configure Practice / Mock Test</h2>
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-              <div className="sm:col-span-2">
-                <label className="mb-1 block text-xs font-semibold text-slate-600">Test Title</label>
-                <input
-                  type="text"
-                  value={testTitle}
-                  onChange={(e) => setTestTitle(e.target.value)}
-                  className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
-                />
+            <section className="border border-neutral-200 bg-white p-5">
+              <h2 className="mb-4 text-base font-bold text-black">Custom Practice Test</h2>
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div className="sm:col-span-2">
+                  <label className="mb-1 block font-mono text-xs font-semibold text-neutral-600">
+                    Test Title
+                  </label>
+                  <input
+                    type="text"
+                    value={testTitle}
+                    onChange={(e) => setTestTitle(e.target.value)}
+                    className="w-full border border-neutral-300 px-3 py-2 text-sm focus:border-black focus:outline-none"
+                  />
+                </div>
+
+                <div>
+                  <label className="mb-1 block font-mono text-xs font-semibold text-neutral-600">
+                    Subject
+                  </label>
+                  <select
+                    value={subject}
+                    onChange={(e) => {
+                      setSubject(e.target.value);
+                      setChapter("all");
+                      setTopic("all");
+                    }}
+                    className="w-full border border-neutral-300 bg-white px-3 py-2 text-sm"
+                  >
+                    <option value="all">All Subjects</option>
+                    {subjects.map((s) => (
+                      <option key={s} value={s}>{s}</option>
+                    ))}
+                  </select>
+                </div>
+
+                <div>
+                  <label className="mb-1 block font-mono text-xs font-semibold text-neutral-600">
+                    Chapter
+                  </label>
+                  <select
+                    value={chapter}
+                    onChange={(e) => {
+                      setChapter(e.target.value);
+                      setTopic("all");
+                    }}
+                    className="w-full border border-neutral-300 bg-white px-3 py-2 text-sm"
+                  >
+                    <option value="all">All Chapters</option>
+                    {chapters.map((c) => (
+                      <option key={c} value={c}>{c}</option>
+                    ))}
+                  </select>
+                </div>
+
+                <div>
+                  <label className="mb-1 block font-mono text-xs font-semibold text-neutral-600">
+                    Topic Tag
+                  </label>
+                  <select
+                    value={topic}
+                    onChange={(e) => setTopic(e.target.value)}
+                    className="w-full border border-neutral-300 bg-white px-3 py-2 text-sm"
+                  >
+                    <option value="all">All Topics</option>
+                    {topics.map((t) => (
+                      <option key={t} value={t}>{t}</option>
+                    ))}
+                  </select>
+                </div>
+
+                <div>
+                  <label className="mb-1 block font-mono text-xs font-semibold text-neutral-600">
+                    Difficulty Filter
+                  </label>
+                  <select
+                    value={diffFilter}
+                    onChange={(e) => setDiffFilter(e.target.value)}
+                    className="w-full border border-neutral-300 bg-white px-3 py-2 text-sm"
+                  >
+                    <option value="all">All</option>
+                    <option value="easy">Easy only</option>
+                    <option value="medium">Medium only</option>
+                    <option value="difficult">Difficult only</option>
+                    <option value="unindexed">Unindexed only</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label className="mb-1 block font-mono text-xs font-semibold text-neutral-600">
+                    Questions (pool: {pool.length})
+                  </label>
+                  <input
+                    type="number"
+                    min={1}
+                    max={Math.max(1, pool.length)}
+                    value={qCount}
+                    onChange={(e) => setQCount(Math.max(1, Number(e.target.value) || 1))}
+                    className="w-full border border-neutral-300 px-3 py-2 text-sm"
+                  />
+                </div>
+
+                <div>
+                  <label className="mb-1 block font-mono text-xs font-semibold text-neutral-600">
+                    Duration (minutes)
+                  </label>
+                  <input
+                    type="number"
+                    min={1}
+                    max={180}
+                    value={minutes}
+                    onChange={(e) => setMinutes(Math.max(1, Number(e.target.value) || 1))}
+                    className="w-full border border-neutral-300 px-3 py-2 text-sm"
+                  />
+                </div>
               </div>
 
-              <div>
-                <label className="mb-1 block text-xs font-semibold text-slate-600">Subject</label>
-                <select
-                  value={subject}
-                  onChange={(e) => {
-                    setSubject(e.target.value);
-                    setChapter("all");
-                    setTopic("all");
-                  }}
-                  className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm"
+              <div className="mt-5 flex items-center justify-between border-t border-neutral-100 pt-4">
+                <span className="font-mono text-xs text-neutral-500">
+                  Pool: <strong className="text-black">{pool.length}</strong> Qs
+                </span>
+                <button
+                  type="button"
+                  disabled={pool.length === 0}
+                  onClick={startTest}
+                  className="flex cursor-pointer items-center gap-2 bg-black px-5 py-2.5 text-sm font-semibold text-white hover:bg-neutral-800 disabled:opacity-40"
                 >
-                  <option value="all">All Subjects</option>
-                  {subjects.map((s) => (
-                    <option key={s} value={s}>{s}</option>
-                  ))}
-                </select>
+                  <Play className="h-4 w-4" />
+                  Start Timed Test
+                </button>
               </div>
-
-              <div>
-                <label className="mb-1 block text-xs font-semibold text-slate-600">Chapter</label>
-                <select
-                  value={chapter}
-                  onChange={(e) => {
-                    setChapter(e.target.value);
-                    setTopic("all");
-                  }}
-                  className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm"
-                >
-                  <option value="all">All Chapters</option>
-                  {chapters.map((c) => (
-                    <option key={c} value={c}>{c}</option>
-                  ))}
-                </select>
-              </div>
-
-              <div>
-                <label className="mb-1 block text-xs font-semibold text-slate-600">Topic Tag</label>
-                <select
-                  value={topic}
-                  onChange={(e) => setTopic(e.target.value)}
-                  className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm"
-                >
-                  <option value="all">All Topics</option>
-                  {topics.map((t) => (
-                    <option key={t} value={t}>{t}</option>
-                  ))}
-                </select>
-              </div>
-
-              <div>
-                <label className="mb-1 block text-xs font-semibold text-slate-600">Difficulty Filter</label>
-                <select
-                  value={diffFilter}
-                  onChange={(e) => setDiffFilter(e.target.value)}
-                  className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm"
-                >
-                  <option value="all">All</option>
-                  <option value="easy">Easy only</option>
-                  <option value="medium">Medium only</option>
-                  <option value="difficult">Difficult only</option>
-                  <option value="unindexed">Unindexed only</option>
-                </select>
-              </div>
-
-              <div>
-                <label className="mb-1 block text-xs font-semibold text-slate-600">
-                  Questions (pool: {pool.length})
-                </label>
-                <input
-                  type="number"
-                  min={1}
-                  max={Math.max(1, pool.length)}
-                  value={qCount}
-                  onChange={(e) => setQCount(Math.max(1, Number(e.target.value) || 1))}
-                  className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
-                />
-              </div>
-
-              <div>
-                <label className="mb-1 block text-xs font-semibold text-slate-600">Duration (minutes)</label>
-                <input
-                  type="number"
-                  min={1}
-                  max={180}
-                  value={minutes}
-                  onChange={(e) => setMinutes(Math.max(1, Number(e.target.value) || 1))}
-                  className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
-                />
-              </div>
-            </div>
-
-            <div className="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
-              <span className="text-xs text-slate-500">
-                Matching pool: <strong className="text-slate-800">{pool.length}</strong> questions
-              </span>
-              <button
-                type="button"
-                disabled={pool.length === 0}
-                onClick={startTest}
-                className="flex cursor-pointer items-center gap-2 rounded-lg bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-indigo-700 disabled:opacity-40"
-              >
-                <Play className="h-4 w-4" />
-                Start Timed Test
-              </button>
-            </div>
-          </section>
+            </section>
           </div>
 
-          <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
-            <h2 className="mb-3 flex items-center gap-2 text-base font-bold text-slate-900">
-              <History className="h-4 w-4 text-indigo-600" />
+          <section className="border border-neutral-200 bg-white p-5">
+            <h2 className="mb-3 flex items-center gap-2 text-sm font-bold text-black">
+              <History className="h-4 w-4" />
               Past Attempts ({attempts.length})
             </h2>
             {attempts.length === 0 ? (
-              <p className="text-xs text-slate-500">
+              <p className="text-xs text-neutral-500">
                 No saved attempts yet. Completed tests are stored in <code>data/attempts.json</code>.
               </p>
             ) : (
-              <div className="space-y-2.5 max-h-96 overflow-y-auto">
+              <div className="max-h-96 space-y-2.5 overflow-y-auto">
                 {attempts.map((a) => (
                   <button
                     key={a.id}
                     type="button"
                     onClick={() => openPastAttempt(a)}
-                    className="w-full cursor-pointer rounded-lg border border-slate-200 p-3 text-left transition hover:border-indigo-300 hover:bg-indigo-50/30"
+                    className="w-full cursor-pointer border border-neutral-200 p-3 text-left transition hover:border-black"
                   >
-                    <div className="flex items-center justify-between text-xs font-semibold text-slate-800">
+                    <div className="flex items-center justify-between text-xs font-semibold text-black">
                       <span className="truncate">{a.title}</span>
-                      <span className="ml-2 shrink-0 text-indigo-600">
+                      <span className="ml-2 shrink-0 font-mono">
                         {a.score !== null ? `${a.score}/${a.maxScore}` : "Self-check"}
                       </span>
                     </div>
-                    <div className="mt-1 text-[11px] text-slate-500">
+                    <div className="mt-1 font-mono text-[11px] text-neutral-500">
                       {a.questionUids.length} Qs · {formatTimer(a.timeUsedSec)} used
                     </div>
                   </button>
@@ -598,25 +599,24 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
 
       {phase === "running" && curQ && (
         <div className="grid grid-cols-1 gap-5 lg:grid-cols-4">
-          {/* Question Area */}
-          <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs lg:col-span-3">
-            <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+          <div className="border border-neutral-200 bg-white p-5 lg:col-span-3">
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-neutral-100 pb-3">
               <div className="flex items-center gap-2">
-                <span className="rounded-md bg-slate-900 px-2.5 py-1 text-xs font-bold text-white">
+                <span className="bg-black px-2.5 py-1 font-mono text-xs font-bold text-white">
                   Q {curIdx + 1} / {activeQs.length}
                 </span>
-                <span className="rounded bg-indigo-50 px-2 py-0.5 text-xs font-semibold text-indigo-700">
+                <span className="border border-neutral-300 px-2 py-0.5 font-mono text-xs font-semibold text-black">
                   {curQ.type} · {curQ.marks ?? "1M"}
                 </span>
-                <span className="text-xs text-slate-500">{curQ.chapter} ({curQ.year})</span>
+                <span className="text-xs text-neutral-500">{curQ.chapter} ({curQ.year})</span>
               </div>
-              <div className="flex items-center gap-2 rounded-lg bg-slate-100 px-3 py-1 font-mono text-sm font-bold text-slate-800">
-                <Clock className="h-4 w-4 text-rose-600" />
+              <div className="flex items-center gap-2 border border-black px-3 py-1 font-mono text-sm font-bold text-black">
+                <Clock className="h-4 w-4" />
                 {formatTimer(remainingSec)}
               </div>
             </div>
 
-            <div className="text-[15px] text-slate-800">
+            <div className="text-[15px] text-black">
               <LatexRenderer content={curQ.question_latex} />
             </div>
 
@@ -627,17 +627,16 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
                     key={src}
                     src={src}
                     alt={`${curQ.id} diagram`}
-                    className="max-h-64 rounded-lg border border-slate-200 bg-white p-2"
+                    className="max-h-64 border border-neutral-200 bg-white p-2"
                   />
                 ))}
               </div>
             )}
 
-            {/* Answer Input */}
             <div className="mt-5">
               {curQ.type === "NAT" ? (
                 <div className="max-w-xs">
-                  <label className="mb-1 block text-xs font-semibold text-slate-600">
+                  <label className="mb-1 block font-mono text-xs font-semibold text-neutral-600">
                     Numerical Answer (NAT)
                   </label>
                   <input
@@ -645,7 +644,7 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
                     value={responses[curQ.uid]?.response ?? ""}
                     onChange={(e) => updateResponse(curQ.uid, e.target.value)}
                     placeholder="Enter numerical value..."
-                    className="w-full rounded-lg border border-slate-300 px-3 py-2 font-mono text-sm focus:border-indigo-500 focus:outline-none"
+                    className="w-full border border-neutral-400 px-3 py-2 font-mono text-sm focus:border-black focus:outline-none"
                   />
                 </div>
               ) : (
@@ -665,17 +664,15 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
                             ? toggleMsqOption(curQ.uid, opt.label)
                             : updateResponse(curQ.uid, opt.label)
                         }
-                        className={`flex cursor-pointer items-start gap-2.5 rounded-lg border p-3 text-left text-sm transition ${
+                        className={`flex cursor-pointer items-start gap-2.5 border p-3 text-left text-sm transition ${
                           selected
-                            ? "border-indigo-600 bg-indigo-50/70 ring-1 ring-indigo-600"
-                            : "border-slate-200 bg-white hover:bg-slate-50"
+                            ? "border-black bg-neutral-100 ring-1 ring-black"
+                            : "border-neutral-200 bg-white hover:border-neutral-400"
                         }`}
                       >
                         <span
-                          className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded text-xs font-bold ${
-                            selected
-                              ? "bg-indigo-600 text-white"
-                              : "bg-slate-100 text-slate-700"
+                          className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center font-mono text-xs font-bold ${
+                            selected ? "bg-black text-white" : "border border-neutral-300 text-black"
                           }`}
                         >
                           {opt.label}
@@ -686,7 +683,7 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
                             <img
                               src={opt.diagram}
                               alt={`Option ${opt.label}`}
-                              className="mt-1 max-h-36 rounded border border-slate-200 bg-white p-1"
+                              className="mt-1 max-h-36 border border-neutral-200 bg-white p-1"
                             />
                           )}
                         </div>
@@ -697,16 +694,15 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
               )}
             </div>
 
-            {/* Footer Controls */}
-            <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-4">
+            <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-neutral-100 pt-4">
               <div className="flex gap-2">
                 <button
                   type="button"
                   onClick={() => toggleReview(curQ.uid)}
-                  className={`flex cursor-pointer items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold ${
+                  className={`flex cursor-pointer items-center gap-1.5 border px-3 py-1.5 text-xs font-semibold ${
                     responses[curQ.uid]?.markedForReview
-                      ? "border-purple-400 bg-purple-50 text-purple-700"
-                      : "border-slate-200 text-slate-600 hover:bg-slate-50"
+                      ? "border-black bg-black text-white"
+                      : "border-neutral-300 text-neutral-700 hover:border-black"
                   }`}
                 >
                   <Flag className="h-3.5 w-3.5" />
@@ -715,9 +711,9 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
                 <button
                   type="button"
                   onClick={() => updateResponse(curQ.uid, "")}
-                  className="cursor-pointer rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-50"
+                  className="cursor-pointer border border-neutral-300 px-3 py-1.5 text-xs font-semibold text-neutral-700 hover:border-black"
                 >
-                  Clear Response
+                  Clear
                 </button>
               </div>
               <div className="flex gap-2">
@@ -725,7 +721,7 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
                   type="button"
                   disabled={curIdx === 0}
                   onClick={() => setCurIdx((i) => Math.max(0, i - 1))}
-                  className="cursor-pointer rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-700 disabled:opacity-40"
+                  className="cursor-pointer border border-neutral-300 px-3 py-1.5 text-xs font-semibold text-black disabled:opacity-30"
                 >
                   Previous
                 </button>
@@ -750,7 +746,7 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
                       }));
                       setCurIdx(nextIdx);
                     }}
-                    className="cursor-pointer rounded-lg bg-slate-900 px-4 py-1.5 text-xs font-semibold text-white hover:bg-slate-800"
+                    className="cursor-pointer bg-black px-4 py-1.5 text-xs font-semibold text-white hover:bg-neutral-800"
                   >
                     Save & Next
                   </button>
@@ -758,7 +754,7 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
                   <button
                     type="button"
                     onClick={() => void submitTest()}
-                    className="cursor-pointer rounded-lg bg-emerald-600 px-4 py-1.5 text-xs font-semibold text-white hover:bg-emerald-700"
+                    className="cursor-pointer bg-black px-4 py-1.5 text-xs font-semibold text-white hover:bg-neutral-800"
                   >
                     Submit Test
                   </button>
@@ -767,29 +763,28 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
             </div>
           </div>
 
-          {/* Question Palette */}
-          <aside className="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
-            <h3 className="mb-3 text-xs font-bold uppercase tracking-wider text-slate-500">
-              Question Palette
+          <aside className="border border-neutral-200 bg-white p-4">
+            <h3 className="mb-3 font-mono text-xs font-bold uppercase tracking-wider text-neutral-500">
+              Palette
             </h3>
             <div className="grid grid-cols-5 gap-2">
               {activeQs.map((q, idx) => {
                 const r = responses[q.uid];
                 const answered = Boolean(r?.response.trim());
                 const review = Boolean(r?.markedForReview);
-                let cls = "bg-slate-100 text-slate-600 border-slate-200";
-                if (answered && review) cls = "bg-purple-600 text-white border-purple-600";
-                else if (review) cls = "bg-purple-100 text-purple-800 border-purple-300";
-                else if (answered) cls = "bg-emerald-600 text-white border-emerald-600";
-                else if (r?.visited) cls = "bg-rose-100 text-rose-700 border-rose-300";
+                let cls = "bg-white text-neutral-500 border-neutral-200";
+                if (answered && review) cls = "bg-neutral-800 text-white border-black";
+                else if (review) cls = "bg-neutral-200 text-black border-black";
+                else if (answered) cls = "bg-black text-white border-black";
+                else if (r?.visited) cls = "bg-neutral-100 text-black border-neutral-400";
 
                 return (
                   <button
                     key={q.uid}
                     type="button"
                     onClick={() => setCurIdx(idx)}
-                    className={`cursor-pointer rounded-md border py-1.5 text-xs font-bold ${cls} ${
-                      idx === curIdx ? "ring-2 ring-slate-900 ring-offset-1" : ""
+                    className={`cursor-pointer border py-1.5 font-mono text-xs font-bold ${cls} ${
+                      idx === curIdx ? "ring-2 ring-black ring-offset-1" : ""
                     }`}
                   >
                     {idx + 1}
@@ -801,7 +796,7 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
             <button
               type="button"
               onClick={() => void submitTest()}
-              className="mt-5 w-full cursor-pointer rounded-lg bg-emerald-600 py-2 text-xs font-semibold text-white hover:bg-emerald-700"
+              className="mt-5 w-full cursor-pointer bg-black py-2 text-xs font-semibold text-white hover:bg-neutral-800"
             >
               Submit Test
             </button>
@@ -811,20 +806,20 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
 
       {phase === "review" && (
         <div className="space-y-4">
-          <section className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <section className="flex flex-wrap items-center justify-between gap-4 border border-black bg-white p-5">
             <div className="flex items-center gap-3">
-              <Trophy className="h-8 w-8 text-amber-500" />
+              <Trophy className="h-7 w-7 text-black" />
               <div>
-                <h2 className="text-lg font-bold text-slate-900">{testTitle} — Review</h2>
-                <p className="text-xs text-slate-500">
-                  Time used: {formatTimer(totalDurationSec - remainingSec)} · Questions: {activeQs.length}
+                <h2 className="text-lg font-bold text-black">{testTitle} — Review</h2>
+                <p className="font-mono text-xs text-neutral-500">
+                  Time used: {formatTimer(totalDurationSec - remainingSec)} · {activeQs.length} Qs
                 </p>
               </div>
             </div>
             <button
               type="button"
               onClick={() => setPhase("setup")}
-              className="flex cursor-pointer items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50"
+              className="flex cursor-pointer items-center gap-1.5 border border-neutral-300 px-3 py-2 text-xs font-semibold text-black hover:border-black"
             >
               <RotateCcw className="h-3.5 w-3.5" />
               New Test
@@ -835,19 +830,15 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
             const r = responses[q.uid];
             const diff = indexMap[q.uid]?.difficulty;
             return (
-              <article
-                key={q.uid}
-                className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs"
-              >
-                <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2.5">
+              <article key={q.uid} className="border border-neutral-200 bg-white p-5">
+                <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-neutral-100 pb-2.5">
                   <div className="flex items-center gap-2">
-                    <span className="rounded bg-slate-900 px-2 py-0.5 font-mono text-xs font-bold text-white">
+                    <span className="bg-black px-2 py-0.5 font-mono text-xs font-bold text-white">
                       #{idx + 1} · {q.id}
                     </span>
-                    <span className="text-xs font-medium text-indigo-700">{q.chapter}</span>
-                    <span className="text-xs text-slate-500">
-                      Your answer:{" "}
-                      <strong className="text-slate-900">{r?.response || "Unattempted"}</strong>
+                    <span className="text-xs font-medium text-neutral-700">{q.chapter}</span>
+                    <span className="font-mono text-xs text-neutral-500">
+                      Ans: <strong className="text-black">{r?.response || "—"}</strong>
                     </span>
                   </div>
 
@@ -857,10 +848,10 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
                         <button
                           type="button"
                           onClick={() => void markSelfCorrect(q.uid, true)}
-                          className={`flex cursor-pointer items-center gap-1 rounded border px-2 py-1 text-xs font-semibold ${
+                          className={`flex cursor-pointer items-center gap-1 border px-2 py-1 text-xs font-semibold ${
                             r?.selfCorrect === true
-                              ? "border-emerald-600 bg-emerald-600 text-white"
-                              : "border-emerald-200 text-emerald-700 hover:bg-emerald-50"
+                              ? "border-black bg-black text-white"
+                              : "border-neutral-300 text-neutral-700 hover:border-black"
                           }`}
                         >
                           <CheckCircle2 className="h-3.5 w-3.5" />
@@ -869,10 +860,10 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
                         <button
                           type="button"
                           onClick={() => void markSelfCorrect(q.uid, false)}
-                          className={`flex cursor-pointer items-center gap-1 rounded border px-2 py-1 text-xs font-semibold ${
+                          className={`flex cursor-pointer items-center gap-1 border px-2 py-1 text-xs font-semibold ${
                             r?.selfCorrect === false
-                              ? "border-rose-600 bg-rose-600 text-white"
-                              : "border-rose-200 text-rose-700 hover:bg-rose-50"
+                              ? "border-black bg-black text-white"
+                              : "border-neutral-300 text-neutral-700 hover:border-black"
                           }`}
                         >
                           <XCircle className="h-3.5 w-3.5" />
@@ -885,10 +876,10 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
                         key={lvl}
                         type="button"
                         onClick={() => void setDifficultyTag(q.uid, lvl)}
-                        className={`cursor-pointer rounded border px-2 py-1 text-xs font-semibold capitalize ${
+                        className={`cursor-pointer border px-2 py-1 text-xs font-semibold capitalize ${
                           diff === lvl
-                            ? "border-slate-900 bg-slate-900 text-white"
-                            : "border-slate-200 text-slate-600 hover:bg-slate-50"
+                            ? "border-black bg-black text-white"
+                            : "border-neutral-300 text-neutral-600 hover:border-black"
                         }`}
                       >
                         {lvl}
@@ -897,12 +888,12 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
                   </div>
                 </div>
 
-                <div className="text-sm text-slate-800">
+                <div className="text-sm text-black">
                   <LatexRenderer content={q.question_latex} />
                 </div>
                 {q.solution_latex && (
-                  <div className="mt-3 rounded-lg border border-emerald-200 bg-emerald-50/50 p-3 text-sm">
-                    <div className="mb-1 text-xs font-bold text-emerald-800">
+                  <div className="mt-3 border border-neutral-300 bg-neutral-50 p-3 text-sm">
+                    <div className="mb-1 font-mono text-xs font-bold text-black">
                       Solution {q.answer ? `(Ans: ${q.answer})` : ""}
                     </div>
                     <LatexRenderer content={q.solution_latex} />

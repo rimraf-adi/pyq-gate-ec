@@ -4,11 +4,9 @@ import React, { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
   Bookmark,
-  CheckCircle2,
   ChevronLeft,
   ChevronRight,
   Download,
-  Filter,
   Keyboard,
   LayoutList,
   Maximize2,
@@ -30,27 +28,28 @@ const DIFF_META: Record<
 > = {
   easy: {
     label: "Easy",
-    badge: "bg-emerald-100 text-emerald-800 border-emerald-300",
-    activeBtn: "bg-emerald-600 text-white border-emerald-600 shadow-sm",
-    idleBtn: "bg-white text-emerald-700 border-emerald-200 hover:bg-emerald-50",
+    badge: "bg-neutral-100 text-black border-neutral-400",
+    activeBtn: "bg-black text-white border-black",
+    idleBtn: "bg-white text-neutral-700 border-neutral-300 hover:border-black hover:text-black",
   },
   medium: {
     label: "Medium",
-    badge: "bg-amber-100 text-amber-800 border-amber-300",
-    activeBtn: "bg-amber-500 text-white border-amber-500 shadow-sm",
-    idleBtn: "bg-white text-amber-700 border-amber-200 hover:bg-amber-50",
+    badge: "bg-neutral-100 text-black border-neutral-400",
+    activeBtn: "bg-black text-white border-black",
+    idleBtn: "bg-white text-neutral-700 border-neutral-300 hover:border-black hover:text-black",
   },
   difficult: {
     label: "Difficult",
-    badge: "bg-rose-100 text-rose-800 border-rose-300",
-    activeBtn: "bg-rose-600 text-white border-rose-600 shadow-sm",
-    idleBtn: "bg-white text-rose-700 border-rose-200 hover:bg-rose-50",
+    badge: "bg-black text-white border-black",
+    activeBtn: "bg-black text-white border-black",
+    idleBtn: "bg-white text-neutral-700 border-neutral-300 hover:border-black hover:text-black",
   },
 };
 
 export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
   const [indexMap, setIndexMap] = useState<PyqIndexMap>(initialIndex);
-  const [hasPickedScope, setHasPickedScope] = useState(false);
+  const [stage, setStage] = useState<"landing" | "explore" | "questions">("landing");
+  const [topicQuery, setTopicQuery] = useState("");
   const [search, setSearch] = useState("");
   const [subject, setSubject] = useState("all");
   const [chapter, setChapter] = useState("all");
@@ -193,9 +192,8 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
     []
   );
 
-  // Keyboard shortcuts in Focus mode
   useEffect(() => {
-    if (viewMode !== "focus" || filtered.length === 0) return;
+    if (stage !== "questions" || viewMode !== "focus" || filtered.length === 0) return;
     const activeQ = filtered[focusIdx];
     if (!activeQ) return;
 
@@ -226,7 +224,90 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
 
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [viewMode, filtered, focusIdx, autoAdvance, indexMap, saveEntry]);
+  }, [stage, viewMode, filtered, focusIdx, autoAdvance, indexMap, saveEntry]);
+
+  const pct = stats.total > 0 ? Math.round((stats.indexed / stats.total) * 100) : 0;
+
+  if (stage === "landing") {
+    return (
+      <div className="flex min-h-screen flex-col justify-between bg-white text-black">
+        <nav className="mx-auto flex w-full max-w-5xl items-center justify-between border-b border-neutral-200 px-6 py-4">
+          <span className="font-mono text-sm font-bold tracking-tight">GATE EC // PYQ</span>
+          <div className="flex items-center gap-5 text-xs font-medium">
+            <button
+              type="button"
+              onClick={() => setStage("explore")}
+              className="cursor-pointer text-neutral-600 hover:text-black"
+            >
+              Explore
+            </button>
+            <Link href="/test" className="text-neutral-600 hover:text-black">
+              Test Series
+            </Link>
+            <a
+              href="/api/export"
+              className="border border-neutral-300 px-3 py-1.5 text-black transition hover:border-black"
+            >
+              Export CSV
+            </a>
+          </div>
+        </nav>
+
+        <main className="mx-auto flex w-full max-w-2xl flex-col items-center px-6 py-20 text-center">
+          <div className="mb-5 border border-neutral-300 px-3 py-1 font-mono text-[11px] uppercase tracking-widest text-neutral-600">
+            LaTeX · Diagrams · Git-Backed
+          </div>
+          <h1 className="text-4xl font-bold tracking-tight text-black sm:text-5xl">
+            GATE EC PYQs,
+            <span className="block text-neutral-500">indexed with precision.</span>
+          </h1>
+          <p className="mt-4 max-w-lg text-sm leading-relaxed text-neutral-600">
+            Classify previous year questions by Easy, Medium, and Difficult with topicwise tags,
+            or take full 3-hour year-wise GATE mock exams.
+          </p>
+
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <button
+              type="button"
+              onClick={() => setStage("explore")}
+              className="flex cursor-pointer items-center gap-2 bg-black px-6 py-3 text-sm font-semibold text-white transition hover:bg-neutral-800"
+            >
+              Explore PYQs
+              <ChevronRight className="h-4 w-4" />
+            </button>
+            <Link
+              href="/test"
+              className="flex items-center gap-2 border border-black bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-neutral-100"
+            >
+              <Play className="h-4 w-4" />
+              Test Series
+            </Link>
+          </div>
+
+          <div className="mt-14 grid w-full max-w-lg grid-cols-3 divide-x divide-neutral-200 border border-neutral-200 py-4">
+            <div className="px-4">
+              <div className="font-mono text-2xl font-bold text-black">{stats.total}</div>
+              <div className="text-[11px] uppercase tracking-wider text-neutral-500">Questions</div>
+            </div>
+            <div className="px-4">
+              <div className="font-mono text-2xl font-bold text-black">{subjects.length}</div>
+              <div className="text-[11px] uppercase tracking-wider text-neutral-500">Subjects</div>
+            </div>
+            <div className="px-4">
+              <div className="font-mono text-2xl font-bold text-black">{stats.indexed}</div>
+              <div className="text-[11px] uppercase tracking-wider text-neutral-500">
+                Indexed ({pct}%)
+              </div>
+            </div>
+          </div>
+        </main>
+
+        <footer className="mx-auto w-full max-w-5xl border-t border-neutral-200 px-6 py-5 text-center font-mono text-[11px] text-neutral-400">
+          FILE-BACKED IN GIT · data/questions.json · data/index.json
+        </footer>
+      </div>
+    );
+  }
 
   const renderCard = (q: PyqQuestion) => {
     const entry = indexMap[q.uid];
@@ -234,26 +315,21 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
     const isEditingNote = editingNoteUid === q.uid;
 
     return (
-      <article
-        key={q.uid}
-        className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs transition hover:border-slate-300"
-      >
-        <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+      <article key={q.uid} className="border border-neutral-200 bg-white p-5 transition hover:border-black">
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-neutral-100 pb-3">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="rounded-md bg-slate-900 px-2.5 py-1 font-mono text-xs font-semibold text-white">
+            <span className="bg-black px-2 py-0.5 font-mono text-xs font-bold text-white">
               {q.id}
             </span>
-            <span className="rounded-md bg-indigo-50 px-2 py-0.5 text-xs font-medium text-indigo-700">
+            <span className="border border-neutral-300 px-2 py-0.5 text-xs font-medium text-neutral-800">
               {q.chapter}
             </span>
-            <span className="rounded-md bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700">
+            <span className="font-mono text-xs text-neutral-500">
               {q.year} · {q.type}
               {q.marks ? ` · ${q.marks}` : ""}
             </span>
             {diff && (
-              <span
-                className={`rounded-md border px-2 py-0.5 text-xs font-semibold ${DIFF_META[diff].badge}`}
-              >
+              <span className={`border px-2 py-0.5 text-xs font-semibold ${DIFF_META[diff].badge}`}>
                 {DIFF_META[diff].label}
               </span>
             )}
@@ -266,10 +342,8 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
                 <button
                   key={level}
                   type="button"
-                  onClick={() =>
-                    void saveEntry(q.uid, { difficulty: active ? null : level })
-                  }
-                  className={`cursor-pointer rounded-lg border px-2.5 py-1 text-xs font-semibold transition ${
+                  onClick={() => void saveEntry(q.uid, { difficulty: active ? null : level })}
+                  className={`cursor-pointer border px-2.5 py-1 text-xs font-semibold transition ${
                     active ? DIFF_META[level].activeBtn : DIFF_META[level].idleBtn
                   }`}
                 >
@@ -280,33 +354,33 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
             <button
               type="button"
               title="Bookmark"
-              onClick={() =>
-                void saveEntry(q.uid, { bookmarked: !entry?.bookmarked })
-              }
-              className={`ml-1 cursor-pointer rounded-lg border p-1.5 transition ${
+              onClick={() => void saveEntry(q.uid, { bookmarked: !entry?.bookmarked })}
+              className={`ml-1 cursor-pointer border p-1.5 transition ${
                 entry?.bookmarked
-                  ? "border-amber-300 bg-amber-50 text-amber-600"
-                  : "border-slate-200 bg-white text-slate-400 hover:text-slate-700"
+                  ? "border-black bg-black text-white"
+                  : "border-neutral-300 bg-white text-neutral-500 hover:border-black hover:text-black"
               }`}
             >
-              <Bookmark className="h-4 w-4" fill={entry?.bookmarked ? "currentColor" : "none"} />
+              <Bookmark className="h-3.5 w-3.5" fill={entry?.bookmarked ? "currentColor" : "none"} />
             </button>
           </div>
         </div>
 
-        {/* Topicwise Tags */}
         {q.topics && q.topics.length > 0 && (
           <div className="mb-3 flex flex-wrap items-center gap-1.5">
-            <Tag className="h-3.5 w-3.5 text-slate-400" />
+            <Tag className="h-3.5 w-3.5 text-neutral-400" />
             {q.topics.map((t) => (
               <button
                 key={t}
                 type="button"
-                onClick={() => setTopic((cur) => (cur === t ? "all" : t))}
-                className={`cursor-pointer rounded-full px-2.5 py-0.5 text-xs font-medium transition ${
+                onClick={() => {
+                  setTopic((cur) => (cur === t ? "all" : t));
+                  setStage("questions");
+                }}
+                className={`cursor-pointer border px-2 py-0.5 text-xs transition ${
                   topic === t
-                    ? "bg-indigo-600 text-white"
-                    : "bg-slate-100 text-slate-600 hover:bg-indigo-50 hover:text-indigo-700"
+                    ? "border-black bg-black text-white"
+                    : "border-neutral-200 bg-neutral-50 text-neutral-700 hover:border-black"
                 }`}
               >
                 {t}
@@ -315,45 +389,35 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
           </div>
         )}
 
-        {/* Question Stem */}
-        <div className="text-[15px] text-slate-800">
+        <div className="text-[15px] text-black">
           <LatexRenderer content={q.question_latex} />
         </div>
 
-        {/* Stem Diagrams */}
         {q.diagrams && q.diagrams.length > 0 && (
           <div className="my-3 flex flex-wrap gap-4">
             {q.diagrams.map((src) => (
-              <div
-                key={src}
-                className="overflow-hidden rounded-lg border border-slate-200 bg-white p-2"
-              >
-                <img
-                  src={src}
-                  alt={`${q.id} diagram`}
-                  className="max-h-64 w-auto object-contain"
-                />
+              <div key={src} className="border border-neutral-200 bg-white p-2">
+                <img src={src} alt={`${q.id} diagram`} className="max-h-64 w-auto object-contain" />
               </div>
             ))}
           </div>
         )}
 
-        {/* Options */}
         {q.options && q.options.length > 0 && (
           <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
             {q.options.map((opt) => (
               <div
                 key={opt.label}
-                className="flex items-start gap-2 rounded-lg border border-slate-100 bg-slate-50/70 px-3 py-2 text-sm"
+                className="flex items-start gap-2 border border-neutral-200 bg-neutral-50/50 px-3 py-2 text-sm"
               >
-                <span className="mt-0.5 font-semibold text-slate-700">{opt.label}.</span>
+                <span className="mt-0.5 font-mono font-bold text-black">{opt.label}.</span>
                 <div className="min-w-0 flex-1">
                   {opt.text && <LatexRenderer content={opt.text} />}
                   {opt.diagram && (
                     <img
                       src={opt.diagram}
                       alt={`${q.id} option ${opt.label}`}
-                      className="mt-1 max-h-40 w-auto rounded border border-slate-200 bg-white p-1"
+                      className="mt-1 max-h-40 w-auto border border-neutral-200 bg-white p-1"
                     />
                   )}
                 </div>
@@ -362,16 +426,15 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
           </div>
         )}
 
-        {/* Note */}
-        <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-2.5 text-xs text-slate-500">
+        <div className="mt-3 flex items-center justify-between border-t border-neutral-100 pt-2.5 text-xs text-neutral-500">
           {isEditingNote ? (
             <div className="flex w-full items-center gap-2">
               <input
                 type="text"
                 value={noteDraft}
                 onChange={(e) => setNoteDraft(e.target.value)}
-                placeholder="Add trick, formula, or mistake note..."
-                className="flex-1 rounded-md border border-slate-300 px-2.5 py-1 text-xs text-slate-800 focus:border-indigo-500 focus:outline-none"
+                placeholder="Add note..."
+                className="flex-1 border border-neutral-400 px-2.5 py-1 text-xs text-black focus:border-black focus:outline-none"
                 autoFocus
                 onKeyDown={(e) => {
                   if (e.key === "Enter") {
@@ -388,14 +451,14 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
                   void saveEntry(q.uid, { note: noteDraft.trim() });
                   setEditingNoteUid(null);
                 }}
-                className="cursor-pointer rounded-md bg-indigo-600 px-2.5 py-1 font-medium text-white hover:bg-indigo-700"
+                className="cursor-pointer bg-black px-2.5 py-1 font-medium text-white"
               >
                 Save
               </button>
               <button
                 type="button"
                 onClick={() => setEditingNoteUid(null)}
-                className="cursor-pointer rounded-md px-2 py-1 text-slate-500 hover:bg-slate-100"
+                className="cursor-pointer px-2 py-1 text-neutral-500 hover:text-black"
               >
                 Cancel
               </button>
@@ -408,17 +471,17 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
                   setEditingNoteUid(q.uid);
                   setNoteDraft(entry?.note ?? "");
                 }}
-                className="cursor-pointer text-left text-slate-500 hover:text-indigo-600"
+                className="cursor-pointer text-left text-neutral-500 hover:text-black"
               >
                 {entry?.note ? (
                   <span>
-                    <strong className="text-slate-700">Note:</strong> {entry.note}
+                    <strong className="text-black">Note:</strong> {entry.note}
                   </span>
                 ) : (
                   "+ Add note"
                 )}
               </button>
-              <span className="text-[11px] text-slate-400">
+              <span className="font-mono text-[11px] text-neutral-400">
                 {savingUid === q.uid ? "Saving..." : `p.${q.page}`}
               </span>
             </>
@@ -428,30 +491,29 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
     );
   };
 
-  const pct = stats.total > 0 ? Math.round((stats.indexed / stats.total) * 100) : 0;
-
   return (
     <div className="mx-auto max-w-6xl px-4 py-6">
-      {/* Header */}
-      <header className="mb-6 flex flex-wrap items-center justify-between gap-4">
+      <header className="mb-6 flex flex-wrap items-center justify-between gap-4 border-b border-neutral-200 pb-4">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900">
-            GATE EC PYQ Difficulty Indexer
-          </h1>
-          <p className="text-sm text-slate-600">
-            LaTeX-parsed PYQs with cropped diagrams, topicwise tags, and manual Easy / Medium / Difficult indexing.
+          <button
+            type="button"
+            onClick={() => setStage("landing")}
+            className="cursor-pointer font-mono text-base font-bold tracking-tight text-black hover:underline"
+          >
+            GATE EC // PYQ
+          </button>
+          <p className="font-mono text-xs text-neutral-500">
+            Indexed {stats.indexed}/{stats.total} ({pct}%) · E:{stats.easy} M:{stats.medium} D:{stats.difficult}
           </p>
         </div>
         <div className="flex items-center gap-2">
-          {hasPickedScope && (
-            <div className="flex rounded-lg border border-slate-200 bg-white p-0.5">
+          {stage === "questions" && (
+            <div className="flex border border-neutral-300 bg-white">
               <button
                 type="button"
                 onClick={() => setViewMode("list")}
-                className={`flex cursor-pointer items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold transition ${
-                  viewMode === "list"
-                    ? "bg-slate-900 text-white"
-                    : "text-slate-600 hover:text-slate-900"
+                className={`flex cursor-pointer items-center gap-1.5 px-3 py-1.5 text-xs font-semibold ${
+                  viewMode === "list" ? "bg-black text-white" : "text-neutral-600 hover:text-black"
                 }`}
               >
                 <LayoutList className="h-3.5 w-3.5" />
@@ -460,74 +522,38 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
               <button
                 type="button"
                 onClick={() => setViewMode("focus")}
-                className={`flex cursor-pointer items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold transition ${
-                  viewMode === "focus"
-                    ? "bg-slate-900 text-white"
-                    : "text-slate-600 hover:text-slate-900"
+                className={`flex cursor-pointer items-center gap-1.5 px-3 py-1.5 text-xs font-semibold ${
+                  viewMode === "focus" ? "bg-black text-white" : "text-neutral-600 hover:text-black"
                 }`}
               >
                 <Maximize2 className="h-3.5 w-3.5" />
-                Focus Triage
+                Focus
               </button>
             </div>
           )}
           <Link
             href="/test"
-            className="flex items-center gap-1.5 rounded-lg bg-indigo-600 px-3 py-2 text-xs font-semibold text-white shadow-xs hover:bg-indigo-700"
+            className="flex items-center gap-1.5 bg-black px-3 py-1.5 text-xs font-semibold text-white hover:bg-neutral-800"
           >
             <Play className="h-3.5 w-3.5" />
-            Test Solver
+            Test Series
           </Link>
           <a
             href="/api/export"
-            className="flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-700 shadow-xs hover:bg-slate-50"
+            className="flex items-center gap-1.5 border border-neutral-300 bg-white px-3 py-1.5 text-xs font-semibold text-black hover:border-black"
           >
             <Download className="h-3.5 w-3.5" />
-            Export CSV
+            CSV
           </a>
         </div>
       </header>
 
-      {/* Progress & Stats */}
-      <section className="mb-6 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
-        <div className="mb-2 flex flex-wrap items-center justify-between gap-2 text-sm">
-          <div className="flex items-center gap-2 font-semibold text-slate-800">
-            <CheckCircle2 className="h-4 w-4 text-indigo-600" />
-            Indexed {stats.indexed} / {stats.total} ({pct}%)
-          </div>
-          <div className="flex flex-wrap gap-3 text-xs font-medium">
-            <span className="text-emerald-700">Easy: {stats.easy}</span>
-            <span className="text-amber-700">Medium: {stats.medium}</span>
-            <span className="text-rose-700">Difficult: {stats.difficult}</span>
-            <span className="text-slate-500">Unindexed: {stats.unindexed}</span>
-            <span className="text-indigo-600">Bookmarked: {stats.bookmarked}</span>
-          </div>
-        </div>
-        <div className="h-2 w-full overflow-hidden rounded-full bg-slate-100">
-          <div className="flex h-full">
-            <div
-              className="bg-emerald-500 transition-all"
-              style={{ width: `${(stats.easy / Math.max(1, stats.total)) * 100}%` }}
-            />
-            <div
-              className="bg-amber-400 transition-all"
-              style={{ width: `${(stats.medium / Math.max(1, stats.total)) * 100}%` }}
-            />
-            <div
-              className="bg-rose-500 transition-all"
-              style={{ width: `${(stats.difficult / Math.max(1, stats.total)) * 100}%` }}
-            />
-          </div>
-        </div>
-      </section>
-
-      {!hasPickedScope ? (
-        <section className="space-y-6">
-          {/* Minimal Subject Cards */}
+      {stage === "explore" ? (
+        <section className="space-y-8">
           <div>
             <div className="mb-3 flex items-center justify-between">
-              <h2 className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                Choose a Subject
+              <h2 className="font-mono text-xs font-bold uppercase tracking-wider text-neutral-500">
+                Subjects
               </h2>
               <button
                 type="button"
@@ -536,9 +562,9 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
                   setChapter("all");
                   setTopic("all");
                   setDiffFilter("all");
-                  setHasPickedScope(true);
+                  setStage("questions");
                 }}
-                className="cursor-pointer text-xs font-semibold text-indigo-600 hover:underline"
+                className="cursor-pointer text-xs font-semibold text-black underline underline-offset-4"
               >
                 Browse all {questions.length} questions →
               </button>
@@ -556,27 +582,22 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
                       setSubject(s);
                       setChapter("all");
                       setTopic("all");
-                      setHasPickedScope(true);
+                      setStage("questions");
                     }}
-                    className="group cursor-pointer rounded-xl border border-slate-200 bg-white p-5 text-left shadow-xs transition hover:border-indigo-300 hover:shadow-sm"
+                    className="cursor-pointer border border-neutral-200 bg-white p-5 text-left transition hover:border-black"
                   >
                     <div className="flex items-start justify-between gap-2">
-                      <h3 className="text-sm font-bold text-slate-900 group-hover:text-indigo-700">
-                        {s}
-                      </h3>
-                      <span className="rounded-md bg-slate-100 px-2 py-0.5 font-mono text-xs font-semibold text-slate-700">
+                      <h3 className="text-sm font-bold text-black">{s}</h3>
+                      <span className="border border-neutral-200 px-2 py-0.5 font-mono text-xs font-semibold text-black">
                         {sqs.length}
                       </span>
                     </div>
-                    <div className="mt-3 flex items-center justify-between text-xs text-slate-500">
+                    <div className="mt-3 flex items-center justify-between font-mono text-xs text-neutral-500">
                       <span>{sIndexed} indexed</span>
                       <span>{sPct}%</span>
                     </div>
-                    <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-slate-100">
-                      <div
-                        className="h-full bg-indigo-500 transition-all"
-                        style={{ width: `${sPct}%` }}
-                      />
+                    <div className="mt-1.5 h-1 w-full bg-neutral-100">
+                      <div className="h-full bg-black transition-all" style={{ width: `${sPct}%` }} />
                     </div>
                   </button>
                 );
@@ -584,12 +605,11 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
             </div>
           </div>
 
-          {/* Chapters */}
           <div>
-            <h2 className="mb-3 text-xs font-bold uppercase tracking-wider text-slate-500">
-              Or Jump Directly to a Chapter
+            <h2 className="mb-3 font-mono text-xs font-bold uppercase tracking-wider text-neutral-500">
+              Chapters
             </h2>
-            <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
               {chapters.map((c) => {
                 const cqs = questions.filter((q) => q.chapter === c);
                 const cIndexed = cqs.filter((q) => indexMap[q.uid]?.difficulty).length;
@@ -601,12 +621,12 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
                       setSubject(cqs[0]?.subject ?? "all");
                       setChapter(c);
                       setTopic("all");
-                      setHasPickedScope(true);
+                      setStage("questions");
                     }}
-                    className="flex cursor-pointer items-center justify-between rounded-lg border border-slate-200 bg-white px-4 py-3 text-left text-sm transition hover:border-indigo-300 hover:bg-indigo-50/30"
+                    className="flex cursor-pointer items-center justify-between border border-neutral-200 bg-white px-4 py-3 text-left text-sm transition hover:border-black"
                   >
-                    <span className="font-medium text-slate-800">{c}</span>
-                    <span className="text-xs text-slate-500">
+                    <span className="font-medium text-black">{c}</span>
+                    <span className="font-mono text-xs text-neutral-500">
                       {cIndexed}/{cqs.length}
                     </span>
                   </button>
@@ -615,27 +635,46 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
             </div>
           </div>
 
-          {/* Topic Tags */}
           <div>
-            <h2 className="mb-3 text-xs font-bold uppercase tracking-wider text-slate-500">
-              Or Pick a Topic Tag ({topics.length})
-            </h2>
-            <div className="flex flex-wrap gap-1.5 rounded-xl border border-slate-200 bg-white p-4">
-              {topics.map((t) => (
-                <button
-                  key={t}
-                  type="button"
-                  onClick={() => {
-                    setSubject("all");
-                    setChapter("all");
-                    setTopic(t);
-                    setHasPickedScope(true);
-                  }}
-                  className="cursor-pointer rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-700 transition hover:bg-indigo-600 hover:text-white"
-                >
-                  {t}
-                </button>
-              ))}
+            <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+              <h2 className="font-mono text-xs font-bold uppercase tracking-wider text-neutral-500">
+                Topic Tags ({topics.length})
+              </h2>
+              <input
+                type="text"
+                value={topicQuery}
+                onChange={(e) => setTopicQuery(e.target.value)}
+                placeholder="Filter topic tags..."
+                className="w-56 border border-neutral-300 bg-white px-3 py-1 text-xs text-black focus:border-black focus:outline-none"
+              />
+            </div>
+            <div className="flex flex-wrap gap-1.5 border border-neutral-200 bg-white p-4">
+              {topics
+                .filter(
+                  (t) =>
+                    !topicQuery.trim() || t.toLowerCase().includes(topicQuery.trim().toLowerCase())
+                )
+                .slice(0, 60)
+                .map((t) => (
+                  <button
+                    key={t}
+                    type="button"
+                    onClick={() => {
+                      setSubject("all");
+                      setChapter("all");
+                      setTopic(t);
+                      setStage("questions");
+                    }}
+                    className="cursor-pointer border border-neutral-200 bg-neutral-50 px-2.5 py-1 text-xs font-medium text-neutral-800 transition hover:border-black hover:bg-black hover:text-white"
+                  >
+                    {t}
+                  </button>
+                ))}
+              {!topicQuery.trim() && topics.length > 60 && (
+                <span className="px-2 py-1 font-mono text-xs text-neutral-400">
+                  +{topics.length - 60} more (type to filter)
+                </span>
+              )}
             </div>
           </div>
         </section>
@@ -645,193 +684,187 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
             <button
               type="button"
               onClick={() => {
-                setHasPickedScope(false);
+                setStage("explore");
                 setSubject("all");
                 setChapter("all");
                 setTopic("all");
                 setDiffFilter("all");
                 setSearch("");
               }}
-              className="flex cursor-pointer items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50"
+              className="flex cursor-pointer items-center gap-1.5 border border-neutral-300 bg-white px-3 py-1.5 text-xs font-semibold text-black hover:border-black"
             >
               <ChevronLeft className="h-3.5 w-3.5" />
               All Subjects & Topics
             </button>
-            <span className="text-xs text-slate-500">
-              Showing <strong className="text-slate-800">{filtered.length}</strong> questions
+            <span className="font-mono text-xs text-neutral-500">
+              {filtered.length} matching
             </span>
           </div>
 
-      {/* Filters */}
-      <section className="mb-5 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
-        <div className="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500">
-          <Filter className="h-3.5 w-3.5" />
-          Filters ({filtered.length} matching)
-        </div>
-        <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-6">
-          <div className="relative lg:col-span-2">
-            <Search className="pointer-events-none absolute top-2.5 left-2.5 h-4 w-4 text-slate-400" />
-            <input
-              type="text"
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              placeholder="Search ID, LaTeX, topic, or note..."
-              className="w-full rounded-lg border border-slate-200 py-1.5 pr-3 pl-8 text-sm focus:border-indigo-500 focus:outline-none"
-            />
-          </div>
-
-          <select
-            value={subject}
-            onChange={(e) => {
-              setSubject(e.target.value);
-              setChapter("all");
-              setTopic("all");
-            }}
-            className="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-sm"
-          >
-            <option value="all">All Subjects</option>
-            {subjects.map((s) => (
-              <option key={s} value={s}>
-                {s}
-              </option>
-            ))}
-          </select>
-
-          <select
-            value={chapter}
-            onChange={(e) => {
-              setChapter(e.target.value);
-              setTopic("all");
-            }}
-            className="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-sm"
-          >
-            <option value="all">All Chapters</option>
-            {chapters.map((c) => (
-              <option key={c} value={c}>
-                {c}
-              </option>
-            ))}
-          </select>
-
-          <select
-            value={topic}
-            onChange={(e) => setTopic(e.target.value)}
-            className="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-sm"
-          >
-            <option value="all">All Topic Tags</option>
-            {topics.map((t) => (
-              <option key={t} value={t}>
-                {t}
-              </option>
-            ))}
-          </select>
-
-          <div className="flex gap-2">
-            <select
-              value={year}
-              onChange={(e) => setYear(e.target.value)}
-              className="w-1/2 rounded-lg border border-slate-200 bg-white px-2 py-1.5 text-sm"
-            >
-              <option value="all">Year</option>
-              {years.map((y) => (
-                <option key={y} value={String(y)}>
-                  {y}
-                </option>
-              ))}
-            </select>
-            <select
-              value={qType}
-              onChange={(e) => setQType(e.target.value)}
-              className="w-1/2 rounded-lg border border-slate-200 bg-white px-2 py-1.5 text-sm"
-            >
-              <option value="all">Type</option>
-              <option value="MCQ">MCQ</option>
-              <option value="MSQ">MSQ</option>
-              <option value="NAT">NAT</option>
-            </select>
-          </div>
-        </div>
-
-        <div className="mt-3 flex flex-wrap items-center gap-1.5">
-          {[
-            ["all", "All"],
-            ["unindexed", "Unindexed"],
-            ["easy", "Easy"],
-            ["medium", "Medium"],
-            ["difficult", "Difficult"],
-            ["bookmarked", "Bookmarked"],
-          ].map(([val, label]) => (
-            <button
-              key={val}
-              type="button"
-              onClick={() => setDiffFilter(val)}
-              className={`cursor-pointer rounded-full px-3 py-1 text-xs font-semibold transition ${
-                diffFilter === val
-                  ? "bg-slate-900 text-white"
-                  : "bg-slate-100 text-slate-600 hover:bg-slate-200"
-              }`}
-            >
-              {label}
-            </button>
-          ))}
-        </div>
-      </section>
-
-      {/* Main Content */}
-      {filtered.length === 0 ? (
-        <div className="rounded-xl border border-dashed border-slate-300 bg-white p-12 text-center text-sm text-slate-500">
-          No questions match the current filters.
-        </div>
-      ) : viewMode === "focus" ? (
-        <div>
-          <div className="mb-3 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs text-slate-600">
-            <div className="flex items-center gap-2">
-              <Keyboard className="h-4 w-4 text-slate-400" />
-              <span>
-                Shortcuts: <kbd className="rounded bg-slate-100 px-1.5 py-0.5 font-mono">1</kbd> Easy ·{" "}
-                <kbd className="rounded bg-slate-100 px-1.5 py-0.5 font-mono">2</kbd> Medium ·{" "}
-                <kbd className="rounded bg-slate-100 px-1.5 py-0.5 font-mono">3</kbd> Difficult ·{" "}
-                <kbd className="rounded bg-slate-100 px-1.5 py-0.5 font-mono">B</kbd> Bookmark ·{" "}
-                <kbd className="rounded bg-slate-100 px-1.5 py-0.5 font-mono">←/→</kbd> Nav
-              </span>
-            </div>
-            <div className="flex items-center gap-3">
-              <label className="flex cursor-pointer items-center gap-1.5">
+          <section className="mb-5 border border-neutral-200 bg-white p-4">
+            <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-6">
+              <div className="relative lg:col-span-2">
+                <Search className="pointer-events-none absolute top-2.5 left-2.5 h-4 w-4 text-neutral-400" />
                 <input
-                  type="checkbox"
-                  checked={autoAdvance}
-                  onChange={(e) => setAutoAdvance(e.target.checked)}
+                  type="text"
+                  value={search}
+                  onChange={(e) => setSearch(e.target.value)}
+                  placeholder="Search ID, LaTeX, topic, or note..."
+                  className="w-full border border-neutral-300 py-1.5 pr-3 pl-8 text-sm focus:border-black focus:outline-none"
                 />
-                Auto-advance
-              </label>
-              <div className="flex items-center gap-1">
-                <button
-                  type="button"
-                  disabled={focusIdx === 0}
-                  onClick={() => setFocusIdx((i) => Math.max(0, i - 1))}
-                  className="cursor-pointer rounded border border-slate-200 p-1 disabled:opacity-40"
+              </div>
+
+              <select
+                value={subject}
+                onChange={(e) => {
+                  setSubject(e.target.value);
+                  setChapter("all");
+                  setTopic("all");
+                }}
+                className="border border-neutral-300 bg-white px-2.5 py-1.5 text-sm"
+              >
+                <option value="all">All Subjects</option>
+                {subjects.map((s) => (
+                  <option key={s} value={s}>
+                    {s}
+                  </option>
+                ))}
+              </select>
+
+              <select
+                value={chapter}
+                onChange={(e) => {
+                  setChapter(e.target.value);
+                  setTopic("all");
+                }}
+                className="border border-neutral-300 bg-white px-2.5 py-1.5 text-sm"
+              >
+                <option value="all">All Chapters</option>
+                {chapters.map((c) => (
+                  <option key={c} value={c}>
+                    {c}
+                  </option>
+                ))}
+              </select>
+
+              <select
+                value={topic}
+                onChange={(e) => setTopic(e.target.value)}
+                className="border border-neutral-300 bg-white px-2.5 py-1.5 text-sm"
+              >
+                <option value="all">All Topic Tags</option>
+                {topics.map((t) => (
+                  <option key={t} value={t}>
+                    {t}
+                  </option>
+                ))}
+              </select>
+
+              <div className="flex gap-2">
+                <select
+                  value={year}
+                  onChange={(e) => setYear(e.target.value)}
+                  className="w-1/2 border border-neutral-300 bg-white px-2 py-1.5 text-sm"
                 >
-                  <ChevronLeft className="h-4 w-4" />
-                </button>
-                <span className="px-2 font-mono font-semibold text-slate-800">
-                  {focusIdx + 1} / {filtered.length}
-                </span>
-                <button
-                  type="button"
-                  disabled={focusIdx >= filtered.length - 1}
-                  onClick={() => setFocusIdx((i) => Math.min(filtered.length - 1, i + 1))}
-                  className="cursor-pointer rounded border border-slate-200 p-1 disabled:opacity-40"
+                  <option value="all">Year</option>
+                  {years.map((y) => (
+                    <option key={y} value={String(y)}>
+                      {y}
+                    </option>
+                  ))}
+                </select>
+                <select
+                  value={qType}
+                  onChange={(e) => setQType(e.target.value)}
+                  className="w-1/2 border border-neutral-300 bg-white px-2 py-1.5 text-sm"
                 >
-                  <ChevronRight className="h-4 w-4" />
-                </button>
+                  <option value="all">Type</option>
+                  <option value="MCQ">MCQ</option>
+                  <option value="MSQ">MSQ</option>
+                  <option value="NAT">NAT</option>
+                </select>
               </div>
             </div>
-          </div>
-          {renderCard(filtered[focusIdx])}
-        </div>
-      ) : (
-        <div className="space-y-4">{filtered.map(renderCard)}</div>
-      )}
+
+            <div className="mt-3 flex flex-wrap items-center gap-1.5">
+              {[
+                ["all", "All"],
+                ["unindexed", "Unindexed"],
+                ["easy", "Easy"],
+                ["medium", "Medium"],
+                ["difficult", "Difficult"],
+                ["bookmarked", "Bookmarked"],
+              ].map(([val, label]) => (
+                <button
+                  key={val}
+                  type="button"
+                  onClick={() => setDiffFilter(val)}
+                  className={`cursor-pointer border px-3 py-1 text-xs font-semibold transition ${
+                    diffFilter === val
+                      ? "border-black bg-black text-white"
+                      : "border-neutral-200 bg-white text-neutral-600 hover:border-black hover:text-black"
+                  }`}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </section>
+
+          {filtered.length === 0 ? (
+            <div className="border border-dashed border-neutral-300 bg-white p-12 text-center text-sm text-neutral-500">
+              No questions match the current filters.
+            </div>
+          ) : viewMode === "focus" ? (
+            <div>
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border border-neutral-200 bg-white px-4 py-2.5 text-xs text-neutral-600">
+                <div className="flex items-center gap-2">
+                  <Keyboard className="h-4 w-4 text-neutral-500" />
+                  <span>
+                    <kbd className="border border-neutral-300 px-1.5 py-0.5 font-mono">1</kbd> Easy ·{" "}
+                    <kbd className="border border-neutral-300 px-1.5 py-0.5 font-mono">2</kbd> Medium ·{" "}
+                    <kbd className="border border-neutral-300 px-1.5 py-0.5 font-mono">3</kbd> Difficult ·{" "}
+                    <kbd className="border border-neutral-300 px-1.5 py-0.5 font-mono">B</kbd> Bookmark ·{" "}
+                    <kbd className="border border-neutral-300 px-1.5 py-0.5 font-mono">←/→</kbd> Nav
+                  </span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <label className="flex cursor-pointer items-center gap-1.5">
+                    <input
+                      type="checkbox"
+                      checked={autoAdvance}
+                      onChange={(e) => setAutoAdvance(e.target.checked)}
+                    />
+                    Auto-advance
+                  </label>
+                  <div className="flex items-center gap-1">
+                    <button
+                      type="button"
+                      disabled={focusIdx === 0}
+                      onClick={() => setFocusIdx((i) => Math.max(0, i - 1))}
+                      className="cursor-pointer border border-neutral-300 p-1 disabled:opacity-30"
+                    >
+                      <ChevronLeft className="h-4 w-4" />
+                    </button>
+                    <span className="px-2 font-mono font-semibold text-black">
+                      {focusIdx + 1}/{filtered.length}
+                    </span>
+                    <button
+                      type="button"
+                      disabled={focusIdx >= filtered.length - 1}
+                      onClick={() => setFocusIdx((i) => Math.min(filtered.length - 1, i + 1))}
+                      className="cursor-pointer border border-neutral-300 p-1 disabled:opacity-30"
+                    >
+                      <ChevronRight className="h-4 w-4" />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              {renderCard(filtered[focusIdx])}
+            </div>
+          ) : (
+            <div className="space-y-4">{filtered.map(renderCard)}</div>
+          )}
         </>
       )}
     </div>
