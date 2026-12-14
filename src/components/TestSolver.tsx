@@ -126,8 +126,18 @@ export function TestSolver({
 
   const yearPool = useMemo(() => {
     return questions
-      .filter((q) => q.year === selectedGateYear)
+      .filter(
+        (q) =>
+          q.year === selectedGateYear &&
+          (q.subject !== "General Aptitude" || q.is_ec_session)
+      )
       .sort((a, b) => {
+        // Put General Aptitude first (like real GATE), then Maths, then Core EC
+        const secOrder = (s: string) =>
+          s === "General Aptitude" ? 0 : s === "Engineering Mathematics" ? 1 : 2;
+        const sa = secOrder(a.subject);
+        const sb = secOrder(b.subject);
+        if (sa !== sb) return sa - sb;
         const markA = parseMarks(a.marks);
         const markB = parseMarks(b.marks);
         if (markA !== markB) return markA - markB;
@@ -461,7 +471,11 @@ export function TestSolver({
                     className="border border-neutral-300 bg-white px-3 py-2 text-sm font-semibold text-black"
                   >
                     {years.map((y) => {
-                      const cnt = questions.filter((q) => q.year === y).length;
+                      const cnt = questions.filter(
+                        (q) =>
+                          q.year === y &&
+                          (q.subject !== "General Aptitude" || q.is_ec_session)
+                      ).length;
                       return (
                         <option key={y} value={y}>
                           GATE EC {y} ({cnt} Qs)

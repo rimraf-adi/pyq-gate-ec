@@ -22,6 +22,7 @@ export interface PyqQuestion {
   answer?: string;
   solution_latex?: string;
   solution_diagrams?: string[];
+  is_ec_session?: boolean;
 }
 
 export interface IndexEntry {
