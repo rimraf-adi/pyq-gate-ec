@@ -45,13 +45,16 @@ function renderKatex(math: string, displayMode: boolean): string {
   try {
     return katex.renderToString(math, {
       displayMode,
-      throwOnError: false,
+      throwOnError: true,
       strict: false,
       trust: true,
-      errorColor: "#000000",
     });
   } catch {
-    return math;
+    // Graceful monochrome fallback if an edge-case expression isn't valid KaTeX
+    return math
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
   }
 }
 

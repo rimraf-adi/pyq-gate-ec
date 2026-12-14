@@ -71,15 +71,55 @@ COMM_ONLY_KW = [
 ]
 
 
-LATEX_CMDS = (
-    r"ge|le|neq|approx|equiv|sim|simeq|cong|propto|times|div|pm|mp|cdot|circ|"
-    r"infty|partial|nabla|int|iint|iiint|oint|sum|prod|sqrt|frac|"
-    r"Rightarrow|Leftarrow|Leftrightarrow|to|leftarrow|leftrightarrow|mapsto|"
-    r"in|notin|subset|subseteq|supset|supseteq|cup|cap|emptyset|forall|exists|neg|land|lor|oplus|otimes|"
-    r"angle|perp|parallel|triangle|ell|hbar|Omega|mu|alpha|beta|gamma|delta|epsilon|varepsilon|"
-    r"zeta|eta|theta|vartheta|iota|kappa|lambda|nu|xi|pi|varpi|rho|varrho|sigma|varsigma|"
-    r"tau|upsilon|phi|varphi|chi|psi|omega|Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi"
-)
+# Sort longest-first so 'in' never splits '\int' or '\infty'
+_CMDS_LIST = sorted(set([
+    "Leftrightarrow", "leftrightarrow", "Rightarrow", "Leftarrow", "rightarrow", "leftarrow",
+    "varepsilon", "vartheta", "varsigma", "varkappa", "triangle", "parallel", "subseteq", "supseteq",
+    "emptyset", "partial", "Upsilon", "mapsto", "approx", "propto", "forall", "exists", "subset",
+    "supset", "upsilon", "varphi", "Lambda", "otimes", "oplus", "notin", "equiv", "simeq", "infty",
+    "nabla", "iiint", "angle", "alpha", "gamma", "delta", "theta", "kappa", "omega", "Gamma",
+    "Delta", "Theta", "Sigma", "Omega", "times", "cdot", "circ", "cong", "iint", "oint", "prod",
+    "sqrt", "frac", "land", "perp", "hbar", "beta", "zeta", "iota", "omni", "sigma", "Alpha",
+    "Beta", "neq", "sim", "int", "sum", "cup", "cap", "neg", "lor", "ell", "eta", "rho", "tau",
+    "phi", "chi", "psi", "Xi", "Pi", "Phi", "Psi", "ge", "le", "pm", "mp", "to", "in", "mu", "nu",
+    "xi", "pi",
+]), key=len, reverse=True)
+LATEX_CMDS = "|".join(_CMDS_LIST)
+
+
+def fix_split_dollars_in_braces(s: str) -> str:
+    """Fix cases like '$H(f) = \\frac{1}{1$ + j2\\pi f}$' where $ appeared inside \\frac{...}{...}."""
+    out = []
+    i = 0
+    n = len(s)
+    in_math = False
+    brace_depth = 0
+    while i < n:
+        ch = s[i]
+        if ch == "\\" and i + 1 < n:
+            out.append(ch)
+            out.append(s[i + 1])
+            i += 2
+            continue
+        if ch == "$" and not (i + 1 < n and s[i + 1] == "$"):
+            if in_math and brace_depth > 0:
+                # Skip stray $ inside {...}
+                i += 1
+                continue
+            in_math = not in_math
+            out.append(ch)
+            i += 1
+            continue
+        if in_math:
+            if ch == "{":
+                brace_depth += 1
+            elif ch == "}" and brace_depth > 0:
+                brace_depth -= 1
+        out.append(ch)
+        i += 1
+    if in_math:
+        out.append("$")
+    return "".join(out)
 
 
 def clean_latex_str(s: str) -> str:
@@ -87,34 +127,43 @@ def clean_latex_str(s: str) -> str:
         return s
     # Remove PrepFusion footer/watermark remnants & control/garbled chars
     s = re.sub(r"(?im)^.*(?:www\.prepfusion\.in|prepfusion™?).*$", "", s)
-    s = re.sub(r"[\x00-\x08\x0b-\x1f\ufffd☒ª®]", "", s)
+    s = re.sub(r"[\x00-\x08\x0b-\x1f\ufffd\ufe00-\ufe0f\u00ad☒ª®«]", "", s)
+    # Replace Unicode extensible matrix/cases glyphs & degree bullet
+    s = s.replace("◦", r"^\circ ")
+    for g, rep in [
+        ("", "["), ("", "|"), ("", "["), ("", "]"), ("", "|"), ("", "]"),
+        ("", "("), ("", "|"), ("", "("), ("", ")"), ("", "|"), ("", ")"),
+        ("", r"\{"), ("", "|"), ("", r"\{"), ("", r"\}"),
+    ]:
+        s = s.replace(g, rep)
+    # Undo accidental \in t / \in fty split from earlier pass
+    s = s.replace(r"\in t", r"\int").replace(r"\in fty", r"\infty")
     # Fix soft hyphens across line breaks
     s = re.sub(r"([a-zA-Z])-\n([a-zA-Z])", r"\1\2", s)
-    # Fix glued LaTeX commands like \geR_b or \genf_s -> \ge R_b, \ge nf_s
-    s = re.sub(rf"\\({LATEX_CMDS})([A-Za-z])", r"\\\1 \2", s)
+    # Fix glued LaTeX commands only when NOT followed by valid command suffix
+    s = re.sub(rf"\\({LATEX_CMDS})(?=[A-Z])", r"\\\1 ", s)
     # Fix broken bare \sqrt without braces or \frac{\sqrt}{...}
     s = re.sub(r"\\frac\{\\sqrt\}\{([^}]*)\}", r"\\sqrt{\1}", s)
     s = re.sub(r"\\sqrt(?!\s*[\{\[])\b", r"\\sqrt{}", s)
+    # Fix stray $ inside \frac{...}{...}
+    s = "\n".join(fix_split_dollars_in_braces(line) for line in s.splitlines())
     # Ensure spaces around $...$ when adjacent to word chars
     s = re.sub(r"([A-Za-z0-9])(\$[^$]+\$)", r"\1 \2", s)
     s = re.sub(r"(\$[^$]+\$)([A-Za-z0-9])", r"\1 \2", s)
-    # Balance $ per line; if a line has bare \frac or \ge outside $...$, wrap math segments cleanly
+    # Balance $ per line & wrap bare \frac/\ge lines
     fixed_lines = []
     for line in s.splitlines():
         if line.count("$") % 2 != 0:
-            # If line has \frac or \ge etc., try closing $ at end if odd $ is near start, else strip
             first_idx = line.find("$")
             last_idx = line.rfind("$")
             if first_idx == last_idx and ("\\frac" in line or "\\ge" in line or "\\le" in line):
                 line = line + "$"
             else:
                 line = line[:last_idx] + line[last_idx + 1:]
-        # If line has \frac{...}{...} completely outside $...$, wrap the equation line in $...$
         if "$" not in line and re.search(r"\\(?:frac|ge|le|times|sqrt|sum|int)\b", line):
             line = f"${line}$"
         fixed_lines.append(line)
     s = "\n".join(fixed_lines)
-    # Collapse excessive blank lines
     s = re.sub(r"\n{3,}", "\n\n", s)
     return s.strip()
 
