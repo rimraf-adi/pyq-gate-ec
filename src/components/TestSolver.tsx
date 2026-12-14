@@ -622,7 +622,18 @@ export function TestSolver({
             </h2>
             {attempts.length === 0 ? (
               <p className="text-xs text-neutral-500">
-                No saved attempts yet. Completed tests are stored in <code>data/attempts.json</code>.
+                No saved attempts yet for{" "}
+                <strong className="text-black">
+                  {profilesState.profiles.find((p) => p.id === profilesState.activeProfileId)?.name ??
+                    profilesState.activeProfileId}
+                </strong>
+                . Stored in{" "}
+                <code>
+                  {profilesState.activeProfileId === "default"
+                    ? "data/attempts.json"
+                    : `data/profiles/${profilesState.activeProfileId}/attempts.json`}
+                </code>
+                .
               </p>
             ) : (
               <div className="max-h-96 space-y-2.5 overflow-y-auto">

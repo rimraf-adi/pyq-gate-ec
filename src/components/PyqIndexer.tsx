@@ -316,7 +316,12 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
         </main>
 
         <footer className="mx-auto w-full max-w-5xl border-t border-neutral-200 px-6 py-5 text-center font-mono text-[11px] text-neutral-400">
-          FILE-BACKED IN GIT · data/questions.json · data/index.json
+          FILE-BACKED IN GIT · <code>data/questions.json</code> ·{" "}
+          <code>
+            {profilesState.activeProfileId === "default"
+              ? "data/index.json"
+              : `data/profiles/${profilesState.activeProfileId}/index.json`}
+          </code>
         </footer>
       </div>
     );
