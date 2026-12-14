@@ -891,14 +891,31 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
                 <div className="text-sm text-black">
                   <LatexRenderer content={q.question_latex} />
                 </div>
-                {q.solution_latex && (
-                  <div className="mt-3 border border-neutral-300 bg-neutral-50 p-3 text-sm">
-                    <div className="mb-1 font-mono text-xs font-bold text-black">
-                      Solution {q.answer ? `(Ans: ${q.answer})` : ""}
-                    </div>
-                    <LatexRenderer content={q.solution_latex} />
+                <div className="mt-3 border border-neutral-300 bg-neutral-50 p-4 text-sm">
+                  <div className="mb-1.5 flex items-center justify-between border-b border-neutral-200 pb-1 font-mono text-xs font-bold text-black">
+                    <span>SOLUTION</span>
+                    {q.answer && <span>ANS: {q.answer}</span>}
                   </div>
-                )}
+                  {q.solution_latex ? (
+                    <LatexRenderer content={q.solution_latex} />
+                  ) : (
+                    <p className="font-mono text-xs text-neutral-500">
+                      Solution not yet parsed for this question.
+                    </p>
+                  )}
+                  {q.solution_diagrams && q.solution_diagrams.length > 0 && (
+                    <div className="mt-3 flex flex-wrap gap-3">
+                      {q.solution_diagrams.map((src) => (
+                        <img
+                          key={src}
+                          src={src}
+                          alt={`${q.id} solution diagram`}
+                          className="max-h-64 border border-neutral-200 bg-white p-2"
+                        />
+                      ))}
+                    </div>
+                  )}
+                </div>
               </article>
             );
           })}

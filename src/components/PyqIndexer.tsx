@@ -63,6 +63,7 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
   const [savingUid, setSavingUid] = useState<string | null>(null);
   const [editingNoteUid, setEditingNoteUid] = useState<string | null>(null);
   const [noteDraft, setNoteDraft] = useState("");
+  const [openSolutions, setOpenSolutions] = useState<Record<string, boolean>>({});
 
   const subjects = useMemo(
     () => Array.from(new Set(questions.map((q) => q.subject))).sort(),
@@ -426,7 +427,7 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
           </div>
         )}
 
-        <div className="mt-3 flex items-center justify-between border-t border-neutral-100 pt-2.5 text-xs text-neutral-500">
+        <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-neutral-100 pt-2.5 text-xs text-neutral-500">
           {isEditingNote ? (
             <div className="flex w-full items-center gap-2">
               <input
@@ -481,12 +482,55 @@ export function PyqIndexer({ questions, initialIndex }: PyqIndexerProps) {
                   "+ Add note"
                 )}
               </button>
-              <span className="font-mono text-[11px] text-neutral-400">
-                {savingUid === q.uid ? "Saving..." : `p.${q.page}`}
-              </span>
+              <div className="flex items-center gap-3">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setOpenSolutions((prev) => ({ ...prev, [q.uid]: !prev[q.uid] }))
+                  }
+                  className={`cursor-pointer border px-2.5 py-1 text-xs font-semibold transition ${
+                    openSolutions[q.uid]
+                      ? "border-black bg-black text-white"
+                      : "border-neutral-300 bg-white text-black hover:border-black"
+                  }`}
+                >
+                  {openSolutions[q.uid] ? "Hide Solution" : "Show Solution"}
+                </button>
+                <span className="font-mono text-[11px] text-neutral-400">
+                  {savingUid === q.uid ? "Saving..." : `p.${q.page}`}
+                </span>
+              </div>
             </>
           )}
         </div>
+
+        {openSolutions[q.uid] && (
+          <div className="mt-3 border border-neutral-300 bg-neutral-50 p-4 text-sm text-black">
+            <div className="mb-2 flex items-center justify-between border-b border-neutral-200 pb-1.5 font-mono text-xs font-bold">
+              <span>SOLUTION</span>
+              {q.answer && <span>ANS: {q.answer}</span>}
+            </div>
+            {q.solution_latex ? (
+              <LatexRenderer content={q.solution_latex} />
+            ) : (
+              <p className="font-mono text-xs text-neutral-500">
+                Solution not yet parsed for this question.
+              </p>
+            )}
+            {q.solution_diagrams && q.solution_diagrams.length > 0 && (
+              <div className="mt-3 flex flex-wrap gap-3">
+                {q.solution_diagrams.map((src) => (
+                  <img
+                    key={src}
+                    src={src}
+                    alt={`${q.id} solution diagram`}
+                    className="max-h-64 border border-neutral-200 bg-white p-2"
+                  />
+                ))}
+              </div>
+            )}
+          </div>
+        )}
       </article>
     );
   };
