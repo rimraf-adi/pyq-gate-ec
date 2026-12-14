@@ -43,7 +43,9 @@ export async function POST(req: NextRequest) {
       await writeProfileIndex(candidate, {});
       await writeProfileAttempts(candidate, []);
       await writeProfilesState(state);
-      return NextResponse.json(state);
+      const res = NextResponse.json(state);
+      res.cookies.set("gate_ec_profile", candidate, { path: "/", maxAge: 60 * 60 * 24 * 365 });
+      return res;
     }
 
     if (body.action === "switch") {
@@ -52,8 +54,9 @@ export async function POST(req: NextRequest) {
         return NextResponse.json({ error: "Profile not found" }, { status: 404 });
       }
       state.activeProfileId = id;
-      await writeProfilesState(state);
-      return NextResponse.json(state);
+      const res = NextResponse.json(state);
+      res.cookies.set("gate_ec_profile", id, { path: "/", maxAge: 60 * 60 * 24 * 365 });
+      return res;
     }
 
     return NextResponse.json({ error: "Invalid action" }, { status: 400 });

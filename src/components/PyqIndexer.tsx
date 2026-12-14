@@ -540,7 +540,6 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
                   <img
                     key={`${src}-${idx}`}
                     src={src}
-                    src={src}
                     alt={`${q.id} solution diagram`}
                     className="max-h-64 border border-neutral-200 bg-white p-2"
                   />

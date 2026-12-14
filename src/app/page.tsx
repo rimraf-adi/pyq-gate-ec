@@ -1,5 +1,6 @@
 import fs from "fs/promises";
 import path from "path";
+import { cookies } from "next/headers";
 import { PyqIndexer } from "@/components/PyqIndexer";
 import { readProfileIndex, readProfilesState } from "@/lib/profiles";
 import type { PyqQuestion } from "@/types/pyq";
@@ -16,17 +17,24 @@ async function loadQuestions(): Promise<PyqQuestion[]> {
 }
 
 export default async function HomePage() {
-  const [questions, profilesState] = await Promise.all([
+  const [questions, profilesState, cookieStore] = await Promise.all([
     loadQuestions(),
     readProfilesState(),
+    cookies(),
   ]);
-  const initialIndex = await readProfileIndex(profilesState.activeProfileId);
+  const cookiePid = cookieStore.get("gate_ec_profile")?.value;
+  const activeId =
+    cookiePid && profilesState.profiles.some((p) => p.id === cookiePid)
+      ? cookiePid
+      : profilesState.activeProfileId;
+  const effectiveState = { ...profilesState, activeProfileId: activeId };
+  const initialIndex = await readProfileIndex(activeId);
 
   return (
     <PyqIndexer
       questions={questions}
       initialIndex={initialIndex}
-      initialProfilesState={profilesState}
+      initialProfilesState={effectiveState}
     />
   );
 }
