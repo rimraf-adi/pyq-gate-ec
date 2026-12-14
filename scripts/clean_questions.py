@@ -222,6 +222,10 @@ def main():
     seen_uids = set()
     deduped = []
     for q in qs:
+        # Strip Roman numeral prefixes like "I. ", "II. ", "IV. " from chapter names
+        if q.get("chapter"):
+            q["chapter"] = re.sub(r"^[IVXLC]+\.\s*", "", q["chapter"]).strip()
+
         # Ensure 100% unique uid
         base_uid = re.sub(r"(_p\d+)+$", "", q["uid"])
         uid = base_uid
