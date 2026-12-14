@@ -78,6 +78,7 @@ function gradeQuestion(q: PyqQuestion, resp: QuestionAttempt | undefined): numbe
 
 export function TestSolver({ questions, initialIndex, initialAttempts }: TestSolverProps) {
   const [phase, setPhase] = useState<Phase>("setup");
+  const [setupMode, setSetupMode] = useState<"year" | "custom">("year");
   const [indexMap, setIndexMap] = useState<PyqIndexMap>(initialIndex);
   const [attempts, setAttempts] = useState<TestAttempt[]>(initialAttempts);
 
@@ -385,51 +386,76 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
 
       {phase === "setup" && (
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
-          <div className="space-y-6 lg:col-span-2">
-            {/* Year-wise Full 3hr GATE Test */}
-            <section className="border border-black bg-white p-5">
-              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-                <div>
-                  <h2 className="text-base font-bold text-black">
-                    Year-wise GATE EC Paper (180 min)
-                  </h2>
-                  <p className="text-xs text-neutral-600">
-                    Full 3-hour simulation using all parsed questions for the selected GATE year.
-                  </p>
-                </div>
-                <span className="border border-neutral-300 px-2.5 py-1 font-mono text-xs font-semibold text-black">
-                  {yearPool.length} Qs · {yearPool.reduce((a, q) => a + parseMarks(q.marks), 0)}M
-                </span>
-              </div>
-              <div className="flex flex-wrap items-center gap-3">
-                <select
-                  value={selectedGateYear}
-                  onChange={(e) => setSelectedGateYear(Number(e.target.value))}
-                  className="border border-neutral-300 bg-white px-3 py-2 text-sm font-semibold text-black"
-                >
-                  {years.map((y) => {
-                    const cnt = questions.filter((q) => q.year === y).length;
-                    return (
-                      <option key={y} value={y}>
-                        GATE EC {y} ({cnt} Qs)
-                      </option>
-                    );
-                  })}
-                </select>
-                <button
-                  type="button"
-                  disabled={yearPool.length === 0}
-                  onClick={startYearGateTest}
-                  className="flex cursor-pointer items-center gap-2 bg-black px-4 py-2 text-sm font-semibold text-white hover:bg-neutral-800 disabled:opacity-40"
-                >
-                  <Play className="h-4 w-4" />
-                  Start 3hr GATE {selectedGateYear}
-                </button>
-              </div>
-            </section>
+          <div className="space-y-4 lg:col-span-2">
+            {/* Mode Switcher: Year-wise vs Custom */}
+            <div className="grid grid-cols-2 border border-neutral-300 bg-white">
+              <button
+                type="button"
+                onClick={() => setSetupMode("year")}
+                className={`cursor-pointer py-2.5 text-xs font-bold uppercase tracking-wider transition ${
+                  setupMode === "year"
+                    ? "bg-black text-white"
+                    : "bg-white text-neutral-600 hover:text-black"
+                }`}
+              >
+                Year-wise Paper (180 min)
+              </button>
+              <button
+                type="button"
+                onClick={() => setSetupMode("custom")}
+                className={`cursor-pointer border-l border-neutral-300 py-2.5 text-xs font-bold uppercase tracking-wider transition ${
+                  setupMode === "custom"
+                    ? "bg-black text-white"
+                    : "bg-white text-neutral-600 hover:text-black"
+                }`}
+              >
+                Custom Practice Test
+              </button>
+            </div>
 
-            {/* Custom Practice Test */}
-            <section className="border border-neutral-200 bg-white p-5">
+            {setupMode === "year" ? (
+              <section className="border border-black bg-white p-5">
+                <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <h2 className="text-base font-bold text-black">
+                      Year-wise GATE EC Paper (180 min)
+                    </h2>
+                    <p className="text-xs text-neutral-600">
+                      Full 3-hour simulation using all parsed questions for the selected GATE year.
+                    </p>
+                  </div>
+                  <span className="border border-neutral-300 px-2.5 py-1 font-mono text-xs font-semibold text-black">
+                    {yearPool.length} Qs · {yearPool.reduce((a, q) => a + parseMarks(q.marks), 0)}M
+                  </span>
+                </div>
+                <div className="flex flex-wrap items-center gap-3">
+                  <select
+                    value={selectedGateYear}
+                    onChange={(e) => setSelectedGateYear(Number(e.target.value))}
+                    className="border border-neutral-300 bg-white px-3 py-2 text-sm font-semibold text-black"
+                  >
+                    {years.map((y) => {
+                      const cnt = questions.filter((q) => q.year === y).length;
+                      return (
+                        <option key={y} value={y}>
+                          GATE EC {y} ({cnt} Qs)
+                        </option>
+                      );
+                    })}
+                  </select>
+                  <button
+                    type="button"
+                    disabled={yearPool.length === 0}
+                    onClick={startYearGateTest}
+                    className="flex cursor-pointer items-center gap-2 bg-black px-4 py-2 text-sm font-semibold text-white hover:bg-neutral-800 disabled:opacity-40"
+                  >
+                    <Play className="h-4 w-4" />
+                    Start 3hr GATE {selectedGateYear}
+                  </button>
+                </div>
+              </section>
+            ) : (
+              <section className="border border-black bg-white p-5">
               <h2 className="mb-4 text-base font-bold text-black">Custom Practice Test</h2>
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div className="sm:col-span-2">
@@ -560,6 +586,7 @@ export function TestSolver({ questions, initialIndex, initialAttempts }: TestSol
                 </button>
               </div>
             </section>
+            )}
           </div>
 
           <section className="border border-neutral-200 bg-white p-5">
