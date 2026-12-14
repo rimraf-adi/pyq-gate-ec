@@ -387,9 +387,9 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
         {q.topics && q.topics.length > 0 && (
           <div className="mb-3 flex flex-wrap items-center gap-1.5">
             <Tag className="h-3.5 w-3.5 text-neutral-400" />
-            {q.topics.map((t) => (
+            {q.topics.map((t, idx) => (
               <button
-                key={t}
+                key={`${t}-${idx}`}
                 type="button"
                 onClick={() => {
                   setTopic((cur) => (cur === t ? "all" : t));
@@ -413,8 +413,8 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
 
         {q.diagrams && q.diagrams.length > 0 && (
           <div className="my-3 flex flex-wrap gap-4">
-            {q.diagrams.map((src) => (
-              <div key={src} className="border border-neutral-200 bg-white p-2">
+            {q.diagrams.map((src, idx) => (
+              <div key={`${src}-${idx}`} className="border border-neutral-200 bg-white p-2">
                 <img src={src} alt={`${q.id} diagram`} className="max-h-64 w-auto object-contain" />
               </div>
             ))}
@@ -536,9 +536,10 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
             )}
             {q.solution_diagrams && q.solution_diagrams.length > 0 && (
               <div className="mt-3 flex flex-wrap gap-3">
-                {q.solution_diagrams.map((src) => (
+                {q.solution_diagrams.map((src, idx) => (
                   <img
-                    key={src}
+                    key={`${src}-${idx}`}
+                    src={src}
                     src={src}
                     alt={`${q.id} solution diagram`}
                     className="max-h-64 border border-neutral-200 bg-white p-2"

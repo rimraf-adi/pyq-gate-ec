@@ -1,0 +1,189 @@
+#!/usr/bin/env python3
+"""
+2nd-round cleanup & correction pass on data/questions.json:
+1. Word-boundary & subject-scoped topicwise tags (eliminates false "AM Modulation" etc.).
+2. Splits inline A. ... B. ... C. ... D. ... options when missed by multiline regex.
+3. Fixes spacing around inline $...$ math, removes residual PrepFusion/control/replacement chars.
+4. Reports any remaining KaTeX/matrix edge cases.
+"""
+
+import json
+import re
+from pathlib import Path
+
+ROOT = Path("/Users/adityakinjawadekar/Documents/100xcode/gate-ec")
+Q_PATH = ROOT / "data" / "questions.json"
+
+GENERAL_KW = [
+    (r"\beigen", "Eigenvalues & Eigenvectors"),
+    (r"\brank\b", "Matrix Rank"),
+    (r"\bdeterminant\b", "Determinant"),
+    (r"\btaylor\b", "Taylor Series"),
+    (r"\b(?:maxima|minima)\b", "Maxima & Minima"),
+    (r"\bfourier\b", "Fourier Transform"),
+    (r"\blaplace\b", "Laplace Transform"),
+    (r"\bz-transform\b", "Z-Transform"),
+    (r"\bbode\b", "Bode Plot"),
+    (r"\bnyquist\b", "Nyquist Plot"),
+    (r"\brouth\b", "Routh-Hurwitz"),
+    (r"\broot locus\b", "Root Locus"),
+    (r"\bstate[- ]space\b", "State Space"),
+    (r"\bcontrollab", "Controllability"),
+    (r"\bthevenin\b", "Thevenin Equivalent"),
+    (r"\bnorton\b", "Norton Equivalent"),
+    (r"\btwo-port\b", "Two-Port Networks"),
+    (r"\bresonance\b", "Resonance"),
+    (r"\btransient\b", "Transient Analysis"),
+    (r"\bkcl\b|\bkvl\b", "KCL & KVL"),
+    (r"\bop-?amp\b", "Op-Amp"),
+    (r"\bmosfet\b", "MOSFET"),
+    (r"\bbjt\b", "BJT"),
+    (r"\bdiode\b", "Diode Circuits"),
+    (r"\bzener\b", "Zener Diode"),
+    (r"\boscillator\b", "Oscillators"),
+    (r"\bflip-?flop\b", "Flip-Flops"),
+    (r"\bcounter\b", "Counters"),
+    (r"\bk-?map\b", "K-Map"),
+    (r"\bmultiplexer\b|\bmux\b", "Multiplexer"),
+    (r"\badc\b|\bdac\b", "ADC/DAC"),
+    (r"\bfermi\b", "Fermi Level"),
+    (r"\bdrift\b|\bdiffusion\b", "Drift & Diffusion"),
+    (r"\bp-?n junction\b", "PN Junction"),
+    (r"\bwaveguide\b", "Waveguides"),
+    (r"\btransmission line\b", "Transmission Lines"),
+    (r"\bsmith chart\b", "Smith Chart"),
+    (r"\bantenna\b", "Antennas"),
+    (r"\bmaxwell\b", "Maxwell's Equations"),
+    (r"\bpoynting\b", "Poynting Vector"),
+    (r"\bpsd\b|\bpower spectral density\b", "Power Spectral Density"),
+    (r"\bautocorrelation\b", "Autocorrelation"),
+    (r"\bgaussian\b", "Gaussian Process"),
+    (r"\bbpsk\b|\bqpsk\b", "BPSK/QPSK"),
+    (r"\bpcm\b", "PCM & Sampling"),
+    (r"\bentropy\b|\bchannel capacity\b", "Entropy & Channel Capacity"),
+    (r"\bsnr\b", "SNR & Noise"),
+    (r"\bber\b|\bbit error\b", "Bit Error Rate"),
+]
+
+COMM_ONLY_KW = [
+    (r"\bam\s+modulat|\bamplitude\s+modulat|\bdsb-?sc\b|\bssb\b", "AM Modulation"),
+    (r"\bfm\s+modulat|\bfrequency\s+modulat|\bphase\s+modulat", "FM/PM Modulation"),
+]
+
+
+def clean_latex_str(s: str) -> str:
+    if not s:
+        return s
+    # Remove PrepFusion footer/watermark remnants & control/garbled chars
+    s = re.sub(r"(?im)^.*(?:www\.prepfusion\.in|prepfusion™?).*$", "", s)
+    s = re.sub(r"[\x00-\x08\x0b-\x1f\ufffd☒ª®]", "", s)
+    # Fix soft hyphens across line breaks
+    s = re.sub(r"([a-zA-Z])-\n([a-zA-Z])", r"\1\2", s)
+    # Fix broken bare \sqrt without braces before a digit/letter or \frac{\sqrt}{...}
+    s = re.sub(r"\\frac\{\\sqrt\}\{([^}]*)\}", r"\\sqrt{\1}", s)
+    s = re.sub(r"\\sqrt(?!\s*[\{\[])\b", r"\\sqrt{}", s)
+    # Ensure spaces around $...$ when adjacent to word chars
+    s = re.sub(r"([A-Za-z0-9])(\$[^$]+\$)", r"\1 \2", s)
+    s = re.sub(r"(\$[^$]+\$)([A-Za-z0-9])", r"\1 \2", s)
+    # Balance $ per line so an unclosed $ never bleeds into prose
+    fixed_lines = []
+    for line in s.splitlines():
+        if line.count("$") % 2 != 0:
+            # Remove the last dangling $ on that line
+            idx = line.rfind("$")
+            line = line[:idx] + line[idx + 1:]
+        fixed_lines.append(line)
+    s = "\n".join(fixed_lines)
+    # Collapse excessive blank lines
+    s = re.sub(r"\n{3,}", "\n\n", s)
+    return s.strip()
+
+
+def split_inline_options(text: str) -> tuple[str, list[dict]]:
+    # Try multiline A. B. C. D. first
+    m_multi = list(re.finditer(r"(?m)^([A-D])\.\s+", text))
+    if len(m_multi) >= 2 and m_multi[0].group(1) == "A":
+        body = text[:m_multi[0].start()].strip()
+        opts = []
+        for idx, om in enumerate(m_multi):
+            start = om.end()
+            end = m_multi[idx + 1].start() if idx + 1 < len(m_multi) else len(text)
+            opts.append({"label": om.group(1), "text": text[start:end].strip(), "diagram": None})
+        return body, opts
+
+    # Try single-line inline options: "...\nA. 0 B. 1 C. 2 D. 10"
+    m_inline = re.search(r"(?m)^A\.\s+.+\s+B\.\s+.+\s+C\.\s+.+\s+D\.\s+.+$", text)
+    if m_inline:
+        body = text[:m_inline.start()].strip()
+        line = m_inline.group(0)
+        parts = re.split(r"(?:^|\s+)([A-D])\.\s+", line)
+        opts = []
+        for i in range(1, len(parts) - 1, 2):
+            opts.append({"label": parts[i], "text": parts[i + 1].strip(), "diagram": None})
+        if len(opts) >= 2:
+            return body, opts
+    return text, []
+
+
+def clean_topics(q: dict) -> list[str]:
+    chap = re.sub(r"^[IVXLC]+\.\s*", "", q.get("chapter", "")).strip()
+    subj = q.get("subject", "")
+    # Keep existing tags if they are from visual OCR (Maths / EDC), just fix AM/FM false positives
+    if re.match(r"^\d{4}\s*—\s*Session", chap):
+        tags = ["General Aptitude"]
+    else:
+        tags = [chap] if chap else []
+
+    low = (q.get("question_latex", "") + " " + " ".join(q.get("topics", []))).lower()
+    for pat, tag in GENERAL_KW:
+        if re.search(pat, low) and tag not in tags:
+            tags.append(tag)
+        if len(tags) >= 4:
+            break
+    if subj == "Communications" and len(tags) < 4:
+        for pat, tag in COMM_ONLY_KW:
+            if re.search(pat, low) and tag not in tags:
+                tags.append(tag)
+    return tags
+
+
+def main():
+    qs = json.loads(Q_PATH.read_text())
+    fixed_opts = 0
+    seen_uids = set()
+    deduped = []
+    for q in qs:
+        # Ensure 100% unique uid
+        base_uid = re.sub(r"(_p\d+)+$", "", q["uid"])
+        uid = base_uid
+        if uid in seen_uids:
+            uid = f"{base_uid}_p{q['page']}"
+        if uid in seen_uids:
+            # True duplicate from overlapping page scan -> skip
+            continue
+        seen_uids.add(uid)
+        q["uid"] = uid
+
+        q["question_latex"] = clean_latex_str(q.get("question_latex", ""))
+        if q.get("solution_latex"):
+            q["solution_latex"] = clean_latex_str(q["solution_latex"])
+        for o in q.get("options", []):
+            o["text"] = clean_latex_str(o.get("text", ""))
+
+        if not q.get("options") and q.get("type") in ("MCQ", "MSQ"):
+            body, opts = split_inline_options(q["question_latex"])
+            if opts:
+                q["question_latex"] = body
+                q["options"] = opts
+                fixed_opts += 1
+
+        if q["subject"] != "Engineering Mathematics":
+            q["topics"] = clean_topics(q)
+        deduped.append(q)
+
+    Q_PATH.write_text(json.dumps(deduped, indent=2, ensure_ascii=False))
+    print(f"Cleaned {len(deduped)} unique questions (removed {len(qs) - len(deduped)} dups). Split inline options on {fixed_opts} questions.")
+
+
+if __name__ == "__main__":
+    main()

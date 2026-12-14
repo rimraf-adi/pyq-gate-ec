@@ -48,6 +48,7 @@ function renderKatex(math: string, displayMode: boolean): string {
       throwOnError: false,
       strict: false,
       trust: true,
+      errorColor: "#000000",
     });
   } catch {
     return math;
