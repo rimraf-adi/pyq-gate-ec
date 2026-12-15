@@ -354,7 +354,7 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
               </div>
               <h2 className="mt-2 text-sm font-bold text-black">Exam &amp; Practice Modes</h2>
               <p className="mt-1.5 text-xs leading-relaxed text-neutral-600">
-                Attempt 180-minute year-wise GATE papers, 98 Made Easy tests, or custom drills on
+                Attempt 180-minute year-wise GATE papers, 96 Made Easy tests, or custom drills on
                 wrong and unattempted questions.
               </p>
             </div>

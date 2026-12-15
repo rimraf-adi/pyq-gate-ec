@@ -180,7 +180,9 @@ export function ShortNotes({ notes }: ShortNotesProps) {
                     key={`${chap.id}-${idx}`}
                     className="border border-neutral-200 bg-white p-5"
                   >
-                    <h3 className="mb-3 text-sm font-bold text-black">{sec.heading}</h3>
+                    <h3 className="mb-3 text-sm font-bold text-black">
+                      <LatexRenderer content={sec.heading} />
+                    </h3>
                     {sec.content_latex && (
                       <div className="text-sm leading-relaxed text-neutral-800">
                         <LatexRenderer content={sec.content_latex} />
@@ -193,7 +195,7 @@ export function ShortNotes({ notes }: ShortNotesProps) {
                             key={`${src}-${dIdx}`}
                             src={src}
                             alt={`${sec.heading} diagram`}
-                            className="max-h-72 border border-neutral-200 bg-white p-1.5"
+                            className="max-h-72 border border-neutral-200 bg-white p-1.5 grayscale contrast-125"
                           />
                         ))}
                       </div>
