@@ -1,0 +1,6613 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,graphicx}
+\title{GATE EC Short Notes — Network Theory}
+\begin{document}
+\maketitle
+
+\section{1. Network Theory}
+
+\subsection*{1.1 Introduction}
+Network theory is the study of solving the problems of electric circuits or electric networks.
+An electric circuit contains a closed path for providing a flow of electrons from a voltage source or current source.
+The elements present in an electric circuit will be in series connection, parallel connection, or in any combination
+of series and parallel connections and an electric network need not contain a closed path for providing a flow of
+electrons from a voltage source or current source. Hence, we can conclude that "all electric circuits are electric
+networks" but the converse need not be true.
+
+\subsection*{1.1.1. Types of Network Elements}
+Different types of network elements are
+1. Linear Elements and Non-linear Elements.
+2. Bilateral Elements and Unilateral Elements.
+3. Active Elements and Passive Elements.
+4. Time Invariant and Time Variant Elements.
+5. Lumped and Distributed Elements.
+1. Linear Elements
+Characteristics of linear elements always passes through the origin in the form of straight line.
+Linear
+Example of linear elements:
+All basic electrical elements are linear (R, L, C).
+2. Non-Linear Elements
+Non linear
+Non linear
+Example of non-linear elements :
+All electronic devices are non-linear (Diode, MOSFET, JFET).
+2. Bilateral and Unilateral Elements
+(i)
+In case of V-I plane, characteristics of bilateral elements offer same impedance throughout the
+characteristics.
+(ii)
+In case of V-I plane, characteristics of unilateral elements offer different impedance in different
+origin.
+(iii) In case of generalized plane, characteristics of bilateral elements is always symmetrical about origin.
+Characteristics are same in either I and III quadrant or II and IV quadrant.
+(a) odd function
+(b) odd function
+(c) even function
+(d) even function
+(e) odd function
+Note: L = Linear, NL = Non-linear, B = Bilateral, U = Unilateral
+All linear elements are bilateral but reverse is not true.
+Network element
+Bilateral/Unilateral
+Device Element
+Bilateral/Unilateral
+R
+Bilateral
+Diode
+Unilateral
+L
+Bilateral
+BJT
+Unilateral
+C
+Bilateral
+JFET
+Unilateral
+3. Active and Passive Elements
+(i) In case of V-I plane, characteristics of passive element always have positive impedance where as active
+element offeres negative impedance.
+(ii) Passive elements absorb the energy whereas active elements deliver the energy.
+(iii) Active element controls, the flow of energy whereas passive elements dissipate or store the energy.
+(iv) Elements having capability of delivering the energy is referred as active elements.
+Examples of active elements :
+(a) Voltage source
+(b) Current source
+(c) Generator
+(d) Biased Transistors
+(e) Operational Amplifier
+Note: All dependent sources are considers as an active element.
+Generally, inductors and capacitors are passive elements. As they can not deliver the energy independently for
+long time? They can give energy only at the time of discharge.
+4. Lumped and Distributed Elements
+(i) Physically separated elements in a network is referred as lumped elements.
+(ii) If elements are distributed along the line, then it is referred as distributed elements.
+(iii) Concept of circuit theory is based on lumped elements.
+(iv) Concept of field theory is based on distributed elements.
+Network Elements
+Passive Condition
+Active Condition
+R  0
+R
+R < 0
+L  0
+L
+L < 0
+C  0
+C
+C < 0
+R = 2  (Passive)
+Network Theory
+R = 4 k (Passive)
+R  0
+R = -6 k (NP)
+L  0
+L = 1 mH (Passive)
+C  0
+L = -2 H (NP)
+5. Time Invariant and Time Variant Element
+(i) If characteristics of elements is varied with time, then it is called Time Variant.
+(ii) If characteristics of elements is not varied with time, then it is called Time Invariant.
+Network Element
+TI/TV
+R
+TI
+L
+TI
+C
+TI
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p004_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p004_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p005_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p005_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p005_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p005_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p005_fig_5.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p006_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p006_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p006_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p006_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p006_fig_5.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p006_fig_6.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p006_fig_7.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p008_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p008_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p009_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p009_fig_1.png}\end{center}
+
+\subsection*{1.2. Analysis of Passive Elements}
+Resistor :
+The main functionality of Resistor is either opposes or restricts the flow of electric current.
+Relationship between resistance and resistivity is given by,
+
+l
+=
+R
+A
+= resistivity of the material
+l = length of wire
+A= area of cross section of the wire
+According to Ohm's law, the voltage across resistor is the product of current flowing through it and the resistance
+of that resistor, provided the temperature is constant.
+Mathematically, it can be represented as
+=
+V
+IR
+V
+=
+I
+R
+Where, R is the resistance of a resistor and unit of R is ohm ().
+From field theory of ohm's law, (Microscopic form of Ohm's Law)
+
+J
+E
+= 
+J
+E
+J = Current density
+E =Electric field intensity
+= Conductivity of materials
+R =
+R can range from zero to infinity, the two extreme possible values. An element with
+0
+is called as short circuit,
+=
+=
+0
+V
+IR
+as shown in figure. For a short circuit,
+.
+Fig. (A) A short-circuit (R = 0) Fig. (b) An open circuit (R = )
+=
+R
+Similarly, an element with resistance
+is known as an open circuit, as shown in figure (b).
+For an open circuit,
+V
+=
+=
+0
+I
+R
+Network Condition
+I
+V
+R
+I
+SC
+0
+0
+sc
+V
+
+OC
+0
+sc
+Current :
+The current "I" flowing through a conductor is nothing but the time rate of flow of positive charge. Mathematically,
+it can be written as,
+dQ
+=
+[C/sec = Amp]
+( )
+i t
+dt
+=
+( )
+Q
+i t dt
+Q is the charge and its unit is Coulomb.
+t is the time and its unit is Second.
+I is the current and its unit is Ampere.
+Voltage/Potential :
+The voltage "V" is nothing but an electromotive force that causes the charge (electrons) to flow.
+dW
+=
+V
+dQ
+=
+( )
+W
+V Q dQ
+W is the potential energy and its unit is Joule.
+Q is the charge and its unit is Coloumb.
+V is the voltage and its unit is Volt.
+Power :
+The power "P" is nothing but the time rate of flow of electrical energy. Mathematically, it can be written as
+dW
+=
+P
+dt
+dW
+dW
+dQ
+=
+=
+
+P
+dt
+dQ
+dt
+=
+P
+VI
+Concept of Absorbed and Delivered Power :
+1. If current enters into the positive terminal of voltage source, then it is referred as absorbed power (i.e. power
+is absorbed by voltage source).
+2. If current leaves from positive terminal of voltage source, then it is referred as delivered power (i.e. power
+is delivered by voltage source).
+Examples :
+(i)
+(ii)
+=
+=
+= 
+= 
+20 watt
+10 watt
+2 5
+P
+2 10
+P
+delivered
+absorbed
+(iii)
+(iv)
+=
+=
+= 
+= 
+12 watt
+8 watt
+3 4
+P
+4 2
+P
+delivered
+absorbed
+= -
+= -
+12 watt
+P
+8 watt
+P
+absorbed
+delivered
+Series Equivalent Circuit :
+Req = R1 + R2 + R3
+Concept :
+=
+=
+=
+I
+I
+I
+I
+(i)
+1
+2
+3
+=
++
++
+R
+R
+R
+R
+(ii)
+1
+2
+3
+eq
+
+R
+R
+(iii)
+max
+eq
+Parallel Equivalent circuit :
+1
+1
+1
+1
+=
++
++
+R
+R
+R
+R
+1
+2
+3
+eq
+Concept :
+=
+=
+=
+V
+V
+V
+V
+(i)
+1
+2
+3
+R R R
+=
+R
+1
+2
+3
+(ii)
+eq
++
++
+R R
+R R
+R R
+1
+2
+2
+3
+1
+3
+
+R
+R
+(iii)
+min
+eq
+Inductor :
+Inductance is the property of inductor which opposes the change of current.
++
+-
+=
+=
+(0 )
+(0 )
+(0)
+I
+I
+I
+L
+L
+L
+
+
+( )
+( )
+t
+i t
+=
+Li
+
+=
+L
+i
+=
+
+N
+=
+Total magnetic flux
+(Flux linkage of a coil)
+N =Number of turns in coil
+= flux per turn
+
+N
+=
+L
+i
+MMF
+𝑁𝑖
+𝑙/𝐴𝜇
+𝜙=
+Reluctance =
+𝑁2𝐴𝜇
+𝐿=
+𝑙
+
+2
+L
+N
+
+d
+=
+( )
+V t
+dt
+=
+Li
+( )
+di t
+=
+( )
+V t
+L dt
+= 
+1
+( )
+( )
+i t
+V t dt
+L
+Energy in inductors :
+=
+( )
+W
+P t dt
+Energy,
+1
+=
+2
+Joule(J)
+W
+Li
+2
+Note :
+1.
+Inductor stores the energy in the form of magnetic fields.
+2.
+It is referred as absorbing element like resistor.
+Series Equivalent Circuit :
+=
++
++
+L
+L
+L
+L
+1
+2
+3
+eq
+Parallel Equivalent circuit :
+1
+1
+1
+1
+=
++
++
+L
+L
+L
+L
+1
+2
+3
+eq
+Concept :
+=
+=
+=
+V
+V
+V
+V
+(i)
+1
+2
+3
+L L L
+=
+L
+1
+2
+3
+(ii)
+eq
++
++
+L L
+L L
+L L
+1
+2
+2
+3
+3
+1
+
+L
+L
+(iii)
+min
+eq
+Capacitor :
+-
++
+=
+(0 )
+(0 )
+V
+V
+Capacitance is the property of capacitor that opposes the change of voltage
+of the movement time.
+
+q
+V
+=
+q
+CV
+
+
+Columb (C) orFarad (F)
+q
+=
+C
+
+
+Volt
+(V)
+V
+
+
+dq
+=
+( )
+i t
+dt
+( )
+dV t
+( ) =
+i t
+C
+dt
+Kirchoff's Current Law (KCL) :
+- 
+In DC circuit KCL states that the algebraic sum of currents entering a node (or a closed boundary) is zero.
+- 
+Mathematically, KCL implies that
+N
+
+=
+0
+i
+n
+=
+1
+n
+I5
+I1
+P
+I4
+I2
+I3
+Applying KCL at node P,
+--
+-
++
++
+=
+0
+I
+I
+I
+I
+I
+1
+2
+3
+4
+5
++
++
+=
++
+I
+I
+I
+I
+I
+1
+2
+3
+4
+5
+Sum of incoming currents = Sum of outgoing currents
+Nodal Analysis :
+- 
+It is combination of KCL and Ohm's law (KCL + Ohm's law).
+- 
+In Nodal analysis, we will consider the node voltages with respect to Ground. Hence, Nodal analysis is also called
+as Node-voltage method.
+Kirchoff's Voltage Law (KVL) :
+- 
+KVL states that the algebraic sum of all voltages around a closed path (or loop) is zero.
+- 
+Mathematically, KVL states that
+M
+
+=
+0
+v
+m
+=
+1
+m
+Applying KVL in the above circuit,
+-
+-
+=
+0
+sV
+V
+V
+1
+2
+=
++
+sV
+V
+V
+1
+2
+Sum of voltage drops = Sum of voltage rises
+Voltage Division Rule [VDR]
+It is used in series equivalent circuit for distribution of voltage.
+
+V
+Z
+=
+V
+1
+1
++
+Z
+Z
+1
+2
+
+V
+Z
+=
+V
+2
+2
++
+Z
+Z
+1
+2
+Voltage division rule for Resistor :
+=
+=
+[
+]
+Z R
+R
+[
+]
+Z R
+R
+2
+2
+1
+1
+
+
+V
+R
+V
+R
+=
+=
+V
+V
+1
+2
+
+2
+1
++
++
+R
+R
+R
+R
+1
+2
+1
+2
+Voltage division rule for Inductor :
+= 
+= 
+[
+]
+Z L
+j L
+[ ]
+Z L
+j L
+2
+2
+1
+1
+
+
+V
+j L
+V
+j L
+= 
+= 
+V
+V
+1
+2
+
+2
+1
++ 
++ 
+j L
+j L
+j L
+j L
+1
+2
+1
+2
+
+
+V
+L
+V
+L
+=
+=
+V
+V
+1
+2
+1
+2
++
++
+L
+L
+L
+L
+1
+2
+1
+2
+Voltage division rule for Capacitor:
+1
+1
+= 
+= 
+[
+]
+Z C
+[
+]
+Z C
+2
+1
+j C
+j C
+2
+1
+1
+1
+
+
+V
+V
+j C
+j C
+=
+=
+
+V
+V
+1
+2
+1
+1
+1
+1
+1
+2
++
++
+
+
+
+
+j C
+j C
+j C
+j C
+1
+2
+1
+2
+
+
+V
+C
+V
+C
+=
+=
+V
+V
+2
+1
+1
+2
++
++
+C
+C
+C
+C
+1
+2
+1
+2
+Current Division Rule [CDR]
+CDR is applicable when passive elements and connected in parallel.
+
+
+I
+Z
+I
+Z
+=
+=
+,
+I
+I
+2
+1
+1
+2
++
++
+Z
+Z
+Z
+Z
+1
+2
+1
+2
+Current division rule for Resistor :
+=
+=
+[
+]
+Z R
+R
+[
+]
+Z R
+R
+2
+2
+1
+1
+
+
+I
+R
+I
+R
+=
+=
+I
+I
+2
+1
+
+2
+1
++
++
+R
+R
+R
+R
+1
+2
+1
+2
+Current division rule for Inductor :
+= 
+= 
+[
+]
+Z L
+j L
+[ ]
+Z L
+j L
+2
+2
+1
+1
+
+
+I
+j L
+I
+j L
+= 
+= 
+I
+I
+2
+1
+
+2
+1
++ 
++ 
+j L
+j L
+j L
+j L
+1
+2
+1
+2
+
+
+I
+L
+I
+L
+=
+=
+I
+I
+2
+1
+1
+2
++
++
+L
+L
+L
+L
+1
+2
+1
+2
+Current division rule for Capacitor :
+1
+1
+= 
+= 
+[
+]
+Z C
+[
+]
+Z C
+2
+1
+j C
+j C
+2
+1
+1
+1
+
+
+I
+I
+j C
+j C
+=
+=
+I
+I
+2
+1
+
+1
+1
+1
+1
+1
+2
++
++
+
+
+
+
+j C
+j C
+j C
+j C
+1
+2
+1
+2
+
+
+I
+C
+I
+C
+=
+=
+I
+I
+1
+2
+2
+1
++
++
+C
+C
+C
+C
+1
+2
+1
+2
+Star to Delta Conversion [Y to ] or [T to ] Conversion
+Star to Delta conversion [T to ] :
+Fig. Star network
+Fig. Delta network
+Or
+Fig. - network
+Fig. T - network
++
++
++
++
++
++
+Z Z
+Z Z
+Z Z
+Z Z
+Z Z
+Z Z
+Z Z
+Z Z
+Z Z
+=
+=
+=
+Z
+Z
+Z
+1
+2
+2
+3
+1
+3
+1
+2
+2
+3
+1
+3
+1
+2
+2
+3
+1
+3
+23
+12
+13
+Z
+Z
+Z
+1
+3
+2
+=
+=
+=
+=
+=
+=
+Z
+Z
+Z
+Z
+3
+Z
+Z
+Z
+Z
+If
+then
+1
+2
+3
+12
+23
+13
+=
+=
+=
+=
+3
+Z
+Z
+3
+R
+R
+3
+L
+L
+/3
+C
+C
+eq
+eq
+eq
+eq
+Delta to Star Conversion [ to Y ] or [ to T ] Conversion
+Delta to Star conversion [ to T] :
+Fig. Delta network
+Fig. Star network
+Fig.- network
+Fig. T - network
+Z Z
+Z Z
+Z Z
+=
+=
+=
+Z
+Z
+Z
+12
+13
+12
+23
+23
+13
+1
+2
+3
++
++
++
++
++
++
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+12
+23
+13
+12
+23
+13
+12
+23
+13
+Z
+=
+=
+=
+=
+=
+=
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+If
+then
+12
+23
+13
+1
+2
+3
+3
+In case of same impedance, delta to star conversion decreases the impedance by factor of 3. (Increases if the element
+is capacitance by the same factor of 3).
+Z
+R
+L
+=
+=
+R =
+L =
+3
+C
+C
+Z
+eq
+eq
+eq
+eq
+3
+3
+3
+Sources
+1.
+Ideal Voltage Source :
+An ideal voltage source is a device which has a constant voltage independent of current delivered by it. Ideally, it has zero
+internal resistance.
+Fig. Ideal voltage source
+Fig. V-I characteristics
+Fig. I-V characteristics
+2.
+Practical Voltage Source :
+An practical voltage source is a device which has a constant voltage with non-zero internal resistance dependent on the
+current supplied by the source. Practically its internal resistance should be as small as possible.
+Fig. Practical voltage source
+Fig. V-I characteristics
+3.
+Ideal Current Source :
+An ideal current source is a device which delivers a constant current to any load independent of the voltage across it.
+Fig. ideal voltage source
+Fig. V-I characteristics
+Fig. I-V characteristics
+4.
+Practical Current Source :
+Fig. Practical current source
+Fig. I-V characteristics
+Dependent Source :
+1.
+A voltage controlled voltage source (VCVS) :
+Here, A is unitless
+=
+V
+AV
+x
+2.
+A current controlled voltage source (CCVS) :
+Unit of A is Ohm.
+=
+V
+Ai
+x
+3.
+A voltage controlled current source (VCCS) :
+Here, A is unitless
+=
+I
+AV
+x
+4.
+A current controlled current source (CCCS) :
+Unit of A is Mho.
+=
+I
+Ai
+x
+Source/device
+Practically Internal resistance
+Ideally Internal Resistance
+=
+=
+1. Voltage source
+0
+sR
+small
+sR
+=
+= 
+2. Current source
+sR
+high
+sR
+=
+=
+3. Voltmeter
+high
+R
+R
+m
+m
+=
+=
+4. Ammeter
+small
+R
+0
+R
+m
+m
+Source Transformation
+Practical voltage source into a practical current source :
+sV in series with a resistance
+sR is equivalent to an independent current
+- 
+It states that an independent voltage source
+=
+source, (
+/
+)
+I
+V
+R
+sR .
+in parallel with a resistance
+s
+s
+s
+Practical current source into a practical voltage source :
+Note: Source transformation is not possible in Ideal Source.
+Average and RMS Value of Periodic Waveform
+Average Value / DC value / Mean value :
+T
+= 
+1
+Average 
+
+( )
+( )
+x t
+x t dt
+T
+0
+Average value can be defined with the help of area,
+Area in one period
+( )
+
+=
+Average
+x t
+
+
+( )
+Time period
+T
+RMS value / Effective value :
+T
+1
+
+= Effective [ ( )
+=
+2
+RMS [ ( )]
+x t
+x t ]
+( )
+x
+t dt
+T
+0
+1. Average value can be negative, positive or zero but RMS value is always a positive number.
+
+
+
+
+
+
+
+=
+sin
+/
+cos
+/
+sin2
+/
+cos2
+/
+sin
+/
+cos
+/
+A
+t A
+t A
+t A
+t A
+n t A
+n t
+2.
+0
+Avg A
+
+
+(
+)
+(
+)
+
+
+sin
+/
+cos
+n t
+n
+A
+n t
+n
+
+
+
+
+
+
+
+
+
+=
+sin
+/
+cos
+/
+sin2
+/
+cos2
+/
+sin
+/
+cos
+/
+A
+t A
+t A
+t A
+t A
+n t A
+n t
+A
+3.
+RMS A
+
+
+(
+)
+(
+)
+
+
+sin
+/
+cos
+n t
+n
+A
+n t
+n
+2
+
+
+=
++
+
+4. If ( )
+sin
+x t
+DC
+AC
+t
+2
+
+
+AC
+
+
+=
++
+2
+( )
+(
+)
+RMS x t
+DC
+
+
+
+2
+❑❑❑
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p010_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p011_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p011_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p012_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p012_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p012_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p012_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p013_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p013_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p014_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p014_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p015_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p017_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p018_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p019_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p019_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p019_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p020_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p020_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p020_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p021_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p021_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p021_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p021_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p021_fig_5.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p022_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p022_fig_2.png}\end{center}
+
+\subsection*{2.1. One Port Network}
+One port network is a two terminal electrical network in which, current enters through one terminal and leaves through
+another terminal. i.e. Resistors, inductors and capacitors are the one port network.
+Example: Motor, Generator etc.
+Two Port Network :
+Maximum number of possible parameters for analysis of any port network is given by:
+1.
+Z parameter (impedance parameter)
+2.
+Y parameter (admittance parameter)
+3.
+h-parameter (Hybrid parameter)
+4.
+g-parameter (Inverse Hybrid parameter)
+5.
+ABCD parameter (Transmission parameter)
+[ABCD]-1 parameter (Inverse transmission parameter)
+6.
+Z Parameter (Impedance Parameter)
+,
+V V ) is the dependent variable and current (
+,
+I
+I ) is the independent variable, the equations of Z
+In Z-parameter, voltage (
+1
+2
+1
+2
+- parameter can be written by,
+=
++
+V
+Z I
+Z I
+...(i)
+1
+11 1
+12 2
+=
++
+V
+Z I
+Z I
+…(ii)
+2
+21 1
+22 2
+Circuit diagram of Z parameter,
+From equation (i) & (ii),
+Case (i) When output port is open circuit, i.e. I2 = 0,
+V
+=
+= Driving point input impedance ()
+Z
+1
+11
+I
+1
+=
+0
+I
+2
+V
+=
+= Transfer output impedance ()
+Z
+2
+21
+I
+1
+=
+0
+I
+2
+Case (ii) When input port is open circuit, i.e. I1 = 0,
+V
+=
+= Transfer input impedance ()
+Z
+1
+12
+I
+2
+=
+0
+I
+1
+V
+=
+= Driving point output impedance ()
+Z
+2
+22
+I
+2
+=
+0
+I
+1
+Equation (i) & (ii) can be written in the matrix form,
+
+
+
+
+
+
+V
+Z
+Z
+I
+=
+1
+11
+12
+1
+
+
+
+
+
+
+V
+Z
+Z
+I
+
+
+
+
+
+
+2
+21
+22
+2
+
+
+
+2 1
+2 2
+2 1
+=
+[ ]
+[ ]
+[ ]
+V
+Z
+I
+
+
+
+2 1
+2 2
+2 1
+
+
+Z
+Z
+= 
+11
+12
+[ ]
+Z
+
+
+2 2
+Z
+Z
+
+
+21
+22
+=
+Z
+Z
+Condition for Symmetry:
+11
+22
+=
+Z
+Z
+Condition for Reciprocity:
+12
+21
+Z-parameter is referred as open circuit impedance parameter.
+Standard Z Parameter Expression for T Network:
++
+
+
+Z
+Z
+Z
+= 
+1
+2
+2
+[ ]
+Z
+Hence,
+
++
+Z
+Z
+Z
+
+
+2
+2
+3
+Standard Z Parameter Expression for Single Series and Shunt Element:
+(i)
+(ii)
+
+
+
+
+
+
+Z
+Z
+= 
+= 
+[ ]
+Z
+[ ]
+Z
+
+
+Z
+
+
+Z
+
+
+
+
+Standard Z Parameter Expression for Symmetric Lattice Network :
++
+-
+
+
+Z
+Z
+Z
+Z
+1
+2
+2
+1
+
+
+2
+2
+= 
+
+[ ]
+Z
+-
++
+Z
+Z
+Z
+Z
+
+
+2
+1
+1
+2
+
+
+
+
+2
+2
+Y Parameter (Admittance Parameter)
+,
+V V ) is the independent variable, the equations of Y
+,
+I
+I ) is the dependent variable and voltage (
+In Y-parameter, current (
+1
+2
+1
+2
+- parameter can be written by,
+=
++
+I
+Y V
+Y V
+…(i)
+1
+11 1
+12 2
+=
++
+I
+Y V
+Y V
+…(ii)
+2
+21 1
+22 2
+Circuit diagram of Y parameter,
+From equation (i) & (ii),
+Case (i) When output port is short circuit, i.e. V2 = 0,
+I
+=
+=
+Y
+1
+Driving point input admittance (
+)
+11
+V
+1
+=
+0
+V
+2
+I
+=
+=
+Y
+2
+Transfer output admittance (
+)
+21
+V
+1
+=
+0
+V
+2
+Case (ii) When input port is short circuit, i.e. V1 = 0,
+I
+=
+=
+Y
+1
+Transfer input admittance (
+)
+12
+V
+2
+=
+0
+V
+1
+I
+=
+=
+Y
+2
+Driving point output admittance (
+)
+22
+V
+2
+=
+0
+V
+1
+Equation (i) & (ii) can be written in the matrix form,
+
+
+
+
+
+
+I
+Y
+Y
+V
+=
+1
+11
+12
+1
+
+
+
+
+
+
+I
+Y
+Y
+V
+
+
+
+
+
+
+2
+21
+22
+2
+
+
+
+2 1
+2 2
+2 1
+
+
+
+=
+I
+Y
+V
+
+
+
+2 1
+2 2
+2 1
+
+
+Y
+Y
+
+= 
+11
+12
+Y
+
+
+Y
+Y
+2 2
+
+
+21
+22
+=
+Y
+Y
+Condition for Symmetry:
+11
+22
+=
+Y
+Y
+Condition for Reciprocity:
+12
+21
+Relationship between Z and Y Parameter:
+The relation between Z and Y parameter is given by,
+[ ] [ ]-
+=
+1
+Z
+Y
+[ ] [ ]-
+=
+1
+Y
+Z
+Standard Y Parameter for -Network:
++
+-
+
+
+Y
+Y
+Y
+
+= 
+1
+2
+2
+Y
+Hence,
+
+-
++
+
+Y
+Y
+Y
+2 2
+
+
+2
+2
+3
+Standard Y Parameter for Single Series and Shunt Element:
+(i)
+(ii)
+-
+
+
+
+
+
+
+1/
+1/
+Z
+Z
+2 2
+= 
+= 
+Y
+Y
+
+
+-
+
+
+
+1/
+1/
+Z
+Z
+
+
+
+
+h-parameter (Hybrid Parameter)
+,
+V I are the dependent variables and
+,
+I V are the independent variables, the equations of h - parameter can
+In h-parameter,
+1
+2
+1
+2
+be written by,
+=
++
+V
+h I
+h V
+…(i)
+1
+11 1
+12 2
+=
++
+I
+h I
+h V
+…(ii)
+2
+21 1
+22 2
+Circuit diagram of h-parameter,
+Case (i) When output port is short circuit, i.e. V2 = 0,
+V
+=
+=
+Input impedance ()
+h
+1
+11
+I
+1
+=
+0
+V
+2
+I
+=
+=
+h
+2
+Forward current gain
+21
+I
+1
+=
+0
+V
+2
+Case (ii) When input port is open circuit, i.e. I1 = 0,
+V
+=
+=
+h
+1
+Reverse voltage gain
+12
+V
+2
+=
+0
+I
+1
+I
+=
+=
+h
+2
+Output admittance (
+)
+22
+V
+2
+=
+0
+I
+1
+Equation (i) & (ii) can be written in the matrix form,
+
+
+
+
+
+
+V
+h
+h
+I
+=
+1
+11
+12
+1
+
+
+
+
+
+
+I
+h
+h
+V
+
+
+
+
+
+
+2
+21
+22
+2
+
+
+
+2 1
+2 2
+2 1
+Condition of reciprocity and symmetricity in h-parameter is:
+= -
+h
+h
+Reciprocity:
+12
+21
+=
+1
+h
+Symmetricity:
+h-Parameter in Terms of Z and Y Parameter:
+Sr.
+Z-Parameter
+Y-Parameter
+h-parameter
+V
+I
+V
+1
+=
+=
+=
+=
+Z
+Y
+h
+1
+1
+1
+1.
+11
+11
+11
+I
+V
+I
+Y
+1
+1
+1
+11
+=
+=
+=
+0
+I
+0
+V
+0
+V
+2
+2
+2
+V
+V
+Z
+I
+=
+=
+=
+=
+Z
+h
+Y
+1
+1
+12
+1
+2.
+12
+12
+12
+I
+V
+Z
+V
+2
+2
+22
+2
+=
+=
+=
+0
+I
+0
+I
+0
+V
+1
+1
+1
+I
+V
+I
+Y
+=
+=
+=
+=
+Y
+Z
+h
+2
+2
+2
+21
+3.
+21
+21
+21
+V
+I
+I
+Y
+1
+1
+1
+11
+=
+=
+=
+0
+V
+0
+I
+0
+V
+2
+2
+2
+I
+I
+V
+1
+=
+=
+=
+=
+Y
+h
+Z
+2
+2
+2
+4.
+22
+22
+22
+V
+V
+Z
+I
+2
+2
+22
+2
+=
+=
+=
+0
+V
+0
+I
+0
+I
+1
+1
+1
+g-Parameter
+,
+I V are the dependent variables and
+,
+V I are the independent variables, the equations of g -
+In g-parameter,
+1
+2
+1
+2
+parameter can be written by,
+=
++
+I
+g V
+g I
+…(i)
+1
+11 1
+12
+2
+=
++
+…(ii)
+V
+g V
+g I
+2
+21 1
+22
+2
+Circuit diagram of g parameter,
+Case (i) When output port is open circuit, i.e. I2 = 0,
+I
+=
+=
+Input
+g
+1
+admittance (
+)
+11
+V
+1
+=
+0
+I
+2
+V
+=
+=
+g
+2
+Forward voltage gain
+21
+V
+1
+=
+0
+I
+2
+Case (ii) When input port is short circuit, i.e. V1 = 0,
+I
+=
+=
+g
+1
+Reverse current gain
+12
+I
+2
+=
+0
+V
+1
+V
+=
+=
+impedance ()
+Output
+g
+2
+22
+I
+2
+=
+0
+V
+1
+Equation (i) & (ii) can be written in the matrix form,
+
+
+
+
+
+
+I
+g
+g
+V
+=
+1
+11
+12
+1
+
+
+
+
+
+
+V
+g
+g
+I
+
+
+
+
+
+
+2
+21
+22
+2
+
+
+
+2 1
+2 2
+2 1
+Relationship between h and g Parameter:
+The relation between h and g parameter is given by,
+g -
+=
+1
+[ ] [ ]
+h
+h -
+=
+1
+[ ] [ ]
+g
+=
+1
+g
+Condition for Symmetry:
+= -
+g
+g
+Condition for Reciprocity:
+12
+21
+ABCD Parameter (Transmission Parameter)
+-
+,
+V I are the dependent variable and
+,
+V
+I
+In ABCD-parameter,
+is the independent variable, the equations of
+1
+1
+2
+2
+ABCD - parameter can be written by,
+=
+-
+V
+AV
+BI
+…(i)
+1
+2
+2
+=
+-
+I
+CV
+DI
+…(ii)
+1
+2
+2
+Circuit diagram of T parameter cannot be drawn as both dependent variables are at input port.
+Case (i) When output port is open circuit, i.e. I2 = 0,
+V
+=
+A
+1
+= Reverse voltage gain
+V
+2
+=
+0
+I
+2
+I
+=
+C
+1
+= Transfer admittance (
+)
+V
+2
+=
+0
+I
+2
+Case (ii) When output port is short circuit, i.e. V2 = 0,
+-
+V
+=
+= Transfer impedance ()
+B
+1
+I
+2
+=
+0
+V
+2
+-
+I
+=
+D
+1
+= Reverse current gain
+I
+2
+=
+0
+V
+2
+Equation (i) & (ii) can be written in the matrix form,
+
+
+
+
+
+
+V
+V
+A
+B
+=
+1
+2
+
+
+
+
+
+
+-
+I
+I
+C
+D
+
+
+
+
+
+
+1
+2
+
+
+
+2 2
+2 1
+2 1
+=
+Condition for Symmetry: A
+D
+-
+=
+1
+AD
+BC
+Condition for Reciprocity:
+Inverse ABCD or Inverse T Parameter ([ABCD]-1/[T]-1)
+-
+,
+V I are the dependent variable and
+,
+V
+I
+In inverse ABCD-parameter,
+is the independent variable, the equations of
+2
+2
+1
+1
+inverse ABCD - parameter can be written by,
+=
+-
+V
+aV
+bI
+…(i)
+2
+1
+1
+=
+-
+I
+cV
+dI
+…(ii)
+2
+1
+1
+Case (i) When input port is open circuit, i.e. I1 = 0,
+V
+=
+a
+2
+= Forward voltage gain
+V
+1
+=
+0
+I
+1
+I
+=
+c
+2
+= Transfer admittance (
+)
+V
+1
+=
+0
+I
+1
+Case (ii) When input port is short circuit, i.e. V1 = 0,
+V
+= -
+b
+2
+= Transfer impedance ()
+I
+1
+=
+0
+V
+1
+I
+= -
+d
+2
+= Forward current gain
+I
+1
+=
+0
+V
+1
+Equation (i) & (ii) can be written in the matrix form,
+
+
+
+
+
+
+V
+V
+a
+b
+=
+2
+1
+
+
+
+
+
+
+-
+I
+I
+c
+d
+
+
+
+
+
+
+2
+1
+
+
+
+2 2
+2 1
+2 1
+=
+Condition for Symmetry: a
+d
+-
+=
+1
+ad
+bc
+Condition for Reciprocity:
+Interconnection of Two Port Network
+1.
+Series - series Connection:
++
++
+
+
+
+
+
+
+
+=
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+=
++
+11
+11
+12
+12
+11
+12
+11
+12
+a
+b
+a
+b
+a
+a
+b
+b
+11
+12
+
+
+
+
+
+
+
+
++
++
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+
+
+
+
+
+
+
+
+21
+21
+22
+22
+21
+22
+21
+22
+a
+b
+a
+b
+a
+a
+b
+b
+21
+22
+=
++
+[ ] [ ]
+[ ]
+Z
+Z
+Z
+a
+b
+In case of series - series connection individual Z parameters are added. Care should be taken for series connection that
+some current should leave from second terminal of input and output port.
+2.
+Parallel - parallel Connection:
++
++
+
+
+Y
+
+
+
+
+
+
+Y
+Y
+Y
+Y
+Y
+Y
+Y
+Y
+Y
+11
+=
+=
++
+11
+11
+12
+12
+11
+12
+11
+12
+a
+b
+a
+b
+a
+a
+b
+b
+12
+
+
+
+
+
+
+
+
++
++
+Y
+Y
+Y
+Y
+Y
+Y
+Y
+Y
+Y
+Y
+
+
+
+
+
+
+
+
+21
+21
+21
+22
+22
+21
+22
+21
+22
+a
+b
+a
+b
+a
+a
+b
+b
+22
+=
++
+[ ] [ ]
+[ ]
+Y
+Y
+Y
+a
+b
+In case of parallel - parallel connection individual Y parameters are added.
+3.
+Series Parallel Connection:
++
++
+
+
+
+
+
+
+
+=
+h
+h
+h
+h
+h
+h
+h
+h
+h
+h
+=
++
+11
+11
+12
+12
+11
+12
+11
+12
+a
+b
+a
+b
+a
+a
+b
+b
+11
+12
+
+
+
+
+
+
+
+
++
++
+h
+h
+h
+h
+h
+h
+h
+h
+h
+h
+
+
+
+
+
+
+
+
+21
+21
+22
+22
+21
+22
+21
+22
+a
+b
+a
+b
+a
+a
+b
+b
+21
+22
+=
++
+[ ] [ ]
+[ ]
+h
+h
+h
+a
+b
+In case of series - parallel connection individual h parameters are added.
+4.
+Parallel Series Connection :
++
++
+
+
+
+
+
+
+
+=
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+=
++
+11
+11
+12
+12
+11
+12
+11
+12
+a
+b
+a
+b
+a
+a
+b
+b
+11
+12
+
+
+
+
+
+
+
+
++
++
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+
+
+
+
+
+
+
+
+21
+21
+22
+22
+21
+22
+21
+22
+a
+b
+a
+b
+a
+a
+b
+b
+21
+22
+=
++
+[ ] [ ]
+[ ]
+g
+g
+g
+a
+b
+In case of parallel - series connection individual g parameters are added.
+5.
+Cascade Connection :
+
+
+
+
+= 
+A
+B
+A
+B
+A
+B
+a
+a
+b
+b
+
+
+
+
+C
+D
+C
+D
+C
+D
+
+
+
+
+
+a
+a
+b
+b
+=
+[
+] [
+] [
+]
+ABCD
+ABCD
+ABCD
+a
+b
+In case of cascade connection individual T parameters matrix are multiplied.
+Conclusion :
+Interconnection of two port network
+Equivalent parameter
+=
++
+[ ] [ ]
+[ ]
+Z
+Z
+Z
+Series connection
+a
+b
+=
++
+[ ] [ ]
+[ ]
+Y
+Y
+Y
+Parallel connection
+a
+b
+=
++
+[ ] [ ]
+[ ]
+h
+h
+h
+Series - parallel connection
+a
+b
+=
++
+[ ] [ ]
+[ ]
+g
+g
+g
+Parallel - series connection
+a
+b
+=
+[ ] [ ] [ ]
+T
+T
+T
+Cascade connection
+a
+b
+❑❑❑
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p024_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p024_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p025_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p026_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p026_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p026_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p026_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p027_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p028_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p028_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p028_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p028_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p029_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p032_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p032_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p032_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p033_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p033_fig_2.png}\end{center}
+
+\subsection*{3.1. Thevenin's Theorem}
+Thevenin's theorem states that a linear two terminal circuit can be replaced by an equivalent circuit consisting of a voltage
+V (Thevenin's voltage) in series with a resistance
+R (Thevenin's resistance).
+source
+th
+th
+Fig.(a) General network
+Fig.(b) Thevenin's equivalent
+V
+=
+I
+th
++
+R
+R
+th
+L
+Case 1 :
+Circuit having only independent sources
+Calculate the thevenin's resistance at load terminals by replacing all independent voltage sources by short circuit
+or by their internal resistance and all independent current sources by open circuit or by their internal resistances.
+=
+R
+R
+th
+eq
+Case 2 : Circuit having only dependent sources
+By Keeping unchanged dependent sources
+V
+=
+R
+dc
+th
+I
+dc
+V = Value of voltage source applied across load terminals
+where,
+dc
+= Direct current supplied by DC voltage source
+I
+dc
+In this case, put thevenin's voltage,(Vth)=0. (due to absence of independent source).
+Example:
+V
+=
+I
+Th
+AB
++
+R
+R
+Th
+L
+
+V
+R
+=
+=
+V
+I
+R
+Th
+L
+AB
+AB
+L
++
+R
+R
+Th
+L
+Case 3 : Circuit having dependent as well as independent sources
+Calculate the thevenin's resistance at load terminals by replacing all independent voltage sources by short circuit or
+by their internal resistance and all independent current sources by open circuit or by their internal resistances.
+V
+=
+R
+dc
+th
+I
+dc
+V = Value of DC voltage applied across load terminals
+where,
+dc
+= Direct current supplied by DC voltage source
+I
+dc
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p034_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p034_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p035_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p035_fig_1.png}\end{center}
+
+\subsection*{3.2. Norton's Theorem}
+NI (Norton's current)
+Norton's theorem states that a linear two terminal circuit can be replaced by an equivalent current source
+R (Norton's resistance).
+in parallel with a resistance
+N
+Fig.(a) General network
+Fig.(b) Norton's equivalent
+(
+)
+(
+)
+Z
+or
+V
+V
+or
+I
+I
+Relation between
+,
+and
+th
+OC
+th
+SC
+N
+V
+V
+V
+=
+
+=
+=
+I
+Z
+OC
+OC
+th
+SC
+th
+Z
+I
+I
+th
+SC
+N
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p035_fig_3.png}\end{center}
+
+\subsection*{3.2.1. Maximum Power Transfer Theorem}
+R is given by,
+Power dissipated to load as a function of
+L
+LP
+P
+max
+R
+R
+th
+L
+Maximum power transferred to the load is given by,
+2
+2
+V
+V
+=
+=
+P
+th
+th
+L
+4
+4
+R
+R
+th
+L
+
+
+=
+R
+R
+th
+L
+Maximum Power Transfer:
+2
+V
+=
+DC 
+th
+P
+max
+4
+R
+th
+=
+,
+R
+R
+R varying
+- 
+if
+L
+th
+L
+=
+0,
+R
+R constant
+R vary
+- 
+if
+th
+L
+th
+AC 
+* ,
+=
+=
+= -
+,
+Z
+Z
+R
+R
+X
+X
+Case 1 :
+L
+S
+L
+th
+th
+L
+\to
+R is variable, then
+X
+Case 2 :
+If only
+constant
+L
+L
+=
++
++
+2
+2
+(
+)
+(
+)
+R
+R
+X
+X
+L
+th
+L
+th
+
+2
+V
+R
+=
+th
+L
+P
+Then
+max
++
++
++
+2
+2
+(
+)
+(
+)
+R
+R
+X
+X
+th
+L
+th
+L
+=
+=
+R is variable (
+0) or
+X
+Z
+R
+Case 3 :
+If
+L
+L
+L
+L
+=
+=
++
+2
+2
+R
+Z
+R
+X
+L
+S
+th
+th
+
+2
+V
+R
+=
+th
+L
+P
+Then,
+max
++
++
+2
+2
+(
+)
+R
+R
+X
+L
+th
+th
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p036_fig_1.png}\end{center}
+
+\subsection*{3.3. Superposition Theorem}
+Superposition theorem states that in any linear bilateral network containing two or more independent sources, the resultant
+current or voltage in any branch is the algebraic sum of currents or voltages caused by each independent source acting along
+with all are other independent sources being replaced by their internal resistances.
+Note:
+1. This Theorem is not valid for Non-linear quantities.
+(
+)
+2
+=
++
+P
+P
+P
+2.
+1
+2
+The dissipation of total power across any load,when two sources are working simultaneously.
+
+\subsection*{3.4. Reciprocity Theorem}
+Reciprocity theorem states that in any linear bilateral network, if a source produces a certain current in any other branch, then
+the same source acting on the second branch produces the same current in the first branch.
+V
+V
+=
+1
+2
+I
+I
+1
+2
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p037_fig_1.png}\end{center}
+
+\subsection*{3.5. Tellegen's Theorem}
+Tellegen's theorem states that an instantaneous power in an electrical network is zero.
+Mathematically it is given by,
+n
+
+=
+0
+P
+K
+=
+1
+K
+n
+
+=
+0
+V I
+K
+K
+=
+1
+K
+We point out it as Power Conservation theorem.
+
+\subsection*{3.6. Millman's Theorem}
+Millman's theorem states that a number of voltage sources with internal resistance connected in parallel can be replaced by a
+single equivalent voltage source V in series with equivalent resistance R.
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p038_fig_1.png}\end{center}
+
+\subsection*{3.6.1. Dual of Millman's Theorem}
+Dual of Millman's theorem state that a number of current sources with internal resistance connected in series can be replaced
+by a single equivalent current source in parallel with resistance.
+❑❑❑
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p038_fig_2.png}\end{center}
+
+\subsection*{4.1. Introduction}
+- 
+Transient analysis is the analysis of the circuits during the time it changes from one steady-state condition to another
+steady-state condition
+- 
+The transient analysis will reveal how the currents and voltages are changing during the transient period.
+- 
+Transient will occur when at least one energy storage element is present in circuit.
+
+\subsection*{4.2. Common Aspects of RC and RL Circuits}
+While doing transient analysis on simple RC and RL circuits, we need remember two facts:
+1. The voltage across a capacitor as well as the current in an inductor cannot have a discontinuity i.e. the capacitor voltage
+=
+v
+v
+must be continuous at time t = 0 and hence
+and the inductor current must be continuous at time t = 0
+-
++
+C(0 )
+C(0 )
+=
+i
+i
+and hence
+.
+-
++
+L(0 )
+L(0 )
+2. With DC excitation, at a steady state, the capacitor will act as an open circuit and the inductor will act as a short circuit.
+
+\subsection*{4.2.1 Time Constant}
+It is the time required for the response to delay by a factor 1/e or 36.8% of its initial value. It is represented by \tau .
+=
+RC
+- 
+For a RC circuit,
+L
+=
+- 
+For a RL circuit,
+R
+R is the Thevenin resistance across inductor or capacitor terminals.
+
+\subsection*{4.2.2 General Method of Analysis}
+( )
+( )
+( )
+( )
+(
+)
+
+
+
+--
++
+0 /
+t t
+
+
+=
++
+-
+
+,
+0
+x t
+x
+x t
+x
+e
+t
+
+
+0
+=
+t
+t
+If switching is done at
+,
+0
+( )
+( )
++
+=
+=
+Initial value of
+at
+x t
+x t
+t
+t
+0
+0
+( )
+( )
+
+
+=
+=
+Final value of
+at
+x
+x t
+t
+Follow these steps to solve numerical:
+Step 1: Choose any voltage and current in the circuit which has to be determined.
+=
+t
+t
+Step 2: Assume circuit has reached steady state before switch was thrown at
+.
+0
+=
+t
+t
+Step 3: Draw the circuit at
+with capacitor replaced by open circuit and inductor replaced by short circuit. Solve for
+0
+( )
+V t- and ( )
+t -.
+Li
+0
+c
+0
+Step 4: Voltage across capacitor and inductor current cannot change instantaneously,
+( )
+( )
+( )
++
+-
+=
+=
+V t
+V t
+V t
+0
+0
+0
+c
+c
+c
+( )
+( )
+( )
++
+-
+=
+=
+i
+t
+i
+t
+i
+t
+0
+0
+0
+L
+L
+L
+t+
+=
+t
+Step 5: Draw the circuit for
+with switches in new position.
+0
+( )
+( )
+-
++
+=
+v
+v
+t
+t
+Step 6: Replace a capacitor with a voltage source of value
+and inductor with a current source of value
+0
+0
+c
+c
+. Solve for initial value of variable ( )
+( )
+( )
+x t+ .
++
+-
+=
+i
+t
+i
+t
+0
+0
+L
+L
+0
+, in a similar manner as step- 2 and calculate ( )
+
+=
+Step 7: Draw the circuit for t
+x . Calculate time constant of circuit
+
+
+=
+=
+C or
+/
+R
+L R
+Step 8:
+th
+th
+Step 9: Substitute all value to calculate ( )
+x t .
+
+\subsection*{4.3. Source Free RC Circuit}
+A source free RC circuit occurs when its DC source is suddenly disconnected. The energy already stored in the capacitor
+is released to the resistors.
+R
+R
+S1
+V
+S2
+V
+C
+ic
+C
+(a) (b)
+State variable = V
+Let,
+V(0) = V0
+Apply KCL in Fig (b)
+
+
+dV
+V + C
+c
+=
+0
+
+
+R
+dt
+
+
+
+
+dV
+V
+c
+= -
+C dt
+
+R
+
+
+dV
+dt
+
+
+c
+= -
+dt
+RC
+t
+= -
++
+ln(V)
+ln(A)
+RC
+
+= -
+V
+t
+c
+ln
+
+
+A
+RC
+
+
+-t/RC
+=
+V (t)
+Ae
+c
+
+V = V
+A=V
+0
+0
+-
+/
+V e t RC
+=
+V (t)
+But at t = 0,
+c
+0
+
+
+
+
+, circuit will be in steady state. Sometimes 4 is also considered
+5
+t
+5
+t
+for
+, circuit will be in transient state and for
+as settling time.
+V(t)
+Initial value
+0.367%
+Final value
+0.135%
+f
+
+3
+2
+Expression for current through capacitor,
+dV
+d
+(
+)
+-t/RC
+i = C
+= C
+V e
+C
+c
+0
+dt
+dt
+
+
+V
+( )
+
+-
+= -
+/
+t
+A
+i t
+e
+0
+
+c
+R
+
+
+-t/\tau
+V (t) = V e
+V
+and
+R
+0
+i (t)
+C
+t
+0
+-V /R
+0
+
+\subsection*{4.3.1 RC Circuit with Source:}
+S long enough so that
+Again, consider the circuit shown in below Figure. Let us say that the switch was in position
+2
+( )
+=
+=
+cv
+t
+0
+0
+and ic(t)
+i.e. all the energy in the capacitor is dissipated and the circuit is at rest. Now, the switch is moved to
+1S .
+position
+R
+R
+S1
+V
+S2
+V
+C
+ic
+C
+V
+(
+)
+(
+)
++
+-
+=
+=
+v
+0
+v
+0
+0
+c
+c
+The voltage through the capacitor is calculated as:
+
+
+1
+-RC
+t
+
+
+=
+v (t)
+V 1 - e
+c
+
+
+
+
+The current through the capacitor is calculated as:
+1 t
+dv
+V
+-
+( )
+=
+=
+i
+t
+C dt
+R e
+C
+RC
+C
+i (t)
+v (t)
+C
+C
+V
+V/R
+0.632V
+t
+t
+
+0
+0
+
+\subsection*{4.4 Source Free RL Circuit}
+A source free RL circuit occurs when its dc source is suddenly disconnected. The energy already stored in the inductor is
+released to the resistors.
+R
+R
+S1
+S1
+V
+S2
+S2
+V
+L
+iLiL
+L
+(a)
+(b)
+Let,
+i(0) = i0
+Apply KVL, in Fig (b)
+di
+dt =
+iR+ L
+0
+di
+dt = -
+L
+iR
+
+
+di
+R
+
+
+= -
+dt
+
+i
+L
+
+
+
+i = I
+A = I
+0
+0
+But at t = 0,
+( )
+e-
+=
+/( / )
+t
+L R
+i t
+I
+A
+0
+L
+=
+(Time constant of R-L Circuit)
+R
+
+\subsection*{4.4.1 With Source}
+Consider the circuit shown in Fig After the circuit has attained the steady state with the switch in position 𝑆2, the switch
+is moved to position 𝑆1 at time 𝑡= 0. We like to find the inductor current for time 𝑡> 0.
+R
+R
+S1
+S1
+V
+S2
+S2
+L
+V
+L
+iLiL
+The current through the capacitor is calculated as:
+
+
+R
+V
+( )
+-
+t
+-
+i
+t =
+1 e
+
+
+L
+L
+R
+
+
+The voltage through the capacitor is calculated as:
+R
+di
+-
+t
+=
+=
+L
+v (t)
+L
+Ve
+L
+dt
+
+\subsection*{4.5. Comparison Table}
+RC Circuit
+RL Circuit
+L
+=
+1.
+(Time constant)
+1. \tau = RC (Time constant)
+R
+2. With DC, at steady state inductor acts as short
+2. With DC, at steady state capacitor acts as open
+circuit
+circuit
+3. If iL(0)  0; iL(\infty ) = 0 Then
+3. If vC(0)  0; vC(\infty ) = 0 Then
+R
+1 t
+-
+( )
+( )
+t
+-
+( )
+( )
+=
+L 0
+i
+t
+i
+e
+=
+L
+C 0
+v
+t
+v
+e
+RC
+L
+C
+4. If iL(0) = 0; iL(\infty )  0 Then
+4. If vC(0) = 0; vC(\infty )  0 Then
+1 t
+R
+-
+-
+( )
+( )
+( )
+( )
+t
+=
+
+=
+
+v
+t
+v
+e
+i
+t
+i
+e
+RC
+L
+C
+C
+L
+L
+5. If iL(0)  0; iL(\infty )  0 Then
+5. If vC(0)  0; vC(\infty )  0 Then
+
+
+
+
+1 t
+R
+-
+-
+( )
+( )
+( )
+( )
+( )
+( )
+( )
+( )
+t
+=
+-
+
+
++ 
+=
++
+
+
+-
+v
+t
+v
+v
+v
+0
+e
+i
+i
+i
+0
+t
+i
+e
+RC
+L
+
+
+
+C
+C
+C
+C
+C
+C
+C
+C
+
+
+
+
+
+\subsection*{4.6. Series RLC Circuit}
+Without source:
+The voltage across Capacitor in the circuit shown below can be given as;
+0
+1
+
+=
+V(0)
+i(t)dt = V
+0
+C -
+i(t)
+Characteristic equation of series RLC circuit is given as:
+R
+1
+2
+s +
+s +
+= 0
+L
+LC
+2
+
+
+R
+R
+1
+= -
++
+-
+S
+
+
+1
+2L
+2L
+LC
+
+
+2
+
+
+R
+R
+1
+= -
+-
+-
+S
+
+
+2
+2L
+2L
+LC
+
+
+2
+2
+S , S = - \alpha \pm \alpha
+\omega ;
+-
+1
+2
+0
+R
+1
+\alpha =
+; \omega =
+0
+2L
+LC
+
+
+
+1.
+If
+roots are real and unequal (over-damped),
+0
+( )
+2s t
+s t
+i t = A e + Be
+1
+
+
+=
+2.
+If
+roots are real and equal (critically damped),
+0
+( ) (
+)
+i t = A + Bt e 
+- t
+
+
+
+3.
+If
+, roots are complex conjugate (under damped),
+0
+( )
+(
+)
+
+- t
+i t = e
+Acos\omega t + Bsin\omega t
+d
+d
+2
+2
+\omega = \omega - \alpha
+d
+0
+With a source:
+(
+)
+( )
+(
+)
++
+
+2s
+s
+t
+t
+v t = V
+A e + Be
+Over-damped
+1
+s
+( )
+(
+)
+
++
+
+- t
+( ritically damped)
+v t = V
+A + Bt e
+C
+s
+( )
+(
+)
+
+
+- t
+v t = V + e
+Acos\omega t + Bsin\omega t
+(Underdamped)
+s
+d
+d
+
+\subsection*{4.7 Parallel RLC Circuit}
+Without source:
+0
+1
+
+=
+i(0)
+v(t)dt
+L -
+Characteristic equation of parallel RLC circuit is given as:
+1
+1
+2
+s +
+s +
+= 0
+RC
+LC
+2
+2
+S , S = - \alpha \pm \alpha
+\omega ;
+-
+1
+2
+0
+1
+1
+\alpha =
+; \omega =
+0
+2RC
+LC
+
+
+
+1.
+If
+roots are real and unequal (over-damped),
+0
+( )
+2s t
+s t
+v t = A e + Be
+1
+
+
+=
+2.
+If
+roots are real and equal (critically damped),
+0
+( ) (
+)
+v t = A + Bt e 
+- t
+
+
+
+3.
+If
+, roots are complex conjugate (under damped),
+0
+( )
+(
+)
+
+- t
+v t = e
+Acos\omega t + Bsin\omega t
+d
+d
+2
+2
+\omega = \omega - \alpha
+d
+0
+With step input:
+(
+)
+( )
+(
+)
++
+
+2s
+s
+t
+t
+i t = I
+A e + Be
+Over-damped
+1
+s
+( )
+(
+)
+
++
+
+- t
+(Critically damped)
+i t = I
+A + Bt e
+s
+( )
+(
+)
+
+
+- t
+i t
+= I + e
+Acos\omega t + Bsin\omega t
+(Underdamped)
+s
+d
+d
+
+\subsection*{4.8 Representation of Circuit Elements in s-domain}
+Resistor:
+i(t)
+I s
+( )
++
++
+R
+R
+v(t)
+V(s)
+-
+-
+Time domain
+s-domain
+1.
+In Time domain V(t) = R.i(t)
+2.
+In s-domain V(s) = R.I(s)
+Inductor 'L' with initial current 'I0'
+In time domain:
+i(t)
+i(t)
+I0
++
++
+v(t)
+L
+v(t)
+L
+I0
+-
+-
+In frequency domain:
+I
+V(s)
+V(s) = sLI(s) - LI
+or
+I(s) =
++
+0
+0
+sL
+s
+Capacitor 'C' with initial Voltage 'V0'
+In time domain:
+In frequency domain:
+V
+I(s)
+I(s) = sCV(s) - CV
+or
+V(s) =
++
+0
+0
+sC
+s
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p046_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p046_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p046_fig_3.png}\end{center}
+
+\subsection*{4.9 Transient Analysis using Laplace Transform}
+Laplace Transform Method:
+Step 1: Choose any voltage and current in the circuit which has to be determined.
+=
+t
+t
+Step 2: Assume circuit has reached steady state before switch was thrown at
+.
+0
+=
+t
+t
+Step 3: Draw the circuit at
+with capacitor replaced by open circuit and inductor replaced by short circuit. Solve for
+0
+( )
+V t- and ( )
+t -.
+Li
+0
+c
+0
+Step 4: Laplace-transform a circuit, including components with non-zero initial conditions.
+Step 5: Analyze a circuit in the s-domain and Check the s-domain answers using the initial value theorem (IVT) and final
+value theorem (FVT).
+Step 6: Inverse Laplace-transform the result to get the time domain solutions.
+Following equations can be used to find response of RL and RC circuits after switching:
+t =
+0
+1.
+If the switching occurs at
+.
+( )
+( )
+( )
+( )
+e-
+e-
+=
++
+-
+
+=
++
+-
+
+
+
+
+
+/
+t
+/
+t
+( )
+(0)
+i t
+i
+i
+i
+( )
+(0)
+v t
+v
+v
+v
+
+
+
+
+=
+t
+t
+2.
+If the switching occurs at
+.
+0
+(
+)
+( )
+( )
+--
+
+( )
+( )
+(
+)
+0 /
+t t
+=
++
+-
+
+
+
+--
+
+0 /
+t t
+=
++
+-
+
+
+
+( )
+( )
+v t
+v
+v t
+v
+e
+( )
+( )
+i t
+i
+i t
+i
+e
+
+
+
+
+0
+0
+
+\subsection*{4.10. Limitations of Transient Equation}
+1. It is not applicable in circuits having two energized capacitors in series.
+2. It is not applicable in circuits having two energized inductors in parallel.
+3. If time dependent source is present in the circuit then transient equation is not applicable.
+4. For inductor or capacitor if excitation is impulse signal then transient equation is not applicable.
+5. If the source is sinusoidal in nature, transform domain approach is not valid.
+-
++
+=
+=
+= :
+0 ,
+0 &
+t
+t
+t
+Behavior of R, L and C at
+❑❑❑
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p047_fig_1.png}\end{center}
+
+\subsection*{5.1. Introduction}
+- 
+When we apply sinusoidal across any reactive network or complex network, then all responses either current or voltage
+are referred as sinusoidal steady state response or steady state response or sinusoidal response.
+- 
+These is no concept of open circuit and short circuit for sinusoidal input.
+- 
+In case of dc source, at steady state, capacitor is replaced by open circuit and inductor is replaced by short circuit.
+- 
+The sinusoidal varying voltage can be written as,
+=
++
+( )
+cos(
+)
+V t
+V
+t
+m
+- 
+To aid discussion of the parameters of the sinusoidal voltage equation, below is the figure.
+V = Amplitude
+where,
+m
+= Phase angle
+
+2
+= Angular frequency which is related to time period T as
+=
+changes 2radians (
+0
+360 )
+t
+. The argument
+T
+in one period.
+Example : Series RL circuit,
+
+
+
+L
+-
+1
+-
+cos
+tan
+V
+
+
+R
+m
+-
+t
+R
+
+
+( )
+[Transient response, dies out as t \to ]
+= -
+L
+i
+t
+e
+tr
+2
+2 2
++ 
+R
+L
+-
+
+
+V
+L
+( )
+1
+m
+[Steady state response, lasts even t \to ]
+= -
++ -
+2 2 cos
+tan
+i
+t
+t
+
+
+ss
+R
+
+
+2
++ 
+R
+L
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p048_fig_1.png}\end{center}
+
+\subsection*{5.2. Phasor}
+The phasor is a constant complex number that carries the amplitude and phase angle information of a sinusoidal function.
+A sinusoidal function can be represented by the real part of a phasor times the "Complex carrier".
+
+
+
+
++
+
+
++=
+=
+(
+)
+j
+t
+j
+j t
+cos(
+)
+Re
+Re (
+)
+V
+t
+V
+e
+V e
+e
+m
+m
+m
+
+
+V e 
+=
+j t
+Re
+
+
+
+
+
+
+Phasor Carrier
+(i) Polar form
+
+=
+=
+
+j
+V
+V e
+V
+m
+m
+(ii) Rectangular form
+=
++
+
+cos
+sin
+V
+V
+jV
+m
+m
+H =
+2
+2
+2
+real +Img
+=
++
+
+2
+2
+2
+2
+2
+cos
+sin
+H
+V
+V
+m
+m
+=
++
+
+2
+2
+2
+2
+(cos
+sin
+)
+H
+V
+m
+=
+H
+V
+m
+Impedances of the Passive Circuit Element
+1.
+Generalize resistance to impedance.
+2.
+Impedance of R, L, C
+3.
+In phase and quadrature.
+V t to the current ( )
+i t is a real constant R.
+( )
+(i) In a resistor, the ratio of voltage
+( )
+V t
+=
+R
+…(Resistance)
+( )
+i t
+(ii) For two terminals of a linear circuit driven by sinusoidal source, the ratio of voltage phasor V to the current phasor
+I is a complex constant Z.
+Relation between i, v and Impedance of a Capacitor :
+=
++
+( )
+cos(
+)
+V t
+V
+t
+Let us take,
+m
+v
+The time 𝑡0 is referred as switching time or transient free time
+( )
+V t
+Condition of transient free
+in
+-
+L
+
+
+L
+-
+=
+1
+=
+tan
+0
+
+
+R
+
+
+R
++
+sin(
+)
+V
+t
+=
+RC
+m
+for RC circuit
+-
+-
+
+=
+1
+tan
+0
+RC
+-
+L
++
++-
+=
+sin(
+)
+V
+t
+1
+tan
+0
+t
+m
+0
+R
+-
+
+L
++
+-
+=
+cos(
+)
+V
+t
+1
+tan
+m
+2
+R
+-
+
+L
++
++-
+=
+cos(
+)
+V
+t
+1
+tan
+t
+m
+0
+2
+R
+--
+L
+1
+tan
+rad
+R
+=
+(sin excitation)
+t
+(
+)
+0
+
+/
+rad sec
+
+
+L
+-
+1
++
+-
+tan
+2
+R
+=
+t
+(cosine excitation)
+0
+
+1.
+Transient free response is only possible for ac excitation. It is not possible for dc excitation.
+Transient free response is not applicable for series RLC as well as parallel RLC network (2nd order network)
+2.
+Consider 2nd order system with complex conjugate roots 𝑠= -𝛼\pm 𝑗𝛽
+3.
+
+
+
+
+1
+
+
+
+
+V
+
+
+
+C
+( )
+-
+-
+1
+t
+m
+=
++
+
++
++ -
+-
+
+
+cos
+sin
+sin
+tan
+t
+e
+K
+t
+K
+t
+t
+L
+
+
+1
+2
+
+
+
+
+R
+2
+
+
+1
+2
++ -
+r
+T n
+a s
+ient
+R
+L
+
+
+
+C
+
+
+Stea y
+d
+t
+s ate
+For Transient part to be 0, 𝐾1 𝑐𝑜𝑠𝛽𝑡+ 𝐾2 𝑠𝑖𝑛𝛽𝑡 should be 0, which is not possible at same time because of sin and cos.
+Transient free response is possible only for series and parallel first order RL and RC circuits, with ac excitation.
+❑❑❑
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p050_fig_1.png}\end{center}
+
+\subsection*{6.1 Resonance}
+A.C Circuits made up of resistors, inductors and capacitors are said to be resonant circuits when the current drawn from the
+supply is in phase with the applied sinusoidal voltage. Then
+1.
+The resultant Reactance or Susceptance is zero.
+2.
+The circuit behaves as a resistive circuit.
+The power factor is unity.
+3.
+
+\subsection*{6.2. Series Resonance}
+Figure represents a series resonant circuit. Resonance can be achieved by
+1. Varying frequency \omega
+2. Varying the inductance L
+3. Varying the capacitance C
+The current in the circuit is
+E
+E
+=
+I =
++
+-
++
+(
+)
+R
+j X
+X
+R
+jX
+L
+C
+1
+1
+
+=
+=
+At resonance. X is zero. If 0 is the frequency at which resonance occurs, then
+or
+L
+= resonant frequency.
+0
+0
+
+C
+LC
+0
+V
+=
+I
+The current at resonance is m
+= maximum current.
+R
+The phasor diagram for this condition is shown in Fig. (a).
+The variation of current with frequency is shown in Fig. (b).
+(a)
+(b)
+Points to be remembered:
+At Series Resonance,
+The voltage across inductor and capacitor are equal in magnitude i.e. |VL| = |VC| and 180o out of phase.
+- 
+- 
+Imaginary part of input impedance is equal to zero.
+(
+)
+= =
+|
+R Minimum
+Z
+- 
+The net impedance is Minimum i.e.
+
+in
+0
+V
+(
+)
+= =
+|
+Maximum
+I
+S
+- 
+The net current flow in the circuit is Maximum i.e.
+
+R
+0
+Impedance of a Series Resonant Circuit:
+The impedance of a series RLC circuit is given by,
+2
+
+
+1
+
+
+1
+=
++ -
+2
+=
++
+-
+Z
+R
+L
+Z
+R
+j
+L
+
+
+
+
+
+
+
+
+C
+
+
+C
+Variation of impedance with change in frequency is shown in figure below,
+Fig. Impedance vs frequency curve for series RLC circuit
+6.1.1 3dB Frequency
+The range of frequencies at which the current drawn by network becomes 0.707 or 1
+times of its maximum value.
+2
+Higher and lower 3dB cut off frequencies of series RLC circuit are given by,
+2
+
+
+1
+R
+R
+=
++
++
+rad/sec
+…(i)
+
+
+H
+
+
+2
+2
+L
+L
+LC
+2
+-
+
+
+1
+R
+R
+=
++
++
+rad/sec
+…(ii)
+
+
+L
+
+
+2
+2
+L
+L
+LC
+Quality factor (Q-factor):
+- 
+The "sharpness" of the resonance in a resonant circuit is measured quantitatively by the quality factor Q
+- 
+The Q factor is also known as the voltage amplification factor OR current amplification factor and it's value must be
+high for any tuned circuit.
+- 
+Q-factor describes the energy storage capability of inductor and capacitor in RLC network.
+Energystoredbyinductor
+Q L = 
+[ ]
+2
+Energydissipatedbyresistancepercycle
+1
+2
+
+2\pi
+LI
+0
+2
+=
+[ ]
+Q L
+2
+I R T
+0
+
+0
+2
+
+L
+1
+L
+0
+=
+=
+Q[L ]
+R
+R
+C
+Energystoredbycapacitor
+1
+L
+= 
+=
+Similarly,
+[ ]
+2
+Q C
+Energydissipatedbyresistancepercycle
+R
+C
+The relationship between bandwidth, frequency of resonance and quality factor is given by,
+
+0
+=
+Q
+BW
+Note:
+For any tuned network the Q-factor must be high and the bandwidth should be small and therefore the resistance used in
+1
+
+
+the network should be small as
+&
+Q
+BW
+R
+BW
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p051_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p052_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p052_fig_2.png}\end{center}
+
+\subsection*{6.1.2 Parallel RLC Resonance Circuit}
+The Dual of a series resonant circuit is often considered as a parallel resonant circuit and it is as shown in figure.
+Fig. A parallel resonance circuit
+The voltage across the parallel combination of RLC is given by,
+sI
+sI
+=
+V
+=
+V
+
+
+1
+1
+2
+2
+
+
+
+
+1
+1
++
+
+-
+j
+C
+
+
++ 
+-
+C
+
+
+
+
+
+
+
+R
+L
+
+
+
+
+
+R
+L
+The value of  that satisfies the condition of parallel resonance is called resonant frequency.
+1
+=
+rad/sec
+0
+LC
+=
+
+1/
+L
+C
+At resonance,
+, the admittance will be minimum and voltage will be maximum as given below,
+=
+V
+I R
+R
+s
+Fig. Voltage variation in a parallel resonant circuit
+Admittance of the parallel RLC circuit given by,
+
+
+1
+1
+=
++
+
+-
+Y
+j
+C
+
+
+
+
+
+R
+L
+From above equation, admittance is dominated by inductive term at lower frequencies and by capacitive term at higher
+frequencies. The plot of Y against frequency is shown below.
+
+
+3dB Bandwidth
+3 dB Bandwidth is given by,
+1
+1
+=
+= 
+BW
+rad/sec
+BW
+Hz
+=-
+BW
+H
+L
+RC
+2 RC
+To obtain the relationship between bandwidth and frequency of resonance, multiply equation (i) and (ii),
+1
+=
+
+.
+= 
+2
+.
+H
+L
+0
+H
+L
+LC
+=
+
+
+.
+rad/sec
+0
+H
+L
+3dB Frequencies
+Higher 3dB cut frequencies of parallel RLC circuit are given by,
+2
+
+
+1
+1
+1
+=
++
++
+rad/sec
+…(i)
+
+
+H
+
+
+2
+2
+RC
+RC
+LC
+Lower 3dB cut frequencies of parallel RLC circuit are given by,
+2
+-
+
+
+1
+1
+1
+=
++
++
+rad/sec
+…(ii)
+
+
+L
+
+
+2
+2
+RC
+RC
+LC
+3 dB Frequency in terms of bandwidth is given by
+2
+2
+
+
+
+
+BW
+BW
+BW
+BW
+=
++
++
+= -
++
++
+2
+2
+
+
+
+
+0
+H
+0
+L
+
+
+
+
+2
+2
+2
+2
+Quality factor for parallel RLC circuit:
+- 
+The "sharpness" of the resonance in a resonant circuit is measured quantitatively by the quality factor Q
+- 
+Q-factor describes the energy storage capability of inductor and capacitor in RLC network.
+I
+I
+C
+=
+=
+=
+=
+[ ]
+[ ]
+Q L
+Q C
+R
+C
+L
+I
+I
+L
+R
+R
+The relationship between bandwidth and quality factor is given by,
+
+=
+Q
+0
+Quality factor,
+BW
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p054_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p054_fig_2.png}\end{center}
+
+\subsection*{6.1.3 Resonance in Series RLC vs Parallel RLC}
+Parallel resonant circuit is the DUAL of the series resonant circuit and hence the results of parallel resonant circuit can be
+obtained just by following replacement in the results of series resonant circuit,
+1
+\to
+R
+R
+L \to C, C \to L
+The key differences between series resonance and parallel resonance are given in the following table -
+Parameters
+Series Resonance
+Parallel Resonance
+Circuit Diagram
+The impedance of a series RLC circuit
+The impedance of a parallel RLC circuit
+becomes minimum at series resonance.
+becomes maximum at parallel resonance.
+The imaginary part of the impedance is 0
+Impedance
+i.e.
+XL - XC = 0
+XL = XC
+Series resonance has maximum admittance. Parallel resonance has minimum admittance.
+The imaginary part of the impedance is 0 i.e.
+Admittance
+YL - YC = 0
+YL = YC
+Phasor
+Diagrams
+2
+2
+
+
+
+
+1
+1
+1 rad/sec
+Upper cut-off
+1 rad/sec
+R
+R
+
+=
++
++
+
+=
++
++
+
+
+
+
+H
+H
+frequency
+2
+2
+RC
+RC
+LC
+
+
+2
+2
+L
+L
+LC
+
+
+
+
+
+
+2
+2
+
+
+
+
+1
+1
+1
+1
+R
+R
+Lower cut-off
+
+
+
+
+
+= -
++
++
+= -
++
++
+rad/sec
+rad/sec
+
+
+
+
+H
+L
+
+
+
+
+frequency
+2
+2
+RC
+RC
+LC
+
+
+2
+2
+L
+L
+LC
+
+
+
+
+
+
+R
+1
+= -=
+= -=
+BW
+rad/sec
+BW
+rad/sec
+Bandwidth
+H
+L
+H
+L
+L
+RC
+Behave of the
+It acts as a voltage amplifier circuit or
+It acts as current amplifier circuit or rejector
+circuit
+acceptor circuit.
+circuit.
+The series resonance results in the
+The current in circuit at parallel resonance is
+Current
+maximum current through the circuit.
+minimum.
+Filter
+It works as a Band Pass Filter
+It works as a Band Stop Filter and Band
+Characteristics
+Reject Filter.
+Parameters
+Series Resonance
+Parallel Resonance
+Magnification
+The series resonance magnifies the voltage
+The parallel resonance magnifies the current
+Feature
+in the circuit.
+in the circuit.
+Equation of
+The effective impedance is given by,
+The effective impedance is given by,
+effective
+Z = R
+Z = L/CR
+impedance
+
+L
+R
+C
+1
+L
+
+
+Quality factor
+0
+=
+=
+=
+=
+Q L
+R
+Q L
+
+L
+L
+R
+R
+C
+(Q-factor)
+0
+The series resonance is widely used in
+The parallel resonance is used in current
+Applications
+tuning, oscillator circuits, voltage
+amplifiers, induction heating, filters, radio-
+amplifiers, high-frequency filters, etc.
+frequency amplifiers, etc.
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p056_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p056_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p056_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p056_fig_4.png}\end{center}
+
+\subsection*{7.1. Introduction}
+Complex power is "the complex sum of real and reactive powers", it is also termed as apparent power, measured in terms of
+volt-amps (or), in kilo volt-amps (KVA).
+The rectangular form of complex power is given below,
+=
++
+S
+P
+jQ
+-
+
+Q
+2
+2
+1
+=
++
+
+tan
+S
+P
+Q
+
+
+P
+
+
+*
+=
+S
+VI
+*I is the complex conjugate of current.
+where,
+*
+=
+S
+V
+I
+In case of AC circuit, complex power is given by,
+VA.
+rms rms
+
+\subsection*{7.2. Analysis of Complex Power}
+Consider the AC load figure in below.
+*
+=
+S
+V
+I
+rms rms
+V
+m
+=
+=
+
+V
+V
+rms
+rms
+v
+v
+2
+The expression of RMS current in phasor form is given by;
+I
+m
+=
+=
+
+I
+I
+rms
+rms
+i
+i
+2
+I
+*
+m
+=
+-=
+-
+I
+I
+rms
+rms
+i
+i
+2
+=
+-
+S
+V
+I
+[in polar form]
+rms rms
+v
+i
+-
+(
+)
+j
+=
+S
+V
+I
+e
+[in exponential form]
+v
+i
+rms rms
+=
+-
++
+-
+cos(
+)
+sin(
+)
+S
+V
+I
+jV
+I
+rms rms
+v
+i
+rms rms
+v
+i
+V I
+V I
+m m
+m m
+=
++
+
+cos
+sin
+S
+j
+2
+2
+=-
+v
+i
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p058_fig_1.png}\end{center}
+
+\subsection*{7.3. Real Power or Reactive Power}
+The complex power may be expressed in terms of the load impedance Z.
+The load impedance Z may be written as,
+V
+V
+V
+rms
+rms
+=
+=
+=
+-
+Z
+v
+i
+I
+I
+I
+rms
+rms
+=
+
+V
+Z
+I
+rms
+rms
+2
+V
+2
+*
+rms
+=
+=
+=
+S
+I
+Z
+V
+I
+rms
+rms rms
+*
+Z
+=
++
+Z
+R
+jX
+Since,
+2 (
+=
++
+=
++
+)
+S
+I
+R
+jX
+P
+jQ
+rms
+2 (
+=
++
+)
+S
+I
+R
+jX
+rms
+2 (
+=
++
+=
++
+)
+S
+P
+jQ
+I
+R
+jX
+rms
+where P and Q are the real and imaginary parts of the complex power, that is
+2
+=
+=
+Re( )
+P
+S
+I
+R
+rms
+2
+=
+=
+Im( )
+Q
+S
+I
+X
+rms
+- 
+Q depend on the loads reactance X and is called the reactive (or quadrature) power.
+Comparing equations (i) and (ii), we notice that,
+=
+-
+cos(
+)
+P
+V
+I
+rms rms
+v
+i
+=
+-
+sin(
+)
+Q
+V
+I
+rms rms
+v
+i
+Points to be Remembered:
+- 
+The real power P is the average power in watts delivered to a load, it is the only useful power, it is actual power
+dissipated by the load.
+- 
+The reactive power Q is a measure of the energy exchange between the source and the reactive part of the load.
+The nature of reactive power for different types of loads:
+Reactive Power
+Power factor
+Load Types
+Q = 0
+Unity
+Resistive
+Q < 0
+Leading
+Capacitive
+Q > 0
+Lagging
+Inductive
+
+\subsection*{7.4. Power Triangle}
+Fig.(a)
+Fig.(b)
+2
+2
+=
++
+S
+P
+Q
+P
+=
+= Power factor.
+cos
+S
+Q
+=
+= Reactive factor
+sin
+S
+Note:
+=
+P
+VI
+1.
+(In DC circuit)
+=
+
+cos
+P
+VI
+2.
+(In single phase AC circuit)
+=
+
+3.
+(In three phase AC circuit)
+3
+cos
+P
+V I
+L
+L
+=
+-
+2
+2
+(
+)
+P
+S
+Q
+4.
+=
+-
+2
+2
+(VA)
+(VAR)
+P
+5.
+=
+
+sin
+Q
+VI
+6.
+=
+-
+2
+2
+Apparent power)
+(True pow )
+(
+er
+7.
+Reactive power
+=
+-
+2
+2
+Q
+S
+P
+8.
+=
+-
+2
+2
+KVAR
+(KVA)
+(KW)
+9.
+=
+P
+Where:
+Power in watt
+=
+V
+Voltage in volt
+=
+I
+Current in amperes
+cos= Power factor (phase angle difference)
+=
+V
+Line voltage
+L
+=
+LI
+Line current
+=
+S
+Apparent power in VA (volt ampere)
+=
+Q
+Reactive power in VAR (volt ampere reactive).
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p060_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p060_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p061_fig_1.png}\end{center}
+
+\subsection*{8.1 Introduction}
+When two loops with or without contacts between them affect each other through the magnetic field generated by one of them,
+they are said to be magnetically coupled. Whenever a current flows through a conductor, a magnetic field is generated
+(magnetic flux). When time varying magnetic field generated by one loop penetrates a second loop, a voltage induced between
+the ends of the second wire.
+
+\subsection*{8.1.1 Important Points to Remember}
+Magnetic Aiding:
+If a current enters the dotted terminal of one coil, the reference polarity of the mutual voltage in the second coil is positive at
+the dotted terminal of the second coil.
+Magnetic Opposition:
+If a current leaves the dotted terminal of one coil, the reference polarity of the mutual voltage in the second coil is negative at
+the dotted terminal of the second coil.
+Coupled inductors in series:
+(i) Aiding
+L = L1 + L2 + 2M (Series-aiding connection)
+(ii) Opposing
+L = L1 + L2 - 2M (Series-opposing connections)
+Coupled inductors in parallel:
+(i) Aiding
+(ii) Opposing
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p062_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p062_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p063_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p063_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p063_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p063_fig_4.png}\end{center}
+
+\subsection*{8.2. Coupling Coefficient, k}
+- 
+A measure of the amount of magnetic coupling between two inductors
+0 \le k \le 1
+- 
+k = 0: completely un-coupled inductors
+- 
+k = 1: perfect coupling - all magnetic flux generated by one inductor penetrates the coil of the other inductor.
+- 
+Relationship to mutual inductance, M:
+=
+M
+k L L
+1
+2
+
+\subsection*{8.1.2 Energy of Coupled Coil}
+Case (i): Magnetic Opposing Circuit
+1
+1
+2
+2
+=
++
++
+W
+L I
+L I
+MI I
+1 1
+2 2
+1 2
+2
+2
+Case (ii): Magnetic Adding Circuit
+1
+1
+2
+2
+=
++
+-
+W
+L I
+L I
+MI I
+1 1
+2 2
+1 2
+2
+2
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p064_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p064_fig_2.png}\end{center}
+
+\subsection*{8.1.3 Dot Convention in Transformer}
+Transformation ratio or turn ratio is given by,
+N
+1
+=
+n
+N
+2
+Case 1:
+v
+N
+i
+N
+=
+= -
+1
+1
+1
+2
+v
+N
+i
+N
+2
+2
+2
+1
+Case 2:
+v
+N
+i
+N
+=
+=
+1
+1
+1
+2
+v
+N
+i
+N
+2
+2
+2
+1
+Case 3:
+v
+N
+i
+N
+= -
+=
+1
+1
+1
+2
+v
+N
+i
+N
+2
+2
+2
+1
+Case 4:
+v
+N
+i
+N
+= -
+= -
+1
+1
+1
+2
+v
+N
+i
+N
+2
+2
+2
+1
+
+For more questions, kindly visit the library section: Link for web: https://smart.link/sdfez8ejd80if
+PW Mobile APP: https://smart.link/7wwosivoicgd4
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p064_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p065_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p065_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p065_fig_7.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p065_fig_8.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p065_fig_6.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p065_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p065_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/network-theory/p065_fig_5.png}\end{center}
+\end{document}

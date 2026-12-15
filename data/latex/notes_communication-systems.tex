@@ -1,0 +1,18804 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,graphicx}
+\title{GATE EC Short Notes — Communication Systems}
+\begin{document}
+\maketitle
+
+\section{1. Communication Systems}
+
+\subsection*{1.1. Introduction}
+Band limiting : Bandun limited to bandlimited (LPF)
+Base band signal : Message signals, low cut off fre = 0 Hz or very close to 0 Hz.
+Bandpass signal : By shifting baseband signal to very high freq.
+f
+H
+
+- 
+1
+Wideband signal :
+(Base band signal)
+f
+L
+f
+H
+
+- 
+1
+Narrowband signal :
+(Bandpass signal)
+f
+L
+Modulated Signal:
+=
+
++ =
+
+( )
+cos(
+)
+cos
+C t
+A
+t
+A
+t
+c
+c
+c
+c
+Carrier signal
+(carrier before modulation)
+=
++
+( )
+( )cos[
+( )]
+S t
+A t
+t
+t
+Modulated signal
+c
+Instantaneous phase
+Instantaneous
+Instantaneous
+amplitude
+frequency
+Amplitude Modulation:
+DSB-FC (Double side band full carrier)
+=
+
+carrier before modulation
+( )
+cos
+C t
+A
+t
+c
+c
+=
+
++
+
+
+=
++
+
+carrier after modulation
+( )
+cos
+( )cos
+( )
+[
+( )]cos
+S
+t
+A
+t
+m t
+t
+S
+t
+A
+m t
+t
+AM
+c
+c
+c
+AM
+c
+c
+[ ( )]max
+m t
+=
+Modulation Index
+A
+c
+(1)  < 1 (under modulation)
+A
+m
+=
+
+1
+A
+c
+-
+[ ( )]
+[ ( )]
+E t
+E t
+max
+min
+=
++
+[ ( )]
+[ ( )]
+E t
+E t
+max
+min
+
+
+=
+1,
+( )
+0,
+( )
+( )
+A t
+E t
+A t
+Recovery through E, D possible.
+=
+=
++ 
+( )
+( )|
+(1
+)
+S t
+E t
+A
+max
+max
+c
+=
+=
+-
+( )
+( )|
+(1
+)
+S t
+E t
+A
+min
+min
+c
+=
+
+=
+1, ( )
+0
+A t
+( )
+( )
+E t
+A t
+(2) Critical Modulation:-
+,
+, m(t) can be recovered with envelope detector .
+
+
+=
+
+1,
+( )
+0, ( ) | ( )|,
+A t
+E t
+A t
+(3) Over modulation:
+not possible by E.D
+Frequency Related Parameters
+(1)
+\to
+=
+(2)
+( )
+C t
+f
+f
+max
+m
+(3)
+=
++
+➢
+P
+P
+P
+AM
+C
+SB
+P
+m
+=
+=
+P
+P
+USB
+LSB
+4
+Modulation efficiency
+/ 2
+P
+P
+SB
+m
+=
+=
+P
+P
+m
++
+AM
+P
+c
+2
+Share of sideband power in total power
+➢
+ka [Amplitude sensitivity of amplitude modulator]
+1
+=
+k
+(per volt),
+a
+A
+c
+=
++
+( )
+[1
+( )]
+A t
+A
+k m t
+c
+a
+A (t) > 0, E. D. Applicable
+For single tone sinusoidal signal
+2
+A
+m
+=
+=
+=
+,
+0Hz,
+f
+f
+BW
+P
+\to for message signal
+max
+m
+m
+2
+A
+m
+=
+A
+c
+=
++
+
+
+( )
+[
+cos2
+]cos2
+S
+t
+A
+A
+f t
+f t
+AM
+c
+m
+m
+c
+=
++ 
+
+
+[1
+cos2
+]cos2
+A
+f t
+f t
+c
+m
+c
+
+
+A
+A
+c
+c
+=
+
++
+
++
++
+
+-
+( )
+cos2
+cos[2 (
+) ]
+cos[2 (
+) ]
+S
+t
+A
+f t
+f
+f
+t
+f
+f
+t
+AM
+c
+c
+c
+m
+c
+m
+2
+2
+
+
+
+carrier
+USB
+LSB
+
+
+2
+2
+2
+
+
+P
+A
+P
+m
+c
+c
+=
++
+=
++
+=
++
+\to
+1
+P
+P
+P
+P
+
+
+AM
+c
+c
+SB
+2
+2
+2
+2
+
+
+
+
+
+P
+c
+2
+
+P
+c
+2
+
+2
+=
+
+=
+
+%
+100%
+2
+2
+
++
+2
+P
+c
++
+P
+c
+2
+=
+➢ If ka given \to
+|
+( )|
+k
+m t
+max
+a
+|
+( )|
+m t
+max
+=
+If ka not given \to
+A
+c
+Important Points:
+ = 0
+ = 1
+% Change
+=
+=
+P
+P
+1.5
+P
+P
+50 %
+AM
+c
+AM
+c
+1
+=
+=
+=
+0
+33.33 %
+0 % to 33.33 %
+3
+(2) \to 
+cP 
+
+and
+\to Will be constant if
+P
+(3)
+AM
+( )
+m t is multiple single tone signal-
+If
+
+
+A
+A
+m
+m
+=
++
+
++
+
+
+1
+2
+( )
+1
+cos2
+cos2
+cos2
+S t
+A
+f
+t
+f
+t
+f t
+
+
+c
+m
+m
+c
+1
+2
+A
+A
+
+
+c
+c
+A
+A
+m
+m
+=
+=
+-
+1
+2
+,
+1
+2
+1
+2
+A
+A
+c
+c
+\to
+\to
+=
+( )
+,
+m t
+f
+f
+f
+f
+max
+m
+m
+m
+1
+2
+2
+
+=
+-
+f
+f
+BW
+f
+f
+m
+m
+m
+m
+2
+1
+2
+1
+=
+( )
+m t
+BW = 2 \times Max. Freq. component of
+( )
+S t
+f
+c
+Power Related Parameters
+2
+2
+A
+A
+m
+m
+P =
++
+1
+2
+m
+2
+2
+
+
+2
+2
+2
+
+
+P
+A
+m
+c
+1
+2
+=
++
+=
++
++
+1
+P
+P
+
+
+AM
+c
+2
+2
+2
+2
+
+
+
+
+2
+2
+
+
+P
+P
+1
+2
+c
+c
+=
+=
+=
+=
+,
+P
+P
+P
+P
+USB
+LSB
+USB
+LSB
+1
+1
+2
+2
+2
+2
+2
+2
+
+
+P
+P
+1
+2
+c
+c
+=
+=
+=
+=
+,
+P
+P
+P
+P
+USB
+LSB
+USB
+LSB
+1
+1
+2
+2
+4
+4
+2
+
+P
+SB
+T
+=
+=
+2
+P
++
+2
+AM
+T
+2
+2
+2
+=+++----
+1
+2
+3
+T
+Important Points:
+m(t) (volt)
+PAM
+Prod
+cP 
+
+
+
+2
+2
+
+
+cP
++
++
+
+
+
+
+1
+1
+(1)
+Sinusoidal
+
+
+
+
+2
+2
+R
+
+
+
+
+cP
+2
++
+2
+(1
+)
++
+(2)
+Square wave
+(1
+)
+cP
+R
+cP 
+
+
+
+2
+2
+
+
+cP
++
++
+
+
+
+
+1
+1
+(3)
+Triangular wave
+
+
+
+
+3
+3
+R
+
+
+
+
+2
+2
+
+
+=
++
+=
++
+1
+,
+1
+V
+V
+I
+I
+for sinusoidal
+AM
+c
+AM
+c
+2
+2
+DSB- FC [AM] Modulator
+(1) Square law Modulator:
+2
+2
+a A
+a A
+2
+1
+1
+c
+c
+=
++
+
++
++
++
+
++
+
+( )
+( )
+cos2
+( )
+cos4
+2 ( )
+cos2
+y t
+a m t
+a A
+f t
+a m t
+f t
+m t A
+f t
+0
+0
+1
+c
+c
+c
+c
+c
+2
+2
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+➢
+Only (2) and (6) are desirable
+
+
+2
+a
+1
+=
+
++
+( )
+cos2
+1
+( )
+Z t
+a A
+f t
+m t
+DSB -FC
+
+
+0
+c
+c
+a
+
+
+0
+'
+=
++
+
+
+
++
+( )
+[1
+( )]cos2
+Z t
+A
+k m t
+f t
+only when
+3
+(2 1)
+f
+f
+f
+f
+c
+a
+c
+c
+m c
+m
+2
+a
+1
+=
+=
+=
+'
+,
+,
+|
+( )|
+A
+a A k
+k
+m t
+0
+max
+c
+c
+a
+a
+a
+0
+(2) Switching Modulator:
+
+
+A
+4
+c
+=
++
+
+-
+( )
+1
+( )cos2
+Z t
+m t
+f t DSB
+FC
+
+
+c
+
+2
+A
+
+
+c
+=
++
+
+'
+( )
+[1
+( )]cos2
+Z t
+A
+k m t
+f t
+c
+a
+c
+A
+4
+c
+=
+= 
+=
+'
+,
+A
+k
+|
+( )|
+k
+m t
+c
+a
+max
+a
+2
+A
+DSB- FC Demodulator-
+(1) Square law demodulator-
+2
+2
+a A
+a A
+1
+1
+m
+m
+=
+
++
++
+
+( )
+cos2
+cos4
+Y t
+a A A
+f t
+f t
+1
+c
+m
+m
+m
+4
+4
+=
++
+
++
+
+( )
+cos
+cos2
+Y t
+B
+B
+t
+B
+t
+0
+1
+0
+2
+0
+
+B
+2
+=
+=
+2nd harmonic distortion
+➢
+D
+2
+4
+B
+1
+=
+(
+)
+%
+25%
+D
+2 max
+➢
+Practically not used
+
+
+2
+S
+=
+➢
+
+
+
+
+
+I
+min
+Envelope Detector:
+2
+2
+2
+2
++
+
+\to
+\to
++
+cos
+.
+A
+B
+t
+E D
+A
+B
+c
+2
+2
+=
+
++
+
+\to
+=
++
+( )
+cos
+sin
+( )
+x t
+A
+t
+B
+t
+E t
+A
+B
+(1)
+0
+0
+2
+2
+=
+
+++
+
+\to
+=
++
+-
+
+( )
+cos(
+)
+sin
+( )
+2
+sin
+x t
+A
+t
+B
+t
+E t
+A
+B
+AB
+(2)
+0
+0
+=
+
+\to
+=
+(3)
+( )
+( )cos
+( ) |
+( )|
+x t
+A t
+t
+E t
+A t
+c
+=
++
+
+\to
+=
++
+(4)
+( )
+(
+( ))cos
+( ) |
+( )|
+x t
+A
+m t
+t
+E t
+A
+m t
+c
+c
+c
+Important Points:
+Used only when   1
+➢
+1
+=
+
+,
+T
+R C
+➢
+(charging time constant)
+c
+S
+f
+c
+1
+=
+
+\to Peaks are not detected.
+T
+R C
+➢
+c
+S
+f
+c
+1
+=
+Diagonal clipping \to
+R C
+➢
+L
+f
+m
+2
+-
+1
+1 ,
+
+
+R C
+R C
+➢
+To avoid diagonal clipping
+L
+L
+
+f
+m
+m
+1
+=
+
+T
+R C
+➢
+fluctuation is output
+a
+L
+f
+c
+1
+
+R C
+➢
+To remove fluctuation
+L
+f
+c
+R C -
+➢
+Proper choice of discharging time constant
+L
+No fluctuation
+No diagonal clipping
+\to
+= Max. freq. component of m(t)
+(7) m(t): Multitone
+f
+f
+max
+m
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p005_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p005_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p005_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p006_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p006_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p007_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p008_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p010_fig_1.png}\end{center}
+
+\subsection*{1.2. Synchronous Detector}
+
+
+
+Recovery
+
+
+
++
+0
+(2
+1) 2
+n
+✓
+= 0
+
+
+=
++
+0
+(2
+1) 2
+n
+= 0
+Q.N.E
+
+
+0
+= 0
+= 0
+✓
+= 0
+= 0
+= 0
+DSB-SC :
+=
+
+=
+=
+( )
+( )
+(cos2
+)
+S
+t
+m t A
+f t
+( ) |
+( )| |
+( )|
+E t
+A t
+A m t
+-
+DSB SC
+c
+c
+c
+( )
+m t
+BW = max. freq. component of
+➢
+.
+2
+P
+P P
+SB
+m c
+=
+=
+\to
+=
+=
++
+P
+P P
+P
+P
+P
+➢
+DSB
+m c
+SB
+USB
+LSB
+2
+2
+2
+
+P
+c
+=
+=
+P
+P
+DSB
+SB
+2
+➢
+Single tone modulation.
+A A
+A A
+c
+m
+c
+m
+=
+
++
++
+
+-
+( )
+cos[2 (
+) ]
+cos[2 (
+) ]
+S t
+f
+f
+t
+f
+f
+t
+c
+m
+c
+m
+2
+2
+2
+2
+A A
+c
+m
+=
+=
+P
+P P
+DSB
+m c
+4
+
+
+2
+2
+2
+A
+A
+A
+m
+m
+
+
+c
+=
+=
++
+1
+2
+P
+P P
+Multiline
+DSB
+c m
+
+
+2
+2
+2
+
+
+
+
+2
+A
+2
+c
+=
+=
+
+Square wave -
+P
+P P
+A
+
+
+DSB
+c m
+m
+2
+
+
+
+
+
+2
+2
+A
+A
+c
+m
+=
+=
+
+
+Triangular wave
+P
+P P
+a
+
+
+
+DSB
+c m
+2
+3
+
+
+
+
+
+
+2
+2
+A
+A
+c
+m
+=
+= 
+
+
+Saw-toothed wave-
+P
+P P
+
+
+
+DSB
+c m
+2
+3
+
+
+
+=
+(1) Balanced Modulator-
+( )
+2
+( )cos
+S
+t
+A k m t
+f t
+DSB
+c a
+c
+
+
+(2) Ring Modulator-
+( )
+( )cos
+y t
+m t
+t
+c
+=
+
+=
+0,
+0,
+( )
+0 QNE
+y t
+'
+A A
+c C
+
+=
+=
+
+\to distorted
+( )
+m t
+0,
+0,
+( )
+( )cos(
+)
+y t
+m t
+t
+2
+'
+A A
+=
+=
+=
+\to Attenuated
+0,
+0,
+( )
+( )
+y t
+m t
+c
+C
+2
+Hilbert Transformation.
+1
+= ,
+( )
+h t
+t
+1
+=
+
+( )
+( )
+mh t
+m t
+t
+-
+
+
+0
+j
+
+= -
+=
+=
+( )
+sgn( )
+0
+0
+H
+j
+
+
+
+0
+j
+
+=
+-
+➢
+( )
+( )[
+sgn( )]
+M
+f
+M f
+j
+f
+h
+.
+H T
+
+=
+
+⎯⎯⎯\to -
+
+. [cos ( )]
+sin ( )
+cos ( )
+H T
+t
+t
+t
+➢
+➢
+Non causal LTI system.
+. .
+H T
+⎯⎯\to
+( )
+( )
+x t
+x t
+➢
+h
+. .
+H T
+⎯⎯\to -
+( )
+( )
+hx
+t
+x t
+➢
+t will be same
+Magnitude spectrum of x(t) and
+( )
+x
+h
+➢
+t is also bandlimited.
+If x(t): Band limited then
+( )
+x
+h
+➢
+t is also non periodic
+If x(t) is non periodic then
+( )
+x
+h
+➢
+t are orthogonal signal.
+x(t) and
+( )
+x
+h
+Drawback of DSB-SC
+➢
+2 sideband Txed.
+➢ If receiver is designed in such a way that it may recover the complete message signal from single SB then DSB-SC
+S/S becomes impractical.
+SSB- SC (Single sideband suppressed carrier)
+(1) Point to point communication
+Phase derserimination
+(2) Two methods of generation
+(a) Phase Discrimination:
++ 
+LSB
+( )
+( )
+A m t
+A m t
+c
+c
+h
+=
+
+
+
+( )
+cos2
+sin2
+S t
+f t
+f t
+SSB
+c
+c
+-
+2
+2
+USB
+Problem Solving
+(1) Identify the phase descrimination setup
+(2) Phase descrimination setup
+(3) Phase descrimination setup:
++ 
+\to
+( )
+S
+t
+LSB
+DSB
+-
+\to
+( )
+S
+t
+USB
+DSB
+Spectral gap in D.S.B
+BPF
+Signal
+0 Hz
+Ideal
+SSB-SC
+0 Hz
+Practical
+VSB-SC
+
+0Hz
+Ideal
+SSB -SC
+-
+V
+SC
+depends on
+SB
+
+0Hz
+Practical
+practical BPF
+-
+SSB
+SC
+➢
+SSB- SC can be demodulated by Synchronous detection.
+=
+
+recovery not possible \to freq. synchronization
+0,
+0,
+( )
+m t
+(1)
+
+=
+m t recovery not possible\to Phase synchronization
+0
+0
+( )
+(2)
+,
+=
+=
+0,
+0
+(3) Perfect syne,
+can be recovered
+
+=
+=
+\to
+0,
+NoQNE
+(4)
+2
+Note:
+(1) When video signal is transmitted through SSB- SC modular VSB- SC is generated.
+( )
+m t video signal from the above generated VSB- SC.
+(2) Synchronous detector can not recover
+Percentage Power Saved
+(1) % power saved in DSB- SC as compare to DSB-FC.
+P
+saved
+=
+
+100%
+P
+%
+saved
+P
+Total
+P
+2
+c
+=
+=
+=
+-
+(1
+)
+P
+%
+saved
+2
+
+
+2
++
+
+2
++
+1
+P
+
+
+c
+2
+
+
+
+
+(2) % power saved in SSB- SC as compare to DSB-FC-
+2
++
+4
+=
+P
+%
+saved
+2
++ 
+4
+2
+(3) % power saved in SSB-SC as compared to DSB-SC.
+=
+%
+50%
+P
+saved
+Modulation
+B.W
+Power
+Application
+(1)
++
+2 f
+P
+P
+DSB-FC
+Broadcatting
+max
+C
+SB
+(2)
+
+2 f
+P
+DSB- SC
+max
+SB
+P
+Point to point voice
+(3)
+SB
+f
+SSB-SC
+max
+communication
+2
+P
+Point to point video
+(4)
+SB
+
+
+
+
+P
+P
+2
+f
+f
+f
+VSB-SC
+max
+max
+VSB
+SB
+communication.
+2
+Pre envelope and Complex Envelope
+(1) Pre Envelope calculated for both baseband and bandpass signal.
+( )
+x t is real signal.
+Let
+= Pre envelope of
+( )
+x t
+( )
+x
+t
++
+=
++
+ˆ
+( )
+( )
+( )
+x
+t
+x t
+j x t
++
+=
+ˆ( )
+[ ( )]
+x t
+HT x t
+
+
+=
++
+( )
+( ) 1 sgn( )
+x
+f
+x f
+f
++
+Complex Envelope: For bandpass only but result in low pass only
+x t \to Bandpass signal.
+( )
+=
++
+ˆ
+( )
+( )
+( )
+x
+t
+x t
+j x t
+Step-1. Calculate
++
+-
+j
+t
+=
+( )
+( )
+x
+t
+x
+t e
+c
++
+c
+cf
+Step 2.
+left shift of pre envelope by
+=
++
+( )
+(
+)
+X
+f
+X
+f
+f
++
+c
+c
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p011_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p012_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p012_fig_2.png}\end{center}
+
+\subsection*{2.1. Introduction}
+Signal = x(t)
+|x (t)|max
+
++
+
+(1)
++
+cos
+cos
+A
+t
+B
+t
+A
+B
+0
+0
+
++
+
+(2)
++
+sin
+sin
+A
+t
+B
+t
+A
+B
+0
+0
+
++
+
+(3)
+sin
+cos
+A
+t
+B
+t
+2
+2
++
+A
+B
+0
+0
++
+
+(4)
++
+cos
+cos
+A
+t
+B
+t
+A
+B
+1
+2
++
+
+(5)
++
+sin
+sin
+A
+t
+B
+t
+A
+B
+1
+2
++
+
+(6)
++
+=
+cos
+sin
+A
+t
+B
+t
+if
+A
+B
+A
+B
+1
+2
+
++
+
+if
+A
+B
+A
+B
+
+\subsection*{2.1.1. Instantaneous Angle and Instantaneous frequency-}
+=
+
+( )
+cos[
+( )]
+S t
+A
+t
+c
+i
+
+\to Instantaneous angle (rad)
+( )
+i t
+
+( )
+d
+t
+i
+= 
+\to instantaneous angular frequency.
+( )
+t
+i
+dt
+
+
+( )
+( )
+d
+t
+t
+1
+i
+i
+=
+=
+( )
+or
+( )
+f t
+f t
+
+i
+i
+
+2
+2
+dt
+t
+
+
+=
+
+( )
+( )
+t
+t
+i
+i
+-
+- 
+Angle Modulation :
+➢
+Frequency Modulation
+➢
+Phase Modulation
+- 
+Frequency Modulation :
+=
++
+( )
+cos[
+( )]
+S
+t
+A
+t
+t
+angle
+c
+c
+
+( )
+d
+t
+
+( )
+m t
+If angle Modulation is FM,
+dt
+
+( )
+d
+t
+=
+K = frequency sensitivity of frequency modulator
+( ),
+K m t
+f
+f
+dt
+
+
+=+
+( )
+( )
+t
+K m t
+
+= + 
+( )
+( )
+t
+t
+i
+c
+f
+i
+c
+
+frequency
+deviation
+t
+= + 
+
+=
+
+( )
+( )
+t
+K m t
+( )
+( )
+t
+K m t dt
+f
+i
+c
+f
+-
+
+( )
+d
+t
+
+=
+( )
+t
+dt
+Few Important Results
+rad
+Hz
+K : V -sec
+K : Volt
+For
+For Important Results
+f
+f
+
+=+
+=
++
+( )
+( )
+t
+t
+K m t
+( )
+( )
+f t
+f
+K m t
+1. Instantaneous frequency
+i
+c
+f
+i
+c
+f
+
+=
+
+=
+( )
+( ) Hz
+f t
+K m t
+( )
+( )
+t
+K m t
+2. Instantaneous frequency deviation
+f
+f
+
+=
+
+=
+[
+( )]
+[ ( )]
+t
+K
+m t
+[
+]
+[ ( )]
+f
+K
+m t
+3. Frequency deviation in +ve direction
+max
+max
+f
+max
+max
+f
+
+=
+
+=
+[
+( )]
+[ ( )]
+t
+K
+m t
+[
+( )]
+[ ( )]
+f t
+K
+m t
+4. Frequency deviation in -ve direction
+min
+min
+f
+min
+min
+f
+
+= + 
+=
++ 
+[
+( )]
+[
+( )]
+t
+t
+[
+( )]
+[
+( )]
+f t
+f
+f t
+5. Maximum value of instantaneous frequency
+max
+max
+i
+c
+max
+max
+i
+c
+
+= + 
+=
++ 
+[
+( )]
+[
+( )]
+t
+t
+[
+( )]
+[
+( )]
+f t
+f
+f t
+6. Minimum value of instantaneous frequency
+min
+min
+i
+c
+min
+min
+i
+c
+
+= 
+-
+
+=
+-
+[
+]
+[ ( )]
+[ ( )]
+f
+f t
+f t
+[
+]
+[
+( )]
+[
+( )]
+t
+t
+7. Peak to peak frequency deviation
+-
+-
+max
+min
+p p
+max
+min
+p p
+i
+i
+8. Maximum frequency deviation
+
+=
+
+=
+( )
+[ ( )]
+f t
+K
+m t
+( )
+[ ( )]
+t
+K
+m t
+9. Modulation index or deviation ratio of FM
+max
+f
+max
+f
+max
+max
+( )
+K
+m t
+( )
+K
+m t
+Maximum frequency deviation
+f
+f
+max
+max
+=
+=
+=
+B
+B
+B
+FM
+FM
+FM
+
+f
+Maximum frequency component of ( )
+m t
+max
+max
+Hz
+K 
+
+rad
+: Volt
+K
+
+
+Important Phase Calculation
+f
+f
+V-sec
+
+
+1. Instantaneous phase deviation in FM
+t
+t
+
+
+
+=
+
+
+
+= 
+
+
+( )
+( )
+t
+K
+m
+d
+( )
+2
+( )
+t
+K
+m
+d
+f
+f
+-
+-
+2. Maximum phase deviation in FM
+t
+t
+
+
+
+
+
+
+=
+
+
+2
+( )
+K
+m
+d
+( )
+( )
+t
+K
+m
+d
+f
+f
+max
+-
+-
+max
+General expression for FM
+rad
+: V-sec
+K
+f
+
+
+t
+
+=
++
+
+
+
+
+( )
+cos
+( )
+S
+t
+A
+t
+K m
+d
+angle
+c
+c
+f
+
+
+
+
+-
+Hz
+: Volt
+K
+For
+f
+
+
+t
+
+=
++ 
+
+
+cos
+2
+( )
+S
+A
+t
+K
+m
+d
+
+
+FM
+c
+c
+f
+
+
+-
+=
+
+For ( )
+cos2
+m t
+A
+f t
+-
+m
+m
+= -
+=
+= +
+=
+,[ ( )]
+,
+f
+f
+m t
+A
+[ ( )]
+,
+m t
+A
+( )
+m t
+A
+max
+max
+m
+m
+min
+m
+m
+max
+
+
+=
+
++
+
+( )
+cos
+( )
+sin(2
+)
+S
+t
+A
+t
+B
+f t
+FM
+c
+c
+FM
+m
+=
+
++
+
+( )
+cos2
+cos2
+m t
+A
+f t
+A
+f t
+For
+-
+m
+m
+m
+m
+1
+1
+2
+2
+=
+(
+,
+)
+f
+f
+f
+max
+max
+m
+m
+1
+2
+
+
+=
+
++
+
++
+
+( )
+cos
+( )
+sin2
+sin2
+S
+t
+A
+t
+B
+f t
+B
+f t
+
+
+1
+2
+FM
+c
+c
+m
+m
+1
+2
+K A
+K A
+f
+m
+f
+m
+=
+=
+,
+B
+B
+1
+2
+1
+2
+f
+f
+m
+m
+1
+2
+Phase Modulation -
+
+
+( )
+( )
+t
+m t
+
+=
+( )
+( )
+t
+K m t
+p
+
+
+rad
+Volt
+:
+K
+Phase sensitivity of phase modulator
+p
+rad
+K =
+p
+Volt
+Phase Calculation :
+:rad/Volt
+K
+p
+
+= +
+( )
+( )
+t
+t
+K m t
+i
+c
+p
+= 
+=
+( )
+( )
+t
+K m t
+1.
+Instantaneous phase deviation
+p
+= 
+=
+( )
+( )
+t
+K m t
+2.
+Maximum phase deviation
+p
+max
+max
+Frequency Calculation
+
+=+
+( )
+t
+t
+i
+c
+( )
+dm t
+
+=
+( )
+t
+K
+➢
+p
+dt
+( )
+dm t
+
+=
+( )
+t
+K
+➢
+p
+max
+dt
+max
+( )
+dm t
+
+=
+( )
+t
+K
+➢
+p
+min
+dt
+min
+
+= + 
+( )
+[
+( )]
+t
+t
+➢
+max
+i
+c
+max
+
+= + 
+( )
+[
+( )]
+t
+t
+➢
+min
+i
+c
+min
+
+= 
+-
+[
+( )]
+[
+( )]
+t
+t
+➢
+-
+max
+min
+p p
+i
+i
+( )
+dm t
+
+=
+( )
+t
+K
+➢
+p
+max
+dt
+max
+( )
+dm t
+K
+
+( )
+t
+p
+dt
+
+=
+=
+max
+max
+➢
+FM
+
+
+max
+max
+
+
+=
+
++
+( )
+cos
+( )
+( )
+S
+t
+A
+t
+K
+t
+FM
+c
+c
+PM
+=
+
+( )
+cos2
+m t
+A
+f t
+When
+m
+m
+
+= -
+
+
+=
+=
+( )
+sin
+t
+K A
+t
+( )
+,
+,
+m t
+A
+f
+f
+p
+m
+m
+m
+max
+m
+m
+max
+
+=
+
+[
+( )]
+t
+K A
+➢
+max
+p
+m
+m
+
+= -
+
+{ ( )}
+t
+K A
+➢
+min
+p
+m
+m
+
+= +
+
+
+=-
+
+[
+( )]
+,
+t
+K A
+[
+( )]
+t
+K A
+➢
+max
+i
+c
+p
+m
+m
+min
+i
+c
+p
+m
+m
+
+=
+
+(
+)
+2
+K A
+➢
+-
+p p
+p
+m
+m
+
+=
+
+( )
+t
+K A
+➢
+p
+m
+m
+max
+=
+= 
+( )
+K A
+t
+➢
+p
+m
+max
+
+
+=
+
++
+
+( )
+cos
+( )
+cos2
+S
+t
+A
+t
+f t
+PM
+c
+c
+PM
+m
+
+
+=
+
++
+
++
+
+( )
+cos
+( )
+cos2
+cos2
+S
+t
+A
+t
+f t
+f t
+
+
+1
+2
+PM
+c
+c
+m
+m
+1
+2
+Types of FM -
+
+Narrow Band (
+1)
+➢
+➢
+Wide Band
+
+
+A
+A
+=
+
++
+
++
+-
+
+-
+( )
+cos2
+( )
+cos[2 (
+) ]
+cos[2 (
+) ]
+S
+t
+A
+f t
+f
+f
+t
+f
+f
+t
+c
+c
+FM
+c
+c
+c
+m
+c
+m
+2
+2
+
+
+
+Carrier
+USB
+LSB
+=
+( )
+( )
+S
+t
+S
+t
+FM
+NBFM
+=
+2 mf
+➢
+B.W
+P 
+
+
+2
+
+=
++
+2
+1,
+1
+1
+P
+➢
+
+
+NBFM
+C
+2
+
+
+2
+A
+
+=
+P
+P
+c
+NBFM
+C
+2
+Relation between DSB-FC and NBFM -
+
+
+A
+A
+=
+
++
+
++
++
+
+-
+( )
+cos2
+( )
+cos[2 (
+) ]
+cos[2 (
+) ]
+S
+t
+A
+f t
+f
+f
+t
+f
+f
+t
+c
+c
+AM
+c
+c
+c
+m
+c
+m
+2
+2
+
+
+A
+A
+=
+
++
+
++
+-
+
+-
+( )
+cos2
+( )
+cos[2 (
+) ]
+cos[2 (
+) ]
+S
+t
+A
+f t
+f
+f
+t
+f
+f
+t
+c
+c
+NBFM
+c
+c
+c
+m
+c
+m
+2
+2
+1.
+Frequency Component
+Strength AM
+Strength NBFM
+A
+A
+cf
+c
+c
+2
+2
+
+
++
+cA
+cA
+f
+f
+c
+m
+4
+4
+
+-
+-
+cA
+cA
+f
+f
+c
+m
+4
+4
++
+=
+\to
+( )
+( )
+SSB-SC
+USB-FC
+S
+t
+S
+t
+2.
+NBFM
+AM
+-
+=
+\to
+( )
+( )
+SSB-SC
+LSB-FC
+S
+t
+S
+t
+AM
+NBFM
+0
+180 inverted w.r.t to LSB in AM
+3.
+LSB in NBFM is
+
+
+=
+
+
++
+( )
+( )cos[2 (
+) ]
+S
+t
+A
+J
+f
+nf
+t
+➢
+FM
+c
+n
+c
+m
+=-
+n
+For aby value of 
+= -
+
+n
+( )
+( 1)
+( )
+J
+J
+➢
+n
+n
+
+
+=
+2( )
+1
+J
+➢
+n
+=-
+n
+J =
+=
+0( )
+0,
+2.4,5.5,8.6,11.8
+➢
+\to
+
+,
+( )
+n
+J
+➢
+as
+n
+
+\to 1 Carrier + 2 SB NB Angle Modulation
+1: ( )
+S t
+
+1: ( ):
+S t
+If
+1 Carrier + Infinite SB Wide Band Angle Modulation
+Ideal BW of WBFM = 
+Carson's Rule -
+= +
+
+(
+1)2 m
+BW
+f
+for PM
+PM
+
+for FM
+FM
+2
+A
+=
+=
+P
+c
+➢
+Power of Carrier before modulation
+c
+2
+
+
+=
++
++
++
+2
+2
+2
+2(
+( )
+( )
+P
+P J
+J
+J
+➢
+Power of Carrier after modulation
+
+
+0
+1
+2
+c
+=
+
+2
+0( )
+cPJ
+➢
+Power of Carrier component in modulated signal
+
+
+=
++
++
+2
+2
+2
+( )
+( )
+P
+P J
+J
+➢
+
+
+1
+2
+SB
+c
+P
+=
+SB
+➢
+
+
+\to
++
++
++
+2
+2
+2
+( )
+2(
+( )
+( )
+)
+P
+P J
+J
+J
+
+
+0
+1
+2
+Total
+c
+J =
+0( )
+0
+=
+100%
+If
+then
+=
+P
+P
+➢
+For Infinite sidebands
+WB
+c
+For Non sinusoidal -
+
+
+
+
+=
+
++
++
+cos 2 (
+)
+S
+A
+C
+f
+nf
+t
+C
+FM
+c
+n
+c
+m
+n
+=-
+n
+( )
+m t
+BW
++
+\to (
+1)2 mf
+⎯⎯
+Singletone sinusoidal
++
+= fundamental frequency
+\to (
+1)2
+,
+f
+f
+⎯⎯
+Non sinusoidal
+m
+m
+periodic signal
++
+(
+1)2f
+⎯⎯
+\to
+Other Cases
+max
+=
++
++
+BW
+(1
+)2f
+2(
+)
+f
+f
+or
+m
+max
+Frequency Mixture and Multiplier
+Mixture/Multiplier Input
+Mixture Output
+(Multiplied by n) Multiplier Output
+cA
+'
+'
+cA
+cA
+-
++
+=
+cf
+nf
+'
+or
+f
+f
+f
+f
+f
+c
+C
+L
+C
+L
+C
+
+
+n
+mf
+mf
+mf
+
+
+
+n f
+f
+f
++
+BW
+BW
+(
+1)2 m
+n
+f
+Spactral spacing
+mf
+mf
+
+
+Frequency components
+
+
+,
+,
+2
+nf nf
+f
+nf
+f
+'
+'
+'
+,
+,
+2
+f
+f
+f
+f
+f
+c
+c
+m
+c
+m
+c
+c
+m
+c
+m
+Wideband Angle Modulation generation -
+
+
+( )
+dm t
+=
+=
+=
+K
+K
+K
+[ ( )]
+PM m t
+FM
+If
+
+
+p
+f
+
+
+dt
+
+
+t
+
+=
+
+
+[ ( )]
+( )
+FM m t
+PM
+m
+d
+
+
+
+
+-
+Wideband FM Generation Methods
+1.
+Armstrong Method (Indirect Method)
+2.
+Direct Method
+- 
+VCO (Voltage Controlled Oscillator is used). It is modified version of Hartley oscillator
+
+
+C
+=
+
+2
+C
+0
+c
+FM Demodulator
+1.
+Theoretical method
+2.
+Practical method. PLL (Phase Locked Loop)
+K
+=
+f
+( )
+( )
+v t
+m t
+(1)
+K
+V
+(2) Lock mode \to Frequency lock
+Capture mode \to Phase lock
+
+(3) L.R
+C.R
+Super Hetrodyne Receiver
+Lf = Local oscillator frequency
+Sf = Desired frequency
+Sif = Frequency of image station
+lf and
+sf is not mentioned.
+Case 1 : If relation between
+
+f
+f
+Assume :
+l
+s
+=
++
+f
+f
+IF
+1.
+l
+s
+=
++
+f
+f
+IF
+2.
+Si
+l
+=
++
+2
+f
+f
+IF
+3.
+Si
+s
+if and
+sf is given
+Case 2 : When relation between
+
+
+
+
+f
+f
+f
+f
+f
+f
+If
+If
+then Case 1
+Si
+l
+s
+'
+S
+s
+sl
+=
++
+f
+f
+IF
+then
+1.
+s
+l
+=
++
+f
+f
+IF
+2.
+l
+Si
+=
++
+2
+f
+f
+IF
+3.
+s
+Si
+Image Rejection Ratio
+=
++
+2
+2
+IRR
+1 P Q
+:
+Q Quality factor of Oscillator
+-
+2
+2
+f
+f
+=
+
+P Q 
+2
+2
+P
+Si
+s
+f
+f
+1
+Si
+s
+f f
+Si
+s
+=
+PQ
+IRR
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p020_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p020_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p021_fig_1.png}\end{center}
+
+\subsection*{3.1. Introduction}
+Random variable \to Real and complex
+- 
+R.V. is a function performing mapping from sample space of R.E. to real line.
+X 
+- 
+( ):
+Random variable
+Domain of R.V. \to  (Sample point)
+- 
+Range of R.V. \to Subset of real line
+- 
+- 
+One to one or many to one mapping
+
+
+\to Probability of set in which all the comes satisfy ( )
+- 
+{
+}
+P X
+a
+x
+a
+.
+CDF of R.V.
+Let random variable X, x\to Values taken by R.V.
+=
+
+= -
+
+( )
+{
+} 1
+{
+}
+F
+x
+P X
+x
+P X
+x
+(1)
+X
+=
+
+= -
+
+( )
+{
+} 1
+{
+}
+F
+a
+P X
+a
+P X
+a
+(2)
+X
+=
+
+=
+-
+
+| |( )
+{|
+|
+}
+{
+}
+F
+y
+P X
+y
+P
+y
+X
+y
+(3)
+X
+Properties
+=
+( )
+1
+F
+(1)
+X
+-=
+(
+)
+0
+F
+(2)
+X
++
+-=
+( )
+(
+)
+1
+F
+F
+(3)
+X
+X
+=
+
+
+
+
+( )
+{
+}
+0
+( )
+1
+F
+x
+P X
+x
+F
+x
+(4)
+X
+X
+(a) CDF always non negative.
+x =
+( )
+0
+F
+(b) Lower bound:
+, upper Bound = 1
+X
+
+
+( )
+dF
+x
+X
+
+0
+x
+(5) CDF is monotonically non decreasing function of
+
+
+dx
+
+
+(6) Graph of CDF is always amplitudes continuous from right.
++
++
+
+
+=
+-
+{
+}
+(
+)
+(
+)
+P a
+x
+b
+F
+b
+F
+a
+(1)
+X
+X
++
+-
+
+
+=
+-
+{
+}
+(
+)
+(
+)
+P a
+X
+b
+F
+b
+F
+a
+(2)
+X
+X
+-
++
+
+
+=
+-
+{
+}
+(
+)
+(
+)
+P a
+X
+b
+F
+b
+F
+a
+(3)
+X
+X
+-
+-
+
+
+=
+-
+{
+}
+(
+)
+(
+)
+P a
+X
+b
+F
+b
+F
+a
+(4)
+X
+X
+=
+(
+)
+P x
+a
+=
+=
+CDF is continuous at x
+a
+CDF is continuousat x
+a
++
+-
++
+-
+=
+=
+-
+=
+=
+-
+{
+}
+(
+)
+(
+)
+P x
+a
+F
+a
+F
+a
+{
+}
+(
+)
+(
+)
+P x
+a
+F
+a
+f
+a
+X
+X
+X
+X
+
+0
+=
+=
+{
+}
+0
+P x
+a
+=
+= Size of Jump
+{
+}
+P x
+a
+Probability Density Function
+Random variable X
+x \to Variable taken by R.V.
+x \to Symbol
+( )
+f
+X
+( )
+dF
+x
+X
+=
+( )
+f
+x
+X
+dx
+x
+= 
+( )
+( )
+f
+x
+f
+x dX
+X
+X
+-
+a
+
+=
+
+
+( )
+( )
+f
+x
+f
+d
+X
+X
+-
+Properties :
+x 
+\to Non negative
+( )
+0
+f
+(1)
+X
+
+
+0
+( )
+Xf
+x
+Upper bound
+(2)
+Lower bound
+
+
+=
+=
+(3)
+( )
+( )
+1
+F
+f
+x dx
+X
+X
+-
+(4) Graph of PDF can be even or NENO but cannot be odd.
+x
+
+-
+
+=
+
+
+(5)
+{
+}
+( )
+P
+X
+x
+f
+d
+X
+-
++
+b
+= 
+
+
+{
+}
+( )
+P a
+X
+b
+f
+x dx
+(6)
+X
++
+a
++
+b
+= 
+
+
+{
+}
+( )
+P a
+X
+b
+f
+x dx
+(7)
+X
+-
+a
+-
+b
+= 
+
+
+{
+}
+( )
+P a
+X
+b
+f
+x dx
+(8)
+X
++
+a
+=
+(
+)
+P x
+a
+=
+Graph having impulse at x
+a
+No impulse
+=
+at x
+a
++
+-
+=
+=
+-
+{
+0}
+(
+)
+(
+)
+P x
+F
+a
+F
+a
++
+X
+X
+a
+= 
++
+=
+a
+{
+}
+( )
+P x
+a
+f
+x dx
+= 
+Y
+=
+{
+}
+( )
+P x
+a
+f
+x dx
+-
+Y
+a
+=
+=
+-
+{
+}
+0
+P x
+a
+a
+=
+Total area
+Discrete Random Variable:
+(1) PDF should have impulses only.
+(2) CDF should have staircase only.
+(1) Probability mass function of DRV : Let X is D.R.V.
+=
+=
+( )
+(
+)
+P
+x
+P X
+x
+probability such that X = x
+X
+
+=
+0
+( )
+1
+P
+x
+➢
+X
+
+=
+( )
+1
+x P
+x
+➢
+X
+(2) PDF of a D.R.V : Let X is O.R.V.
+= 
+
+-
+= 
+=
+
+-
+( )
+( ) (
+)
+(
+) (
+)
+f
+x
+P
+x
+x
+x
+P x
+x
+x
+x
+X
+X
+i
+i
+i
+i
+i
+i
+(3) CDF of a D.R.V. : Let X is D.R.V.
+x
+= 
+( )
+( )
+F
+x
+f
+x dx
+X
+X
+-
+= 
+=
+-
+( )
+{
+} {
+}
+F
+x
+P X
+x u x
+x
+X
+i
+i
+x
+=
+{
+}
+P X
+a
+(4)
+may or may not be zero.
+Continuous Random Variable
+Maps sample point to continuous range of values on real axis.
+(1) PDF of C.R.V should not contain impulses at all.
+(2) CDF of C.R.V
+➢
+Should not contain jump type discontinuity
+➢
+It should be amplitude continuous every where
+
+(
+)
+P A
+B
+=
+\to Conditional probability of A given B.
+(
+/
+)
+P A B
+( )
+P B
+
+
+B
+
+=
+=
+=
+(
+)
+( ) (
+/
+)
+( )
+P A
+B
+P B P A B
+P A P A
+Joint probability.
+
+
+
+
+Expectation operator : Performs operations on R.V. only.
+Linear Operator
+
+
+
+
+( )
+:
+xf
+x dx
+X CRV
+X
+2
+2
+= 
+=
+=
+(
+)
+E X
+[ ]
+,
+[
+]
+E C
+C E C
+C
+-
+
+=
+{
+}
+:
+x P X
+x
+X DRV
+i
+i
+
+i
+=
+[
+]
+[
+]
+E aX
+aE X
++
+=
++
+[
+]
+[
+]
+[ ]
+E aX
+b
+aE X
+E b
++
+=
++
+[
+(
+)
+( ))
+[ ( )]
+[
+( )]
+E ag X
+bH y
+aE g x
+bE H y
+
+= 
+2
+2
+[
+]
+( )
+E X
+x f
+x dx
+X
+-
+
+= 
+
+
+( )
+( )
+( )
+E g x
+g x f
+x dx
+X
+-
+Gaussian Random Variable
+CRV X is having Gaussian or random distribution.
+X is having Gaussian PDF, X is called G.R.V.
+2
+2
+= 
+=
+-
+= Variance
+[ ]
+,
+[(
+) ]
+E X
+E X
+X
+x
+X
+2
+-
+-
+(
+)
+x
+x
+1
+2
+
+-
+2
+2
+=
+x
+N 
+
+( )
+f
+x
+e
+{
+,
+}
+X
+X
+X
+X
+X
+2
+
+2
+X
+Key Point :
+2
+-
+-
+(
+)
+x
+X
+
+1
+2
+
+
+2
+=
+1
+e
+dx
+X
+(1)
+2
+
+2
+-
+X
+2
+-
+-
+(
+)
+x
+X
+
+1
+2
+
+
+2
+= 
+=
+[
+]
+e
+dx
+E X
+X
+(2)
+X
+2
+
+2
+-
+X
+2
+-
+-
+(
+)
+x
+X
+
+
+2
+-
+-
+X
+(
+)
+x
+1
+1
+1
+2
+
+
+
+2
+X
+=
+=
+e
+dx
+e
+dx
+X
+(3)
+2
+2
+
+2
+2
+2
+
+
+2
+2
+
+-
+X
+X
+X
+X
+Zero mean Gaussian distribution-
+2
+2
+
+
+
+
+
+
+=
+(
+)
+[0,
+]
+[
+]
+0
+X N
+X
+N
+E X
+,
+X
+X
+X
+2
+-
+x
+1
+2
+
+2
+=
+( )
+f
+x
+e
+X
+X
+2
+
+2
+X
+Zero Mean, unit variance :
+2
+2
+-
+-
+x
+x
+
+1
+1
+1
+
+=
+=
+2
+( )
+,
+yf
+x
+e
+(0.1)
+X
+N
+2
+e
+dx
+
+
+2
+2
+2
+0
+Q- function :
+
+1
+2/2
+-
+
+z
+
+
+=
+as
+,
+( )
+x
+Q x
+( )
+Q x
+e
+dz
+2
+0
+=
+-=
+=
++
+-
+=
+( )
+0,
+(
+)
+1,
+(0)
+0.5,
+( )
+(
+)
+1
+Q
+Q
+Q
+Q x
+Q
+x
+Q
+
+-
+z
+X
+
+=
+=
+[
+]
+( )
+P X
+z
+Q P
+
+
+
+
+
+X
+Q
+
+-
+z
+X
+=
+
+= -
+
+= -
+( )
+(
+)
+1
+(
+)
+1
+f
+z
+P X
+z
+P X
+z
+
+
+X
+
+
+
+X
+Statistical averages of a R.V.
+nth order moment about origin-
+
+
+
+n
+
+( )
+:
+x f
+x dx
+X CRV
+X
+n
+n
+-
+=
+= 
+[(
+0) ]
+[
+]
+E X
+E X
+-
+
+n
+=
+{
+}
+:
+x P X
+x
+X DRV
+
+i
+i
+i
+1st order moment about origin
+
+
+=
+=
+=
+[
+]
+( )
+{
+}
+E X
+xf
+x dx
+x P X
+x
+X
+i
+i
+i
+-
+=
+= 
+=
+\to
+[
+]
+E X
+X
+m
+dc
+value, avg. value Mean value
+X
+i
+2
+\to
+[ [
+]]
+. .
+E X
+d c
+power
+2nd order moment about origin-
+
+
+
+2
+( )
+:
+x f
+x
+X CRV
+
+X
+-
+=
+=
+2
+2
+2
+[(
+0) ]
+[
+]
+E
+X
+E X
+X
+
+-
+
+=
+{
+}
+:
+x P X
+x
+X DRV
+
+i
+i
+i
+2
+= Mean square value of R.V. X = Total power of R.V. x
+[
+]
+E X
+E X -
+=
+1st order moment about mean -
+[(
+)]
+0
+X
+2
+2
+2
+-
+-
+=
+-
+2nd order moment about mean
+[(
+) ]
+[
+]
+E X
+E X
+X
+X
+2
+2
+2
+
+=
+-
+[
+]
+E X
+u
+X
+X
+A.C.
+Total
+dc
+Power
+Power
+Power
+Important point:
+2
+2
+2
+
+
+
+0,
+[
+]
+E X
+(1)
+X
+X
+(2) If X is zero mean R.V.
+2
+2
+=
+=
+[
+]
+, MSV( )
+( )
+E X
+X
+Var X
+X
+(3) Standard deviation
+2
+=
+
+= 
+Variance
+X
+X
+=
++
+(4) Y
+aX
+b
+2
+2
+2
+2
+=
++
++
+[
+]
+[
+]
+2
+[ ]
+E Y
+a E X
+b
+abE X
+2
+2
+2
+=
+
+a
+Y
+X
+Standard Distribution of R.V.
+[ , ]
+X
+U a b
+(1) Uniform distribution
+
+1
+
+
+a
+X
+b
+
+-
+= 
+(
+)
+b
+a
+( )
+f
+x
+X
+
+0
+otherwise
+2
+2
+2
++
++
++
+-
+(
+)
+a
+b
+a
+b
+ab
+b
+a
+2
+2
+=
+=
+
+=
+[
+]
+,
+[
+]
+,
+E X
+E X
+X
+2
+3
+12
+(2) Triangular distribution
+tri ( , , )
+X
+a m b
++
++
+a
+m
+b
+=
+[
+]
+E X
+3
+(3) Rayleigh Distribution
+\to
+X
+CRV
+
+2
+-
+x
+
+x e
+2
+
+2
+
+0
+x
+X
+= 
+( )
+f
+x
+2
+X
+
+X
+
+0
+else
+2
+-
+x
+
+x e
+2
+
+
+2
+=
+1
+dx
+X
+2
+
+X
+0
+2
+2
+=
++
+Z
+X
+Y
+If X and Y are two G.R.V. Then
+will have reyleigh distribution.
+(4) Exponential Distribution : If CRV has exponential distribution then it will have PDF
+
+-
+
+x
+
+
+0
+e
+x
+-
+
+x
+= 
+
+=
+( )
+f
+x
+1
+e
+dx
+X
+
+
+0
+0
+x
+0
+Laplacian Distribution
+\to
+X
+CRV
+ae-
+| |
+b x
+=
+-
+( )
+f
+x
+x
+X
+= ,
+a
+
+
+0,
+0
+a
+b
+1
+If
+b
+
+bx
+
+0
+ae
+x
+
+= 
+( )
+f
+x
+X
+-
+bx
+
+
+0
+ae
+x
+Discrete Random variable-Binomial, Position distribution
+Binomial distribution necessary condition:-
+(1) The no of trials n showed be finite.
+(2) Trials are independent
+(3) Each trials should result in 2 outcomes success or failure.
+(4) Prob of success in each trial should be constant.
+n p q -
+n r
+=
+=
+{
+success}
+P X
+r
+PMF:
+c
+r
+r
+2
+= 
+=
+=
+
+=
+[
+]
+{
+}
+E X
+x p X
+x
+n
+npq
+i
+i
+p
+X
+i
+2
+2
+=
++
+[
+]
+(
+)
+E X
+npq
+np
+
+= 
+npq
+Std deviation
+X
+Position Distribution
+Specific type of binomial distribution where n\to 
+=
+n \to very large, p \to very small, np \to finite
+np
+re
+
+-
+= (success)
+=
+=
+probability of X
+r
+{
+}
+p X
+r
+!
+r
+2
+E X =
+=
+[ ]
+,
+X
+=
+(
+)
+Y
+g X
+T
+If
+is having monotonic
+.
+X
+PDF
+⎯⎯⎯\to
+( )
+X
+f
+x
+Given
+,
+X
+
+
+
+
+dx
+= 
+[ ]
+[ ]
+functionof y
+f
+y
+f
+x dy
+
+Y
+X
+
+
+
+
+(1) case a > 0
+-
+-
+
+
+
+
+1
+y
+b
+y
+b
+=
+=
+[ ]
+,
+( )
+F
+y
+F
+f
+y
+f
+
+
+
+
+Y
+X
+Y
+X
+
+
+
+
+a
+a
+a
+-
+-
+
+
+
+
+1
+y
+b
+y
+b
+= -
+=
+( )
+1
+,
+( )
+F
+y
+F
+f
+y
+f
+
+
+
+
+Y
+X
+Y
+X
+-
+-
+
+
+
+
+a
+a
+a
+Monotonic linear TX:
+=
++
+y
+aX
+b
++
++
+[
+,
+]
+X
+U m m
+[
+,
+]
+Y
+U am
+b am
+b
+\to
+1
+2
+1
+2
+
+
++
++
++
+[
+,
+,
+]
+X
+m m m
+[
+,
+,
+]
+Y
+am
+b am
+b am
+b
+\to
+1
+2
+3
+1
+2
+3
+2
+2
+
+
+\to
+
+
+[
+,
+]
+[
+,
+]
+X
+N
+Y
+N
+X
+X
+Y
+y
+2 2
+
++
+
+[
+,
+]
+Y
+N a
+b a
+X
+X
+Monotonic Non-Linear TX:
+\to
+( )
+X
+f
+x
+X
+3,
+\to
+=
+( )
+?
+Y
+X
+f
+y
+Y
+
+
+
+
+dx
+= 
+( )
+( )
+f
+y
+f
+x dy
+
+Y
+X
+
+
+
+
+1
+1/3
+=
+( )
+(
+)
+f
+y
+f
+y
+Y
+X
+2/3
+3
+y
+Non - Monotonic TX:
+-
+1
+=
+=
+=
+, (
+)
+,
+( )
+Y
+y g X
+y X
+g
+y
+\to
+
+x
+1
+\to
+x
+
+2
+\to
+x
+
+3
+dx
+dx
+=
++
++ ----
+( )
+( )
+(
+)
+f
+y
+f
+x
+f
+x
+1
+2
+1
+2
+Y
+X
+X
+dy
+dy
+2D Random variable :
+\to
+=
+
+( , )
+JointCDF
+F
+x y
+,
+X Y
+
+\to
+\to
+=
+(
+, )
+2DR.V.
+( , )
+JointPDF
+X Y
+f
+x y
+
+,
+X Y
+\to
+=
+( ,
+)
+JointPMF
+P
+x y
+
+XY
+i
+i
+If A and B are independent
+
+
+
+
+A
+B
+=
+=
+
+=
+( ),
+( ),
+(
+)
+( ) ( )
+P
+P A
+P
+P B
+P A
+B
+P A P B
+
+
+
+
+
+
+
+
+B
+A
+If X and Y are independent R.V.
+=
+( , )
+( )
+( )
+F
+x y
+f
+x f
+y
+XY
+X
+Y
+
+
+
+
+y
+x
+=
+=
+( , )
+( )
+( )
+f
+x y
+f
+x f
+f
+y f
+➢
+
+
+
+
+XY
+X
+Y
+Y
+X
+
+
+x
+y
+
+
+X
+Y
+If X and Y are independent R.V.
+=
+( , )
+( )
+( )
+f
+x y
+f
+x f
+y
+XY
+X
+Y
+
+
+
+
+y
+x
+j
+i
+=
+=
+
+
+( ,
+)
+( )
+(
+)
+P
+x y
+P
+x P
+P y
+P
+➢
+
+
+
+
+XY
+i
+j
+X
+i
+Y
+Y
+j
+X
+x
+y
+
+
+
+
+i
+j
+X
+Y
+If X and Y are independent R.V.
+=
+( ,
+)
+( )
+(
+)
+P
+x y
+P
+x P y
+XY
+i
+j
+X
+i
+Y
+j
+Joint CDF = Let ( , )
+X Y are BIVARIATE R.V.
+=
+
+
+
+=
+
+
+( , )
+{
+)
+(
+)
+{
+;
+}
+F
+x y
+P X
+x
+Y
+y
+P X
+x Y
+y
+XY
+Properties:
+
+
+(1) 0
+( , )
+1
+F
+x y
+XY
+-
+=
+-
+
+=
+(
+, )
+{(
+)
+(
+)}
+0
+F
+y
+P X
+Y
+y
+(2)
+XY
+x -=
+( ,
+)
+0
+F
+(3)
+XY
+--=
+(
+,
+)
+0
+F
+(4)
+XY
+=
+( , )
+1
+F
+(5)
+XY
+=
+
+
+
+( ,
+)
+{(
+)
+(
+)}
+F
+x y
+P X
+x
+Y
+y
+(6)
+1
+1
+1
+1
+XY
+
+
+
+
+
+{(
+)
+(
+)}
+P x
+X
+x
+y
+Y
+y
+(7)
+1
+2
+1
+2
++
++
++
++
++
++
++
++
+=
++
+-
+-
+(
+.
+)
+(
+,
+)
+(
+,
+)
+(
+,
+)
+F
+x y
+F
+x
+y
+F
+x
+y
+F
+x
+y
+1
+1
+2
+2
+1
+2
+2
+1
+XY
+XY
+XY
+XY
+
+
+
+
+y
+x
+=
+=
+( , )
+( )
+( )
+F
+x y
+F
+x F
+F
+y F
+(8)
+
+
+
+
+XY
+X
+Y
+Y
+X
+
+
+x
+y
+
+
+X
+Y
+(9) X and Y are independent R.V.
+=
+( , )
+( )
+( )
+F
+x y
+F
+x F
+y
+XY
+X
+Y
+=
+
+=
+
+( , )
+( , ),
+( )
+( , )
+F
+x y
+F
+x
+F
+y
+F
+y
+(10)
+X
+XY
+Y
+XY
+Conditional CDF
+
+=
+( , )
+F
+x y
+x
+y 
+XY
+( )
+0
+F
+F
+of
+
+
+Y
+X
+( )
+y
+F
+y
+
+
+Y
+Y
+
+
+
+
+
+[(
+)
+(
+)]
+x
+P X
+x
+Y
+y
+=
+F
+
+
+X
+
+
+[(
+)
+(
+)]
+y
+P X
+Y
+y
+
+
+Y
+Joint PDF
+2
+
+( , )
+F
+x y
+XY
+=
+( , )
+f
+x y
+XY
+
+X Y
+y
+x
+= 
+( , )
+( , )
+F
+x y
+f
+u v dudv
+XY
+XY
+--
+
+
+=
+=
+( , )
+( , )
+1
+F
+x y
+f
+x y dxdy
+XY
+XY
+--
+Marginal PDF
+
+
+
+
+=
+=
+(1)
+( )
+( , )
+,
+( )
+( , )
+f
+x
+f
+x y dy
+f
+y
+f
+x y dx
+X
+XY
+Y
+XY
+-
+-
+=
+( , )
+( )
+( )
+f
+x y
+f
+x f
+y
+If X and Y are independent
+XY
+X
+Y
+
+
+
+
+y
+x
+=
+=
+( , )
+( )
+( )
+f
+x y
+f
+x f
+f
+y f
+
+
+
+
+XY
+X
+Y
+Y
+X
+
+
+x
+y
+
+
+X
+Y
+Conditional PDF
+y
+x
+
+( , )
+f
+x y dxdy
+XY
+( , )
+f
+x y
+--
+XY
+=
+=
+( , )
+f
+x y
+XY
+
+( )
+f
+y
+Y
+
+( , )
+f
+x y dx
+XY
+-
+Probability Calculation in 2-D region
+Given Joint PDF
+
+
+
+
+
+=
+{(
+)
+(
+)}
+?
+P a
+X
+b
+c
+y
+d
+1 :
+R
+Region in which probability has to be calculated.
+=
+=
+
+(
+)
+R
+R
+R
+
+(
+,
+)
+( , )
+P X Y
+R
+f
+x y dxdy
+1
+2
+1
+XY
+R
+(1) X and Y not independent R.V.
+=
+=
+
+(
+)
+R
+R
+R
+
+( ,
+)
+( )
+( )
+P X Y
+R
+f
+x f
+Y dxdy
+1
+2
+1
+,
+X Y
+Y
+R
+r
+(Central Limit Theorem)
+If X and Y are D.R.V
+
+=
+( ,
+) 1
+i j P
+x y
+XY
+i
+j
+=
+=
+
+=
+( ,
+)
+{(
+)
+(
+)}
+P
+x y
+P X
+x
+Y
+y
+XY
+i
+j
+i
+j
+Joint PMF
+Marginal PMF :
+=
+( )
+( ,
+)
+P
+x
+P
+x y
+X
+i
+XY
+i
+j
+j
+= 
+(
+)
+( ,
+)
+P
+y
+P
+x y
+Y
+j
+XY
+i
+j
+i
+Minimum of 2 independent R.V.
+X, Y are two I.R.V
+
+=
+
+
+
+min( , )
+(
+)
+(
+)
+X Y
+Z
+X
+Z
+Y
+Z
+=
+
+=
+
+
+[min(
+, )
+]
+[
+] [
+]
+( , )
+P
+X Y
+Z
+P X
+Z P Y
+Z
+f
+x y dxdy
+XY
+R
+
+= -
+
+[min( , )
+] 1
+[min( , )
+]
+P
+X Y
+Z
+P
+X Y
+Z
+=
+
+[min( , )
+]
+( )
+( )
+P
+X Y
+Z
+f
+x f
+y dxdy
+X
+Y
+R
+R
+=
+\to
+Max ( , )
+R.V.
+Z
+X Y
+Let
+=
+
+( )
+( )
+( )
+F
+Z
+F
+Z
+F
+Z
+CDF of Z
+Z
+X
+Y
+=
++
+( )
+( )
+( )
+( )
+( )
+f
+Z
+F
+Z f
+Z
+F Z f
+Z
+PDF of Z
+Z
+X
+Y
+Y
+X
+=
+\to
+min[ , ]
+R.V.
+Z
+X Y
+Let
+=
++
++
+( )
+( )
+( )
+( )
+( )
+F
+Z
+f
+Z
+g
+Z
+f
+Z F
+Z
+CDF of Z
+Z
+X
+Y
+Y
+X
+=
++
+-
+-
+( )
+( )
+( )
+( )
+( )
+( )
+( )
+f
+Z
+f
+Z
+f
+Z
+F
+Z f
+Z
+F
+Z f
+Z
+PDF of Z
+Z
+X
+Y
+X
+Y
+Y
+X
+Statistical parameters of 2D R.V.
+(1,1)st order joint moment about origin.
+(1) ( , )th
+k
+r
+order joint moment about origin
+k r
+[
+]
+E X Y
+1
+1
+=
+=
+\to Cross correlation between R.V. X and V.
+[
+,
+]
+[
+]
+E X Y
+E XY
+R
+XY
+=
+=
+\to R.V. X and Y are orthogonal.
+[
+]
+0
+E XY
+R
+➢
+XY
+(2) ( , )th
+order joint moment about mean-
+k r
+k
+r
+-
+-
+[(
+) (
+) ]
+E X
+X
+Y
+Y
+(1,1)st order joint Moment about mean-
+-
+-
+=
+-
+=
+[(
+)(
+)]
+[
+]
+cov(
+, )
+E
+X
+X Y
+Y
+E XY
+XY
+X Y
+=
+=
+-
+=
+-
+cov( , )
+[
+]
+[ ] [ ]
+X Y
+E XY
+E X E Y
+R
+XY
+XY
+x
+y
+When 2 R.V. X and Y are uncorrelated-
+X Y =
+=
+cov( , )
+0
+[ , ]
+[
+] [ ]
+E X Y
+E X E Y
+,
+k
+r
+k
+r
+=
+=
+➢
+are independent.
+[
+]
+[
+] [
+]
+,
+E X Y
+E X
+E Y
+X Y
+➢ If 2 R.V. are independent then they has to be uncorrelated but converse is not necessarily true.
+One function of two R.V.
+=
++
+W
+aX
+bY
+=
++
+[
+]
+[
+]
+[ ]
+E W
+aE X
+bE Y
+(1)
+2
+2
+2
+2
+2
+=
++
++
+(2)
+[
+]
+[
+]
+[
+]
+2
+E W
+a E X
+b E Y
+ab R
+XY
+2
+2 2
+2 2
+
+=
+
++
++
+(3)
+2
+cov( , )
+a
+b
+ab
+X Y
+W
+X
+Y
+=
++
++
+W
+aX
+bX
+cX
+One function of Three R.V.
+1
+2
+3
+= 
++ 
++ 
+(1)
+[
+]
+E W
+a
+b
+a
+X
+X
+X
+1
+2
+3
+2
+2
+2
+2
+2
+2
+=
++
++
++
++
++
+(2)
+[
+]
+2
+2
+2
+E W
+a X
+bX
+c X
+abX X
+bcX X
+caX X
+1
+2
+3
+1
+2
+2
+3
+1
+3
+2
+2
+2
+2
+2
+2
+2
+
+=
+
++
+
++
+
++
++
++
+2
+cov(
+,
+)
+2
+cov(
+,
+)
+2
+cov(
+,
+)
+a
+b
+c
+ab
+X
+X
+bc
+X
+X
+ca
+X
+X
+(3)
+1
+2
+2
+3
+1
+3
+W
+X
+X
+X
+1
+2
+3
+Var (X + Y) = Var (X - Y)
+Only when X, Y are \to uncorrelated and independent
+Correlation coefficient
+
+cov( , )
+X Y
+XY
+
+=
+=
+( , )
+X Y
+
+
+(Std.dev.of
+) (std.dev.of )
+X
+Y
+X
+Y
+-
+1
+1
+➢
+
+=
+
+-
+= -
+( ,
+) 1,
+X X
+( ,
+)
+1
+X
+X
+➢
+
+=
+X, Y are independent ( , )
+0
+X Y
+➢
+Let X, Y are two R.V.
+
+
+
+
+
+( )
+g Y
+y
+
+=
+( ) Y
+E
+g y f
+dy
+
+
+
+
+=
+
+
+
+
+X
+x
+x
+-
+X
+
+
+
+
+
+(
+)
+g X
+x
+
+=
+( )
+E
+g x f
+dx
+
+
+
+
+X
+=
+Y
+y
+y
+
+
+
+
+-
+Y
+Calculation of probability in n-D region
+Theorem -1
+---
+,
+,
+X
+X
+X
+X
+If
+are statistically independent random variables.
+1
+2
+3
+n
+=
++
+----
+Z
+X
+X
+X
+Let
+1
+2
+n
+
+
+
+( )
+( )
+( )
+f
+z
+f
+z
+f
+z
+X
+X
+X
+1
+2
+n
+=
+----
+( )
+( )*
+( )
+*
+( )
+f
+z
+f
+z
+f
+z
+f
+z
+Z
+X
+X
+X
+1
+2
+n
+When and only when all the R.V. are statistically independent.
+➢
+R.V. are linearly combined.
+Theorem-2
+---
+,
+,
+X
+X
+X
+X
+are statically independent non Gaussian R.V.
+1
+2
+3
+n
+=
++
++
+----
+Z
+X
+X
+X
+X
+1
+2
+3
+n
+=
+----
+( )
+( )*
+( )
+*
+( )
+f
+z
+f
+z
+f
+z
+f
+z
+Z
+X
+X
+X
+1
+2
+n
+z = Gaussian irrespective of nature of
+)n
+( )
+Zf
+If n\to 
+=
+(
+X
+1
+i i
+Theorem-3
+---
+,
+,
+X
+X
+X
+X
+are statistically independent G.R.V.
+1
+2
+3
+n
+=
++
+---+
+Z
+X
+X
+X
+1
+2
+n
+=
++
++----
+( )
+( )
+( )
+( )
+f
+z
+f
+z
+f
+z
+f
+z
+Z
+X
+X
+X
+1
+2
+n
+n \to Finite| infinite, \to Z: GRV
+Problem Solving Technique :
+----
+,
+X
+X
+X
+Case 1 :
+are statistically independent G.R.V.
+1
+2
+n
+
+a
+
+
++
++
+
+=
+
+=
+= -
+[
+]
+(
+)
+( )
+1
+( )
+P X
+X
+X
+a
+P Z
+a
+f
+z dz
+f
+z dz
+1
+2
+3
+Z
+Z
+
+-
+a
+Non GRV
+=
++
++
+Z
+X
+X
+X
+Where
+1
+2
+3
+=
+
+
+( )
+( )
+( )
+( )
+f
+z
+f
+z
+f
+z
+f
+z
+Z
+X
+X
+X
+1
+2
+3
+,
+,
+X X X are statistically independent G.R.V.
+Case 2 : If
+1
+2
+3
+Q
+
+-
+a
++
++
+
+=
+
+=
+(
+)
+[
+]
+P X
+X
+X
+a
+P Z
+a
+z
+
+
+1
+2
+3
+
+
+
+z
+=
++
++
+Z
+X
+X
+X
+1
+2
+3
+2
+2
+2
+2
+= 
++
++
+= 
++ 
++ 
+,
+2
+X
+X
+X
+z
+X
+X
+X
+1
+2
+3
+1
+2
+3
+----
+,
+,
+X
+X
+X
+X
+Note : If
+are I.I.D. random variables
+1
+2
+3
+n
+1
+=
+P (one of them is largest)
+n
+1
+=
+P (one of them is smallest)
+n
+Random Process
+
+=
+
+
+( , )
+{
+(
+, ),
+(
+, )}
+X
+t
+X
+t
+X
+t
+Collection of sample function
+1
+2
+of
+Euemble of sample function
+Random process or Random signal
+or stochastic signal
+=
+
+(
+, )
+X
+t
+t
+t
+\to sample value, values taken by R.V. When R.P. is observed at
+1 1
+1
+C.T.R.P \to It maps the sample points onto continuous time sample function, collection of continuous time sample function.
+=
+t t
+=
++⎯⎯⎯
+\to
+=
+
++
+( )
+cos(
+)
+( )
+cos(
+)
+X t
+A
+t
+X t
+A
+t
+1
+0
+1
+0 1
+C.T.R.P
+R.V., D.R.V.
+\to constant
+t \to Continuous time, A \to Constant,
+0
+
+-\to
+[
+, ]
+CRV
+U
+=
+
+Any typical R.P can be understood as ( )
+( , )
+x t
+f t
+=
+
+(Function of time and R.V.) ( )
+( , )
+x n
+f n
+Statistical parameter of R.P.
+-
+( )
+X t
+( )
+CRV
+X t
+Case 1 :
+0
+=
+t
+t
+0
+
+= 
+[
+( )]
+( )
+E X t
+x f
+x dx
+0
+( )
+X t
+0
+-
+
+= 
+2
+2
+2
+2
+2
+
+=
+-
+[
+( )]
+9 (
+( )) ]
+E X
+t
+E X t
+,
+[
+( )]
+( )
+E x t
+x f
+x dx
+(
+)
+0
+0
+X t
+0
+( )
+X t
+0
+0
+-
+-
+( )
+X t
+( )
+DRV
+X t
+0
+Case 2 :
+=
+t
+t
+CTRP
+0
+= 
+= 
+=
+[
+( )]
+( )
+{ ( )
+)
+E X t
+x P
+x
+x P X t
+x
+0
+(
+)
+0
+i X t
+i
+i
+i
+0
+i
+i
+2
+2
+2
+=
+=
+=
+[
+( )]
+( )
+{ ( )
+)
+E x t
+x P
+x
+x P X t
+x
+0
+( )
+0
+i
+X t
+i
+i
+i
+0
+i
+i
+2
+2
+2
+
+=
+-
+[
+( )]
+( [ [ ])
+E X
+t
+E X t
+(
+)
+0
+0
+X t
+0
+Case 3 : DTRP \to CRV
+2
+2
+
+\to
+[
+(
+)], [
+(
+)],
+E X n
+E x
+n
+Some as case 1, replace to by n0
+0
+0
+(
+)
+X n
+0
+Case 4 : DTRP \to DRV
+2
+2
+
+\to
+[
+(
+)], [
+(
+)],
+E X n
+E x
+n
+Same as case-2, Replace to by n0
+0
+0
+(
+)
+X n
+0
+CTR.P
+( )
+X t
+=
+t
+t
+1
+1
+( )
+X t
+( )
+X t
+=
+t
+t
+2
+2
+=
+=
+[ ( ) ( )]
+( , )
+E X t X t
+R
+R
+t t
+1
+2
+( )
+( )
+1 2
+X t X t
+XX
+1
+2
+Auto correlation of RP X(t)
+( )
+X t
+( )
+X t
+X t + 
+(
+)
++ =
++ 
+[
+( )
+(
+)]
+( ,
+)
+E X t X t
+R
+t t
+Then
+1
+XX
+=
+-
+(
+( )
+( ))
+[
+( )
+( )]
+[
+( )] [
+( )]]
+X t X t
+E X t X t
+E X t
+E X t
+Cov
+1
+2
+1
+2
+1
+2
+
+=
+-
+
+( , )
+( , )
+t t
+R
+t t
+1 2
+1 2
+( )
+( )
+XX
+XX
+X t
+X t
+1
+2
+( )
+X t
+Auto covariance of R.P.
+
++=
++-
+
+( ,
+)
+( ,
+)
+t t
+R
+t t
++
+( )
+(
+)
+XX
+XX
+X t
+X t
+Cross Correlation
+⎯⎯⎯
+\to
+⎯⎯⎯\to
+( )
+( ),
+( )
+( )
+X t
+X t
+Y t
+Y t
+1
+2
+=
+=
+t t
+t t
+1
+2
+.
+.
+R P
+R P
+.
+.
+RV
+RV
+=
+[
+( ) ( )]
+( , )
+E X t Y t
+R
+t t
+1
+2
+1
+2
+XY
+=
+
+( , )
+0 V
+TR
+( ) and ( ) . .
+R
+t t
+t
+X t
+Y t R P
+(1) If
+will
+1
+2
+1
+XY
+t 
+TR
+Become orthogonal.
+2
+=
+-
+
+[ ( ), ( )]
+( , )
+X t
+Y t
+R
+t t
+(2) Cov
+1
+2
+1 2
+( )
+( )
+XY
+X t
+X t
+1
+2
+=
+
+0 V
+TR
+t
+1
+
+TR
+t
+2
+( ) and ( )
+X t
+Y t are uncorrelated.
+RP
+( ) and
+( )
+X t
+X t
+If
+are independent
+1
+2
+
+
+[
+( ) [
+( )]
+E X t E X t
+t
+t
+1
+2
+1
+2
+[
+( )
+( )]
+E X t X t
+1
+2
+2
+=
+
+[
+( )]
+E X
+t
+t
+t
+1
+1
+2
+Same for DRV, replace t by n.
+Types of R.P.
+(1) Strict sense stationary R.P. \to R.P. should be independent of time shift
+---
+( )
+( )
+( )
+X t X t
+X t
+1
+2
+k
+\to
+( )
+X t
+. .
+kRV
+Kth order Joint PDF-
+---
+( ,
+)
+x x
+x
+…(i)
+1
+2
+k
+---
+( )
+( )
+( )
+f
+t X t
+X t
+1
+2
+X
+k
++ 
++ ---
++ 
+(
+),
+(
+)
+(
+)
+X t
+X t
+X t
+1
+2
+k
+( ):
+X t
+R.V.
+k
+Kth order Joint PDF-
+---
+( ,
+)
+x x
+x
+…(ii)
+1
+2
+k
+f
++
++---
++
+(
+)
+(
+)
+(
+)
+X t
+X t
+X t
+1
+2
+k
+( )
+X t is solid to be SSSRP.
+(i) = (ii) \to
+=
+( )
+( )
+f
+x
+f
+x
+independent of time
++
+( )
+(
+)
+X t
+X t
+1
+2
+2nd order joint PDF is independent of time shift.
+\to
+( ,
+)
+( ,
+)
+f
+x x
+f
+x x
+-
+( )
+( )
+1
+2
+(0)
+(
+)
+1
+2
+X t X t
+X
+X t
+t
+1
+2
+2
+1
+and
+t
+t
+➢
+Does not depend on individual sampling instances 1
+2
+and
+t
+t
+➢
+Depends on time difference between sampling instances 1
+2
+=
+-
+=
+[
+( )
+( )]
+[
+(0)
+(
+)
+( , )
+E X t X t
+E X
+X t
+t
+R
+t t
+1
+2
+2
+1
+1
+2
+XX
+-
+=
+-
+=
+[
+(0)
+(
+)]
+(0,
+)
+(
+)
+E X
+X t
+t
+R
+t
+t
+R
+t
+t
+2
+1
+1
+2
+1
+2
+XX
+XX
+2
+
+=
+-
+(
+)
+(
+)
+t
+t
+R
+t
+t
+1
+2
+1
+2
+XX
+XX
+X
+WSSRP \to There are stationary RP which are stationary at least upto 2nd order.
+= 
+[
+( )]
+E X t
+(1)
+Constant
+X
+2
+= Constant
+(2)
+[
+( )]
+E X
+t
+2
+
+(3)
+= Constant
+( )
+X t
+=
+E[RP]
+E[RV]
+=
+MSV(RP)
+MSV(RV)
+Var(RP)=Var(RV)
+=
+[
+( )
+( )]
+(
+)
+E X t X t
+R
+t
+t
+(4)
+1
+2
+1
+2
+XX
++ 
+=
+-
+[
+(
+)
+( )]
+(
+)
+E X t
+X t
+R
+XX
++ =
+
+[
+( )
+(
+)]
+( )
+E X t X t
+R
+XX
+=
+-
+( )
+(
+)
+R
+R
+X
+XX
+X
+2
+2
+
+=
+-
+(0)
+R
+( )
+X t
+XX
+X
+2
++ =
+-
+Cov
+[
+( )
+(
+)]
+( )
+X t X t
+R
+X
+X
+X
+2
+=
+=
+(5)
+[
+( )]
+(0)
+0
+E X
+t
+R
+XX
+
+2
++ = 
+
+[
+( )] [
+(
+)]
+(
+0)
+E X t E X t
+
+X
++ =
+
+= 
+(6)
+[
+( )
+(
+)]
+( )ACF
+E X t X t
+R
+XX
+2
+=
+=
+
+[
+( )]
+(0)
+(
+0)
+E X
+t
+R
+XX
++ =
++ -
+
++ 
+(7) cov[
+( )
+(
+)]
+( ,
+)
+( )
+(
+)
+X t X t
+R
+t t
+t
+t
+XX
+X
+X
+
+
+0
+0
+2
+=
+-
+= 
+( )
+( )
+C
+R
+XX
+XX
+X
+2
+-
+=
+
+(0)
+0
+R
+XX
+X
+
+2
+
+
+0
+
+X
+= 
+( )
+R
+X
+=
+X
+(0)
+0
+R
+
+X
+X
+Important point :
+(1) If X(t) is zero mean WSSRP.
+E [X (t) = 0
+2
+2
+
+=
+[
+( )]
+E X
+t
+( )
+X t
+=
+Var [ ( )]
+MSV{ ( )}
+X t
+X t
+=
+=
+=
+{ (
+)}
+MSV{ (
+)}
+X t
+t
+X t
+t
+Var
+1
+1
+(2) If X (k) is zero mean WSSRP
+=
+2
+2
+[ ( )]
+0
+E X k
+
+=
+[
+( )]
+E X
+k
+( )
+X k
+=
+Var [
+( )]
+MSV[ ( )]
+X k
+X k
+( ):WSSRP+IIDRP
+X t
+➢
+2
+=
++=
+=
+=Constant
+[
+( )]
+,
+[
+(
+)]
+,
+[
+( )]
+(0)
+E X t
+E X t
+E X
+t
+R
+X
+X
+XX
+2
+
+=Constant
+( )
+X t
+=
++
+( )
+(
+)
+Y t
+X at
+b
+Let
+2
+=
+=
+[ ( )
+,
+[
+( )]
+(0)
+E Y t
+E y t
+R
+X
+XX
+2
+2
+
+=
+-
+(0)
+R
+( )
+Y t
+XX
+X
++ =
+=
+
+[ ( ) (
+)]
+(
+)
+( )
+E Y t Y t
+R
+a
+R
+XX
+YY
+2
++=
+=
+-
+Cov
+[ ( ) (
+)]
+( )
+(
+)
+Y t Y t
+C
+R
+a
+YY
+XX
+X
+\to = 
+=
+
+Constant
+Y
+X
+\to
+\to
+( )
+, ( )
+WSSRP
+Y t
+Y t
+For
+
+=
+
+( )
+(
+)
+R
+R
+a
+
+YY
+XX
+➢
+Time shift, Time reversal, time scaling does not affect stationary nature of R.P.
+=
++
+Let ( )
+( )
+,
+( )
+Y t
+aX t
+b X t
+is WSSRP
+= 
++
+= Constant
+[ ( )]
+E Y t
+a
+b
+X
+2
+2
+2
+=
++
++
+
+=Constant
+[
+( )]
+(0)
+2
+E Y
+t
+a R
+b
+ab
+XX
+X
+
+=
+
+2
+2
+2
+a
+( )
+( )
+Y t
+X t
+2
++ =
+-
+Cov
+[ ( ) (
+)]
+( )
+Y t Y t
+R
+YY
+Y
+2
+2
++=
++
+
++
+=
+
+[ ( ) (
+)]
+( )
+2
+( )
+E Y t Y t
+a R
+ab
+b
+R
+XX
+X
+YY
+y t \to
+( )
+WSSRP
+➢
+Linear transformation of WSSRP does not change its stationarity.
+➢
+If WSSRP passed through LTI system, output is also a WSSRP.
+=
++
+
+[ ( )]
+(
+)
+E Y t
+a
+b
+X
+2
+2
+2
+=
++
++
+
+[
+( )]
+(0)
+(0)
+2
+(
+)
+E Y
+t
+a R
+b R
+abR
+0
+XX
+XX
+XX
+2
+2
+2
+2
+2
+
+=
++
+
++
+-
+(
+)
+2
+[
+(
+)
+]
+a
+b
+ab R
+T
+( )
+( )
+0
+Y t
+X t
+XX
+X
+2
+2
+=
++
++
+-
++
++
+( )
+(
+)
+( )
+(
+)
+(
+)
+R
+a
+b
+R
+abR
+T
+abR
+T
+0
+0
+YY
+XX
+XX
+XX
+2
+2
+2
+=
++
++
+-
++
++
+-
+
+( )
+( )
+( )
+(
+)
+(
+)
+2
+C
+a C
+b C
+abR
+T
+abR
+T
+ab
+0
+0
+YY
+XX
+XX
+XX
+XX
+X
++
+= 
+=
+[
+( )
+(
+)]
+[ ]
+( )
+E X n X n
+k
+k
+R
+k
+IIDRP
+XX
+2
++
+=
+=
+[
+( )
+(
+)]
+[
+( ))(
+0)
+E X n X n
+k
+E X
+n
+k
+
+
+
+-
+\to constant,
+(0,2 )OR
+[
+, ]
+U
+U
+A,
+0
+=
+
++ 
+( )
+cos(
+)
+X t
+A
+t
+0
+
++ =
+[ cos(
+)]
+0
+E A
+t
+0
+
++ + =
+[ cos(
+)]
+0
+E A
+t
+0
+2
+2
+A
+A
+2
+2
+=
+
+=
+[
+( )]
+,
+E X
+t
+( )
+X t
+2
+2
+2
+A
++ =
+=
+
+[
+( )
+(
+)]
+cos
+( )
+E X t X t
+R
+0
+XX
+2
+2
+A
+X t X t + =
+
+[
+( )
+(
+)]
+cos
+Cov
+0
+2
++periodic with 0\to
+will also be periodic with same T.P.
+( ):WSSRP
+X t
+( )
+R
+XX
+ERGODIC Random Process :
+Time Avg = Statistical Aug.
+1
+
+=
+( )
+[
+( )]
+X t dt
+E X t
+T
+Auto Correlation and its properties
+Similarity between 2 Samples
+( )
+X t is WSSRP,
+( )
+X t is observed duration apart
+Let
++ =
+
+[
+( )
+(
+)
+( )
+E X t X t
+R
+(1)
+XX
+-=
+
+(
+)
+( ):
+R
+R
+(2)
+Even
+XX
+XX
+
+( )
+(0)
+R
+R
+(3)
+XX
+XX
+
+=
+= Maximum similarity
+{
+( )}
+(0)
+R
+R
+(4)
+max
+XX
+XX
+
+
+0
+
+
+
+
+=
+
+=
+
+
+(5)
+( )
+2
+( )
+2
+( )
+R
+d
+R
+d
+R
+d
+XX
+XX
+XX
+-
+-
+0
+(6)
+(7)
+( )
+X t is power signal
+(8)
+=
+= 
++ 
+2
+2
+2
+(0)
+[
+( )]
+R
+E X
+t
+( )
+( )
+XX
+X t
+X t
+D.C power
+A.C power
+Total power
+of R.P
+of R.P
+of R.P
+( )
+X t is ergodic and WSSRP, it has no periodic component
+(9) If
+E X t = 
+
+[
+( )
+0
+X
+2
+
+=
+=
+
+lim
+( )
+lim
+( )
+R
+R
+X
+XX
+XX
+\to 
+\to 
+| |
+2
+2
+
+=
+If not ergodic but WSSRP then
+(0)
+[
+( )]
+R
+E X
+t
+( )
+R
+XX
+XX
+X
+,
+Important point:
+
+
+
+( )
+( )
+X t
+X
+( )
+( )
+X t
+X f
+
+
+= 
+= 
+-
+-
+
+j t
+2
+j
+ft
+( )
+( )
+X
+x t e
+dt
+( )
+( )
+X f
+x t e
+dt
+-
+-
+
+
+= 
+1
+
+
+
+j t
+2
+( ) j
+ft
+=
+
+( )
+( )
+x t
+X
+e
+dt
+( )
+x t
+X f e
+dt
+2
+-
+-
+
+
+= 
+= 
+(0)
+( )
+X
+x t dt
+(0)
+( )
+x
+X f df
+-
+-
+
+
+= 
+1
+
+=
+
+
+(0)
+( )
+X
+x t dt
+(0)
+( )
+x
+X
+d
+2
+-
+-
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p026_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p027_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p028_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p028_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p029_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p029_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p031_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p032_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p039_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p041_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p041_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p042_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p042_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p042_fig_3.png}\end{center}
+
+\subsection*{3.2. Parserval Theorem}
+
+
+
+1
+
+
+
+2
+2
+2
+=
+=
+
+=
+( )
+|
+( )|
+|
+( )|
+E
+x t dt
+X
+d
+X f
+df
+( )
+x t
+
+2
+-
+-
+-
+X t \to
+( )
+WSSRP, Engery
+Energy spectral density
+ESD
+.
+2
+F T
+⎯⎯\to
+
+
+=
+
+( )
+( )
+|
+( ) |
+( )
+x t
+X
+X
+G
+XX
+2
+⎯⎯\to
+
+=
+( )
+(
+)
+|
+( ) |
+( )
+x t
+X f
+X f
+G
+f
+XX
+ESD of
+(t)
+x
+. .
+F T
++=
+⎯⎯⎯\to
+
+[
+( )
+(
+)]
+( )
+( )
+E X t X t
+R
+G
+XX
+XX
+. .
+F T
+⎯⎯⎯\to
+( )
+( )
+R
+G
+f
+XX
+XX
+.
+F T
+⎯⎯
+⎯
+ACF(
+( ))
+ESD[ ( )]
+X t
+x t
+
+
+
+
+=
+
+=
+
+
+(0)
+( )
+2
+( )
+G
+R
+d
+R
+d
+XX
+XX
+XX
+-
+0
+Zero freq. value of ESD = Area under ACF
+
+
+AreaunderESDG
+( )
+1
+
+XX
+=
+=
+(0)
+( )
+R
+G
+d
+XX
+XX
+
+
+2
+2
+
+-
+2
+[
+( )]
+E X
+t
+
+
+=
+( )
+AreaunderESD
+G
+( )
+G
+f df
+f
+XX
+XX
+-
+Energy Calculation :
+
+
+
+1
+
+
+
+2
+2
+2
+=
+=
+
+=
+( )
+|
+( )|
+|
+( )|
+|
+( )|
+E
+t
+X t
+dt
+X
+d
+X f
+df
+X
+
+2
+-
+-
+-
+
+
+1
+
+
+=
+
+=
+( )
+( )
+G
+d
+G
+f df
+XX
+XX
+2
+-
+-
+=
+-
+( )
+(
+)
+G
+G
+XX
+XX
+Power spectral density - (PSD)
+( )
+X t \to Power signal, WSSRP
+1
+PSD
+2
+⎯⎯\to
+=
+
+( )
+( )
+lim
+|
+( )|
+X t
+S
+X
+XX
+T
+T
+\to 
+T
+1
+PSD
+2
+⎯⎯\to
+=
+( )
+( )
+lim
+|
+( )|
+X t
+S
+f
+X
+f
+XX
+T
+T
+\to 
+T
+
+-
+
++ =
+
+j
+[
+( )
+(
+)]
+( )
+E X t X t
+R
+=
+
+
+(1)
+( )
+( )
+S
+R
+e
+d
+XX
+XX
+XX
+-
+. .
+F T
+⎯⎯\to
+(2)
+ACF[
+( )]
+PSD[
+( )]
+X t
+X t
+
+-
+
+. .
+F T
+
+2
+j
+f
+⎯⎯\to 
+
+=
+
+
+( )
+R
+( )
+( )
+S
+f
+R
+e
+d
+XX
+XX
+XX
+XX
+-
+
+
+
+
+=
+
+=
+
+
+(3)
+(0)
+( )
+2
+( )
+S
+R
+d
+R
+d
+XX
+XX
+XX
+-
+0
+Zero freq. value of = Area under ACF
+PSD
+
+
+1
+
+
+
+
+j
+j
+=
+
+=
+(4)
+( )
+( )
+( )
+R
+S
+e
+d
+S
+f e
+df
+XX
+XX
+XX
+2
+-
+-
+
+
+1
+
+
+
+
+( )
+S
+d
+XX
+2
+
+-
+= 
+(0)
+R
+XX
+
+
+
+( )
+S
+f df
+
+XX
+
+-
+=
+-
+=
+-
+( )
+(
+),
+( )
+(
+)
+R
+R
+S
+S
+(5)
+XX
+XX
+XX
+XX
+(6) Calculation of power
+
+
+1
+AreaunderPSD
+
+
+=
+
+( )
+S
+d
+XX
+
+2
+2
+
+-
+2
+=
+= 
+[
+( )]
+(0)
+E X
+t
+R
+XX
+
+
+
+=
+( )
+AreaunderPSD
+S
+f df
+
+XX
+
+-
+
+
+1
+
+
+2
+=
+=
+
+=
+[
+( )]
+(0)
+( )
+2
+( )
+E X
+t
+R
+S
+d
+S
+f df
+XX
+XX
+XX
+0
+0
+Total power
+2
+2
+=
+=
+A.C. Power
+( ),D.C.Power
+( )
+X t
+t
+X
+Mean or Aug value
++
+0
+1
+
+=
+
+
+[
+( )]
+( )
+E X t
+S
+d
+XX
+2
+-
+0
+
++
+0
+1
+
+
+
+( )
+S
+d
+XX
+
+2
+-
+0
+2
+= 
+= 
+[
+( )]
+E X t
+( )
+X t
++
+
+0
+
+\to
+
+( )
+S
+f df
+XX
+
+-
+0
+Is non-zero only when impulse is not prelent at zero frequency
+
+-
+
+0
+1
+1
+
+
+
+
++
+
+
+( )
+( )
+S
+d
+S
+d
+XX
+XX
+
+
+2
+2
+
++
+-
+0
+2
+
+= 
+( )
+X t
+-
+
+
+0
+
+
++
+
+( )
+( )
+S
+f df
+S
+f df
+XX
+XX
+
++
+-
+0
+- 
+If X (t) is real, PSD is also real.
+- 
+PSD is even.
+
+
+( )
+0;
+( )
+0
+S
+S
+f
+- 
+PSD is non-negative,
+XX
+XX
+ESD of Modulated Signal (Band Pass Signal)
+ESD
+⎯⎯\to
+( )
+( )
+X t
+G
+f
+XX
+
+BasebandR.P.
+A
+=
+
+c
+=
++
++
+-
+( )
+( ).
+cos2
+Y t
+X t A
+f t
+( )
+[
+(
+)
+(
+)]
+Y f
+X f
+f
+X f
+f
+c
+c
+c
+c
+2
+
+BandpassR.P.
+ESD
+2
+⎯⎯\to
+=
+Or
+( ) | ( )|
+G
+f
+Y f
+YY
+ESD
+2
+
+⎯⎯\to
+=
+( ).
+sin2
+( ) | ( )|
+X t A
+f t
+G
+f
+Y f
+c
+c
+YY
+2
+A
+c
+
+=
+-
++
++
+f
+f
+( )
+[
+(
+)
+(
+)]
+G
+f
+G
+f
+f
+G
+f
+f
+c
+m
+YY
+XX
+c
+XX
+c
+4
+2
+A
+c
+=
+
+
+( )
+( )cos2
+R
+R
+f T
+Y
+X
+c
+2
+PSD of Modulated Signal (Bandpass Signal)
+X t \to power single
+( )
+=
+
+\to
+\to
+( )
+cos(2
+). ( )
+( )
+PSD
+Y t
+A
+f t X t
+S
+f
+c
+c
+YY
+2
+|
+( )|
+Y
+f
+T
+=
+( )
+lim
+S
+f
+YY
+T
+\to 
+T
+
+
+2
+2
+2
+-
++
+
+
+|
+(
+)|
+|
+(
+)|
+A
+X
+f
+f
+X
+f
+f
+c
+T
+c
+T
+c
+=
++
+( )
+lim
+lim
+S
+f
+
+
+YY
+4
+T
+T
+\to 
+\to 
+
+
+T
+T
+
+
+2
+A
+c
+=
+-
++
++
+( )
+[
+(
+)
+(
+)]
+S
+f
+S
+f
+f
+S
+f
+f
+YY
+XX
+c
+XX
+c
+4
+2
+A
+c
+=
+
+
+( )
+( )cos2
+R
+R
+f
+YY
+XX
+c
+4
+2
+2
+A
+A
+c
+c
+=
+
+
+=
+
+
+( )
+( )cos
+R
+R
+( )
+( )cos
+R
+R
+Y
+X
+c
+Y
+X
+c
+2
+2
+2
+2
+A
+A
+c
+c
+=
+-
++
++
+=
+-
++
++
+( )
+[
+(
+)
+(
+)]
+S
+f
+S
+f
+f
+S
+f
+f
+( )
+[
+(
+)
+(
+)]
+S
+f
+S
+f
+f
+S
+f
+f
+Y
+X
+c
+X
+c
+Y
+X
+c
+X
+c
+2
+4
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p043_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p046_fig_1.png}\end{center}
+
+\subsection*{3.3. Cross Correlation}
+( );WSSRP, ( ):WSSRP
+X t
+Y t
++ =
++ =
+
+[
+( ) (
+)]
+( ,
+)
+( )
+E X t Y t
+R
+t t
+R
+XY
+XY
++ 
+=
+-
+[ (
+)
+( )]
+(
+)
+E Y t
+X t
+R
+YX
+=
+-
+( )
+(
+)
+R
+R
+XY
+YX
+
+-
+( )
+(
+)
+R
+R
+- 
+XY
+YX
+=
+\to
+( )
+( )
+May/maynotbe
+R
+R
+f
+- 
+XY
+XY
+- 
+
+( )
+(0)
+(0)
+R
+R
+R
+XY
+XX
+YY
+1
+=
++
+- 
+|
+( )|
+(0)
+(0)
+R
+R
+R
+XY
+XX
+YY
+2
+Cross Covariance
+=
+-
+( )
+( )
+C
+R
+XY
+XY
+X
+Y
+=
+-
+( )
+( )
+C
+R
+YX
+YX
+Y
+X
+Cross Spectral Density
+.
+F T
+⎯⎯\to
+( )
+( )
+R
+S
+f
+XY
+XY
+.
+F T
+⎯⎯\to
+( )
+( )
+R
+S
+f
+YX
+YX
+If RP X (t) and Y (t) are orthogonal-
++ =
+=
+=
+-
+[
+( ) (
+)]
+( )
+0
+(
+)
+E X t Y t
+R
+R
+XY
+YX
++ =
+=
+=
+-
+[ ( )
+(
+)]
+( )
+0
+(
+)
+E Y t X t
+R
+R
+YX
+XY
+➢
+X(t) and Y(t) are uncorrelated and atleast one of them have zero mean-
+=
+=
+[
+( )]
+0or
+[ ( )]
+0
+E X t
+E Y t
+X t Y t + =
+cov[
+( ) (
+)]
+0
+=
+-=
+( )
+( )
+0
+C
+R
+XY
+XY
+X
+Y
+=
+( )
+0
+R
+XY
+=
+=
+( )
+( )
+0
+R
+R
+XY
+YX
+➢ X(t) and Y(t) are independent R.P. and atleast one of them have zero mean.
+X t Y t + =
+Cov [
+( ) (
+)]
+0
+=
+-=
+( )
+( )
+0
+C
+R
+XY
+XY
+X
+Y
+=
+( )
+0
+R
+XY
+=
+=
+
+( )
+0
+( )
+R
+R
+YX
+XY
+Combination of WSSRP
+=
+
+( )
+( )
+( )
+Z t
+X t
+Y t
+=
++
+
+
+
+( )
+( )
+( )
+( )
+( )
+R
+R
+R
+R
+R
+ZZ
+XX
+XY
+YX
+YY
+=
++
+
+
+( )
+( )
+( )
+( )
+( )
+S
+f
+S
+f
+S
+f
+S
+f
+S
+f
+ZZ
+XX
+YY
+XY
+YX
+If orthogonal [X (t) and Y (t)] then
+=
+=
+( )
+( )
+0
+R
+R
+YX
+XY
+=
+=
+( )
+( )
+0
+S
+f
+S
+f
+YX
+XY
+Transmission of WSSRP through in LTI system
+
+
+
+
+
+
+=
+=
+
+( )
+E X t
+( )
+( )
+E Y t
+H
+X
+X
+=
+0
+= 
+(0)
+X H
+Y
+If x(t) is zero mean WSSRP then y(t) is also zero mean WSSRP
+=
+
+
+=
+
+( )
+( )
+( ) and
+( )
+( )
+( )
+R
+R
+h
+S
+f
+S
+f H f
+XY
+XX
+XY
+XX
+=
+
+-
+=
+-
+
+( )
+( )
+(
+) and
+( )
+( )
+(
+)
+R
+R
+h
+S
+f
+S
+f H
+f
+YX
+XX
+YX
+XX
+=
+
+
+-
+
+
+( )
+( )
+( )
+(
+)
+R
+R
+h
+h
+YY
+XX
+=
+-
+( )
+( )
+( )
+(
+)
+S
+t
+S
+f H f H
+f
+if h(t) = real
+YY
+XX
+=
+-
+2
+( )
+(
+)
+H f
+H
+f
+=
+( )
+( )|
+( )|
+S
+f
+S
+f
+H f
+YY
+XX
+
+
+PSDof O/P
+PSDof i/p
+Power of Y(t)
+
+
+
+
+2
+2
+=
+=
+[
+( )]
+( )
+|
+( )|
+( )
+E Y
+t
+S
+f df
+H f
+S
+f df
+YY
+XX
+-
+-
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p048_fig_1.png}\end{center}
+
+\subsection*{4.1. Sampling}
+Sampling converts C.T.S into D.T.S, it retains analog or digital nature of signal.
+( ):
+C t
+Impulse Train - Instantaneous or Ideal sampling
+( ):
+C t
+Rectangular Pulse Train : Natural sampling or Flat Top sampling.
+Ideal instantaneous sampling
+
+
+=
+
+-
+( )
+(
+) (
+)
+m t
+m nT
+t
+nT
+s
+s
+s
+=-
+n
+=
+
+( )
+( )|
+( )
+m t
+M f
+M
+
+
+=
+-
+( )
+(
+)
+M
+f
+M
+n
+s
+s
+s
+=-
+n
+
+
+=
+-
+( )
+(
+)
+M
+f
+f
+M f
+nf
+s
+s
+s
+=-
+n
+
+2
+f
+f
+1.
+If a low pass signal is sampled at
+then it can be recovered from its samples, when
+s
+m
+
+
+
+
+-
+(
+2
+)
+(
+)
+f
+f
+f
+f
+f
+f
+s
+m
+m
+c
+s
+m
+=
+(
+)
+PBG
+T
+s
+cf = cut off free of ideal LPF at RX
+=
+2
+,
+f
+f
+( )
+m t if,
+( )
+m t can be recovered into
+2.
+the sampled signal
+s
+m
+s
+=
+
+=
+(
+2
+)
+(
+)
+f
+f
+f
+f
+Ideal LPF
+s
+m
+c
+m
+=
+(
+)
+PBG
+T
+s
+
+2
+,
+f
+f
+3.
+under sampling,
+s
+m
+:
+T
+Replace generation with ALIASING
+X
+:
+R
+Recovery not possible
+X
+➢
+ALIASING is overlapping of adjacent replica's in sampled signal.
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p049_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p049_fig_2.png}\end{center}
+
+\subsection*{4.1.1. Low pass Sampling Theorem}
+max Hz,
+f
+A low pass sampling signal band limited to
+can be sampled and recovered from its samples when and only when
+
+2
+sf
+f
+R
+T
+at
+Proper LPF at
+max
+X
+X
+No Aliasing
+Recovery
+Nyquist Rate and Nyquist Internal
+( )
+m t is lowpass signal bandlimited to
+f
+Let
+Hz.
+max
+1
+1
+=
+=
+=
+2
+f
+f
+T
+max
+NY
+NY
+2
+f
+f
+max
+NY
+=
+\to
+(
+)
+2
+min
+sampling rate which ensure to aliasing
+sf
+f
+min
+max
+=
+
+=
++
+( )
+( )cos
+( )
+(
+)
+S t
+m t
+t
+f
+f
+c
+c
+m
+
+(max)
+sf
+=
++
+=
+2(
+)
+N
+f
+f
+f
+R
+c
+m
+NY
+1
+=
+=
+N
+T
+J
+NY
++
+2(
+)
+f
+f
+c
+m
+Combination of Two signals -
+\to
+\to
+\to
+\to
+( )
+,
+( )
+x t
+f
+f x t
+f
+f
+1
+max
+1
+2
+max
+2
+
+
+\to
+( ):
+cos
+,
+sin
+m t
+A
+t A
+t
+f
+m
+m
+m
+m
+m
+
+
+
+-
+\to
+( ):
+(
+)
+0,
+,2
+,3
+c t
+t
+nT
+f
+f
+f
+s
+s
+s
+s
+=-
+n
+=
+=
+
+
+
+
+( )
+( ) ( )
+0
+,
+, 2
+, 3
+m t
+m t c t
+f
+f
+f
+f
+f
+f
+f
+s
+m
+s
+m
+s
+m
+s
+m
+Sampling of signal by using general carrier pulse train
+⎯⎯\to
+
+( )
+( ) or
+( )
+m t
+M f
+M
+
+
+
+
+⎯⎯\to
+=
+
+-
+=
+
+-
+( )
+( )
+(
+), ( )
+2
+(
+)
+c t
+c f
+C
+f
+nf
+C
+C
+n
+n
+s
+n
+s
+=-
+=-
+n
+n
+
+
+
+
+=
+=
+-
+=
+-
+( )
+( )
+(
+),
+( )
+(
+)
+M
+t
+M
+f
+C M f
+nf
+M
+C M
+n
+s
+s
+n
+s
+s
+n
+s
+=-
+=-
+n
+n
+Area in s
+T
+=
+C
+0
+T
+s
+
+= Proper
+2
+f
+f
+:LPF
+R
+:
+T
+cf
+Recovery -
+s
+m
+X
+X
+1
+=
+=
+( )
+( )
+y t
+m t
+PBG
+C
+0
+If ( )
+c t is rectangular pulse
+( )
+m t is lowpass -
+➢
+
+
+
+2
+2
+A
+n
+
+=
+\to
+=
+-
+( )
+( )
+( )
+( )
+sin
+(
+)
+m t
+c t m t
+M
+f
+C
+M f
+nf
+
+
+s
+s
+s
+
+
+a
+a
+=-
+n
+
+
+
+
+-
+Recovery-(
+2
+)
+(
+)
+f
+f
+f
+f
+f
+f
+s
+m
+m
+c
+s
+m
+( )
+y t
+PBG of LPF
+1
+C0m(t)
+M(t)
+1
+C
+0
+K
+KC m t
+( )
+0
+Area in s
+T
+=
+C
+0
+T
+s
+➢
+m(t) is sinusoidal -
+=
+
+⎯⎯\to
+( )
+cos2
+m t
+A
+f t
+f
+m
+m
+m
+Ka
+
+
+=
+n =
+,
+0
+K
+I K
+( )
+0,
+,2
+,
+c t
+f
+f
+except
+s
+s
+2
+=
+
+
+
+( )
+0
+,
+,2
+,
+m t
+f
+f
+f
+f
+f
+s
+m
+s
+m
+s
+m
+=
+
+
+If c(t) is Triangular-Frequency absent n
+Ka
+0,
+K
+K
+I
+➢
+Rest of the things same as Rectangular pulse
+Bandpass Sampling :
+m(t) is lowpass signal.
+f
+2 H
+f
+H
+=
+=
+=
+2 H
+NR
+f
+K
+f
+s
+-
+f
+f
+K
+H
+L
+Previous Integer
+=Maximum frequency component of Bandpass signal
+f
+H
+Natural Sampling
+m(t):
+Low pass sampling
+c(t):
+Train of finite duration pulse or rectangular pulse
+
+
+=
+-
+( )
+(
+)
+M
+f
+C M f
+nf
+s
+n
+s
+=-
+n
+Flat Top Sampling
+Instantaneous sampling followed by a filter.
+
+
+=
+-
+( )
+(
+) (
+)
+y t
+m nT h t
+nT
+s
+s
+=-
+n
+Quantizer
+Discretizes amplitude axis, analog to digital signal.
+=
+-
+( )
+(
+)
+x t
+x
+x
+Dynamic Range of
+max
+min
+Q : output : ˆ( )
+x t
+Q input :
+
+
+
+1.25
+0
+( )
+2.5
+x t
+= 
+ˆ( )
+x t
+
+
+3.25
+2.5
+( )
+4
+x t
+
+➢
+Many to one circuit.
+Uniform Quantizer
++ -
+m
+m
+DR of
+Q
+1
+1
+L
+=
+=
+L
+L
+= = 
+1
+2
+3
+L = Number of quantization level of Q.
+Non uniform Quantizer
+= 
+= 
+
+1.
++
+1
+2
+3
+1
+i
+i
+L
+
+
+
+2.
++
+1
+2
+3
+1
+i
+i
+L
+Quantizer Error -
+ˆ
+⎯⎯\to
+⎯⎯\to
+=
+( )
+(
+)
+X
+Q
+X
+Q X
+
+
+=
+
+2
+2
+Q.E.P
+[
+]
+E X
+x
+f
+qE dqE
+
+
+QE
+QE QE
+-
+When PDF of QE is given.
+
+
+
+
+
+
+ˆ
+2
+2
+2
+=
+-
+=
+-
+ˆ
+(
+)
+(
+)
+( )
+E X
+E
+X
+X
+x
+x
+f
+x dx
+
+
+
+QE
+X
+-
+When PDF of R.V at input of Quantizer (X) is given.
+(a)
+PDF is uniform
+2
+2
+2
+
+
+
+
+=
+2
+3
+1
+2
+
++
+
++
+
++
+E X
+A
+A
+A
+
+
+1
+2
+3
+QE
+12
+12
+12
+2
+2
+
+ [Area of region in which step size is 2] +
+1
+2
+=
+[Area of region in which step size is 1] +
+12
+12
+2
+
+
+=
+2
+E X
+If quantization is uniform
+
+
+QE
+12
+2
+2
+
+
+
+=
+2
+1
+2
+
++
+
++
+E X
+A
+A
+(b) PDF is stair case
+
+
+1
+2
+QE
+12
+12
+2
+2
+
+
+
+=
+2
+1
+2
++
++
+E X
+A
+A
+(c) PDF is non uniform
+
+
+1
+2
+QE
+12
+12
+2
+Signal power
+[
+]
+E X
+=
+=
+SQNR
+
+
+
+
+2
+Q E P
+E X
+
+
+QE
+=
+(
+)
+10log
+SQNR
+SQNR
+10
+dB
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p050_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p051_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p051_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p052_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p052_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p052_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p053_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p053_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p053_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p053_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p053_fig_5.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p053_fig_6.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p053_fig_7.png}\end{center}
+
+\subsection*{4.2. Pulse Transmission}
+1. Rectangular Pulse
+:
+T
+T
+➢ Bandwidth of wired channel for
+of single pulse of duration
+b
+X
+
+(BW)
+R
+b
+2. Since pulse
+➢ BW of wired channel for TX of single sinC pulse having zero cross over or integer multiple of Tb.
+R
+b
+
+(BW)
+2
+Tb: Bit interval
+:
+R
+Bit rate \to Bit/sec
+b
+R
+b
+=
+➢ Minimum transmission BW of a wired channel for baseband transmission is
+2
+2n
+L 
+2n
+=
+Number of levels
+L
+max
+n is used to represent binary power quantization level.
+M-ary Scheme
+2N
+M =
+M  Number of different symbols of duration
+NT each.
+b
+=
+:
+T
+NT
+Symbol duration
+s
+b
+N = Number of bits combined in binary sequence at a time
+Pulse Code Modulation
+=
+bits/sec
+R
+nf
+Bit rate,
+b
+s
+2
+
+-
+
+2
+=
+
+
+
+( )
+E y
+,
+Q E
+12
+2
+2
+If Mid point Mapping is used.
+of signal
+of
+DR
+DR
+Q
+=
+=
+L
+L
+-
+
+
+of signal
+DR
+2n
+L 
+
+=
+
+
+=
+Q
+Q
+2
+min
+e
+e
+2n
+max
+2
+2
+=
+2
+2
+2
+=
+=
+[
+]
+[
+]
+( )
+P
+E X
+E y
+y f
+y dy
+QE
+QE
+Y
+When PDF of Q. Eis given.
+m
++
+L
+1
+i
+
+2
+=
+=
+-
+ˆ
+(
+)
+( )
+P
+P
+x
+x
+f
+x dx
+QN
+QE
+i
+X
+=
+i L m
+i
+When PDF of X is given.
+2
+-
+
+
+=
+=
+,
+Q
+U
+P
+If
+
+
+e
+QE
+
+
+2
+2
+12
+12
+=
+SQNR
+P
+s
+2
+
+1
+=
+T
+Bit Interval
+b
+R
+b
+
+B.W
+R
+\to Rectangular Pulse
+b
+R
+b
+
+B.W
+\to Since Pulse
+2
+R
+b
+=
+=
+(B.W)
+(BW)
+min
+PCM
+2
+Signal to Quantization Noise Power
+m t \to Single tone sinusoidal
+( )
+=
+
+( )
+cos
+m t
+A
+t
+m
+m
+2
+A
+2( )
+m
+=
+=
+P
+m t
+1.
+s
+2
+2
+A
+2
+m
+=
+=
+( )
+P
+m t
+2.
+s
+2
+3
+L
+2
+A
+m
+=
+3.
+L
+3
+2
+=
+4.
+SQNR
+L
+2
+=
++
+(
+)
+(1.76
+20log
+)
+SQNR
+L dB
+5.
+10
+dB
+3
+n
+=
+(
+)
+4
+SQNR
+6.
+max
+2
+=
++
+(
+)
+(1.76
+6 )
+SQNR
+dB
+n dB
+7.
+max
+x(t) is uniformly distributed [-Am, Am]
+2
+A
+m
+P =
+1.
+s
+3
+2
+A
+m
+=
+P
+2.
+QE
+2
+3
+L
+2
+A
+m
+=
+3.
+L
+2
+=
+4.
+SQNR
+L
+=
+(
+)
+20log
+SQNR
+L
+5.
+10
+dB
+
+(
+)
+6 dB
+SQNR
+n
+6.
+dB
+=
+(
+)
+dB
+6 dB
+SQNR
+n
+7.
+max
+Key point:
+3
+2
+=
+SQNR
+L
+1.
+2
+3
+n
+=
+(
+)
+4
+SQNR
+2.
+max
+2
+\to 
+n
+k
+If n
+
+=
+4 k
+\to
+R
+nf
+(
+)
+SQNR
+b
+s
+max
+=
++
+(
+)
+(1.76
+6 )
+SQNR
+n dB
+3.
+max
+\to 
+n
+n k
+\to 
+(
+)
+6
+SQNR
+dB
+max
+2n
+L =
+4. n given :
+5.
+6.
+n
+7. n calculation :
+min
+m t = Sinusoidal
+( )
+8. Default
+Drawback of PCM
+2
+
+nf
+s
+=
+=
+BW
+,
+P
+QE
+2
+12
+⎯⎯\to ⎯⎯\to ⎯⎯\to
+⎯⎯\to
+
+n
+L
+PQE
+BW
+⎯⎯\to ⎯⎯\to ⎯⎯\to
+⎯⎯\to
+
+n
+L
+PQE
+BW
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p054_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p054_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p057_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p057_fig_2.png}\end{center}
+
+\subsection*{4.3.1. PCM vs DPCM}
+1.  fix for Both Q -
+
+(BW)
+(BW)
+PCM
+DPCM
+=
+(
+)
+(
+)
+SQNR
+SQNR
+PCM
+DPCM
+D.R at input of Q of PCM is greater than DPCM.
+2. L fix for Both Q -
+=
+(BW)
+(BW)
+PCM
+DPCM
+
+(
+)
+(
+)
+SQNR
+SQNR
+PCM
+DPCM
+3.
+In case of DPCM the difference between current sample and predicted value of current sample is Quantized, Encoded,
+.
+T
+Line Coded and Wired
+Xed
+Delta Modulator
+- 
+The recovered signal is "stair-case" approximation of tXed original analog message signal.
+- 
+Stairs are added or substracted of sampling instance.
+- 
+Size of each stair is  = Step size of stairs
+Tracking Error in DM.
+1. Slope overload Error
+
+( )
+dm t
+
+Occurance of S.O.E
+dt
+T
+s
+max
+To avoid SOE,  by keeping sT constant such that -
+➢
+
+d m t
+=
+
+
+ For sinusoidal
+( )
+cos
+m t
+A
+t
+( )
+m
+n
+dt
+T
+s
+max
+
+f
+s
+
+A
+m
+m
+2.
+Granular Error
+It occurs when  is large.
+To remove it \to small
+➢
+SOEG.E  and vice versa.
+,
+If
+SQNR in DM
+2
+
+
+
+2
+=
+=
+P
+E X
+
+
+QE
+QE
+3
+3
+P
+P
+s
+s
+= cut off frequency of LPF
+=
+=
+f
+1.
+SQNR
+H
+2
+P
+
+QE
+3
+3
+P
+f
+P
+f
+s
+s
+s
+s
+=
+
+=
+
+(
+)
+SQNR
+2.
+D
+2
+2
+f
+f
+
+
+m
+H
+2
+
+
+f
+3
++
+s
+=
+(
+)
+( )
+SQNR
+m t
+3.
+is sinusoidal + SOE avoid
+
+
+max
+80
+f
+
+
+m
+3
+
+
+f
+3
++
+s
+=
+\to
+[(
+) ]
+( )
+SQNR
+m t
+4.
+is sinusoidal + SOE avoid
+By default.
+
+
+max
+D
+80
+f
+
+
+m
+
+
+\subsection*{5.1. Introduction}
+X t \to Deterministic signal process
+( )
+N t \to random signal process
+( )
+1.
+If but 1 is taxed \to Receiver must recover but '1'.
+2.
+If but 0 is taxed \to Receiver must recover but '0'.
+Output of Sampler:
++
+
+1
+S
+N
+T
+01
+01
+X
+=
++
+= 
+Channel noise is signal dependent
+Y
+S
+N
+01
+0
++
+0
+S
+N
+T
+
+02
+02
+X
++
+
+1
+S
+N
+T
+01
+0
+X
+=
++
+= 
+Channel noise is signal independent
+Y
+S
+N
+0
+0
++
+0
+S
+N
+T
+
+02
+0
+X
+BER Calculation :
+
+=
+=
+(1
+)
+(
+( ):
+)
+(
+( ):Reception)
+P
+T
+P S t
+T
+P S
+t
+p
+1
+01
+X
+X
+
+=
+=
+-
+(0
+)
+(
+( ):
+)
+(
+( ):Reception)
+(1
+)
+P
+T
+P S t
+T
+P S
+t
+p
+2
+02
+X
+X
+At the input of decision device a condition R.V. is obtained
+Pdf
+N ⎯⎯⎯
+\to
+0
+Y  Decide in favour of 1, or decides that bit 1 would have been Txed by Txer
+:
+Y  Decide in favour of 0, or decides the bit 0 would have been Txed by Txer.
+:
+Average Bit Error Rate :
+Problem Solving Technique:
+Case 1: When PDF of Noise [noise R.V. at i/p of D.D] is given
+(a)  is given
+
+
+
+
+1
+0
+=
++
+(0
+)
+(1
+)
+P
+P
+T
+P
+P
+T
+P
+
+
+
+
+e
+X
+X
+0
+1
+T
+T
+
+
+
+
+X
+X
+
+
+=
+1
+
+=
++
+=
+-
+=
+[ (0
+)
+]
+(
+)
+(
+)
+(
+)
+P
+P Y
+T
+P S
+N
+P N
+S
+f
+no dno
+
+
+01
+0
+0
+01
+X
+N
+0
+0
+T
+
+
+X
+-
+S
+01
+-
+S
+02
+
+=
+0
+
+=
++
+=
+-
+=
+[ (1
+)
+]
+(
+)
+(
+)
+(
+)
+P
+P Y
+T
+P S
+N
+P N
+S
+f
+no dno
+
+
+02
+0
+0
+02
+X
+N
+0
+1
+T
+
+
+X
+-
+
+\to
+eP
+calculate
+(b)
+,
+\to calculate
+min
+opt
+Steps 1 :
+1.
+Identify conditional PDF of conditional R.V. from the noise R.V. pdf (pdf of No.)
++
+
+1
+S
+N
+T
+01
+0
+X
+= 
+Y
++
+0
+S
+N
+T
+
+02
+0
+X
+2.
+Plot the conditional PDF one over another
+Identify the overlapping or common region and decide range of 
+3.
+
+(
+)
+1
+2
+=
+
+Choose any arbitrary  in the above range and calculate
+( )
+P
+P
+4.
+e
+e
+eP 
+
+( ) Vs
+5.
+eP 
+ : Independent of 
+( ) Vs
+(i)
+\to optimum  is every
+
+
+(
+:
+)
+(a)
+1
+2
+1
+2
+=
+eP
+A
+(b)
+(min)
+eP 
+ Linear
+( ) Vs
+:
+(ii)
+\to 
+=
+1
+2
+1
+opt
+
+=
+
+( )
+(
+)
+P
+P
+min
+e
+e
+opt
+Pe 
+ Non linear
+( ) Vs
+:
+(iii)
+
+opt
+d P
+=
+= 
+=
+( )
+0
+(
+)
+P
+P
+opt
+e
+e
+e
+min
+
+d
+=
+=
+(
+)
+P
+P
+e
+opt
+e
+min
+(iv) If no overlapping region b/w conditional PDF
+eP =
+\to BER is 0
+( )
+0
+Case 2: When PDF of conditional R.V. Y is gives at the input of the decision device
+
+\to
+\to
+Given
+Calculate
+opt
+\to
+eP \to
+eP
+Calculate
+Calculate
+min
+
+
+
+
+1
+0
+=
++
+(0
+)
+(1
+)
+P
+P
+T
+P
+P
+T
+P
+(a)
+
+
+
+
+e
+X
+X
+0
+1
+T
+T
+
+
+
+
+X
+X
+
+
+=
+f
+1
+
+Y
+=
+( (0
+)
+)
+( )
+P
+P Y
+T
+y dy
+
+
+X
+0
+0
+T
+T
+
+
+X
+X
+
+
+
+=
+f
+0
+
+Y
+=
+[(1
+)
+]
+( )
+P
+P
+T
+y dy
+
+
+X
+1
+1
+T
+T
+
+
+X
+X
+-
+(b) Same as case 1 (b)
+MAP Analysis (Maximum A posteriori Analysis)
+- 
+eP .
+MAP receiver always calculate min
+
+
+- 
+using
+Calculation of
+opt
+d P
+=
+( )
+0
+e
+
+d
+MAP Analysis
+"1"
+
+
+
+
+1
+T
+0
+T
+
+X
+X
+P
+P
+
+
+
+
+
+
+
+
+Y
+Y
+"0"
+"1"
+"1"
+
+= 
+y
+y
+
+
+opt
+
+
+(1
+)
+( )
+P
+T
+f
+y
+(0
+)
+( )
+P
+T
+f
+y
+y
+X
+X
+1
+T
+0
+T
+"0"
+"0"
+X
+X
+ML Analysis : (Maximum Likelihood Analysis )
+1
+=
+=
+(0
+)
+(1
+)
+P
+T
+P
+T
+It is same as MAP analysis When
+X
+X
+2
+If noise is independent of signal then PDF of conditional R.V at input of decision device will have.
+f
+Y
+( )
+y
+0
+T
+Same Width
+X
+Shifted to different
++
+parameters
+Same Height
+f
+Y
+( )
+y
+1
+T
+X
+
+Key point : (0
+)
+(1
+)
+P
+T
+P
+T
+X
+X
+
+
+1.
+Noise is signal dependent/independent
+,
+min
+max
+
++ 
+min
+max
+=
+2
+
+(0
+)
+(1
+)
+P
+T
+P
+T
+
+
+X
+X
+opt
+
+(1
+)
+(0
+)
+P
+T
+P
+T
+
+
+X
+X
+opt
+2.
+If noise is signal dependent
++
+
+1
+S
+N
+T
+01
+0
+X
+= 
+Y
++
+0
+S
+N
+T
+
+02
+0
+X
+1
+=
+=
+
+= 
+(0
+)
+(1
+)
+;
+P
+T
+P
+T
+X
+X
+opt
+2
+Only when Y is having Non uniform PDF.
+1
+
+=
+
+
+
+(0
+)
+(1
+)
+P
+T
+P
+T
+;
+;
+(0
+)
+(1
+)
+P
+T
+P
+T
+X
+X
+opt
+X
+X
+2
+
+
+
+;
+(0
+)
+(1
+)
+P
+T
+P
+T
+opt
+X
+X
+When channel noise is Gaussian Random Process
+
+
+
+
+1
+0
+=
++
+(0
+)
+(1
+)
+P
+P
+T
+P
+P
+T
+P
+
+
+
+
+e
+X
+X
+0
+1
+T
+T
+
+
+
+
+X
+X
+Method 1 :
+-
+
+
+[0
+]
+T
+
+=
+1
+y
+X
+=
+[ [0
+]
+]
+P
+P Y
+T
+Q
+
+
+
+
+X
+
+0
+[0
+]
+T
+T
+
+
+
+
+
+
+X
+y
+X
+-
+
+
+(1
+)
+T
+
+= -
+0
+y
+X
+1
+P
+Q
+
+
+
+
+
+1
+[1
+]
+T
+T
+
+
+
+
+
+
+X
+y
+X
+Method 2 :
+-
+-
+
+
+(
+)
+S
+
+=
+1
+
+
+
+
+02
+N
+=
++
+=
+0
+[0
+]
+P
+P y
+T
+P S
+N
+Q
+
+
+
+
+02
+0
+X
+
+0
+T
+
+
+
+
+
+
+X
+N
+0
+-
+-
+
+
+(
+)
+S
+
+=
+0
+
+
+
+
+01
+N
+=
++
+= -
+0
+[1
+]
+1
+P
+P y T
+P S
+N
+Q
+
+
+
+
+01
+0
+X
+
+1
+T
+
+
+
+
+
+
+X
+N
+0
+If PDF of noise at the input of D.D is given along with -
+
+-
+
+
+
+=
+f
+y
+1
+
+
+
+2
+Y
+=
+=
+[0
+]
+( )
+P
+P y
+T
+y dy
+Q
+
+
+
+
+x
+
+
+
+0
+0
+T
+T
+
+
+X
+X
+
+
+-
+
+
+
+=
+f
+y
+0
+
+
+
+2
+Y
+=
+= -
+[1
+]
+( )
+1
+P
+P y T
+y dy
+Q
+
+
+
+
+x
+
+
+
+1
+1
+T
+T
+
+
+X
+X
+-
+ optimum
+d P
+=
+,
+=
+\to 
+( )
+eP
+Q
+( )
+0
+1.
+Differentiation :
+e
+opt
+
+d
+d P
+=
+\to 
+( )
+0
+2.
+Map Analysis :
+e
+opt
+
+d
+2
++
+
+
+
+(0
+)
+P
+T
+y
+1
+2
+X
+
+=
++
+ln
+
+
+opt
+-
+
+
+2
+(
+)
+(1
+)
+P
+T
+1
+2
+X
+Channel noise is Gaussian, signal and channel noise are independent
+=
+
+=
+( )
+(
+)
+P
+P
+P
+e
+e
+opt
+e
+min
+1
+=
+=
+(0
+)
+(1
+)
+P
+T
+P
+T
+3.
+ML Analysis :
+X
+X
+2
++
+1
+2
+
+=
+opt
+2
+Q -
+
+
+1
+2
+=
+|
+P
+
+
+min
+e
+
+2
+
+
+y
+Schwartz Inequality
+2
+
+
+
+2
+2
+
+
+
+
+( )
+( )
+( )
+( )
+X
+f X
+f df
+X
+f
+df
+X
+f
+df
+1
+2
+1
+2
+-
+-
+-
+=
+
+(
+)
+P S
+E
+E
+0
+max
+( )
+( )
+s t
+h t
+Max. signal power
+Signal energy
+Energy of
+at sampling
+at input of filter
+( )
+h t
+instance
+
+= 
+2
+( )
+E
+S f
+df
+( )
+s t
+-
+
+2
+
+=
+( )
+H f
+df
+E
+( )
+h t
+-
+=
+( )
+W t
+t
+T
+( )
+h t
+0( )
+N
+t
+WSSRP
+WSSRP
+ACF
+ACF
+( )
+R
+t
+W
+
+0 ( )
+R
+F.T.
+N
+F.T.
+( )
+S
+f
+W
+0 (
+)
+S
+f
+N
+
+N
+2
+
+
+
+2
+0
+=
+=
+0 ( )
+( )
+P
+E N
+t
+H f
+df
+
+
+( )
+N
+t
+0
+2
+-
+N
+
+=
+2
+0
+
+( )
+E N
+t
+E
+
+
+0
+( )
+h t
+2
+E
+( )
+s t
+=
+(
+)
+SNR
+max
+(
+/ 2)
+N
+0
+
+2
+j
+fT
+=
+( )
+[ ( )
+]*
+H f
+S f e
+Only when
+Energy of i/p pulse
+=
+=
+(
+)
+at
+NSR
+t
+T
+max
+PSD of i/p white noise
+For General Noise
+
+
+
+2
+j
+fT
+= 
+( )
+( )
+*
+H f
+S f e
+
+
+
+
+P
+E
+E
+0
+S
+( )
+( )
+s t
+h t
+max
+=
+=
+(
+)
+SNR
+When
+max
+
+P
+N
+
+0
+( )
+S
+f df
+N
+0
+-
+2
+=
+( )
+( )
+( )
+S
+f
+H f
+S
+f
+N
+N
+0
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p059_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p059_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p060_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p060_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p060_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p060_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p060_fig_5.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p060_fig_6.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p060_fig_7.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p061_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p061_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p062_fig_1.png}\end{center}
+
+\subsection*{5.2. Optimum Filter}
+-
+
+-
+
+2
+*
+2
+j
+fT
+j
+fT
+=
+=
+-
+( )
+( )
+(
+)
+H f
+e
+S
+f
+e
+S
+f
+=
+-
+( )
+(
+)
+h t
+S T
+t
+T = Sampling instance
+= Duration of incoming pulse
+Unit impulse response of optimum filter
+Optimum filter = matched filter  Maximizes signal power at sampling instances.
+Properties of MF
+S(t) is an energy pulse of duration T.
+=
+-
+( )
+(
+)
+h t
+S T
+t
+1.
+=
+-
+( )
+(
+)
+S t
+h T
+t
+2.
+=
+0( )
+( )
+( )
+S t
+S T
+h t
+3.
+*
+( ), ( ),
+( )
+S t
+h t
+S t are energy signal
+4.
+0
+=
+=
+( )
+( )
+( )
+E t
+E t
+S t
+5.
+0
+S
+h
+max
+( )
+E t
+s
+=
+=
+(
+)
+SNR
+t
+T
+6.
+at
+max
+(
+/ 2)
+N
+0
+
+
+( )
+( )
+E
+t
+E
+t
+Pe
+Pe
+7.
+then
+S
+s
+1
+2
+1
+2
+2
+e-
+
+2
+j
+fT
+=
+0( )
+( )
+S
+f
+S f
+8.
+2
+
+
+=
+( )
+( )
+( )
+( )
+S t
+S f
+S f
+G
+f
+s
+. .
+F T
+⎯⎯\to
+( )
+( )
+R
+G
+f
+s
+s
+
+
+
+
+. .
+F T
+⎯⎯\to
+( )
+( )
+ACF S t
+PSD S t
+2
+. .
+F T
+⎯⎯\to
+( )
+( )
+R
+S f
+s
+2
+-
+
+. .
+F T
+2
+j
+fT
+=
+-
+⎯⎯\to
+=
+( )
+(
+)
+( )
+( )
+S
+R
+T
+S f
+e
+S
+f
+0
+0
+s
+Matched Filter Output
++
+
+( )
+( )
+:1
+a t
+N t
+T
+1
+0
+X
+=
++
+= 
+( )
+( )
+( )
+y t
+S t
+N t
+0
+0
++
+( )
+( )
+: 0
+a t
+N t
+T
+
+2
+0
+X
+Channel Noise is White
+1
+=
+=
+(0
+)
+(1
+)
+P
+T
+P
+T
+Let
+X
+X
+2
+-
+
+
+
+
+a
+a
+x
+Q
+
+x
+1
+2
+=
+=
+
+
+[
+]
+Pe
+Q
+Q
+
+
+x
+
+
+
+
+min
+
+
+
+
+
+2
+2
+2
+
+
+y
+2
+x
+Maximization of
+
+2
+
+-
+( )
+( )
+S
+f
+S
+f
+df
+1
+2
+2
+-
+=
+x
+max
+(
+/ 2)
+N
+0
+
+*
+
+
+
+
+
+2
+
+2
+j
+fT
+=
+-
+=
+-
+( )
+( )
+( )
+H f
+S
+f
+S
+f
+e
+When
+,
+( )
+( )
+E
+S
+f
+S
+f
+df
+
+1
+2
+1
+2
+d
+-
+2
+E
+d
+=
+x
+max
+N
+0
+2
+E
+d
+=
+-
+-
+-
+\to
+=
+( )
+(
+)
+(
+)
+:
+h t
+S T
+t
+S T
+t
+x x
+1
+2
+max
+N
+0
+-
+
+
+a
+a
+1
+2
+=
+|
+P
+Q
+
+
+min
+e
+
+2
+
+
+y
+Q
+
+Q
+
+x
+x
+max
+=
+=
+|
+P
+|
+P
+
+
+
+
+.
+M F
+min
+e
+min min
+e
+
+
+
+
+2
+2
+( )
+h t
+
+
+E
+d
+=
+
+
+|
+P
+Q
+
+
+min min
+e
+2
+N
+
+
+0
+=
+=
+Only when, (0
+)
+(1
+)
+1/ 2
+P
+T
+P
+T
+➢
+X
+X
+\to 
+➢
+AWGN,
+opt
+➢ M.F
+For K noise R.V
+
+
+
+
+-
+(
+)
+a
+a
+1
+2
+=
+|
+P
+Q
+K
+
+
+min
+e
+
+
+
+2
+
+
+E
+d
+=
+|
+P
+Q
+K
+
+
+min min
+e
+2
+N
+
+
+
+
+0
+1.
+
+
+2
+2
+=
+=
+( )
+4
+E
+d
+t dt
+A T
+d
+b
+-
+=
+=
+-
+2 A
+( )
+( )
+( )
+d t
+S t
+S t
+1
+2
+
+0
+t
+T
+b
+
+
+2
+2
+A T
+
+
+b
+=
+P
+Q
+e
+
+
+N
+
+
+0
+
+
+2(
+)
+E
+b avg
+=
+
+
+P
+Q
+e
+N
+
+
+
+
+0
+2
+=
+(
+)
+E
+A T
+b avg
+b
+2
+=
+E
+A T
+b
+b
+2.
+
+
+E
+b
+=
+P
+Q
+
+
+e
+N
+
+
+
+
+0
+E
+b
+=
+(
+)
+E
+b avg
+2
+
+
+2
+A T
+
+
+b
+=
+P
+Q
+e
+
+
+2
+N
+
+
+0
+M-ary Base Bond Signaling
+R
+1.
+Bit rate :
+b
+=
+=
+1/
+T
+R
+2.
+Bit interval
+b
+b
+=
+=
+T
+NT
+3.
+Symbol duration
+s
+b
+R
+1
+1
+b
+=
+=
+=
+R
+4.
+Symbol rate or Baud or Baud rate
+s
+T
+NT
+N
+s
+b
+R
+
+\to Rectangular, (
+s
+
+\to
+Bandwidth (
+)
+BW
+R
+T
+)
+sin
+BW
+C
+5.
+s
+X
+2
+
+
+R
+R
+1
+b
+s
+=
+=
+(
+)
+BW
+
+
+min
+
+
+2
+2
+N
+M-ary PAM (2-Any PAM)
+=
+
+
+( )
+0
+S t
+A
+t
+T
+1
+b
+=
+
+2, (
+)
+M
+N
+M
+= 
+1.
+,
+NRZ coding.
+( )
+s t
+=
+
+( )
+0
+S
+t
+A
+t
+T
+
+2
+b
+2( )
+S t
+1( )
+S t
+
+( )t
+-
+0
+(
+,0)
+A T
+(
+,0)
+A T
+b
+b
+=
+d
+E
+12
+d
+
+
+E
+d
+=
+|
+P
+Q
+
+
+min min
+e
+2
+N
+
+
+
+
+0
+2
+=
+(
+)
+E
+d
+12
+d
+
+
+2
+2
+A T
+
+
+b
+=
+P
+Q
+for NRZ
+e
+
+
+N
+
+
+0
+2
+=
+(
+)
+E
+A T
+s avg
+b
+=
+Energy of that point
+➢
+Distance of each point from origin
+=
+=
+Difference energy
+d
+➢
+Distance between two point
+12
+\to
+\to
+
+( )
+d
+Q
+P
+➢
+12
+e
+
+
+2
+A T
+
+
+b
+=
+P
+Q
+for RZ
+e
+
+
+2
+N
+
+
+0
+Bandpass Sampling:
+(a) Binary ASK :
+(m-ary ASK), For '1'\to A, '0', \to 0
+
+
+
+
+2
+E
+A T
+
+
+d
+b
+=
+=
+P
+Q
+Q
+
+
+e
+
+
+2
+4
+N
+N
+
+
+
+
+
+
+0
+0
+
+
+2
+A T
+1
+b
+=
++
+=
+
+
+(
+)
+E
+p E
+p E
+
+1 1
+2
+2
+b avg
+
+2
+2
+
+
+(
+)
+E
+b avg
+=
+
+
+P
+Q
+e
+N
+
+
+
+
+0
+
+
+2
+2
+
+cos
+A T
+
+
+b
+=
+P
+Q
+e
+
+
+4
+N
+
+
+0
+Correlator Based :
+2
+
+=
+
+( )
+cos2
+t
+f t
+C
+T
+s
+
+0
+t
+T
+s
+
+=
+
+"1"
+cos
+A
+t
+0
+t
+T
+C
+b
+
+
+0
+:
+1
+A
+t
+T
+T
+b
+X
+= -
+(b) BPSK :
+\to Baseband
+( )
+p t
+
+0
+:
+0
+A
+t
+T
+T
+
+b
+X
+
+
+
+cos2
+0
+:
+1
+A
+f t
+t
+T
+T
+C
+b
+X
+= 
+( )
+s t
+
++ 
+
+cos(2
+)
+0
+:
+0
+A
+f t
+t
+T
+T
+
+C
+b
+X
+
+
+2
+A T
+
+
+b
+=
+P
+Q
+e
+
+
+N
+0
+
+
+Orthonormal Basis Function
+2
+
+
+=
+
+0
+t
+T
+( )
+cos2
+t
+f t
+b
+c
+T
+b
+
+
+2
+2
+
+cos
+A T
+
+
+b
+=
+P
+Q
+e
+
+
+N
+0
+
+
+
+
+2
+d
+
+
+12
+=
+P
+Q
+e
+
+
+2
+N
+
+
+0
+bT
+=
+2
+d
+A
+12
+2
+0 ( )
+S t
+1( )
+S t
+2
+
+=
+
+(t)
+cos
+t
+c
+T
+O
+b
+bT
+bT
+A
+A
+2
+2
+M-Ary PSK (Quadrature PSK):
+
+
+
+2
+
+=
+M =
+=
+
++
+0
+,(
+)
+t
+T
+T
+NT
+4
+( )
+cos 2
+S t
+A
+f t
+K
+
+
+s
+s
+b
+k
+c
+
+
+M
+
+
+
+N =
+=
+2
+=
+
++
+T
+NT
+( )
+cos 2
+S t
+A
+f t
+K
+
+
+s
+b
+k
+c
+
+
+2
+
+
+
+
+2
+K =
+=
+=
+=
+0,1,2,3
+2
+sin 2
+d
+d
+,
+d
+E
+
+
+0
+s
+min
+0
+M
+
+
+
+
+
+=
+2
+sin 2
+d
+d
+
+
+12
+0
+
+
+M-ary PSK
+N
+M =
+(2 )
+=
+=
+=
+,
+R
+symbol duration (
+)
+T
+NT
+,
+T
+1.
+Bit Interval
+Bit rate
+b
+s
+b
+b
+R
+1
+b
+=
+=
+R
+2.
+Baud rate or symbol rate
+s
+T
+N
+s
+2
+A
+
+=
+E
+T
+3.
+Bit energy
+b
+b
+2
+=
+E
+NE
+4.
+Symbol energy
+s
+b
+=
+d
+E
+5.
+Radius of constellation :
+0
+s
+2
+= 
+= 
+d
+E
+6.
+Area of constellation circle
+0
+s
+
+
+
+
+
+2
+=
+=
+2
+sin
+,
+d
+d
+7.
+
+
+
+min
+0
+
+
+
+2
+M
+Binary FSK
+
+
+
+cos2
+:0
+:1
+A
+f t
+t
+T
+T
+1
+b
+X
+
+= 
+(
+)
+f
+f
+( )
+SFSK t
+1
+2
+
+
+cos2
+:0
+:0
+A
+f t
+t
+T
+T
+
+2
+b
+X
+BFSK
+Same phase
+Phase shift keying
+Coherent
+BFSK
+8FSK
+Non Coherent
+=
++ 
+
+
+
+( )
+cos(
+);0
+S t
+A
+t
+t
+T
+1
+1
+1
+b
+= 
+( )
+S t
+=
+
++ 
+
+( )
+cos(
+);0
+S
+t
+A
+t
+t
+T
+
+2
+2
+2
+b
+=
+
+
+
+
+=
++ 
+
+( )
+cos
+: 0
+S t
+A
+t
+t
+T
+
+( )
+cos(
+) 0
+S t
+A
+t
+t
+T
+1
+1
+b
+1
+1
+1
+b
+= 
+= 
+( )
+S t
+( )
+S t
+=
+
+
+
+=
+
++ 
+
+
+( )
+cos
+: 0
+S
+t
+A
+t
+t
+T
+( )
+cos(
+) 0
+S
+t
+A
+t
+t
+T
+
+
+2
+2
+b
+2
+2
+2
+b
+Coherent BFSK
+=
+=
+=
++
+-
+0,
+HCF[
+,
+]
+HCF[2(
+),2(
+)]
+R
+mR nR
+f
+f
+f
+f
+1.
+1
+2
+1
+2
+b
+b
+b
+
+=
+=
++
+-
+(
+0)
+HCF[
+,
+]
+HCF[(
+),2(
+)]
+R
+mR nR
+f
+f
+f
+f
+2.
+1
+2
+1
+2
+b
+b
+b
+=
+=
++
+-
+HCF[
+,
+]
+HCF[(
+),(
+)]
+R
+mR nR
+f
+f
+f
+f
+3.
+Non-Coherent -
+1
+2
+1
+2
+b
+b
+b
+Condition for Orthogonality
+mR
+nR
+=
++
+=
+-
+=
+b
+b
+0(
+)
+,(
+)
+d
+f
+f
+f
+f
+1
+2
+1
+2
+2
+2
+Coherent FSK
+
++
+=
+-
+=
+0(
+)
+,(
+)
+d
+f
+f
+mR
+f
+f
+nR
+1
+2
+1
+2
+b
+b
+=
+HCF[
+,
+]
+R
+mR nR
+b
+b
+b
+Non-Coherent FSK
+
+,
+1
+2
++
+=
+-
+=
+(
+)
+,(
+)
+f
+f
+mR
+f
+f
+nR
+1
+2
+1
+2
+b
+b
+=
+HCF(
+,
+)
+R
+mR nR
+b
+b
+b
+1
+=
+=
+➢
+(
+)
+(1
+)
+P OT
+P T
+X
+X
+2
+➢
+Channel Noise : White (AWGN)
+
+➢
+opt
+=
+|
+f
+k T
+1
+b
+➢
+Filter Method
+=
+|
+f
+m T
+2
+b
+
+
+
+
+2
+E
+A T
+
+
+d
+b
+=
+=
+Pe
+Q
+Q
+
+
+
+
+2
+2
+N
+N
+
+
+
+
+0
+0
+
+
+Orthogonal FSK :
+
+
+2
+0.5
+A T
+
+
+b
+=
+Pe
+Q
+
+
+N
+0
+
+
+Non-orthogonal FSK :
+
+
+2
+0.6
+A T
+
+
+b
+=
+Pe
+Q
+
+
+N
+0
+
+
+
+
+
+
+2
+2
+A T
+(
+)
+d
+
+
+
+
+b
+12
+=
+=
+Pe
+Q
+Q
+
+
+
+
+2
+2
+N
+N
+
+
+0
+0
+
+
+M-ary FSK
+2N
+=
+M =
+T
+NT
+N bits are grouped together so that
+symbols or sinusoids of duration
+are generated having
+s
+b
+➢
+Same amplitude, same frequency, different frequency.
+
+
+2
+n
+A
+=
+=
+=
+=
+=
+
+
+
+f
+E
+E
+E
+T
+
+
+k
+s
+s
+s
+s
+-
+T
+0
+1
+1
+M
+2
+
+
+s
+1
+1
+=
+b
+T
+NT
+s
+b
+s
+Scheme
+Pe
+For K
+
+
+
+
+2
+2
+A T
+KA T
+
+
+
+
+b
+b
+=
+
+=
+⎯⎯\to
+P
+Q
+P
+Q
+BASK
+e
+e
+
+
+
+
+4
+N
+4
+N
+0
+0
+
+
+
+
+
+
+
+
+2
+2
+A T
+KA T
+
+
+
+
+b
+b
+=
+
+=
+⎯⎯\to
+P
+Q
+P
+Q
+BPSK
+e
+e
+
+
+
+
+N
+N
+0
+0
+
+
+
+
+
+
+
+
+2
+2
+A T
+KA T
+
+
+
+
+b
+b
+=
+
+=
+⎯⎯\to
+P
+Q
+P
+Q
+BFSK
+e
+e
+
+
+
+
+2
+N
+2
+N
+0
+0
+
+
+
+
+
+
+
+
+-
+
+
+-
+1
+2
+
+1
+2
+=
+Q
+K
+
+
+
+
+eP
+Q
+
+
+2
+N
+
+
+2
+N
+
+
+
+
+
+
+0
+0
+For K AWGN identical independent.
+Amplitude phase shift keying (APSK)
+=
+-
+=
+
++ 
+
+0 to
+1
+i
+M
+( )
+cos[2
+]
+S t
+r
+f t
+(0
+)
+t
+T
+i
+i
+c
+i
+s
+=
+T
+NT
+s
+b
+ir = constant
+Case 1:
+i= variable
+ir = variable
+Case 2:
+i= constant
+=
+
++ 
+\to
+
+( )
+cos(2
+)
+M-Ary PSK
+S t
+r
+f t
+i
+i
+c
+i
+
+=
+
++ 
+\to
+( )
+cos(2
+)
+M-Ary ASK
+S t
+r
+f t
+
+i
+i
+c
+i
+Fig. ASK
+Fig. PSK
+8 point APSK = 8 point QAM
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p067_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p068_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p072_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p073_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p073_fig_1.png}\end{center}
+
+\subsection*{6.1. Introduction}
+=
+Information in Event (
+)
+X
+x
+Base
+Unit
+i
+=
+= -
+=
+[
+]
+log
+{
+}
+I X
+x
+p X
+x
+2
+Bits
+i
+b
+i
+10 Decit
+e
+Nat
+
+\subsection*{6.1.1. Properties of Digital Information}
+=
+= -
+=
+[
+]
+log
+[
+]
+I X
+x
+P X
+x
+1.
+2
+i
+i
+=
+
+=
+
+=
+
+=
+[
+]
+[
+]
+[
+]
+[
+]
+P X
+x
+P X
+x
+I X
+x
+I X
+x
+2.
+2
+2
+2
+i
+P X =
+=
+=
+[
+1]
+log 1
+0 bits
+3.
+2
+P X =
+= -
+= 
+[
+0]
+log 0
+bits
+4.
+2
+
+=
+  0 bits
+
+=
+
+0
+[
+] 1
+P X
+x
+[
+]
+bits
+I X
+x
+5.
+i
+i
+=
+=
+
+For any event [
+], [
+]
+0
+X
+x
+I X
+x
+6.
+i
+i
+
+
+=
+
+=
+=
+=
++
+=
+(
+)
+(
+)
+[
+]
+[
+]
+I
+X
+x
+X
+x
+I X
+x
+I X
+x
+7.
+2
+1
+2
+i
+Average information of source X = Entropy of source X
+M
+
+= -
+=
+=
+[
+]
+[
+]log
+[
+]
+H X
+P X
+x
+P X
+x
+bits/symbol
+2
+i
+i
+=
+1
+i
+M
+= -
+[
+]
+log
+H X
+P
+P
+2
+i
+i
+=
+1
+i
+Case 1. All M events are equiprobable -
+=
+bits/symbol  Maximum entropy
+[
+]
+log
+H X
+M
+2
+Case 2. Out of M events only 1 event is certain.
+H X =
+[
+]
+0
+1
+=
+
+
+M
+0
+[
+]
+log
+H X
+M
+2
+P
+Information Rate - Symbol rate = r symbols/sec
+Entropy = H(X) bits/symbol
+Information Rate R = r H (X) bits/sec
+n
+=
+=
+=
+r
+f
+2 ,
+( )
+log
+L
+H X
+L
+1.
+If
+and all event equiprobable,
+s
+2
+=
+R
+nf
+s
+Source Coding
+1. Reduces the redundancy of bits.
+2. Two types of source coding
+(a) Fixed length source coding
+(b) Variable length source coding
+(i) Shannon Fano coding
+(ii) Huffman coding
+Key Point :
+K
+=
+=
+L
+n p
+(a) Average code length
+avg
+i
+i
+=
+1
+i
+=
+(
+)
+H X
+(b) Entropy of source
+(
+)
+H X
+=
+(c) Code efficiency
+L
+avg
+ should be as high as possible.
+(d) Code redundancy  = (1 - )
+Discrete channel : A channel is called as discrete if X and Y are having finite size.
+Memoryless channel : Each present output symbol depends on present input symbol.
+
+
+x
+y
+1
+1
+=
+\to
+\to
+=
+(
+/
+)
+x
+P y
+x
+y
+
+
+j
+i
+x
+y
+
+
+2
+2
+Binary Channel : (2 input & 2 output)
+Non Binary Channel :
+Binary Channel :
+*Sum of elements of row in channel matrix is always '1'.
+Joint Channel Matrix
+1y
+y
+m
+
+
+
+
+(
+)
+(
+)
+x
+P x
+y
+P x
+y
+1
+1
+1
+1
+m
+
+
+
+
+(
+)
+(
+)
+P x
+y
+P x
+y
+
+
+2
+1
+2
+m
+=
+[ ( ; )]
+P x y
+
+
+
+
+
+
+(
+)
+(
+)
+x
+P x
+y
+P x
+y
+
+
+1
+n
+n
+n
+m
+
+n m
+
+
+Y
+
+=
+[ (
+)]
+(
+)
+P x
+y
+P X P X
+
+
+
+
+Condition Channel Matrix
+
+
+
+
+
+
+y
+y
+m
+1
+P
+P
+
+
+
+
+
+
+x
+x
+x
+
+
+
+
+
+
+1
+1
+1
+
+
+
+
+y
+
+
+=
+[
+P x
+
+
+
+
+
+
+
+
+x
+
+
+
+
+y
+y
+
+
+n
+m
+1
+P
+P
+
+
+
+
+
+
+x
+x
+
+
+
+
+
+
+n
+n
+
+n m
+
+
+Y
+=
+[ ( )]
+(
+)
+P y
+P X P X
+
+
+
+
+=
+
++
+
++
++
+
+(
+)
+(
+)
+(
+)
+(
+)
+P y
+P x
+y
+P x
+y
+P x
+y
+1
+1
+1
+2
+1
+1
+n
+
+
+=
+[ ( )]
+( ), (
+)
+(
+)
+P y
+P x
+P x
+P x
+
+1
+1
+2
+m
+n
+
+1
+n
+
+
+
+
+Y
+=
+[ ( )]
+[ ( )]
+P y
+P x
+P X
+
+
+
+
+
+
+1
+1
+m
+n
+
+
+
+
+
+n m
+
+
+
+
+
+
+y
+y
+m
+1
+P
+P
+
+
+
+
+
+
+x
+x
+
+
+
+
+
+
+1
+1
+
+
+
+
+
+
+
+
+
+
+y
+y
+m
+1
+P
+P
+
+
+
+
+
+
+x
+x
+
+
+
+
+
+
+
+
+n
+n
+
+n m
+Binary Non-symmetrical channel
+Cross over probabilities are different
+1y
+y
+2
+-
+
+
+x
+1
+q
+q
+
+=
+Y
+1
+P
+
+
+
+
+-
+x
+1
+p
+p
+
+
+X
+
+
+2
+
+
+
+
+
+
+y
+y
+1
+2
+P
+P
+
+
+
+
+
+
+x
+x
+
+
+
+
+
+
+1
+1
+= 
+
+
+
+
+
+y
+y
+
+
+1
+2
+P
+P
+
+
+
+
+
+
+x
+x
+
+
+
+
+
+
+2
+2
+
+2 2
++
+=
+(
+)
+(
+)
+1
+P x
+P x
+- 
+1
+2
++
+=
+(
+)
+(
+)
+1
+P y
+P y
+- 
+1
+2
+
+
+
+
+y
+y
+1
+2
++
+=
+1
+P
+P
+- 
+
+
+
+
+x
+x
+
+
+
+
+1
+2
+
+
+
+
+y
+y
+1
+2
++
+=
+1
+P
+P
+- 
+
+
+
+
+x
+x
+
+
+
+
+2
+2
+=
+
++
+
+(
+)
+(
+)
+(
+)
+P y
+P x
+y
+P x
+y
+- 
+1
+1
+1
+2
+1
+=
+
++
+
+(
+)
+(
+)
+(
+)
+P y
+P x
+y
+P x
+y
+- 
+2
+1
+2
+2
+2
+Aposteriori Probabilities
+
+
+y
+1
+( )
+P x P x
+
+
+1
+
+
+x
+
+
+1
+1
+=
+P y
+
+
+(
+)
+P y
+
+
+1
+1
+
+
+y
+2
+(
+)
+P x
+P x
+
+
+2
+
+
+x
+
+
+2
+2
+=
+P y
+
+
+(
+)
+P y
+
+
+2
+2
+Map Analysis
+(a) At r0 :
+m
+0
+
+
+
+
+m
+m
+
+0
+1
+P
+P
+
+
+
+
+r
+r
+
+
+
+
+m
+0
+0
+1
+m
+0
+
+
+
+
+r
+r
+
+0
+(
+)
+P m P
+0
+(
+)
+P m
+P
+
+
+
+
+1
+0
+m
+m
+
+
+
+
+m
+1
+0
+1
+(b) At r1:
+m
+0
+
+
+
+
+m
+m
+
+0
+1
+P
+P
+
+
+
+
+r
+r
+
+
+
+
+m
+1
+1
+1
+m
+0
+
+
+
+
+r
+r
+
+1
+(
+)
+P m P
+1
+(
+)
+P m
+P
+
+
+
+
+1
+0
+m
+m
+
+
+
+
+m
+1
+0
+1
+➢
+After MAP application receiver will be optimum.
+Probability of Correctness
+=
+
++
+
+(
+)
+(
+)
+cP
+P m
+r
+P m
+r
+0
+0
+0
+1
+
+
+
+
+r
+r
+0
+1
+=
++
+(
+)
+(
+)
+P
+P m
+P
+P m
+P
+
+
+
+
+0
+0
+c
+m
+m
+
+
+
+
+0
+0
+= -
+1
+P
+P
+e
+c
+Binary Symmetrical Channel
+Cross over probabilities are same.
+
+=
+x
+1
+P y
+➢
+Probability that x1 was transmitted given than y2 received
+
+
+
+
+2
+
+
+
+
+x
+x
+1
+2
++
+=
+1
+P
+P
+
+
+
+
+y
+y
+
+
+
+
+2
+2
+
+
+
+
+x
+x
+1
+2
++
+=
+1
+P
+P
+
+
+
+
+y
+y
+
+
+
+
+1
+1
+Joint Entropy
+n
+m
+= -
+(
+)
+( ,
+)log
+( ,
+)
+H XY
+P x y
+P x y
+2
+i
+j
+i
+j
+=
+=
+1
+1
+i
+j
+n
+m
+
+
+
+
+
+= -
+=
+
+=
+=
+
+=
+(
+)
+(
+)
+(
+) log
+(
+)
+(
+)
+H XY
+P
+X
+x
+Y
+y
+P
+X
+x
+Y
+y
+2
+i
+j
+i
+j
+=
+=
+1
+1
+i
+j
+=
+(
+)
+(
+)
+H XY
+H YX
+Conditional Entropy
+
+
+=
+
+
+
+= -
+X
+X
+x
+n
+m
+
+=
+
+=
+{(
+)
+(
+)}log
+H
+P
+X
+x
+Y
+y
+P
+i
+
+
+
+
+=
+2
+i
+j
+Y
+Y
+y
+
+
+
+
+
+
+=
+=
+1
+1
+i
+j
+j
+Conditional entropy of
+X
+Y
+given
+
+
+Y
+H
+- 
+Similarly can write
+
+
+
+
+X
+Important point :
+
+
+Y
+=
++
+(
+)
+(
+)
+H XY
+H X
+H
+1.
+
+
+
+
+X
+
+
+X
+=
++
+(
+)
+( )
+H XY
+H Y
+H Y
+2.
+
+
+
+
+=
++
+(
+)
+(
+)
+( )
+H XY
+H X
+H Y
+3.
+If X and Y statically, independent
+
+
+
+
+Y
+X
+=
+=
+( ),
+(
+)
+H
+H Y H
+H X
+
+
+
+
+
+
+
+
+X
+Y
+C = Channel capacity
+For B.S.C -
+s
+= +
++
+-
+-
+1
+log
+(1
+)log (1
+)
+C
+P
+P
+P
+P
+2
+2
+s
+=
+{ ( ; )}
+C
+I X Y
+max
+s
+
+
+Y
+=
+-
+( ; )
+( )
+I X Y
+H Y
+H
+
+
+
+
+X
+
+
+X
+=
+-
+( ; )
+(
+)
+I X Y
+H X
+H Y
+
+
+
+
+
+
+
+= -
+y
+Y
+i
+( ,
+)log
+H
+P x y
+P
+
+
+
+
+2
+i
+j
+
+
+X
+x
+
+
+i
+=
+log
+C
+n
+2
+s
+=
+( ; )
+(
+)
+I X Y
+H X
+loss less channel
+Lossless Channel :
+1.
+Single non zero element in each column.
+2.
+Channel matric should be DMC type
+3.
+Summation of each now must be 1.
+
+=
+X
+=
+=
+=
+=
+( ; )
+( ),
+I X Y
+H X
+[ ; ]
+[
+(
+)]
+log
+C
+I X Y
+H X
+n
+0
+H Y
+4.
+
+
+max
+max
+2
+s
+
+
+n = number of input symbol.
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p075_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p076_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p076_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p076_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p076_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p076_fig_5.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p076_fig_6.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p076_fig_7.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p076_fig_8.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p076_fig_9.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p076_fig_10.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p076_fig_11.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p077_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p078_fig_1.png}\end{center}
+
+\subsection*{6.2. Average Mutual Information}
+
+
+X
+=
+-
+( ; )
+(
+)
+I X Y
+I X
+I Y
+
+
+
+
+
+X
+=
+-
+( ; )
+(
+)
+I X Y
+H X
+H Y
+bit/symbol
+
+
+Avg
+
+
+
+
+Y
+=
+-
+( ; )
+( )
+I X Y
+H Y
+H X
+
+
+Avg
+
+
+=
+( ; )
+( ;
+)
+I X Y
+I Y X
+(
+)
+
+
+|
+P x
+y
+n
+m
+i
+j
+
+
+
+=
+(
+; )
+{ ,
+}log
+I X Y
+P x y
+2
+i
+j
+
+
+(
+)
+P x
+=
+=
+i
+
+
+1
+1
+i
+j
+
+
+
+
+x
+f
+
+
+
+
+X
+
+y
+
+
+
+
+
+Y
+=
+(
+; )
+( , )log
+I X Y
+f
+x y
+dxdy
+
+
+2
+XY
+( )
+f
+x
+X
+
+
+--
+
+
+
+
+
+
+x
+i
+=
+
+
+( ,
+)
+(
+)
+P
+x y
+P
+y
+P y
+
+
+XY
+i
+j
+X
+j
+
+
+j
+
+
+y
+j
+=
+( ,
+)
+( )
+P
+x y
+P x P
+
+
+XY
+i
+j
+i
+x
+
+
+i
+I x y =
+If R.VS are Independent then ( ; )
+0
+
+\subsection*{6.2.1. Channel Capacity}
+Maximum Average Mutual Information
+=
+{ ( ; )}
+C
+I x y
+max
+s
+=
++
++
+-
+-
+( ; )
+( )
+log
+(1
+)log (1
+)
+I x y
+H Y
+P
+P
+P
+P
+2
+2
+= +
++
+-
+-
+1
+log
+(1
+)log (1
+)
+C
+P
+P
+P
+P
+2
+2
+s
+B.S.C
+P \to Cross over probability
+➢
+Input are equiprobable.
+Determine Channel :
+1. Number of rows in each row must be single.
+- 
+In each row angle element must be 1.
+- 
+Summation of each row will become 1.
+
+
+
+
+Y
+Y
+=
+=
+-
+0, ( ; )
+( )
+H
+I X Y
+H Y
+H
+- 
+
+
+
+
+
+
+
+
+X
+X
+=
+( ; )
+( )
+I X Y
+H Y
+=
+=
+[
+( )]
+log
+C
+H Y
+m
+bit/symbol
+max
+2
+s
+Noise Less Channel :
+1. Deterministic + Lossless
+Each row \to Single element
+Each column \to Single element
+
+
+
+
+X
+Y
+=
+=
+0,
+0
+H
+H
+4.
+
+
+
+
+
+
+
+
+Y
+X
+=
+=
+( ; )
+(
+)
+( )
+I X Y
+H X
+H Y
+5.
+=
+=
+=
+=
+=
+[ ( ; )]
+[
+(
+)]
+[
+( )]
+log
+log
+C
+I X Y
+H X
+H y
+m
+n
+6.
+bits/symbol
+max
+max
+max
+2
+2
+s
+m = n
+Binary Erasure Channel
+=
+-
+( ; )
+(1
+)
+(
+)
+I X Y
+P H X
+=
+[(
+; )]
+C
+I
+X Y
+max
+s
+=
+-
+n =
+(1
+)log
+P
+n
+for BEC
+2
+2
+=
+-
+(1
+)
+C
+P
+s
+
+
+
+
+2
+
+1
+x
+=
+=
++
+
+
+
+
+( ; )
+log
+1
+C
+I X Y
+➢
+Bits/symbol
+
+
+2
+s
+2
+2
+
+
+
+
+
+
+
+N
+2
+
+=
+N B
+0
+N
+2
+2
+==
+[
+]
+E X
+S
+(i) X is zero mean R.V
+x
+2
+2
+= 
+=
+[
+]
+E N
+N
+(ii) Noise is zero mean R.V
+N
+Channel Capacity of AWGN Channel
+
+
+1log
+S
+=
++
+1
+C
+Bit/symbol
+
+
+2
+s
+
+
+2
+N
+
+
+S
+=
++
+log
+1
+C
+B
+bit/sec
+
+
+2
+
+
+N
+Channel capacity for AWGN
+
+C
+R
+s
+Information
+Channel
+rate
+Capacity
+=
+N
+N B
+- 
+For X = zero mean R.V,
+0
+B \to 
+S
+=
+1.44
+C
+Finite value
+s
+N
+0
+For loss less transmission.
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p081_fig_1.png}\end{center}
+
+\subsection*{6.3. Continuous Source and Differential Entropy}
+
+= -
+=
+=
+[
+]log
+{
+}
+p x
+x
+p x
+x
+X : DRV,
+H(X)
+2
+i
+i
+i
++
+-
+\to Differential entropy
+X : CRV,
+H(X) =
+( )log
+( )
+Fx x
+f
+x dx
+2
+x
+-
+
+= -
+=
+=
+{
+}log
+{
+}
+p y
+y
+p y
+y
+Y : DRV,
+H(Y)
+2
+j
+j
+j
+-
+-
+\to Differential entropy
+( )log
+( )
+f
+y
+f
+y dy
+Y : CRV,
+H(Y) =
+2
+y
+y
+-
+
+\subsection*{6.3.1. Channel capacity}
+(1) For error less | distortion less transmission
+(i) If all quantization level are not eauiprobable :
+
+C
+R
+
+(
+)
+C
+rH X
+
+(
+)
+C
+f H X
+S
+(ii) If all quantization level are eauiprobable :
+
+C
+R
+
+(
+)
+C
+rH X
+
+log
+C
+f
+L
+2
+s
+
+C
+nf
+s
+
+C
+R
+b
+(2) For AWGN channel- Y: GRV,
+Y = X + N, Let X and N are independent
+2
+2
+2
+= + 
+y
+x
+N
+1
+2
+=
+
+( )
+log [2
+]
+H y
+e
+2
+y
+2
+1
+2
+2
+=
+
+
++
+(y)
+log [2 e[
+]
+Maximum
+H
+2
+N
+X
+2
+P
+X
+X = Power of signal
+
+
+2
+
+1
+bits
+X
+=
++
+log
+1
+C
+
+
+2
+S
+2
+
+2
+symbol
+
+
+N
+PX = Noise Power
+=
+
+C
+C
+f
+2
+s
+2
+
+=
+N B
+0
+N
+
+
+2
+
+N
+Bits
+0
+\to
+X
+=
++
+PSDof whiteNoire
+
+
+log
+1
+C
+B
+
+
+2
+2
+2
+sec
+
+
+
+N
+\to
+B.Wof channel
+B
+=
++
+log (1 SNR)
+C
+B
+2
+2
+
+P
+
+X
+X
+
+=
+=
+NR
+2
+NotindB
+P
+
+N
+N
+
+
+E R
+b b
+=
++
+log
+1
+C
+B
+
+
+2
+N B
+
+
+0
+P
+X
+=
+1.44
+C
+N
+0
+For infinite Bandwidth B \to 
+Information in bits | symbol
+
+
+
+
+
+
+
+
+
+
+y
+y
+y
+y
+y
+0
+0
+1
+1
+=
++
+(
+)
+(
+)
+H
+I
+P
+P x
+I
+P
+P x
+
+
+
+
+
+
+
+
+
+
+0
+0
+x
+x
+x
+x
+x
+
+
+
+
+
+
+
+
+
+
+0
+0
+0
+0
+0
+
+
+\subsection*{7.1. FDMA (Frequency Division Multiplexing)}
+➢
+Multiple signals are multiplexed and simultaneously transmitted through channel.
+K = Number of signals are multiplexed
+B.W  K [B.W of modulation scheme] + (K - 1) [BW of guard Band]
+TDMA (Time division Multiplexing)
+Ts = Frame rate or sampling interval or time taken by commentator to completer its 1 rotation
+(Band limited to same freq.)
+=
+
+T
+nT
+N
+s
+b
+=
+T
+NnT
+N = Number of signals being multiplexed
+s
+b
+n = of bits/sample
+bT = 1 Bit duration
+=
+R
+Nnf
+b
+s
+rotation
+=
+=
+
+60rpm
+f
+f
+Speed of commentator
+s
+s
+seocnd
+R
+Nnf
+b
+s
+=
+=
+(BW)
+min
+2
+2
+When x number of synchronization bits
+➢
+frame are added - (Band limited to same freq.)
+=
++
+=
++
+(
+)
+T
+Nn
+x T
+(
+)
+R
+Nn
+x f
+s
+b
+b
+s
+=
++
+bit/frame:
+(
+) b
+x
+Ts
+Nn
+x T
+➢
+
+
+x
+=
++
+bit/2frame:
+x
+Ts
+Nn
+T
+
+
+b
+
+
+2
+➢
+y% (Total of y%) synchronization bits are added -(Band limited to same freq.)
+
+
+
+%
+Nn
+y
+=
++
+T
+Nn
+T
+
+
+s
+b
+
+
+100
+
+
+
+%
+Nn
+y
+=
++
+R
+Nn
+f
+
+
+b
+s
+
+
+100
+➢
+When N signals are band limited to different freq.
+=
++
++
+......
+R
+nf
+nf
+nf
+b
+s
+s
+s
+1
+2
+n
+COMA (Code division Multiple Aces)
+
+
+R
+c
+
+= 
+G
+Processing gain of CDMA
+
+R
+
+
+h
+➢
+Each user is assigned with unique code
+Noise
+(1) PSD of thermal noise is Gaussian in nature. Also known as Johnson noise
+2
+2
+=
+=
+=
+4
+(V ) rms
+P
+KTBR
+V
+(2) Thermal Noise power
+n
+n
+n
+Thermal Noise voltage
+=
+(
+)rms
+4
+V
+KTBR
+n
+(
+)rms
+V
+n
+=
+(
+)rms
+I
+n
+R
+➢
+Max. Power which could be deliver to amplifier = KTB
+➢ Noise figure (F) or Noise factor
+=
+(
+)
+10log
+F dB
+F
+10
+N =
+kTB
+1
+=
++
+KTBG
+N
+=
++
+N
+N G
+N
+o
+i
+a
+a
++
+(
+)
+N G
+N
+i
+a
+=
+F
+GN
+i
+Output NoiseincludingNoisyamplifier
+=
+F
+Output NoiseConsideringnoiselessamplifier
+(SNR)
+T
+Na
+/p
+i
+e
+T =
+=
+= +
+1
+F
+e
+KBG
+(SNR)
+T
+/
+o p
+=
+-
+(
+1)
+T
+f
+T
+N0 (output Noise power) = KTBGF
+e
+=
++
+(
+)
+N
+K BG T
+T
+0
+e
+Cascaded Amplifier
+r
+=
+-
++
+[
+(
+1)
+]
+amp
+KTB F
+KTBFG G
+Output Noise with noisy
+2
+1 1
+2
+-
+1
+F
+2
+=
++
+F
+F
+1
+G
+1
+-
+-
+(
+1)
+F
+1
+F
+3
+2
+=
++
++
++
+..........
+F
+F
+1
+G
+G G
+1
+1
+2
+T
+T
+e
+e
+=
++
++
++
+3
+2
+..........
+T
+Te (equivalent Temp.)
+e
+1
+G
+G G
+1
+1
+2
+=
++
+(
+30) dBm
+xdBW
+x
+Noise performance of Analog Signal
+(SNR)
+SNRattheoutputof
+R
+0
+X
+FOM =
+=
+= 
+(SNR)
+(SNR)inm
+i
+P
+P
+m
+m
+=
+=
+=
+1
+(
+)
+,(
+)
+SNR
+SNR
+For DSB-Se
+,
+0
+i
+2
+2
+N B
+N B
+0
+0
+p
+m
+=
+= \to
+For DCB-FC
+efficiency
+2
++
+A
+p
+c
+m
+2
+K p
+3
+3
+f
+m
+2
+=
+=
+
+For F.M
+(For sinusoidal)
+FM
+2
+2
+2
+
+4
+B
+2
+
+2
+PM
+=
+=
+K P
+For PM
+(for sinusoidal)
+p m
+2
+Channel Coding
+Linear Block Code
+ modulo 2 sum \to EXOR
+(1)
+(2)
+(3) Different data words (message word) with K bits = 2K
+(4) Each data word will have m parity bits attached to generate 2K code words.
+(5) Total no of arrangements with n bits at output of encoder will be \to 2n out of which only 2K code words are valid.
+(6) Rate efficiency = code efficiency = code rate = K / n
+Hamming Weight
+Number of 1's present in L, B,C
+C (7.4)
+Example:
+C : 1110001, H.W = 4
+Hamming distance
+It represent bit change at respective position
+=
+X
+11 0 1 0 111
+
+
+d x y =
+=
+( , )
+3
+0 111 0 1 0 1
+Y
+Minimum Hamming Distance (dmin):
+Method 1 dmin = Min hamming weight of 2K codes except codes having 0 weight.
+Combination: 2KC2crosscheck
+
+-
++
+Method 2
+min
+1
+d
+n
+K
+Method 3 "Minimum no of columns in parity check matrix [H] Which makes zero sum (module 2)."
+Error detection L.B.C
++
+can detect t errors
+1
+d
+t
+min
+
++
+Error correction
+2
+1
+d
+t
+min
+-
+=
+=
+[ ]
+[ ]
+[ ]
+T
+C
+D
+G
+C
+DG
+Code Generation at
+
+
+
+1
+1
+X
+n
+K
+K n
+\to Generator Matrix
+[ ]K n
+G
+=
+kI = Identity Matrix of order K.
+[ ]
+[
+; ]
+or[ ;
+]
+G
+I
+p
+p I
+
+
+
+K n
+K
+K n
+K K n
+T
+=
+-
+Parity check Matrix -
+[
+]
+[
+;
+]
+H
+P
+I
+K
+-
+
+(
+)
+n
+n K
+n
+Or
+T
+=
+[
+]
+[
+;
+]
+H
+I
+P
+-
+-
+
+(
+)
+n K
+n K
+n
+Correction at Receiver
+\to
+c
+r
+=
+(No error)
+r
+C
+
+(Error)
+r
+C
+➢
+r will given
+]T
+=
+[
+S
+r H
+➢ Calculate syndrome :
+]T
+Observe the syndrome: S matches with ith row of [
+H
+which Means ith bit from left has error.
+➢
+Non systematic L.B.C
+Hamming Code
+(1) It is a L.B.C
+=
+(2)
+d
+3
+min
+(3) Detect upto 2 bit error
+(4) Correct upto 1 bit error
+
+=
++
+n
+(
+m
+K
+)
+(5) K bit data, m bits parity
+bits code
+m
+
++
++
+(6) Parity bit no. is calculated 2
+(
+m
+K
+1)
+m =
+?
+0
+1
+2
+2 ,2 ,2 ,........ locations
+(7) Placing of parity bits ate at
+Cyclic redundancy check code (CRC-Code)
+Problem solving Technique:
+(i) d = K bits msg
+(ii) divisor polynomial
+3
+3
+2
++
++ =
++
++
++ \to
+1
+0
+1
+(1011)
+x
+x
+x
+x
+x
+Step 1. K msg bits are given
+From (K + m) message bits
+
+\to addition of m zeros(append)
+m
+➢ Highest order of divisor polynomial (or) (number of bits in divisor polynomial)-1
+Step 2. Modulo 2 division
+
+Library:-
+https://smart.link/sdfez8ejd80if
+PW Mobile APP:-
+https://smart.link/7wwosivoicgd4
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p086_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p087_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p087_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p088_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p088_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p088_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p089_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p089_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/communication-systems/p089_fig_2.png}\end{center}
+\end{document}

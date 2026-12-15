@@ -1,0 +1,3390 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,graphicx}
+\title{GATE EC Short Notes — Analog Electronics}
+\begin{document}
+\maketitle
+
+\section{1. Analog Electronics}
+
+\subsection*{1.1. Diode}
+- 
+A two terminal semiconductor device with PN junction is called a diode
+- 
+A PN junction diode is a two terminal device formed by doping with acceptor and dopant impurities at different
+regions.
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p004_fig_1.png}\end{center}
+
+\subsection*{1.2. VI Characteristics}
+- 
+In ideal condition, a diode works as a short circuit at during forward bias and open circuit during reverse bias, i.e. like
+an ideal switch
+- 
+In practical condition a diode works as low resistance, and high resistance at reverse bias, i.e. like a practical switch.
+Ideal Characteristics
+Practical Characteristics
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p004_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p004_fig_2.png}\end{center}
+
+\subsection*{1.2.1. Application of Diode in Clipper circuit}
+- 
+The Circuit clips a portion of the input signal
+- 
+On the basis of which part the circuit clips, the circuit is named as Positive or Negative clipper
+- 
+A series or shunt clipper is named according to the placement of diode in the circuit.
+Positive Clipper
+Clips positive portion of the input signal.
+Series Clipper
+Shunt Clipper
+Response
+Transfer Characteristics
+Negative Clipper
+Clips negative portion of the input signal.
+Series Clipper
+Shunt Clipper
+Response
+Transfer Characteristics
+Application of Diode in Clamper Circuit
+Positive Clamper Circuit
+Adds a positive DC shift to the input signal.
+Negative Clamper Circuit
+Adds a negative DC shift to the input signal.
+Note: For Proper functioning of clamper circuit, time constant of circuit should be much greater than time period of input
+signal (RLC >> T)
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p005_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p005_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p005_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p005_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p005_fig_5.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p006_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p006_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p006_fig_3.png}\end{center}
+
+\subsection*{1.3. Application of Diode in Peak Detector}
+A peak detector detects the peak of the input signal.
+Positive Peak Detector
+Detects the positive peak of input signal.
+Negative Peak Detector
+Detects the negative peak of input signal
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p006_fig_2.png}\end{center}
+
+\subsection*{1.4. Application of Diode in Voltage Doubler}
+- 
+Voltage doubler gives the output as double of the input signal.
+- 
+A level shifter or clamper followed by a peak detector gives a Voltage Doubler
+RLC >> T
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p007_fig_1.png}\end{center}
+
+\subsection*{1.5. Application of Diode in Voltage Multiplier}
+Using multiple stages of a set of a clamper and peak detector gives voltage multiplier, also called as Cockroft-Walton Voltage
+Multiplier.
+
+
+\subsection*{2.1. Zener Diode VI Characteristics}
+- 
+A "reverse biased" diode blocks current in the reverse direction, but will suffer from premature breakdown or damage if
+the reverse voltage applied across it is too high.
+- 
+Zener Diode are basically the same as the standard PN junction diode but are specially designed to have a low
+predetermined Reverse Breakdown Voltage that takes advantage of this high reverse voltage.
++IF
+Forward
+Current
+Forward
+Bias
+Region
+-VZ
+Reverse Bias
+-VR
++VF
+Forward Bias
+IZ(min)
+VF
+0.3 - 0.7v
+"Zener" Breakdown
+Region
+IZ(max)
+Reverse
+Constant
+Current
+-IR
+Zener Voltage
+Zener Diode in Forward Bias:
+Works same as a normal PN diode i.e short circuit ideally and a low resistance practically.
+Zener Diode in Reverse Bias:
+1. V < VZ , works as a normal PN diode in reverse bias i.e open circuit ideally and a high resistance practically.
+2. V > VZ, works as a voltage regulator i.e becomes a source of constant voltage for the connected load.
+Ideal Zener Diode
+Practical Zener Diode
+Operating Conditions for Zener diode to maintain break down characteristics:
+
+I
+I
+I
+1.
+Current through Zener diode,
+(knee)
+(max)
+Z
+Z
+2.
+The magnitude of open circuit reverse voltage across the Zener diode should be greater than or equal to VZ.
+- 
+IZ (knee) is the minimum current required for the Zener diode to work as a voltage regulator
+- 
+IZ (max) is the maximum current the Zener diode can operate without damaging the device. It is specified by
+manufacturer.
+Zener Diode as Voltage Regulator
+Zener Diodes are used to produce a stabilised voltage output with low ripple under varying load current conditions.
+Output voltage :
+=
+=
+Zener voltage
+V
+V
+0
+z
+-
+V
+V
+0
+i
+=
+- 
+I
+Input current :
+in
+R
+-
+V
+V
+- 
+Source resistance :
+0
+i
+=
+R
++
+I
+I
+Z
+L
+=
+P
+I
+V
+- 
+Zener power dissipation :
+(max)
+(max)
+Z
+Z
+Z
+Note: Zener diodes can also be connected together in series along with normal silicon diodes to produce a variety of different
+reference voltage output values
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p009_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p009_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p009_fig_1.png}\end{center}
+
+\subsection*{3.1 Operating Region of BJT}
+where,
+JE = Base-Emitter Junction
+JC = Collector-base Junction
+Normal Active Region
+In this region, JE operating in forward bias while JC operating in reverse bias. It is used as amplifier.
+Saturation Region
+Both JE and JC are operating in forward bias and is used as switch (ON).
+Cut-OFF Region
+Both JE and JC are operating in reverse bias and is used as switch (OFF).
+Reverse Active Region
+In this region, JE in reverse bias and JC in forward bias. It is used as attenuator.
+Some Standard values for npn transistor.
+Si
+Ge
+VBE (Active Region)
+0.7 V
+0.2
+VBE (Saturation region)
+0.8 V
+0.3 V
+VCE (Saturation region)
+0.2 V
+0.1 V
+VBE (Cut-off region)
+0
+V
+- 0.1 V
+Note : If nothing is mentioned then we will assume transistor is silicon type.
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p010_fig_1.png}\end{center}
+
+\subsection*{3.2. Different Methods used to Identify Operating Region of BJT}
+Method-I
+Assume transistor in Saturation Region
+1. IC  IB
+2. VCE = VCE(sat)
+(sat)
+I
+(dC = hfe)
+C
+3. IB(min) =
+
+dC
+4. If IB  IB (min) then transistor will work in saturation region otherwise in active region.
+Method-II
+Assume transistor in active region.
+1. IC = dc IB
+2. IE = IC + IB = (I + dc)IB
+
+
+0
+transistor
+V
+for npn
+CB
+
+3. For active region =
+
+0
+transistor
+V
+for pnp
+
+CB
+
+
+\subsection*{4.1. Amplifiers}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p012_fig_1.png}\end{center}
+
+\subsection*{4.1. Small Signal Modelling of BJT}
+1.
+h-parameter modelling:
+I1
+I2
+h
+V1
+V2
+parameter
+
+
+
+
+
+V
+h
+h
+I
+1
+11
+12
+1
+=
+
+
+
+
+
+I
+h
+h
+V
+
+
+
+
+
+1
+2
+2
+22
+2
+=
++
+V
+h I
+h V
+1
+11 1
+12 2
+=
++
+h
+V
+h V
+I
+2
+21 1
+22 2
+h11
+I1
+I2
++
++
+1
+h V
+h I
+V1
+V2
+12
+2
+h22
+21
+1
+-
+-
+V
+=
+=
+=
+input impedance
+h
+h
+1
+11
+i
+I
+1
+=
+0
+V
+2
+V
+=
+=
+= reverse voltage gain
+h
+h
+1
+12
+r
+V
+2
+=
+0
+I
+1
+I
+=
+=
+forward current gain
+=
+h
+h
+2
+1
+2
+f
+I
+1
+0
+=
+V
+2
+I
+=
+=
+=
+output admittance
+h
+h
+2
+22
+0
+V
+2
+=
+0
+I
+1
+2. Approximated h-model
+h-parameter model
+ib
+ic
+C
+B
+1
+hf
+hi
+ib
+h0
+ie
+E
+2. re modelling
+ib
+ic
+C
+B
+r0
+r Model
+ib
+re
+e
+ie
+E
+3. r modelling
+ib
+ic
+C
+B
++
+r0
+r Model
+V
+g V
+r
+
+
+m
+pi-Model
+-
+ie
+E
+Relation between small signal modelling parameters
+1.
+r
+= 
+=
+h
+r
+
+i
+e
+=
+fh
+2.
+1
+=
+=
+= 
+/
+r
+V
+I
+3.
+if no early effect
+0
+A
+CQ
+h
+0
+4.
+g V
+
+=
+i
+
+b
+m
+g r i
+=
+
+m
+b
+r i
+=
+
+g
+m
+e b
+r i
+=
+
+g
+m
+e b
+1
+\Rightarrow
+=
+g
+m
+r
+e
+re = emitter dynamic resistance
+
+V
+=
+.
+r
+T
+e
+I
+EQ
+Note: Practically r0 = 0, and 1/h0 = , if not mentioned explicitly.
+
+\subsection*{4.2. Procedure of AC analysis}
+Step 1: Do the mid frequency analysis
+\to
+,
+,
+c c c
+(a)
+short circuit
+c
+c
+E
+1
+2
+Open circuit
+\to
+,
+,
+C
+C
+C
+T
+D
+sh
+(b)
+all DC independent voltage source \to Short circuit
+All independent current source = open circuit
+Step 2: Replace BJT with small signal equivalent.
+Internal Performance Parameter of an Amplifier
+1. Current Gain (Ai) = - I2 / I1
+2. Input Resistance (Ri) = V1/I1
+3. Voltage Gain (Av) = V2/V1
+4. Output Resistance (Ro) = 1/Output Admittance (1/yo) = I2 /V2 | VS = 0
+CE Amplifier without RE
+Parameter
+Current Gain
+Input Resistance
+Voltage Gain
+Output Resistance
+h
+=
+= 
+
+h-model
+= -
+R
+R
+R
+A
+h
+i
+ie
+0
+
+
+=
+
+A
+A
+L
+l
+fe
+R
+V
+l
+
+i
+=
+‖
+R
+R
+R
+L
+L
+C
+
+= -
+re model
+lA
+V
+
+
+
+=
+=
+
+
+-
+R
+r
+R
+R
+=
+=
+= 
+R
+r
+V
+A
+
+i
+
+
+=
+
+=
+g
+A
+A
+L
+L
+0
+0
+A
+I
+m
+V
+l
+
+R
+r
+C
+
+i
+
+
+=
+=
+=
+R
+r
+V
+
+-
+R
+0
+0
+A
+
+
+= -
+=
+A
+g R
+L
+V
+m
+L
+r
+e
+=
+‖
+R
+R
+R
+L
+L
+C
+CE Amplifier with RE
+Parameter
+Current Gain
+Input Resistance
+Voltage Gain
+Output Resistance
+(
+)
+= 
+
+h-model
+= -
+=
+R
++
++
+R
+A
+h
+1
+R
+h
+h
+R
+0
+
+
+=
+
+A
+A
+L
+i
+ie
+fe
+E
+l
+fe
+R
+V
+l
+
+i
+
+-
+R
+
+
+A
+L
+V
+R
+E
+=
+‖
+R
+R
+R
+L
+C
+L
+
+
+R
+= -
+
+=
++
++ 
+
+re model
+=
+=
+lA
+(1
+)
+R
+r
+R
+R
+V
+
+i
+E
+
+
+=
+
+A
+A
+L
+0
+A
+R
+V
+l
+
+i
+
+
+-
+-
+R
+R
+
+=
+
+A
+L
+L
+V
++
++
+(1
+)
+r
+R
+R
+
+E
+E
+
+
++
+(1
+)
+R
+r
+
+E
+=
+‖
+R
+R
+R
+L
+C
+L
+CC Amplifier
+Parameter Current Gain
+Input Resistance
+Voltage Gain
+Output Resistance
+(
+)
+
+
+
++
+h-model
+= +
+
+
+=
++
++
+R
+h
+A R
+1
+A
+h
+1
+R
+h
+h
+R
+
+=
+
+=
+
+S
+ie
+R
+l
+L
+1
+A
+i
+ie
+fe
+L
+l
+fe
+0
++
+V
+
+1
+h
+R
+fe
+i
+R=
+=
+Effective source
+‖
+R
+R
+R
+S
+L
+E
+L
+impedance
+R
+
+= + 
+
+
++
+
+re model
+=
++
++ 
++
+1
+lA
+(1
+)
+R
+r
+R
+r
+(1
+)
+R
+R
+
+
+
+=
+
+i
+L
+
+S
+If
+R
+r
+
+=
+
+1.0
+A
+L
+
+0
+S
++
+1
+V
+
++
++
+(1
+)
+r
+R
+
+L
+r
+r
+
+=
+
+
+
+R
+=
+‖
+R
+R
+R
+0
++
+
+1
+L
+E
+L
+r
+1
+
+=
+=
+
+R
+0
+
+g
+m
+CB Amplifier
+Parameter
+Current Gain
+Input Resistance
+Voltage Gain
+Output Resistance
+
+
+= 
+h
+h-model
+h
+R
+AR
+=
+0
+=
+fe
+
+
+=
+ie
+R
+1
+A
+l
+L
+A
+h
+i
++
+l
++
+V
+
+1
+1
+h
+R
+fe
+fe
+i
+R
+=
+R
+L
+C
+
+
+
+
+re model
+=
+
+r
+r
+=
+1
+1
+R
+R
+V
+
+
+
+=
+
+=
+
+
+
+R
+1
+lA
+
+
+=
+=
+A
+g R
+L
+0
+A
+i
++
+
++
+1
+g
+1
+V
+m
+L
+1/
+g
+m
+m
+R
+=
+R
+L
+C
+Cascade Amplifier (Multistage Effect)
+R 1
+R
+R
+R 2
+R 3
+R
+S
+L
+L
+S
+S
+S
+1
+2
+n
+V0
+1
+2
+3
+n
+RL
+R 1
+R 1
+R 2
+R 2
+R 3
+i
+R
+0
+0
+i
+i
+ni
+(
+)
+
+f
+,
+R
+R
+R
+1.
+01
+L
+sa
+1
+(
+)
+=
+R
+f R
+2
+L
+i
+1
+(
+)
+
+,
+R
+f R
+R
+2.
+1
+2
+s
+L
+i
+2
+(
+)
+=
+sR
+f R
+2
+01
+Ri [cascade] = Ri (1st stage)
+3.
+4.
+o/p R0 (cascade) = R0N (last stage)
+5.
+Av = Av1 \times Av2 \times Av3 \times …… AN
+(for proper impedance matching)
+6.
+AI = Ai1 \times Ai2 \times Ai3 \times …… AiN
+(for proper impedance matching)
+Loading Effect
+Loading Effect
+A 1
+A 2
+i
+i
+amp
+I/p
+O/p
+A 1
+R
+A
+R
+v
+L
+v
+L
+1
+2
+2
+R 2
+i
+R 1
+i
+1. The decrease in the gain of first stage due to low value of input impedance of second stage is called Loading effect
+2. Loading effect occurs in BJT amplifiers, and not in JFET and MOSFET amplifiers because they have a very high
+input impedance.
+Cascode Amplifier
+- 
+A combination of CE followed by CB is referred as Cascode amplifier
+- 
+CE acts as input stage and CB acts as output stage.
+- 
+Cascode amplifier can amplify both voltage and current
+- 
+Also known as direct coupled amplifier because output of CE configuration is directly connected to input of CB
+configuration.
+Cascode Amplifier Parameters
+1. Transconductance (gm) = AI[CB] \times gm[CE]
+2. Input Impedance (Ri) = Ri [CE]
+3. Output Impedance (RO) = RO [CB]
+4. Current Gain (AI) = AI [CB] \times AI [CB] > AI [CE]
+5. Voltage Gain (AV) = AV [CB] \times AV [CE] > - AV [CB]
+Darlington Pair
+- 
+Series combination of two CC configurations.
+- 
+Also referred as direct coupled amplifier
+E2
+B2
+B1
+E1
+V0
+Vi
+CC
+CC
+bI 1
+bI 2
+eI 2
+I0
+cI 1
+RL
+~
+C1
+(Direct
+C2
+coupling)
+4.
+Circuit diagram of Darlington pair -
+Darlington Amplifier Parameters
+1. Transconductance (gm) = Ai [2nd stage] \times gm[1st stage]
+2. Input Impedance (Ri) = Ri [1st stage]
+3. Output Impedance (Ro) = RO [2nd stage]
+4. Current Gain (Ai) = Ai [1st stage] \times Ai [2nd stage]
+5. Voltage Gain (Av) = 1
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p014_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p015_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p016_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p018_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p018_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p019_fig_1.png}\end{center}
+
+\subsection*{5.1. MOSFET}
+Source : terminal through which majority charge carrier enters into the SC bar.
+- 
+Drain : terminal through which majority charge carriers leaves the SC bar.
+- 
+Channel: path between source & drain by which majority carrier travel from source to drain
+- 
+Gate : Terminal to control the flow of charge carrier from source to drain
+- 
+Symbol :
+D
+D
+B
+B
+G
+or
+S
+S
+P-channel Enhancement type MOSFET :
+- 
+D
+D
+B
+or
+B
+G
+S
+S
+N-channel Enhancement type MOSFET.
+- 
+Channel Current
+The current flowing from source to drain via the channel. It is a function of aspect ratio of MOSFET and applied voltages
+VGS, and VDS.
+
+
+2
+v
+1
+W
+(
+)
+=
+
+-
+-
+DS
+I
+C
+v
+v
+v
+
+
+D
+n
+ox
+GS
+TH
+DS
+2
+2
+L
+
+
+Trans Conductance :
+It is a figure of merit indicates that how well a transistor convert the voltage to the current
+
+I
+=
+=
+const.
+g
+V
+D
+m
+DS
+
+V
+GS
+In cut-off Region:
+MOSFET works as an OFF switch.
+VGS < VT
+ID = 0
+In Triode Region:
+MOSFET works as a resistor
+VGS > VT
+VDS > (VGS - VT)
+
+
+2
+v
+1
+W
+(
+)
+=
+
+-
+-
+DS
+I
+Cox
+v
+v
+v
+
+
+D
+n
+GS
+TH
+DS
+2
+2
+L
+
+
+
+I
+W
+=
+=
+=
+(
+const.)
+V
+g
+Cox
+v
+D
+DS
+m
+n
+DS
+
+V
+L
+GS
+In Saturation region :
+MOSFET works as on ON switch
+VGS >> VT
+=
+-
+v
+v
+v
+DS
+GS
+TH
+1
+W
+
+
+2
+=
+
+-
+I
+C
+v
+v
+sat
+D
+n
+ox
+GS
+TH
+2
+L
+W
+
+
+= 
+-
+g
+C
+v
+v
+and
+m
+n
+ox
+GS
+TH
+L
+2 D sat
+I
+=
+g
+m
+-
+v
+v
+GS
+TH
+
+
+W
+=
+
+2
+g
+C
+I
+
+
+m
+n
+ox
+D
+
+
+L
+MOSFET Biasing
+- 
+Biasing is a process of applying the operating point of device.
+- 
+Three operating regions.
+Cut-off VGS < VT
+Linear:
+
+
+|
+-
+V
+V
+V
+V
+V
+GS
+T
+DS
+GS
+T
+Saturation:
+
+
+|
+-
+V
+V
+V
+V
+V
+GS
+T
+DS
+GS
+T
+- 
+There are three types of biasing
+(1)
+Fixed bias
+(2)
+Drain to base bias
+(3)
+Potential divider bias
+VDD
+1. Fixed Bias Configuration:
+RD
+by kVL
+ID
+VG - VGS - IDRS = 0
+
+VGS = VG - IDRS
++
+VG
+ID
+Assume operating in saturation mode
+VGS
+-
+Find ID from standard drain current equation
+RS
+kVL in output loop
+-
+-
+-
+=
+0
+V
+I R
+V
+I R
+DD
+D
+D
+DS
+D
+s
+
+VDS = VDD - ID (RD + RS)
+Now checks VDS & VGS - VT condition for saturation.
+True \to assumption correct
+False \to assumption false, assume linear & solve again.
+VDD
+2. Drain to Gate Bias
+As
+VDS = VGS
+RD
+ID
+VDS > VGS - VT
+MOS biased in saturation region.
+0
++
+Applying KVL VDD - IDRD - VDS = 0
+VDS
++
+-
+VDS = VDD - IDRD
+VGS
+-
+
+
+2
+-
+k V
+V
+as saturation,
+ID =
+GS
+T
+3. Potential Divider Bias
+
+V
+R
+By voltage division
+2
+DD
+=
+V
+G
++
+R
+R
+1
+2
+IS = ID
+VGS =
+I R
+-
+V
+G
+D
+S
+VDS =
+-
++
+(
+)
+V
+I
+R
+R
+DD
+D
+D
+S
+
+
+2
+-
+Assume saturation,
+ID =
+find ID, VGS, VDS
+k V
+V
+GS
+T
+VDS > VGS - VT saturation.
+otherwise assume active.
+Small Signal (or) AC Analysis
+If no channel length modulation ( = 0).
+V
+VA = 1
+A
+= 
+=
+= 
+=
+;
+r
+r
+ds
+o
+
+I
+D
+(a) RC Coupled amplifier with Coupling Capacitor
+VDD
+R1
+RD
+RS
+CS
+RL
+CS
+VS
+RS
+R2
+IS
+ID
+VGS
+Vo
++
+Io
+IS
+RS
+VGS
+RD
+|| R
+gmVGS
+L
+R
+R
+||
+1
+2
+-
+VS
+S
+V
+1.
+GS
+=
+I
+S
+||
+R
+R
+1
+2
+2.
+0 = -
+I
+g V
+m GS
+
+
+=-
+||
+A
+g
+R
+R
+3.
+1
+2
+I
+m
+4.
+=
++
+[
+||
+]
+R
+R
+R
+R
+1
+2
+in
+s
+5.
+=
+
+V
+I
+R
+in
+S
+S
+6.
+= -
+(
+||
+)
+V
+g V
+R
+R
+0
+m GS
+D
+L
+(
+||
+) [
+V
+g
+R
+R
+7.
+0
+m
+D
+L
+=
+= -
+||
+]
+A
+R
+R
+1
+2
+V
+V
+R
+in
+S
+8.
+=
+(Load open)
+R
+R
+out
+D
+(b) RC coupled amplifier without bypass capacitor:
+-
+g v
+io =
+m gs
+-
+[
+||
+]
+R
+R
+g V
+Vo =
+L
+D
+m gs
+Rin =
++
+[
+||
+]
+R
+R
+R
+1
+2
+x
++
+V
+g V R
+Vx =
+gs
+m gs s
++
+= (1
+)
+g R V
+m s
+gs
+||
+R
+R
+Vx =
+1
+2
++
+(
+||
+)
+R
+R
+R
+1
+2
+2
++
+
+
+||
+R
+R
+R
+1
+2
+x
++
+(1
+)
+g R V
+
+Vx =
+
+
+m s
+gs
+||
+R
+R
+
+
+1
+2
+V
+Voltage gain =
+o
+V
+s
+Current Mirror
+- 
+It copies the ref current flowing at the input of the system to the output.
+- 
+It is also known as practical current source.
+- 
+It is designed by using IC technology.
+Vref
+Iref
+Iout
+M2
+M1
++
+VGS1
+VGS2
+-
+VGS1 = VGS2 = VGS
+
+
+1
+W
+2
+
+-
+(
+)
+C
+V
+V
+
+
+Iref =
+…(1)
+x
+ox
+GS
+T
+
+
+2
+L
+1
+
+
+1
+W
+2
+Iout =
+…(2)
+
+-
+(
+)
+C
+V
+V
+
+
+x
+ox
+GS
+T
+
+
+2
+L
+2
+I
+(
+/ )
+W L
+=
+out
+2
+I
+(
+/ )
+W L
+ref
+1
+
+
+
+
+W
+W
+as now output current is independent of output resistance, if
+=
+\to
+=
+I
+I
+
+
+
+
+out
+ref
+
+
+
+
+L
+L
+1
+2
+MOS Current Steering Circuit:
+T1 and T2 are in current mirror.
+
+
+(
+/ )
+W L
+2
+I
+I
+
+=
+
+
+D
+ref
+2
+(
+/ )
+W L
+
+
+1
+T1 and T3 are in current mirror.
+
+
+(
+/ )
+W L
+3
+I
+I
+=
+
+
+D
+ref
+(
+/ )
+W L
+3
+
+
+1
+T4 and T5 are in current mirror \to pMOS
+
+
+
+
+(
+/ )
+(
+/ )
+W L
+W L
+5
+5
+=
+I
+I
+I
+=
+
+
+
+
+D
+D
+D
+(
+/ )
+(
+/ )
+W L
+W L
+4
+3
+5
+
+
+
+
+4
+4
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p020_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p023_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p023_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p024_fig_1.png}\end{center}
+
+\subsection*{5.2. MOSFET Amplifiers}
+Common Source MOSFET Amplifier without RS and its AC Equivalent circuit
+V
+DD
+R
+D
+C
+=
+0
+gI
+I
+G
+D
+D
+V
+D
+V
+0
+0
+g V
+R
+G
+0r
+m
+gs
+L
+V
+V
+gs
+s
+R
+R
+S
+L
+D
+V
+S
+S
+R
+C
+S
+S
+iR = 
+'
+'
+iR
+0'
+R
+0'
+R
+(a) CS MOSFET amplifier without RS
+(b) AC equivalent of CS MOSFET amplifier without RS
+Common Source MOSFET Amplifier with RS and its AC Equivalent circuit
+V
+DD
+R
+D
+C
+V
+D
+0
+R
+G
+L
+S
+V
+S
+R
+S
+'iR
+0'
+R
+Fig. (a) CS MOSFET amplifier with RS
+=
+0
+gI
+DI
+D
+G
+V
+0
+g V
+0r
+m
+gs
+V
+V
+gs
+s
+R
+R
+L
+D
+S
+R
+s
+S
+iR = 
+'
+0 '
+R
+Fig. (b) AC equivalent of CS MOSFET amplifier with RS
+Common Drain MOSFET Amplifier and its AC Equivalent circuit
+=
+0
+gI
+DI
+D
+G
+V
+DD
+g V
+0r
+D
+m
+gs
+V
+V
+gs
+s
+G
+S
+C
+S
+0'
+R
+0I
+V
+V
+0
+V
+0
+S
+S
+R
+R
+S
+L
+sR
+R
+'iR = 
+L
+'iR
+0'
+R
+(a) CD MOSFET amplifier (n-channel enhancement)
+(b) AC equivalent of CD MOSFET amplifier
+Common Gate MOSFET Amplifier and its AC Equivalent circuit
+V
+DD
+R
+D
+C
+V
+D
+0
+G
+R
+L
+S
+R
+0'
+R
+S
+V
+S
+'iR
+Fig. (a) CG MOSFET amplifier (n channel enhancement)
+I
+D
+D
+V
+G
+0
++
+g V
+0r
+m
+gs
+V
+gs
+R
+R
+L
+D
+-
+I
+S
+D
+inI
+sR
+0'
+R
+S
+V
+s
+'
+iR
+Fig. (b) AC equivalent of CG MOSFET amplifier
+MOSFET Amplifiers AC Parameters
+AC
+CS without RS
+CS with RS
+Common drain
+Common Gate
+parameter
+1
+Input
+= 
+=
+= 
+=
+
+
+
+
+'
+0
+R
+I
+'
+0
+R
+I
+' 
+' = 
+R
+R
+
+
+
+
+i
+g
+i
+i
+i
+g
+resistance
+g
+m
+=
+
+'
+[
+0]
+R
+r
+0
+0
+R
+=
++
++ 
+=
++
++ 
+'
+(1
+)
+R
+r
+'
+(1
+)
+R
+r
+R
+1
+Output
+0] 
+
+0
+0
+S
+0
+0
+S
+1
+' 
+R
+= =
+=
+0
+'
+[
+R
+r
+resistance
+= 
+=
+
+= 
+= 
+=
+
+= 
+g
+
+
+0'
+[if
+0
+]
+R
+r
+'
+[if
+0
+]
+R
+r
+0
+0
+m
+
+d
+0
+0
+I
+
+
+D
+-
+'
+g R
+'
+R
+m
+L
+L
+=
+=
+= +
+'
+"
+A
+g R
+'
+A
+'
+A
+= -
+'
+"
+A
+g R
+Voltage
+V
+m
+L
+V
+V
+V
+m
+L
++
++
++
+'
+(1
+)
+R
+r
+R
+1
+'
+g R
+0
+L
+S
+m
+L
+=
+gain
+(
+"
+||
+||
+)
+R
+r
+R
+R
+=
+(
+"
+||
+||
+)
+R
+r
+R
+R
+0
+L
+D
+L
+0
+L
+D
+L
+=
+=
+(
+'
+||
+)
+R
+R
+R
+(
+'
+)
+R
+R
+R
+L
+D
+L
+L
+s
+L
+Does not exist
+Current
+
+
+
+
+=
+=
+=
+0 A
+gI
+0 A
+gI
+'
+1.0
+IA
+Does not exist
+Does not exist
+
+
+
+
+
+
+=
+0 A
+gI
+gain
+
+
+
+
+\subsection*{6.1. Feedback}
+It is a process of taking sample from output and mix with input.
+According to type of mixing two types of feedback.
+I. Negative Feedback
+If sample gets subtracted from supply.
+1. Overall Gain:
+A
+AF =
++
+
+1
+A
+gain reduced by (1 + A)
+1
+A = 
+if A >> 1 
+f
+2. Bandwidth:
+Gain \times B.W. = Constant
+
+(B.W.)f = (BW) (1 + A)
+so, bandwidth increased by (1 + A)
+3. Noise and Distortion
+without feedback:
+Vo = AVi + VN + Vo
+with Feedback
+Vo =
+-
++
++
+(
+)
+A V
+V
+V
+V
+s
+o
+N
+D
+AV
+V
+V
+
+Vo =
+s
+N
+D
++
++
++
+
++
+
++
+
+1
+1
+1
+A
+A
+A
+Hence, noise and distortion reduced by (1 + A)
+4. Frequency Response:
+5. Gain Sensitivity:
+
+
+/
+A A
+A
+A
+f
+f
+f
+=
+
+Sg =
+
+
+/
+A A
+A
+A
+f
+
+
+A
+A
+
+=
+
+
+
++ 
+
+
+A
+1
+A
+A
+
+
+
+
++ 
+1
+A
+
+
++ -
+
+
+(1
+)
+1
+A
+A
++ 
+=
+(1
+)
+A
+=
+
+
++ 
+2
++ 
+1
+A
+(1
+)
+A
+
+
+6. Desensitivity
+1
+=
++ 
+(1
+)
+A
+D =
+S
+g
+II. Positive Feedback
+If sampled signal gets added with input then it is called as positive feedback.
+(a) Gain:
+X
+X A
+X A
+o
+i
+i
+=
+=
+Af =
+-
+-
+X
+X
+X
+X
+A X
+s
+i
+f
+i
+i
+
+
+A
+X
+
+Xo =
+
+
+S
+-
+1
+A
+
+
+A
+= -
+
+practically |A| < 1.
+A
+F
+1
+A
+Effects:
+1.
+Reduces bandwidth of system.
+2.
+Increase noise, as well as distortion of system.
+Negative feedback amplifiers classificed into 4-types.
+1.
+Series Series Feedback
+2.
+Series Shunt Feedback
+3.
+Shunt Series Feedback
+4.
+Shunt Shunt Feedback
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p029_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p029_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p030_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p030_fig_2.png}\end{center}
+
+\subsection*{6.2. Classification of Amplifier}
+In the feedback amplifier
+A Mixter Network
+Voltage Mixing
+Current Mixing
+Vi = Vs - Vf
+Ii = Is - If
+Ri increase
+Rin decrease
+B-Sampling Network
+Voltage Sampling
+Current Sampling
+Ro decrease
+Ro increase
+(1) Series-Shunt Feedback: (Voltage Amplifiers)
+Observations:
+A
+Gain =
+V
++
+
+1
+A
+V
+
+
++
+
+1
+BW
+A
+Bandwidth =
+V
+(Rin)f =
+
++
+[1
+]
+R
+A
+i
+V
+R
+(Ro)f =
+o
++
+
+1
+A
+V
+(2) Shunt-Shunt Feedback : (Trans-resistance Amplifiers)
+Gain:
+If = Vo
+R
+Iin = (
+)
+s
+-
+
+I
+V
+f
+o
++
+R
+R
+
+
+
+
+
+
+R
+R
+R
+S
+L
+L
+R I
+R
+Vo =
+=
+= (
+-
+
+
+
+
+
+
+) (
+)
+R
+f I
+V
+m
+M in
++
++
++
+m
+s
+o
+R
+R
+R
+R
+R
+R
+
+
+
+
+
+L
+o
+S
+in
+L
+o
+=
++ 
+[1
+(
+)]
+V
+R
+I R
+o
+m
+S
+ms
+V
+R
+o
+ms
+=
+
+=
++ 
+1
+I
+R
+s
+ms
+Observations:
+R
+1.
+Gain (Rm)f =
+decreased.
+ms
++
+
+1
+R
+ms
+R
+( )
+R
+2.
+=
+decreased
+i
+i f
++
+
+1
+R
+ms
+R
+3.
+(Ro)f =
+decreased.
+o
++
+
+1
+R
+ms
+3. Series-Series Feedback Current Series Feedback (Trans-Conductance Amplifier)
+Observations:
+I
+G
+1.
+o
+ms
+= +
+
+1
+V
+G
+s
+ms
+=
++
+
+(
+)
+(1
+)
+R
+R
+G
+2.
+in f
+in
+m
+=
++
+
+(
+)
+(1
+)
+R
+R
+G
+3.
+o f
+o
+m
+4. Shunt-Series Feedback : (Current Amplifier)
+Observations:
+I
+A
+1.
+o
+I
+=
++
+
+1
+I
+A
+s
+I
+R
+2.
+in
+=
+(
+)
+R
+in
+f
++
+
+1
+A
+I
+=
++
+
+(
+)
+[1
+]
+R
+R
+A
+3.
+0
+0
+f
+I
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p031_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p031_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p032_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p032_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p032_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p033_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p033_fig_2.png}\end{center}
+
+\subsection*{7.1. Op-amp}
+A difference amplifier (amplifies the difference between two inputs)
+where,
+V
+=
+-
+V
+V
+1
+2
+d
+Op-amp Characteristics/Parameters
+
+
+V
+o
+=
+A
+1. Open Loop Voltage Gain
+: The internal gain of op-amp without any feedback.
+
+
+V
+
+
+i
+Ideally = ; Practically = very high
+2. Gain Bandwidth Product (GBW): Unity gain bandwidth product i.e. GBW = 1 refers to be behavior that the gain
+reduces at the same rate as frequency increases.
+
+
+V
+i
+=
+R
+3. Input Resistance
+: It is the internal input impedance of the op-amp.
+
+
+i
+I
+
+
+i
+Ideally =  ; practically = very high
+
+
+V
+o
+=
+R
+4. Output Resistance
+: Ideally = 0 ; practically = very small
+
+
+o
+I
+
+
+o
+5. CMRR (Common Mode Rejection Ratio) : Metric used to quantify the ability of the device to reject common-mode
+signals.
+Ideally CMRR is infinite, Practically very high.
+A
+=
+CMRR
+d
+A
+c
+A
+=
+=
+-
+20log
+(
+)
+(
+)
+A
+A
+d
+
+CMRR in dB
+dB
+dB
+d
+c
+A
+c
+6. Slew Rate :
+The maximum rate of change in output voltage per unit of time
+dV
+dV
+dV
+dV
+=
+=
+
+=
+
+SR
+A
+0
+0
+i
+i
+CL
+dt
+dV
+dt
+dt
+max
+max
+max
+i
+max
+Non-Idealities in Op-amp
+- 
+Offset voltage (VOS): If the two transistors are not perfectly matched, an offset will show up as a non-zero DC offset
+at the output.
+- 
+Bias current (Ibias): The transistor inputs actually do draw some current. The bias current is defined to be the average
+of the currents of the two inputs.
+- 
+Offset current (IOS): The difference between the input bias currents.
+Ideal Op-amp Characteristics
+Parameter
+Symbol
+Ideal
+
+Open loop voltage
+A
+
+Unity gain frequency
+Funity (GBW)
+
+Input resistance
+Rin
+Output resistance
+Rout
+Zero
+Input bias current
+Ibias
+Zero
+Input offset current
+Iin(OS)
+Zero
+Input offset voltage
+Vin(OS)
+Zero
+
+Slew rate
+SR
+
+Common mode rejection ration
+CMRR
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p034_fig_1.png}\end{center}
+
+\subsection*{7.2. Common Op-amp Circuits}
+Comparator
+𝑉0 = 𝑉𝑠𝑎𝑡 ; 𝑉𝑖> 𝑉𝑅
+𝑉0 = -𝑉𝑠𝑎𝑡 ; 𝑉𝑖< 𝑉𝑅
+Non Inverting Op-amp
+
+
+V
+R
+0
+2
+=
+=
++
+1
+A
+
+
+V
+V
+R
+
+
+1
+s
+Inverting Op-amp
+-
+V
+R
+=
+=
+A
+0
+2
+v
+V
+R
+1
+s
+Voltage Follower
+=
+V
+V
+0
+S
+Non Inverting Summing Amplifier
+
+
+R
+1(
+2
+=
++
++
++
+) 1
+V
+V
+V
+V
+
+
+0
+1
+2
+3
+3
+R
+
+
+1
+Inverting Summer
+
+
+V
+V
+V
+3
+1
+2
+= -
++
++
+V
+R
+
+
+0
+f
+R
+R
+R
+
+
+1
+2
+3
+Difference/Subtractor
+
+
+
+
+
++
+R
+R
+R
+R
+4
+1
+2
+2
+=
+-
+V
+V
+V
+
+
+
+
+
+0
+2
+1
++
+R
+R
+R
+R
+
+
+
+
+
+
+3
+4
+1
+1
+Integrator Circuit
+Practical Integrator
+Ideal Integrator
+1
+-
+
+/
+R R
+V
+= -
+V
+V dt
+=
+f
+o
+0
+s
+RC
++
+1
+V
+sR C
+f
+S
+f
+f
+Differentiator Circuit
+Practical Differentiator
+Ideal Differentiator
+-
+sR C
+V
+d
+= +
+f
+o
+= -
+V
+R C
+V
+0
+f
+in
+1
+V
+sRC
+dt
+S
+Schmitt Trigger
+-
+V
+R
+V
+R
+2
+sat
+2
+sat
+=
+=
+V
+,
+V
+UT
+LT
++
++
+R
+R
+R
+R
+1
+2
+1
+2
+Hysteresis Curve:
+=
+-
+V
+V
+V
+H
+UT
+LT
+2
+V
+R
+2
+sat
+=
+V
+H
++
+R
+R
+1
+2
+
+For more questions, kindly visit the library section: Link for web: https://smart.link/sdfez8ejd80if
+PW Mobile APP: https://smart.link/7wwosivoicgd4
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p036_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p036_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p036_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p036_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p037_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p037_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p037_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p038_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p038_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p038_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p038_fig_5.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p038_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p039_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p039_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p039_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/analog-electronics/p039_fig_3.png}\end{center}
+\end{document}

@@ -1,0 +1,14116 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,graphicx}
+\title{GATE EC Short Notes — Signals & Systems}
+\begin{document}
+\maketitle
+
+\section{1. Signals & Systems}
+
+\subsection*{1.1.1. Continuous Time Signal}
+When independent variable is it continuous in time
+Discrete Time Signal:
+- 
+Obtained from CTS by uniform sampling given a
+=
+t
+nT
+S
+(
+)
+(
+)
+=
+
+
+x nT
+f nT
+a
+nT
+b
+S
+S
+S
+a
+b
+( )
+(
+)
+=
+
+
+x n
+f nT
+n
+S
+T
+T
+S
+S
+( )
+&
+x t v
+t
+Continuous Time Signal
+On D.V.
+(1)
+Amplitude:
+Given x(t) vs t, plot Ax(t) vs t every vertical axis parameter is multiplied by A
+-
+( )
+x t vs t
+(2)
+Amplitude Reversal:
+Given x(t) vs t, plot
+Take mirror image w. r. to horizontal axis
+(3)
+Modulus - |x(t)| vs t
+➢
+Retain graph above horizontal axis.
+➢
+Take the mirror image of graph below horizontal axis.
+(1)
+Addition or subtraction of dc value
+
+Plot ( )
+x t
+A vst
++
+\to
+( )
+Shift up
+x t
+A
+-
+\to
+( )
+Shift down
+x t
+A
+Operation on independent variable: Let x(t) is given
+Every operation on t only (
+)
+t 
+0
+0
+- Plot (
+)
+-
++
+x
+or
+(
+)
+t
+t
+x t
+t
+(1)
+Time Shifting
+0
+0
+(
+)
+-
+\to Shift x(t) vs to unit rightward
+&
+x t
+t
+v
+t
+0
+(Delay)
+(
+)
++
+\to Shift x(t) vs t to unit leftward
+&
+x t
+t
+v
+t
+0
+(Advance)
+(2)
+Time scaling
+Plot x(at) vs t a > 0
+Divide time axis by a
+(3)
+Time Reversal
+Plot x(-t) v & t
+Mirror image w.r. to vertical axis
+Natural : Time shifting \to Time scaling \to Time Reversal
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p004_fig_1.png}\end{center}
+
+\subsection*{1.1.1. Standard Signals:}
+(1)
+Unit impulse
+
+=
+
+( )
+0
+0
+t
+t
+
+= 
+=
+( )
+0
+t
+t
+
+
+
+=
+( )
+1
+t dt
+-
+
+
+0
+0
+t
+
+=
+
+=
+\to 
+
+( )
+0
+0
+t
+t
+
+
++
+0
+
+=
+
+( )
+1
+t dt
+-
+0
+Properties
+=
+-
+
+
+( )
+(
+):
+t
+t
+(1)
+Even signal
+
+
+
+(
+)
+t
+t
+(2)
+Not even signal
+o
+1
+
+
+=
+( )
+( )
+bt
+t
+(3)
+b
+1
+
+
+-
+= -
+(
+)
+( )
+bt
+t
+(4)
+b
+
+
+1
+c
+-
++
+=
+-
+
+
+(
+)
+bt
+c
+t
+(5)
+
+
+-
+
+
+b
+b
+
+
+1
+c
+
+-
+-
+=
++
+(
+)
+bt
+c
+t
+(6)
+
+
+-
+
+
+b
+b
+
+
+1
+c
+
+-
+=
+-
+(
+)
+bt
+c
+t
+(7)
+
+
+
+
+b
+b
+
+
+1
+c
+
++
+=
++
+(
+)
+bt
+c
+t
+(8)
+
+
+
+
+b
+b
+-
+= 
+(
+)
+t
+t
+
+g t =
+i
+[ ( )]
+g t
+where it is root of ( )
+0
+(9)
+( )
+g t
+i
+i
+
+
+=
+( ) ( )
+(0) ( )
+x t
+t
+x
+t
+
+(10)
+=
+0
+t
+b
+b
+
+
+
+
+=
+( ) ( )
+(0)
+( )
+x t
+t dt
+x
+t dt
+(11)
+a
+a
+
+
+1:
+0
+t
+= 
+Unit step signal:
+( )
+u t
+
+0:
+0
+t
+
+Property:
+=
+(1)
+(
+)
+( )
+u at
+u t
+-=
+2 (
+) 1
+(
+)
+u at
+Sgn at
+(2)
+
+
+0
+0
+t
+=
+= 
+( )
+( )
+r t
+tu t
+t
+Unit Ramp signal :
+
+1
+0
+t
+
+=
+(
+)
+( )
+r at
+ar t
+
+
+b
++
+=
++
+(
+)
+r at
+b
+ar t
+
+
+
+
+a
+
+
+b
+-
++
+=
+-+
+(
+)
+r
+at
+b
+ar
+t
+
+
+
+
+a
+Impulse
+Ramp
+(1)
+divide by a
+Divide by a
+
+Horizontal axis
+(2)
+Divide by a
+multiplied by a
+(Area)
+(Slope)
+
+Vertical axis
+Unit Parabola Signals:
+2
+t
+=
+( )
+( )
+p t
+u t
+2
+
+⎯⎯⎯
+\to
+⎯⎯⎯
+\to
+⎯⎯⎯
+\to
+/
+/
+/
+d dt
+d dt
+d dt
+( )
+( )
+( )
+( )
+p t
+r t
+u t
+t
+t
+t
+t
+
+
+
+dt
+dt
+dt
+
+⎯⎯⎯
+\to
+⎯⎯⎯
+\to
+⎯⎯⎯
+\to
+( )
+( )
+( )
+( )
+t
+u t
+r t
+p t
+-
+-
+-
+Gate pulse or Rectangular Pulse :
+
+
+/ 2
+A
+t
+T
+= 
+( )
+x t
+(i)
+0
+else
+
+
+
+
+
+T
+T
+=
++
+-
+-
+(ii)
+( )
+x t
+Au t
+Au t
+
+
+
+
+
+
+
+
+2
+2
+(
+)
+=
+( )
+rect
+/
+x t
+A
+t T
+
+
+(iii)
+amplitude
+duration
+Triangular Pulse :
+
+
+t
+-
+
+1
+:
+A
+t
+T
+
+
+= 
+( )
+x t
+T
+(i)
+
+
+0
+:
+else
+
+
+t
+=
+( )
+x t
+A tri
+
+
+
+
+T
+
+
+(ii)
+peak
+duration / 2
++
+-
+
+(1
+/ )
+0
+A
+t T
+T
+t
+
+=
+=
+( )
+0
+x t
+A
+t
+(iii)
+
+
+-
+
+(1
+/ )
+0
+A
+t T
+t
+T
+
+2
+A
+A
+A
+=
++
+-
++
+-
+( )
+(
+)
+( )
+(
+)
+x t
+r t
+T
+r t
+r t
+T
+(iv)
+T
+T
+T
+
+
+sin
+sin(
+)
+t
+K t
+=
+=
+sin
+sin (
+)
+ct
+c Kt
+SINC Function
+
+
+t
+K t
+
+
+
+
+sin
+at
+a
+at
+sin
+t
+t
+=
+=
+#
+#
+sin
+c
+sin
+c
+
+
+
+
+
+
+
+
+
+
+bt
+b
+t
+Properties of sin ( )
+c t -
+
+sin
+t
+=
+= =
+limsin ( )
+lim
+1
+sin (0)
+c t
+c
+(1)
+
+t
+\to
+0
+t
+
+sin
+t
+=
+=
+lim sin ( )
+lim
+0
+c t
+(2)
+
+t
+\to 
+\to +
+t
+t
+-
+=
+sin (
+)
+sin ( )
+c
+t
+c t
+(3)
+Even graph
+
+
+-
+sin (
+)
+sin
+t
+t
+=
+
+
+-
+(
+)
+t
+t
+=
+
+= 
+,
+1
+t
+n
+n
+I n
+(4)
+
+= 
+0
+2
+n
+n
+
+
+
+
+=
+
+sin ( )
+1
+2
+sin ( )
+c t
+c t dt
+(5)
+-
+-
+
+
+=
+sin (
+)
+1/
+c Kt dt
+K
+(6)
+-
+
+
+=
+2
+sin
+( )
+1
+c t dt
+(7)
+-
+
+1
+
+=
+2
+sin
+(
+)
+c
+Kt dt
+(8)
+K
+-
+Sampling Function:
+sin
+sin
+sin
+t
+Kt
+at
+a
+=
+=
+=
+( )
+,
+(
+)
+,
+[
+]
+Sa t
+Sa Kt
+Sa at
+t
+Kt
+bt
+b
+
+
+sin
+t
+t
+=
+=
+( )
+sin
+Sa t
+c
+
+
+
+
+
+t
+Properties:
+=
+(1)
+lim
+( )
+1
+Sa t
+\to
+0
+t
+=
+(2)
+lim
+( )
+0
+Sa t
+\to 
+t
+-
+=
+(
+)
+( )
+Sa
+t
+Sa t
+(3)
+n 
+
+=
+
+0
+(4)
+Zero crossover -
+,
+t
+n
+n
+I
++
+
+
+=
+( )
+Sa t dt
+(5)
+-
+
+
+
+=
+2( )
+Sa t dt
+(6)
+-
+Signum Function:
+
+
+1
+0
+t
+
+=
+=
+( )
+0
+0
+Sgn t
+t
+
+-
+
+1
+0
+t
+
+Sgn (Sgn (Sgn t)) = Sgn(t)
+t
+=
+-=
+( )
+2 ( ) 1
+Sgn t
+u t
+t
+Discrete Time Signal:
+Natural DTS
+DTS \to
+(
+)
+Converted DTS
+Important Points:
+
+
+=
+( )
+1,2,3
+x n
+(1)
+Finite duration
+
+=
+0
+n
+
+
+x n =
+-----
+( )
+1,2,3
+(2)
+Infinite duration + Right sided
+
+
+
+= ----
+( )
+3,2,1
+x n
+
+(3)
+Infinite duration + left sided
+=
+0
+n
+
+
+x n = ---
+---\to Duration infinite
+( )
+3,3,2,1,4,4
+(4)
+-
+\to
+(
+)
+Left
+x n
+n
+0
+-
+\to Mirror image about vertical axis.
+(
+)
+x
+n VS n
+#
+#
++
+\to
+(
+)
+Right
+x n
+n
+0
+Time Scaling: plot (
+)
+x an VS n
+
+
+
+
+
+= 
+Case 1.
+Decimation ,
+1
+( )
+1,2,3, 4 ,5,6,7,9
+a
+x n
+
+
+
+
+
+
+-
+0
+n
+
+
+=
+(2 )
+2,4,6,8
+x
+n
+
+
+
+
+=
+1
+( )
+1,2,3,4
+a
+x n
+Case 2.
+
+x
+=
+n
+
+
+1 0 2 0 3 0 4
+
+
+
+
+2
+➢
+Interpolation of zero
+Unit Impulse Signal :
+=
+
+1 :
+0
+n
+
+= 
+
+0 :
+0
+n
+
+Properties:
+
+
+-
+=
+(1)
+[
+]
+[ ]:
+n
+n
+Even
+
+
+=
+(2)
+[
+]
+[ ]
+an
+n
+
+
+b
+
+
+-
++
+=
+-
+-
+=
+-
+(3)
+[
+]
+[
+(
+/ )]
+an
+b
+a n
+b a
+n
+
+
+
+
+a
+
+
+=
+(4)
+( ) ( )
+(0) ( )
+x n
+n
+x
+n
+=
+0
+n
+
+
+-
+=
+-
+(5)
+( ) (
+)
+(
+) (
+)
+x n
+n
+n
+x n
+n
+n
+0
+0
+0
+
+
+
+b
+b
+
+
+-
++
+=
+-
+(6)
+( ) (
+)
+x n
+an
+b
+x
+n
+
+
+
+
+
+
+a
+a
+
+
+
+
+----=
+(7)
+( )
+( )
+( )
+n
+n
+n
+
+
+
++
+-
+=
+(8)
+[ ]
+[
+]
+2 [ ]
+n
+n
+n
+
+
+-
+-
+=
+(9)
+[ ]
+[
+]
+0
+n
+n
+
+
+
+=
+(10)
+( )
+1
+K
+=-
+K
+
+
+
+if
+[ ] lies between
+K
+n
+K
+n
+n
+=
+2
+1
+2
+
+(11)
+( )
+K
+0 else where
+K n
+1
+n
+n
+
+
+
+
+b
+b
+( / )
+x b a
+
+
+2
+2
+
+
+-
++
+=
+-
+(12)
+( ) (
+)
+x n
+an
+b
+x
+n
+
+
+
+
+
+
+
+
+a
+a
+0
+=
+-
+n n
+n n
+1
+1
+Unit Step Signal:
++
+--
+=
+n
+(1)
+( )
+(
+1)
+(1)
+u n
+u
+n
+-⎯⎯⎯
+\to
+--
+(
+)
+(
+1)
+u
+t
+u
+n
+Analogy
+--
+=
+(2)
+( ) (
+1)
+0
+u n u
+n
+=
+
+2 :
+0
+n
++
+-
+= 
+(3)
+[ ]
+[
+]
+u n
+u
+n
+
+1 :
+0
+n
+
+
+
+-
+=
+(4)
+( )
+(
+)
+( )
+u n
+u
+n
+n
++
+--
+=
+(5)
+( )
+(
+1)
+1
+u n
+u
+n
+
+n
+
+
+
+
+
+=
+-
+=
+=
+-
+-
+( )
+[
+]
+( )
+[ ]
+[ ]
+[ ]
+[
+1]
+u n
+n
+K
+u n
+K
+n
+u n
+u n
+=
+=-
+0
+K
+K
+Unit Ramp Sequence:
+
+
+=
+-
+-
+( )
+[
+1]
+r n
+u n
+K
+=
+0
+K
+-
+= 
+1
+n
+( )
+[ ]
+r n
+u K
+=-
+K
+Even /odd | N.E.N.O:
+-
+=
+Even - (
+)
+( )
+x
+t
+x t
+(1)
+-
+=
+(
+)
+( )
+x
+n
+x n
+graph , must be symmetrical about the vertical axis.
+
+
+-
+( ), ( ),sin ( ), ,
+Eg
+t
+n
+c t
+t
+
+0
+=
+0
+
+
+=
+( )
+2
+( )
+x t dt
+x t dt
+cos , sin
+t
+t
+
+0
+-
+-
+-
+= -
+Odd Signal, (
+)
+( )
+x
+t
+x t
+(2)
+Graph Must be Symmetrical about origin.
+-
+= -
+(
+)
+( )
+x
+n
+x n
+sin , sgn( ), , 1/ ,
+, sin
+t
+t
+t
+t n
+n
+Eg-
+
+
+
+
+=
+=
+( )
+0,
+( )
+0
+x t dt
+x n
+=-
+n
+-
+(3)
+Neither Even nor odd -
+-
+-
+
+
+( ), ( ) , ( ) , (
+2) ,
+(
+2)
+u t r t
+u n
+t
+n
+Eg-
++
+-
++
+-
+( )
+(
+)
+x t
+x
+t
+( )
+(
+)
+x n
+x
+n
+=
+=
+( )
+x t
+( )
+x n
+,
+e
+e
+2
+2
+-
+-
+-
+-
+( )
+(
+)
+x t
+x
+t
+( )
+(
+)
+x n
+x
+n
+=
+=
+( )
+x t
+( )
+x n
+,
+0
+0
+2
+2
+
+( )|
+( )
+x t
+x n
+( )|
+( )
+x t
+x n
+x
+x
+|
+x
+x
+1
+1
+2
+2
+1
+2
+1
+2
+E
+E
+E
+E
+E
+0
+0
+0
+0
+E
+0
+0
+0
+0
+E
+E
+Conjugate Symmetry :
+(1)
+Even Conjugate
+-
+=
+Even Conjugate Re [ ( )]
+=Even
+*
+(
+)
+( )
+x
+t
+x t
+( ):
+x t
+x t
+(2)
+-
+=
+=
+*
+(
+)
+( )
+x
+n
+x n
+( ):
+Im[ ( )]
+odd
+x n
+x t
+x n \to
+( )| ( )
+complex
+x t
+Conjugate Anti Symmetry :
+(1)
+odd conjugate
+
+-
+= -
+*
+(
+)
+( )
+x
+t
+x t
+( )| ( ) complex
+x t
+x n
+
+(2)
+-
+= -
+*
+
+(
+)
+( )
+x
+n
+x n
+Periodic & Non periodic Signal :
+For continuous time signal -
+-
+-
++:-
+t
+to
+(1)
+Graph must repeat itself from
++
+=
+-
+=
+(
+)
+(
+)
+( )
+x t
+T
+x t
+T
+x t
+(2)
+0
+0
+0
+To = Smallest duration = fundamental Time period
+To = +ve and constant , integer or non integer , rational or Irrational
+Complex Exponential
+
+2
++
+
+
+=
+=
+(
+)
+j
+t
+( )
+,T
+x t
+Ae
+0
+0
+
+0
+= 
+2
++
+
+
+cos(
+)
+A
+t
+T
+0
+0
+
+0
+=
++
+=
+( )
+( )
+( )
+x t
+x t
+x t
+( )
+x t
+x x
+1( )
+x t
+2( )
+x t
+1
+2
+1
+2
+P
+P
+?
+?
+N
+NP
+NP
+NP
+NP
+P
+NP
+NP
+NP
+NP
+NP
+NP
+)
+Continuous time sinusoids or complex exponential are always individually periodic (irrespective of
+0
+The linear combination of above may or may not be period
+Periodicity of Liner combination of C.T sinusoidal -
+=
++
++
++
++
+-
++
+
+
+
+
+
+
+( )
+cos(
+)
+sin(
+)
+cos(
+)
+x t
+A
+B
+t
+C
+t
+D
+t
+1
+1
+2
+2
+3
+3
+
+
+
+
+
+
+2
+2
+2
+=
+=
+=
+T
+T
+T
+1
+2
+3
+
+
+
+1
+2
+3
+,
+,
+T T T
+S-1
+1
+2
+3
+T
+T
+S-2
+is periodic.
+: ,
+:
+( )
+R
+R
+x t
+1
+1
+T
+T
+2
+3
+LCMof Numeratar
+=
+=
+S-3
+( ,
+,
+)
+T
+LCM T T T
+0
+1
+2
+3
+HCFof Denominator
+
+r
+2
+HCF of
+N
+(
+)
+
+
+=
+=
+=
+,
+,
+HCF
+0
+1
+2
+3
+
+r
+LCM of
+D
+0
+
+
+=
+K
+K th
+Harmonic
+1
+1
+0
+1
+
+
+=
+K
+K
+2
+2
+0
+2th
+
+
+=
+K
+3
+3
+0
+Discrete Tie Periodic signal :
+Fundamental Time period - Minimum no of samples Which repeats itself
++
+=
+(
+)
+( )
+x n
+n
+x n
+0
+
+
+= +
+= Integer
+0,
+,
+,
+N
+N
+N
+ve N
+N cannot be negative
+➢
+0
+0
+0
+0
+➢
+Discrete time sinusoids and complex exponential are not individually periodic always
+
+
+=
++
+( )
+cos(
+)
+x n
+A
+n
+Steps -
+0
+R:periodic
+
+2
+=
+S-1
+N
+
+IR:Nonperiodic
+0
+Periodicity of under combination of discrete time signal -
+ x1  x2
+x1
+x2
+P
+P
+P
+P
+NP
+NP
+NP
+P
+NP
+NP
+NP
+NP
+=
++
++
++
++
++
++
+
+
+
+
+
+
+n
+( )
+(1)
+cos(
+)
+cos(
+)
+sin(
+)
+x n
+A
+B
+n
+C
+n
+D
+n
+1
+1
+2
+2
+3
+3
+
+
+
+N
+N
+N
+0
+0
+0
+1
+2
+3
+=
+(
+,
+,
+)
+N
+LCM N
+N
+N
+0
+0
+0
+o
+1
+2
+3
+Note:
+C.T.S
+D.T.S
+\to
+=
+( )
+x t
+T
+( )
+x n
+T
+0
+0
+-
++
+\to
+=
+T
+(
+)
+P check
+x
+an
+b
+T
+-
++
+=
+0
+0
+(
+)
+x
+at
+b
+a
+
+=
+
+=
+P
+NP
+NP
+P
+NP
+NP
+NP should not be constant
+NP should not be constant
+
+=
+( )
+cos[
+]
+x n
+A
+T n
+➢
+0
+S
+
+
+T
+2
+2
+=
+\to
+sT \to
+T \to
+,
+,
+0
+Rational
+N
+Rational
+Rational
+
+
+0
+0
+s
+Orthogonal - If inner product of two Signal is zero
+
+
+
+
+
+=
+=
+*
+*
+*
+( )
+( )
+0
+x n x n
+( ).
+( )
+0
+x t x t dt
+( )
+( )
+x t x t dt
+,
+,
+1
+2
+1
+2
+1
+2
+=-
+n
+
+-
+T
+0
+
+=
+*
+( )
+( )
+0
+x n x n
+1
+2
+=
+
+n
+N
+0
+Energy , Power, NENP:
+( )
+x t
+\to
+\to  at any signal value of t/n
+(1) N.E.N.P
+( )
+x n
+(2) Energy signal - Must have finite energy for infinite possible duration .
+(Joules)
+E
+finite
+=
+=
+0
+P
+sec
+T
+
+Infinite
+watt
+
+
+= 
+= 
+2
+2
+( )
+E
+x n
+( )
+E
+x t
+dt
+➢
+Formula -
+,
+x
+x
+=-
+n
+-
+2
+=
+2
+for real value of ( )
+x t .
+( )
+( )
+x t
+x t
+➢
+=
++
+( )
+( )
+( )
+x t
+x t
+x t
+➢
+If
+1
+2
+
+
+
+
+=
++
++
++
+*
+*
+( )
+( )
+( )
+( )
+E
+E
+E
+x t x t dt
+x t x t dt
+1
+2
+1
+2
+x
+x
+x
+1
+2
+-
+-
+
+If
+and
+are orthogonal
+x
+x
+1
+2
+=
++
+E
+E
+E
+x
+x
+x
+1
+2
+Note :
+Signal
+Energy
+⎯⎯\to
+E
+( )
+x t
+x
+-
+⎯⎯\to
+(
+)
+x t
+t
+E
+0
+x
+-
+⎯⎯\to
+E
+(
+)
+x
+t
+x
+E
+⎯⎯\to
+(
+)
+x at
+a
+x
+E
+-
++
+⎯⎯\to
+(
+)
+x
+at
+b
+a
+x
+E
+2
+⎯⎯\to
+-
+-
++
+x
+K
+(
+)
+Kx
+at
+b
+a
+Discrete time Energy Signal:
+
+= 
+2
+2
+=
+2
+( )
+E
+x n
+( )
+( ) for
+( ) real
+x n
+x n
+x n
+x
+=-
+n
+
+
+
+
+=
++
++
++
+*
+*
+( )
+( )
+( )
+( )
+E
+E
+E
+x n x n
+x n x n
+1
+2
+1
+2
+x
+x
+x
+1
+2
+=-
+=-
+n
+n
+Average Value
+-
+1
+N
+1
+1
+T
+( )
+x t
+0
+
+
+\to
+=
+( )
+( ) , ( )
+( )
+x t
+x t dt x n
+x n
+x n is periodic
+0
+N
+( )
+T
+N
+T
+0
+0
+=
+0
+n
+0
+0
++
+/2
+T
+
+
+=
+1
+/2
+n N
+( )
+x t
+
+
+
+=
+=
+( )
+lim
+( ) /
+, ( )
+lim
+( )
+x n
+x n
+N
+x t
+x t dt
+x n is non periodic
+
+
+( )
+T
+
+
+\to 
+\to 
+N
+T
+=-
+/2
+n
+N
+-
+/2
+T
+Power Signal
+Periodic (T0 / N0)
+Non Periodic
+1
+/2
+T
+1
+
+
+
+2
+=
+=
+
+2
+2
+( )
+/ ( )
+P
+x t
+dt
+MSV
+x
+t
+=
+=
+lim
+( )
+( )
+P
+x t
+dt
+x t
+x
+T
+x
+T
+\to 
+T
+
+
+
+0
+T
+-
+/2
+T
+0
+2
+Avrage value of x(t)
+E
+Energy of 1T of ( )
+x t
+xT
+=
+=
+0
+P
+0
+x
+T
+T
+0
+0
+/2
+/2
+T
+T
+1
+
+
+=
++
++
++
+*
+*
+lim
+( )
+( )
+lim
+( )
+( )
+P
+P
+P
+x t x t dt
+x t x t dt
+for non periodic
+1
+2
+1
+2
+x
+x
+x
+T
+\to 
+\to 
+1
+2
+T
+T
+-
+T
+-
+/2
+T
+2
+=
++
+are orthogonal \to
+P
+P
+P
+1( )
+x t
+2( )
+x t
+If
+and
+x
+x
+x
+1
+2
+Properties for Periodic Signal:
+(1) Power signal has finite Energy.
+\to 
+E
+=
+P
+\to 
+T
+finite
+2
+-
+-
++
+= -
+(
+)
+Kx
+at
+b
+K P
+(2)
+ET
+1
+
+2
+=
+=
+0
+( )
+Px
+x t
+dt
+(3)
+T
+T
+0
+0
+T
+0
+Discrete Time Power Signal:
+x(n) is power signal
+1
+N
++ 
+2
+=
+x(n) is non periodic signal -
+lim
+( )
+P
+x n
+x
+(2
+1)
+N
+\to 
+N
+=-
+n
+N
+E
+N
+=
+P
+0
+x
+N
+0
+Causal non causal ant Causal:
+=
+
+(a) Causal signal ( )
+0 for
+0
+x t
+t
+=
+
+-
+[ ]
+0 for
+0,
+1
+x n
+n
+n
+Part of graph for -ve value of time = 0
+(b) Non causal - Which is not causal
+=
+
+(c) Anti causal \to ( )
+0
+0
+x t
+t
+Graph should be zero for +ve value of time including 0
+=
+
+( )
+0
+0
+x n
+n
+Anti causal \to Non causal
+-
+[ ]
+causal
+u n
+--
+[
+1]
+u
+n
+- Anti causal
+-
+[
+]
+u
+n
+- Non causal
+
+
+\to
+\to
+( )
+finite
+Integrable
+x t dt
+-
+( )
+x t
+➢
+
+
+\to
+\to
+( )
+finite
+Absolutely integrable
+x t dt
+-
+
+
+=
+\to
+( )
+finite
+summable
+x n
+➢
+=-
+n
+
+
+=
+\to
+( )
+finite
+Absolutely summable.
+x n
+=-
+n
+Bounded Signal - x(t) is Bounded
+
+
+-
+( )
+x t
+M
+t
+(finite)
+
+
+-
+( )
+x t
+M
+t
+(finite)
+-
+-
+
+
+at
+Ex
+cos /sin , sgn( ), ( ),
+,
+0,
+[ ]
+t
+t
+t u t
+dc e
+a
+n
+Static and Dynamic System :
+Static - output should depends only on present value of input
+-
+=
+=
+2
+( )
+sin[ ( )], ( )
+( )
+Ex
+y t
+x t
+y t
+x t
+Dynamic - Not static
+t
+= 
+d
+-
+=
+=
+
+
+( )
+Even [ ( )], ( )
+( ), ( )
+( )
+Ex
+y t
+x t
+y t
+x t y t
+x
+d
+dt
+-
+Causal and Non causal :
+- 
+Causal - output at any instant of time depends on either input at same instant of time or input at past instant of time.
+(OR)
+- 
+Output depends on past or present values of input.
+- 
+Non causal - which is not causal.
+- 
+Anti causal - output depends on future value of input value
+Linear - Non liner:
+=
++
+y
+mx c
+Linear equation :
+=
+2
+,sin ,cos
+y
+x
+x
+x
+Non linear
+:
+linear system
+:
+Additivity + Homogeneity
+⎯⎯\to
+S
+( )
+( )
+x t
+y t
+\to
++
+S.1
+…(i)
+( )
+( )
+y t
+y t
+1
+2
+⎯⎯\to
+S
+( )
+( )
+x t
+y t
+1
+1
+⎯⎯\to
+
++
+⎯⎯\to
+S
+( )
+( )
+( )
+( )
+( )
+x t
+y t
+x t
+x t
+y t
+S.2
+…(ii)
+2
+2
+1
+2
+3
+Equation (i) = equation (ii)
+⎯⎯\to
+S
+( )
+( )
+A x t
+y t
+S.3
+…(iii)
+4
+A y t =
+( )
+?
+…(iv)
+equation (iii) = equation (iv) \to Homogeneity is satisfied
+Time variant and Invariant :
+-
+⎯⎯\to
+⎯⎯\to
+-
+(
+)
+/
+(
+)
+x t
+t
+S S
+y t
+t
+0
+0
+Identity definition of system.
+⎯⎯\to
+S
+( )
+( )
+x t
+y t
+⎯⎯\to
+( )
+( )
+x t
+y t
+1
+1
+=
+-
+( )
+(
+)
+x t
+x t
+t
+1
+0
+y t =
+1( )
+? ______(i)
+-
+----
+[
+]
+(iii)
+y t
+t
+S-3 Mathematical exp.
+0
+equation (i) = equation (ii) Time Invariant
+Invertible and Non Invertible:
+Invertible - There must be a one to one mapping between the input and output .
+S-1 Replace x and y .
+S-2 Obtain y completely in terms of x
+S-3
+➢
+Inverse System may or may not be Invertible .
+Stable and Unstable :
+Stable S/S - Bounded input - Bounded output.
+( ) / ( )
+x t
+x n
+is Bounded -
+
+-
+( )
+;
+x t
+M
+t
+\to
+finite
+
+-
+( )
+;
+x n
+M
+t
+( )
+( )
+x t
+x n
+\to
+dc
+dc
+Ex-
+
+\to
+( )
+( )
+( )
+u t
+u n
+n
+\to
+sinusoidal
+sinusoidal
+Then y(t) must be bounded
+
+
+( )
+y t
+N
+
+finite
+
+( )
+y n
+N
+Finite \to time duration
+➢
+Bounded \to Amplitude / Magnitude
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p005_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p006_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p006_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p007_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p007_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p007_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p009_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p010_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p011_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p011_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p011_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p015_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p016_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p017_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p019_fig_1.png}\end{center}
+
+\subsection*{1.2. Continuous Time LTI System}
+
+
+=
+-
+
+
+
+( ) (
+)
+x
+h t
+d
+-
+=
+( )
+( )* ( )
+y t
+x t
+h t
+\to
+Convolution operator
+Convolution Integral :
+
+
+
+
+
+
+
+
+
+
+=
+-
+=
+-
+( )* ( )
+( ) (
+)
+( ) (
+)
+x t
+h t
+x
+h t
+d
+x
+h t
+d
+-
+-
+Properties Convolution :
+=
+*
+*
+A B
+B A
+(1)
+=
+(2) Cumulative: ( )* ( )
+( )* ( )
+x t
+h t
+h t
+x t
+
+
+
++
+=
++
+( )*
+( )
+( )
+( )* ( )
+( )*
+( )
+x t
+h t
+h t
+x t
+h t
+x t
+h t
+(3) Distributive:
+1
+2
+1
+2
+
+
+
+=
+( )*
+( )*
+( )
+( )* ( )*
+( )
+x t
+h t
+h t
+x t
+h t
+h t
+(4) Associative:
+1
+2
+1
+2
+=
+
+=
+
+( )
+( )* ( )
+y t
+x t
+h t
+A
+A
+A
+(5)
+1
+2
+-
+-
+=
+-
+-
+(
+)* (
+)
+[
+]
+x t
+a
+h t
+b
+y t
+a
+b
+(6)
+-
+-
+=
+-
+(
+)* (
+)
+(
+)
+x
+t
+h
+t
+y
+t
+(7)
+1
+=
+( )* ( )
+( )
+x at
+h at
+y at
+(8)
+a
+=
+( )*
+( )
+( )
+Ax t
+Bh t
+ABy t
+(9)
+
+
+
++
+n
+m
+m n
+( )
+( )
+( )
+d x t
+d h t
+d
+y t
+
+
+(10)
+
+
+
++
+n
+m
+m n
+dt
+dt
+dt
+
+
+
+Standard Result :
+
+=
+( )* ( )
+( )
+x t
+t
+x t
+(1)
+
+-
+-
+=
+-
+-
+(
+)* (
+)
+(
+)
+x t
+a
+t
+b
+x t
+a
+b
+(2)
+
+
+
+=
+( )* ( )
+( )
+t
+t
+t
+(3)
+------=
+
+
+
+( )* ( )
+( )
+t
+t
+t
+(4)
+
+
+
+-
+-
+=
+-
+-
+(
+)* (
+)
+(
+)
+t
+a
+t
+b
+t
+a
+b
+(5)
+t
+=
+
+
+( )* ( )
+( )
+x t
+u t
+x
+d
+(6)
+-
+
+=
+( )* ( )
+( )
+t
+u t
+u t
+(7)
+=
+( )* ( )
+( )
+u t
+u t
+r t
+(8)
+-
+-
+=
+-
+-
+(
+)* (
+)
+(
+)
+u t
+a
+u t
+b
+r t
+a
+b
+(9)
+
+=
+(10) ( )
+( )
+( )
+u t
+r t
+p t
+2
+-
+-
+(
+)
+t
+a
+b
+-
+-
+=
+-
+-
+=
+-
+-
+(11)
+b
+(
+)* (
+)
+(
+)
+(
+)
+u t
+a
+r t
+b
+p t
+a
+b
+u t
+a
+2
+(12)
+(13)
+Differential of a Signal :
+x(t)
+Slope
+Dx(t)dt \to Slope
+S =
+⎯⎯\to
+0
+Part of time axis
+= +
+⎯⎯\to
+S
+m
+
+=
+S = +
+⎯⎯\to
+1A
+Upward Impulse
+1A
+
+
+= -
+S = -⎯⎯\to
+2A
+Downward Impulse
+A
+2
+
+( ), ( )
+x t
+y t
+Integration:
+RunningIntegratio
+t
+
+=
+=
+( )
+( )
+y t
+x t dt
+-
+Area of ( )from
+upto t
+x t
+-
+Convolution Method :
+t
+
+=
+
+
+( )* ( )
+( )
+x t
+u t
+x
+d
+Method (1)
+-
+Same duaration (Triangle)
+\to
+Method (2) Rectangular pulse
+Different duration (Trapezoidal)
+
+
+t
+
+=
++
++
+-
+( )
+(
+1)
+(
+1)
+y t
+x t
+x t
+dt
+Method (3)
+-
+Method (4) Timeline Method
+
+
+=
+=
+
+-
+
+( )
+( )* ( )
+( ) (
+)
+y t
+x t
+h t
+x
+h t
+d
+-
+Given : ( ) and
+( )
+x t
+h t
+S -1
+
+-
+( ) and (
+)
+x
+h t
+S - 2
+
+
+-
+
+Make time line of ( )
+and (
+)
+x
+vs
+h t
+vs
+S - 3
+Vary t and determine the integration
+S - 4
+Method (5) Graphical Method
+
+
+=
+=
+
+-
+
+( )
+( )* ( )
+( ) (
+)
+y t
+x t
+h t
+x
+h t
+d
+-
+Given : ( ) and
+and
+( )
+x t
+vs t
+h t vs t
+S -1
+
+
+
+( )
+and ( )
+x
+vs t
+h
+vs
+S - 2
+-
+
+(
+)
+h t
+vs
+S - 3
+
+⎯⎯\to
+
+⎯⎯⎯⎯\to
+-
+
+fold
+Right Shift
+( )
+( )
+(
+)
+h
+vs
+h
+vs
+h t
+vs
+by t
+Vary t and calculate integration
+S - 4
+Note: Before solving the problem of convolution decide the range of convolution
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p019_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p020_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p020_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p021_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p021_fig_2.png}\end{center}
+
+\subsection*{1.2.1. Discrete Time L.T.I. System}
+⎯⎯\to
+⎯⎯\to
+=
+( )
+( )
+( )
+( )* ( )
+x n
+h n
+y n
+x n
+h n
+
+
+=
+=
+-
+( )
+( )* ( )
+( ) (
+)
+y n
+x n
+h n
+x K h n
+K
+=-
+K
+( ):
+h n
+unit impulse response of D. T LTI system
+Or
+Mathematical representation of D. T LTI system
+Or
+D.T LTI system parameter
+
+
+
+=
+
+-
+=
+( )* ( )
+( ) (
+)
+( )
+x n
+n
+x K
+n
+K
+x n
+=-
+K
+
+n
+
+
+=
+-
+=
+( )* ( )
+( ) (
+)
+( )
+x n
+u n
+x K u n
+K
+x K
+=-
+=-
+K
+K
+Standard Result :
+(
+)
+(
+)
+(
+)
+
+-
+
+-
+=
+-
+-
+*
+n n
+n n
+n n
+n
+(1)
+1
+2
+1
+2
+(
+)
+(
+)
+(
+)
+-
+
+-
+=
+-
+-
+*
+x n n
+n n
+x n n
+n
+(2)
+1
+2
+1
+2
+( )
+( ) (
+)
+=
++
+*
+1 ( )
+u n
+u n
+n
+u n
+(3)
+(
+)
+(
+) (
+) (
+)
++
++=
++++
+=
++++
++++
+(
+)*
+1
+1
+1
+u n
+u n
+r n
+n
+u n
+(4)
+Method Of Discrete Time Convolution:
+Basic Methods :
+(1)
+By using standard Method
+
+
+-
+Time line Method : ( )
+( ) (
+)
+y n
+x K h n
+K
+(2)
+=-
+K
+-
+S.1
+( ), (
+)
+x K h n
+K
+S. 2
+vary n and calculate summation .
+
+
+=
+-
+( )
+( ) (
+)
+y n
+x K h n
+K
+(3)
+Graphical Method:
+=-
+K
+S.1
+x (1) VS K
+⎯⎯\to
+-
+⎯⎯⎯⎯
+\to
+-
+fold
+Right
+( )
+(
+)
+(
+)
+h K VS K
+h
+K VS K
+h n
+K VS K
+S.2
+shiftby n
+S.3
+very n and calculation summation .
+=
+=
+= +
+-
+( )
+,
+( )
+, ( )
+1
+x n
+l
+h n
+m y n
+l
+m
+Tabulation
+
+(above system behaves as non causal system)
+t
+
+
+=
+
+-
+
+( )
+( ) (
+)
+y t
+x
+h t
+d
+
+(above system behaves as casual system).
+t
+-
+For an LTI system to be causal system:
+-=
+
+(
+)
+0
+h t
+t
+-=
+-
+-=
+=
+
+(
+)
+0
+0
+( )
+0,for
+0
+h t
+t
+t
+p
+h t
+t
+=
+
+( )
+0
+0
+h p
+p
+=
+
+( )
+0
+0
+h t
+t
+-
+=
+
+
+-
+(
+)
+0
+;
+;
+1
+h n
+K
+n
+K
+n
+K
+-
+=
+-
+
+-
+-
+=
+
+(
+)
+0
+;
+0
+;
+1
+( )
+0 for
+0
+h n
+K
+n
+K
+n
+K
+h n
+n
+=
+
+-
+n  - 1
+( )
+0
+;
+0
+;
+1
+h p
+p
+p
+=
+
+-
+( )
+0 ;
+0 ;
+1
+h n
+n
+n
+Stability of LTI System :
+⎯⎯\to
+⎯⎯\to
+( )
+( )
+( )
+x t
+h t
+y t
+
+
+Let ( )
+x t
+M
+-
+
+(
+)
+x t
+M
+
+
+
+
+
+( )
+( )
+y t
+M h
+d
+N
+-
+:finite
+N
+
+
+=
+
+
+( )
+N
+M h
+d
+
+
+
+\to
+( )
+finite
+h
+d
+
+-
+finite
+-
+For discrete :
+
+\to
+-
+
+( )
+( )
+y n
+M h K
+N
+(
+)
+x n
+K
+M
+
+
+
+
+=
+\to
+\to
+( )
+finite,
+( )
+finite
+N
+M
+h K
+h K
+-
+-
+-
+-
+=
++
+-
+
+at
+at
+at
+( ):
+( )
+( ):stablesystemwhen
+0
+h t
+e
+e u t
+e u
+t
+a
+Note :
+-
+=
++
+--
+n
+n
+n
+( ):
+( )
+[
+1]
+h n a
+a u n
+a u n
+stable system when |a| < 1
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p023_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p023_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p023_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p023_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p023_fig_5.png}\end{center}
+
+\subsection*{1.3. Static and Dynamic System}
+For an L.T.I system to be static the unit impulse response ( ) / ( )
+h t
+h n must be an impulse signal.
+Invertible and Non Invertible system-
+⎯⎯\to
+⎯⎯⎯
+\to
+⎯⎯\to
+=
+( )
+( )
+( )
+( )
+( )
+x t
+h t
+h t
+y t
+x t
+I
+1( )
+y t
+=
+1( )
+[ ( )* ( )]
+y t
+x t
+h t
+=
+=
+( )
+( )*
+( )
+( )*[ ( )*
+( )]
+y t
+y t
+h t
+x t
+h t
+h t
+1
+I
+I
+( )
+S t
+y(t) = x(t)
+1
+=
+
+=
+( )*
+( )
+( )
+( )
+h t
+h t
+S t
+H S
+I
+I
+( )
+H S
+1
+=
+( )
+H z
+➢
+For discrete
+I
+( )
+H z
+( )
+ds t
+
+=
+( )
+( )
+s t
+h t
+➢
+Unit step Response :
+unit impulse Response
+dt
+For discrete :
+-
+-
+=
+Unit step - ( ), ( )
+(
+1)
+( ):
+s n
+s n
+s n
+h n
+unit impulse response
+n
+
+=
+Unit Impulse - ( ),
+( )
+[ ]
+h n
+h K
+s n
+unit step response
+=-
+K
+LTI System in Cascaded :
+⎯⎯\to
+⎯⎯\to
+( )
+x t
+ht
+yt
+=
+( )*
+( )*
+( )
+ht
+h t
+h t
+h t
+1
+2
+3
+LTI System in Cascaded:
+⎯⎯\to
+⎯⎯\to
+⎯⎯\to
+( )
+( )
+( )
+( )
+x t
+h t
+h t
+y t
+1
+2
+⎯⎯\to
+⎯⎯\to
+( )
+( )*
+( )
+( )
+x t
+h t
+h t
+y t
+1
+2
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p025_fig_1.png}\end{center}
+
+\subsection*{2.1. Introduction1}
+Sinusoidal
+=
+
+( )
+sin
+x t
+A
+t
+0
+Periodic C \to 
+0
+Fourier series is the representation of time domain non sinusoidal periodic signal as the weighted sum of harmonically related
+, mutually orthogonal sinusoids .
+
+\subsection*{2.1.1. Trigonometric Fourier Series:}
+
+
+=
++
+
++
+
+( )
+[(
+cos
+)
+(
+sin
+)]
+x
+t
+a
+a
+n
+t
+b
+n
+t
+0
+0
+0
+FS
+n
+n
+=
+1
+n
+
+2
+= 
+T
+0
+0
+a a b \to Trigonometric Fourier series coefficient
+0,
+,
+n
+n
+
+( )
+x t dt
+area
+( ) in
+of x t
+T
+1
+
+T
+=
+
+=
+0
+( )
+a
+a
+x t dt
+0
+0
+0
+T
+T
+T
+T
+0
+0
+0
+0
+a0 D.C value or avg value or mean value of x(t)
+2
+
+=
+
+=
+
+
+( )cos
+(
+):
+1
+a
+x t
+n
+tdt
+f n
+n
+0
+0
+n
+T
+T
+0
+0
+2
+
+=
+
+=
+
+
+( )sin
+(
+):
+1
+b
+x t
+n
+tdt
+g n
+n
+0
+0
+n
+T
+T
+0
+0
+x(t)
+a0
+an
+b0
+Real
+Real
+Real
+Real
+Purely Imaginary
+P.I
+P.I
+P.I
+Complex
+Complex
+Complex
+Complex
+=
+a
+a
+-
+n
+n
+n 
+1
+= -
+b
+b
+-
+n
+n
+
+
+=
++
+-
+( )
+cos[
+]
+x t
+r
+r
+n
+t
+0
+0
+n
+n
+=
+1
+n
+Polar from of T.F.S.
+0r \to dc component of time domain nonsinusoidal periodic signal x(t).
+- 
+frequency of dc component = 0Hz
+- 
+- 
+Amplitude = r0
+2
+- 
+0r
+Power =
+- 
+rms value = r0
+-
+\to
+th
+cos(
+)
+r
+K
+t
+K
+Harmonic of time domain nonsinusoidal periodic signal .
+0
+K
+K
+Frequency of Kth harmonic = K0 rad/sec , Kf0 Hz
+➢
+=
+=
++
+2
+2
+Amplitude of Kth harmonic
+r
+a
+b
+➢
+K
+K
+K
+/
+2
+kr
+rms value of Kth harmonic =
+➢
+2
+Kr
+MSV value of or power of Kth harmonic =
+➢
+2
+=
++
+-+
+-
++
+-
++
+( )
+cos(
+)
+cos(2
+)
+cos(3
+)
+_____
+X
+t
+r
+r
+t
+r
+t
+r
+t
+0
+1
+0
+1
+2
+0
+2
+3
+0
+3
+FS
+2
+2
+2
+2
+r
+r
+r
+A
+=
++
++
++
++
+=
+2
+2
+3
+( )
+___
+x
+t
+r
+1
+2
+Parseval Theorem
+0
+FS
+2
+2
+2
+3
+How to calculate absent harmonic in Time domain nonsinusoidal periodic signal:
+-
+
+1
+,
+S
+T
+0
+0
+-
+2
+,
+,
+S
+a a b
+0
+n
+n
+-
+=
+=
++
+
+2
+2
+3
+,
+1
+S
+r
+a
+r
+a
+b n
+0
+0
+n
+n
+n
+nr =
+0
+S - 4
+find value of n for which
+=
+th
+0
+Kr
+K
+harmonic is absent .
+Complex or Exponential Fourier series - x(t) is real .
+
+= 
+
+jn
+t
+( )
+x t
+C e
+0
+n
+=-
+n
+1
+
+=
+=
+=
+( )
+C
+x t dt
+a
+r a
+0
+0
+0
+T
+T
+0
+0
+1
+-
+
+nj
+t
+
+=
+-
+
+0
+( )
+C
+x t e
+n
+n
+T
+T
+0
+0
+a
+b
+=
+-
+
+n
+n
+:
+1
+C
+j
+n
+(1)
+n
+2
+2
+a
+b
+-=
++
+
+n
+n
+:
+1
+C
+j
+n
+(2)
+n
+2
+2
+=
+C
+a
+(3)
+0
+0
+=
+*
+C
+C-
+(4)
+n
+n
+r
+=
+
+n
+:
+1
+C
+n
+(5)
+n
+2
+-
+
+b
+
+= -
+
+1
+n
+tan
+:
+1
+C
+n
+
+
+n
+a
+
+
+n
+r
+=
+
+n
+:
+1
+C
+n
+(6)
+-
+n
+2
+
+
+b
+-
+
+=
+
+1
+n
+tan
+:
+1
+C
+n
+
+
+-
+n
+a
+
+
+n
+=
+\to Magnitude spectrum : Even
+C
+C-
+(7)
+n
+n
+
+= -
+\to Phase spectrum : Odd
+C
+C-
+(8)
+n
+n
+= -
+C
+C
+1
+1
+Note: As Long as x(t) is real .
+\to
+\to
+Even
+C vs n
+0
+n
+
+\to
+\to It may looklike even when
+
+is multiple of .
+Odd
+C vs n
+C
+0
+n
+n
+=
+=
+0,
+0
+C
+C
+(6) absent frequency - If
+n
+n
+\to nth harmonic will be absent.
+=
++
+=
+2
+2
+(7) Amplitude of Kth harmonic :
+2
+r
+a
+b
+C
+K
+K
+K
+K
+r
+=
+rms value of Kth harmonic :
+2
+C
+K
+K
+2
+2
+r
+2
+=
+Power of Kth harmonic :
+2
+C
+K
+K
+2
+Numerical :
+Type 1 - validity of Trigonometric Fourier series and calculation of harmonies -
+- 
+Procedure Check the periodicity of given signal
+- 
+Given exp is valid F.S
+- 
+Given exp is not valid F.S
+- 
+Calculate harmonics
+Type 2 - Calculation of complex F.S.C of sinusoid or combination of sinusoidal :
+
+2 /
+T
+
+0
+S.1
+Calculate
+0
+=
+
+(
+,
+,______)
+HCF
+0
+1
+2
+S.2
+Write x(t) in exponential from .
+
+= 
+jn
+t
+replace 0
+( )
+x t
+C e
+S.3
+0
+n
+S.4
+Compare S.2 and S.3
+➢ Calculation of T.F.S coefficient when sinusoids are mentioned-
+
+S-1
+Calculate
+o
+
+
+=
+K
+1
+1
+o
+S-2 Calculate the harmonics
+
+
+=
+K
+2
+2
+o
+,
+a
+b
+S-3
+Final values of
+n
+n
+Type 3 - Questions based on properties of Fourier series w.r.t complex F.S.C
+=
++
+⎯\to
+=
++
+1.
+Linearity-
+( )
+( )
+( )
+g t
+Ax t
+Bx t
+g
+AC
+Bd
+1
+2
+n
+n
+n
+
+
+C
+d
+n
+n
+
+=
++
+⎯⎯\to
+=
+jn
+t
+FSC
+( )
+(
+)
+g t
+x t
+t
+d
+e
+C
+2.
+Time shifting property -
+0 0
+0
+n
+n
+⎯⎯\to
+( )
+C
+x t
+n
+
+=
+
+= 
+-
+,
+g
+C
+g
+C
+n
+t
+0 0
+n
+n
+n
+n
+
+( )
+x t
+C vs n
+⎯⎯\to
+
+FSC
+( )
+x t
+C
+3.
+Time Reversal -
+0
+n
+n
+=
+-⎯⎯\to
+=
+
+
+( )
+(
+)
+g t
+x
+t
+g
+C
+g vs n
+-
+0
+n
+n
+n
+
+=
+-
+
+
+(
+)
+(
+)
+g n
+f
+n
+0
+0
+( )
+x t
+C
+n
+E
+E
+0
+0
+NENO
+NENO
+⎯⎯\to
+
+
+
+FSC
+0,
+( )
+T
+x t
+C
+C
+vs n
+4.
+Time Scaling -
+o
+n
+n
+o
+
+
+T
+
+
+=
+⎯⎯\to
+
+FSC
+0
+,(
+)
+( )
+(
+)
+(
+)
+a
+g t
+x at
+C
+C vs n a
+
+
+0
+0
+n
+n
+a
+
+
+Time domain
+Frequency Domain
+⎯\to
+Compression
+Expansion
+⎯\to
+Expansion
+Compression
+5.
+Complex conjugate -
+
+
+⎯⎯\to
+FSC
+,
+( )
+T
+x t
+C
+vs
+n
+o
+o
+n
+o
+=
+⎯⎯\to
+=
+
+
+
+FSC
+*
+,
+:
+( )
+*( )
+T
+g t
+x
+t
+g
+C
+g vs n
+-
+o
+o
+n
+n
+n
+o
+( )
+x t
+C
+n
+Real ⎯⎯\to
+
+=
+
+=
+
+=-
+*
+,
+C
+C
+C
+C
+C
+C
+Conjugate symmetry
+-
+-
+-
+n
+n
+n
+n
+n
+n
+Imaginary ⎯⎯\to
+
+=-
+
+=
+
+=-
+
+*
+0
+,
+180
+C
+C
+C
+C
+C
+C
+Conjugate Summitry
+-
+-
+-
+n
+n
+n
+n
+n
+n
+Conjugate ⎯⎯\to
+Real
+Symmetry
+Conjugate anti ⎯⎯\to
+Imaginary
+Symmetry
+x(t)
+Cn
+R E
+R E
+R O
+I O
+I E
+I E
+I O
+R O
+(6)
+Multiplication by complex exponential function.
+
+
+⎯⎯\to
+⎯⎯\to
+FSC
+,
+( )
+T
+x t
+C
+C vs n
+o
+o
+n
+n
+o
+
+=
+⎯\to
+=
+
+
+jm
+t
+( )
+( )
+g t
+e
+x t
+g
+C
+g vs n
+o
+-
+n
+n m
+n
+o
+-
+
+=
+⎯\to
+=
+
+
+jm
+t
+( )
+( )
+g t
+e
+x t
+g
+C
+g vs n
+o
++
+n
+n m
+n
+o
+
+
+⎯⎯\to
+
+FSC
+,
+: ( )
+T
+x t
+C
+C
+vs n
+(7)
+Differentiation :
+0
+o
+n
+n
+o
+3
+( )
+d x t
+⎯\to
+
+
+3
+,
+:
+(
+)
+T
+jn
+C
+o
+o
+o
+n
+3
+dt
+
+
+⎯⎯\to
+
+FSC
+,
+: ( )
+T
+x t
+C
+C vs n
+(8)
+Integration Property :
+o
+o
+n
+n
+o
+t
+C
+
+
+
+
+
+=
+⎯⎯\to
+=
+=
+FSC
+n
+,
+: ( )
+( )
+T
+g t
+x
+d
+g
+g vs n
+0
+0
+0
+n
+n
+
+jn
+-
+0
+( ) and
+( )
+x t
+x t are both periodic with some time period To.
+(9)
+Periodic convolution -
+1
+2
+
+
+
+
+=
+-
+( )*
+( )
+( )
+(
+)
+x t
+x t
+x
+x t
+d
+1
+2
+1
+2
+T
+o
+Multiplication in time domain :
+
+\to
+,
+( )
+T
+x t
+C
+0
+0
+1
+n
+
+\to
+,
+( )
+T
+x t
+d
+0
+0
+2
+n
+=
+
+⎯\to
+=
+( )
+( )
+( )
+*
+g t
+x t
+x t
+g
+C
+d
+1
+2
+n
+n
+n
+⎯⎯\to
+Tabular Method
+Type 4 - Symmetry :
+
+
+
+
++
++
+-
+-
+
+
+T
+T
+T
+T
+T
+T
+-
+-
+-
+0
+0
+0
+0
+0
+0
+,
+,
+,
+or
+or
+(a)
+Even :- Even in
+
+
+
+
+
+
+2
+2
+2
+2
+2
+2
+
+
+
+
+
+
+-
+
+
+T
+T
+(b)
+Odd :- odd in
+0
+0
+,
+
+
+2
+2
+
+
+(c)
+Half wave symmetry .
+
+
+T
+
+= -
+(a)
+Odd HWS -
+0
+( )
+x t
+x t
+
+
+2
+
+
+
+
+T
+
+=
+(b)
+Even HWS -
+0
+( )
+x t
+x t
+
+
+2
+
+
+Effect of symmetry on T.F.S Coefficients .
+Case 1:
+x(t) is even
+=
+0
+nb =
+0
+:
+na
+0a
+but
+always ,
+will not be zero for all value of n.
+
+0
+➢
+dc value may or may not be present.
+na
+➢
+Harmonic of cosine decided by
+➢
+All sine harmonics are absent.
+Frequency - 0HZ \to decide by
+na
+➢
+➢ Other frequency \to decide by
+na
+Case 2:
+x(t) is odd
+=
+=
+\to will not be zero always.
+0 ,
+0,
+a
+a
+b
+0
+n
+n
+na
+➢
+dc is absent, all cosine harmonics absent, sine harmonic decided by
+\to
+0HZ
+absent
+➢
+Other frequency \to decided by
+na
+Case 3:
+x(t) is HWS-
+=
+0
+:even
+b
+n
+=
+0
+a
+n
+0
+=
+/2
+T
+0
+for
+even
+a
+n
+4
+0
+
+=
++
+
+n
+( )sin
+b
+x t
+t dt
+0
+n
+T
+/2
+T
+4
+o
+-
+
+0
+/2
+T
+=
+
+( )cos
+:odd
+x t
+n
+t dt n
+0
+o
+T
+-
+0
+/2
+T
+o
+➢
+dc is absent
+➢
+all even harmonic of sine / cosine are absent.
+➢
+all odd harmonic of sine /cosine are present .
+,3
+,5
+f
+f
+f -------- will be present .
+➢
+0HZ: absent and
+0
+0
+0
+Case 4:
+x(t) is Even + HWS (odd)
+=
+=
+0,
+0
+:even
+a
+a
+n
+b =
+
+0
+n
+0
+n
+n
+
+0
+: odd
+a
+n
+n
+➢
+dc absent
+➢
+all harmonic of sine and even harmonic of cosine are absent.
+➢
+all odd harmonic of cosine are present.
+OHZ \to absent ,
+f ---
+,3
+,5
+prestent
+f
+f
+➢
+0
+0
+0
+Case 5:
+x(t) is odd +HWS
+=
+=
+0
+0 :even
+a
+b
+n
+0
+n
+=
+
+
+0
+0
+:odd
+a
+b
+n
+n
+n
+n
+➢
+dc absent
+all harmonic of cosine and even harmonic of sine \to absent .
+➢
+➢
+odd harmonic of sine will be present.
+0HZ \to absent ,
+f \to
+,3
+,5
+presens
+f
+f
+➢
+0
+0
+0
+Fourier Transform:
+X 
+⎯⎯\to
+.
+F T
+( )
+( )
+x t
+
+/2
+To
+
+
+
+
+-
+-
+
+
+=
+=
+j t
+j t
+( )
+( )
+,
+( )
+( )
+X
+x t e
+dt X
+x t e
+dt
+To
+-
+-
+/2
+To
+/2
+T
+= 
+o
+-
+
+
+jn
+t
+(
+)
+( )
+X
+n
+x t e
+dt
+o
+0
+To
+-
+2
+T l
+0
+=
+
+⎯⎯\to
+⎯⎯⎯\to
+
+BLT
+S
+j
+( )
+( )
+( )
+( ) .
+x t
+X S
+X S
+x
+F T
+.
+L T
+
+
+=
+⎯⎯\to
+=
+
+st
+( )
+( )
+ROC
+is part of ROC.
+X S
+x t e dt
+s
+j
+-
+x 
+=
+⎯⎯\to
+( )
+( ) then
+x t
+Property
+⎯\to
+( )
+( )
+x t
+X s
+-
+
+-
+=
+
+j to
+(1)
+(
+)
+( )
+x t
+t
+e
+X
+o
+-
+-
+⎯\to
+St
+(
+)
+( )
+x t
+t
+e
+X s
+o
+o
+
++
+=
+
+j to
+(2)
+(
+)
+( )
+x t
+to
+e
+X
++
+⎯\to
+St
+(
+)
+( )
+x t
+to
+e
+X s
+o
+
+⎯⎯\to
+.
+F T
+( )
+1
+t
+(1)
+(2)
+(3)
+1
+⎯⎯\to
+.
+L I
+( )
+u t
+(4)
+s
+!
+n
+⎯\to
+n
+( )
+t u t
+(6)
+s +
+1
+n
+
+
+⎯\to
+0
+sin
+( )
+t u t
+(7)
++
+0
+2
+2
+s
+0
+s
+
+⎯\to
+cos
+( )
+t u t
+(8)
++
+0
+2
+2
+s
+0
+Important Observation :
+(1)
+(2)
+(3)
+Type 6:
+Parseval Theorem
+0T absolute or Exact power ( ):
+( ):
+x t
+x t
+Power signal, which is periodic with F.T.P
+1
+
+=
+2
+(If ( )
+x t is real)
+( )
+P
+x t dt
+x
+T
+0
+T
+0
+1
+
+2
+=
+( )
+x t
+dt
+T
+0
+T
+0
+
+
+2
+2
+
+a
+b
+
+=
++
++
+2
+n
+n
+P
+a
+
+
+0
+x
+2
+2
+
+
+=
+1
+n
+⎯⎯\to
+FSC
+( )
+x t
+C
+Note:
+n
+
+= 
+2
+P
+C
+(1)
+x
+n
+=-
+n
+
+
+
+
+
+
+=
+
+jn
+t
+j C
+( )
+(0)
+x t
+C e
+x
+C e
+(2)
+0
+n
+n
+n
+=-
+=-
+n
+n
+Drichlet's condition -
+Only sufficient condition not necessary
+Statement :
+(1) Any nonsinusoidal time domain periodic signal can always be Exactly written as weighted sum of Harmonically related
+naturally orthogonal sinusoids is not completely true.
+(2) Fourier series a nonsinusoidal time domain periodic signal converges at all points on the nonsinusoidal time domain
+periodic signal is not Exactly True.
+(3) The Fourier series representation of T.D. non sinusoidal periodic signal converge at ALMOST all the points on time
+domain non sinusoids periodic signal, except at the point of discontinuity
+x(t) : N.S. + P
+Fourier Series
+Continuous in Amplitude ⎯⎯\to
+Fourier Series converges at all points
+Discontinuous in Amplitude ⎯⎯\to
+Fourier Series converges at almost all the point except the point of discontinue
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p026_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p027_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p029_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p033_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p033_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p034_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p034_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p034_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p034_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p034_fig_5.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p035_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p035_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p035_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p036_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p036_fig_2.png}\end{center}
+
+\subsection*{3.1. Continuous Time Fourier Transform}
+- 
+( )
+x t is non periodic signal
+⎯⎯\to
+
+.
+F T
+- 
+( )
+( )
+x t
+X
+
+
+
+
+-
+-
+
+=
+=
+- 
+2
+j t
+j
+ft
+( )
+( )
+or
+( )
+( )
+X
+x t e
+dt
+X f
+x t e
+dt
+-
+-
+X = 
+- 
+( )
+( )
+1
+(
+)
+= 
+
+=
+
+- 
+( )
+2
+( )
+X f
+f
+f
+
+2
+Note : For applying F.T formula ( )
+x t should be N.P and absolutely integrable.
+x(t)
+Formula of F.T
+F.T Exist
+Energy
+Applicable
+Yes (always)
+Power
+Not Applicable
+Always Exist
+⎯⎯\to
+Limited sense
+
+NENP except ( )t
+Not applicable
+No
+
+( )t
+Applicable
+Always Exist
+
+
+
+
+-
+-
+
+=
+=
+2
+j t
+j
+ft
+( )
+( )
+,
+( )
+( )
+X
+x t e
+dt X f
+x t e
+dt
+-
+-
+⎯⎯\to
+
+.
+F T
+( )
+( )
+x t
+X
+1
+
+
+
+=
+
+\to
+j t
+( )
+( )
+rad/sec
+x t
+X
+e
+d
+2
+-
+volt/(rad/sec)
+
+=
+
+2
+j
+ft
+( )
+( )
+x t
+X f e
+df
+-
+volt/Hz
+volt
+=
+
+
+j
+( )
+( )
+( )
+X
+X
+e
+x
+=
+
+j
+( )
+( )
+( )
+X f
+X f e
+x f
+Properties
+(1) Linearity
+⎯\to
+
+( )
+( )
+x t
+X
+1
+1
+⎯\to
+
+( )
+( )
+x
+f
+X
+2
+2
+=
++
+⎯\to
+=
++
+
+( )
+( )
+( )
+( )
+( )
+( )
+g t
+Ax t
+Bx
+f
+G
+AX
+BX
+1
+2
+1
+2
+X 
+⎯\to
+Time shift - ( )
+( )
+x t
+-
+-
+
+
+-
+⎯\to
+=
+
+2
+j t
+j
+f t
+(
+)
+( )
+( )
+x t
+t
+e
+X
+e
+X f
+o
+o
+0
+
+
+
++
+⎯\to
+=
+2
+j t
+j
+ft
+(
+)
+( )
+( )
+x t
+t
+e
+X
+e
+X f
+o
+o
+0
+➢
+Does not affect the magnitude .
+-
++
++
++
+-
+-
+(
+)
+(
+)
+(
+)
+(
+)
+x t
+a
+x t
+a
+x t
+a
+x t
+a
+
+
+
+
+⎯\to
+⎯\to
+( )cos
+,
+( )sin
+X
+a
+X
+a
+➢
+2
+2
+j
+-
++
+-
++
+-
+-
+(
+)
+(
+)
+(
+)
+(
+)
+x t
+a
+x t
+a
+x t
+a
+x t
+a
+
+
+⎯\to
+⎯\to
+( )cos(2
+) ,
+( )sin(2
+)
+X f
+a f
+X f
+a f
+2
+2
+j
+X 
+⎯\to
+( )
+( )
+x t
+Frequency Shifting
+(
+)
+
+⎯\to
+-
+
+j
+t
+( )
+e
+x t
+X
+0
+0
+
+-
+
+
+⎯\to
++
+j
+t
+( )
+(
+)
+e
+x t
+X
+0
+0
+
+
+
+
+-
++
++
+(
+)
+(
+)
+X
+X
+
+⎯\to
+0
+0
+cos
+( )
+t x t
+0
+2
+-
+-
++
+
+
+
+
+(
+)
+(
+)
+X
+X
+⎯\to
+
+0
+0
+sin
+( )
+t x t
+0
+2
+j
+-
++
++
+(
+)
+(
+)
+X f
+f
+x f
+f
+⎯\to
+
+0
+0
+cos2
+( )
+f tx t
+0
+2
+-
+-
++
+(
+)
+(
+)
+X f
+f
+X f
+f
+
+⎯\to
+0
+0
+sin2
+( )
+f tx t
+0
+2
+j
+⎯⎯\to
+Modulation Property ( )
+( )
+x t
+X f
+-
++
++
+(
+)
+(
+)
+X f
+f
+X f
+f
+
+⎯\to
+0
+0
+cos2
+( )
+f t x t
+0
+2
+-
+-
++
+(
+)
+(
+)
+X f
+f
+x f
+f
+⎯\to
+
+0
+0
+sin2
+( )
+f t x t
+0
+2
+j
+
+⎯\to
+⎯\to
+( )
+( )
+x t
+X
+( )
+( )
+x t
+X f
+Time Reversal
+
+-⎯\to
+-
+-⎯\to
+-
+(
+)
+(
+)
+x
+t
+X
+(
+)
+(
+)
+x
+t
+X
+f
+⎯\to
+
+⎯\to
+( )
+( )
+x t
+X
+( )
+( )
+x t
+X f
+Time Scaling
+
+
+
+
+
+1
+f
+1
+⎯\to
+⎯\to
+(
+)
+x at
+X
+(
+)
+x at
+X
+
+
+
+
+a
+a
+
+
+
+
+a
+a
+Differentiation Property:
+X 
+⎯\to
+( )
+( )
+x t
+( )
+dx t
+dt ⎯\to
+⎯⎯\to
+=
+
+
+( )
+valid only when ( )
+0
+j X
+x t
+( )
+dx t
+dt ⎯\to
+
+(2
+)
+( )
+j
+f X f
+
+( )
+G
+
+
+=
+=
++
+( )
+0, ( )
+then
+( )
+F.T of[ ]
+x t
+x t
+K
+X
+K
+If
+
+j
+
+⎯⎯\to
+.
+F T
+( )
+1
+t
+(1)
+
+
+-
++
++
+(
+)
+(
+)
+t
+a
+t
+a
+
+=
+cos(
+)
+a
+(2)
+2
+
+
++
+-
+-
+(
+)
+(
+)
+t
+a
+t
+a
+
+=
+sin(
+)
+a
+(3)
+2
+j
+-
+=
+
+at
+One sided exponential , ( )
+( ),
+0
+x t
+e
+u t
+a
+(3)
+1
+
+=
+( )
+X
+
++
+(
+)
+a
+j
+1
+=
+-⎯\to
+at
+( )
+(
+)
+x t
+e u
+t
+j
+-
+(
+)
+a
+2
+a
+-
+=
+⎯\to
+=
+
+a t
+( )
+( )
+x t
+e
+X
+(4)
+Two sided exponential =
+
++
+2
+2
+a
+-
+
+2
+j
+-
+
+⎯\to
+=
+
+=
+at
+0,
+( )
+a
+X
+( )
+( )
+x t
+e
+sgn t
+(5)
+
++
+2
+2
+a
+
+( )
+dx
+= +
+( )
+tx t
+j d
+(6)
+Multiplication -
+
+!
+n
+-
+=
+n
+at
+[
+( )]
+t e
+u t
++
++ 
+1
+n
+(
+)
+a
+j
+(7)
+Even Triangular pulse:-
+Fourier Transform of power signal (Type II)
+or
+Periodic + Non periodic
+➢
+Formula not applicable , properties applicable .
+➢
+Limitedly defined F.T so can . not be calculated by L.T.
+➢
+Obtained by limiting Type 1 signal.
+
+⎯⎯\to
+.
+F T
+1
+2
+( )
+(1)
+
+⎯⎯\to
+.
+F T
+1
+( )
+f
+( )
+dx t
+
+
+⎯\to
+-
+[
+( )
+. ( ( ))]
+j
+X
+F T x t
+(2)
+dt
+
+
+
+
+
+⎯\to
+-
++
+-
+cos
+(
+)
+(
+)
+t
+(3)
+0
+0
+0
+or
+1
+1
+
+
+-
++
++
+(
+)
+(
+)
+f
+f
+f
+f
+0
+0
+2
+2
+
+
+
+
+
+
+⎯\to
+-
+-
++
+sin
+[ (
+)
+(
+)]
+t
+(4)
+0
+0
+0
+j
+or
+1 [ (
+j 
+
+-
+-
++
+)
+(
+)]
+f
+f
+f
+f
+0
+0
+2
+⎯⎯\to
+
+⎯⎯\to
+.
+F T
+.
+F T
+( )
+( )
+x t
+X
+( )
+( )
+x t
+X f
+Duality
+⎯⎯\to
+-
+
+
+⎯⎯\to
+-
+.
+F T
+.
+F T
+( )
+2
+(
+)
+X t
+x
+( )
+(
+)
+X t
+x
+f
+Steps :
+X  from ( )
+( )
+Identify the ( )
+x t and try to obtain
+x t
+(1)
+(2)
+If step 1 fails then
+
+=
+
+⎯⎯⎯\to
+t
+( )
+( )
+x t
+G
+or
+
+= =
+( )
+( )
+x t
+G
+
+t
+⎯⎯\to
+
+.
+F T
+( )
+( )
+g t
+G
+(3)
+⎯⎯\to
+-
+
+
+.
+F T
+( )
+2
+(
+)
+G t
+g
+Important Result:
+
+⎯⎯
+sin
+at
+\to
+.
+F T
+
+
+
+
+
+t
+2
+
+
+sin
+at
+⎯⎯⎯
+\to
+.
+F T
+
+
+
+
+
+t
+(1)
+sin
+at
+⎯\to
+or
+( ) or sin ( )
+sa t
+c t
+(2)
+
+t
+(3)
+(4)
+Area Property:
+
+= 
+
+-
+
+j t
+( )
+( )
+X
+x t e
+dt
+(1)
+-
+
+= 
+
+( )
+( )
+X
+x t dt
+
+=
+0
+-
+
+
+
+
+⎯⎯\to
+( )
+( )
+.
+( )
+x t
+x t
+F T X
+Area of
+
+=
+0
+-
+
+
+
+
+
+
+=
+=
+( )
+( )
+2
+(0)
+X
+X
+d
+x
+(2)
+(i)
+Area of
+-
+
+= 
+( )
+( )
+x t
+X f df
+(ii)
+=
+0
+t
+-
+X 
+⎯\to
+( )
+( )
+x t
+Convolution
+1
+1
+X 
+⎯\to
+( )
+( )
+x t
+2
+2
+⎯⎯\to
+
+
+.
+F T
+( )*
+( )
+( )
+( )
+x t
+x t
+X
+X
+1
+2
+1
+2
+
+
+1
+=
+
+
+
+=
+(
+)* sin (
+)
+sin ( )
+t
+B
+c
+t
+AB
+c kt
+max ( , )
+m
+Note: A sin c
+
+
+
+
+m
+
+=
+min ( , )
+K
+Multiplication in time domain
+
+1
+1
+
+
+
+⎯\to
+=
+-
+
+
+
+
+
+
+( ).
+( )
+( )*
+( )
+( )
+(
+)
+x t x t
+X
+X
+X
+X
+d
+1
+2
+1
+2
+1
+2
+
+
+2
+2
+-
+
+
+⎯\to
+=
+-
+
+
+
+( ) .
+( )
+( )*
+( )
+( )
+(
+)
+x t
+x t
+X
+f
+X
+f
+X
+X
+f
+d
+1
+2
+1
+2
+1
+2
+-
+Integration Property -
+
+
+t
+
+1
+( )
+X
+
+=
+⎯\to
++
+=
++
+
+
+
+
+
+
+( )
+( )* ( )
+( )
+( )
+(0) ( )
+x
+d
+x t
+u t
+X
+X
+
+
+
+
+j
+j
+
+
+-
+⎯\to
+-
+
+*
+*
+*( )
+( ) or
+(
+)
+x
+t
+X
+X
+f
+Complex conjugate -
+Important table:
+X()
+x(t)
+Even
+Even
+Odd
+Odd
+NENO
+NENO
+X()
+x(t)
+Real
+Conjugate symmetry
+Imaginary
+Conjugate anti symmetry
+Conjugate Symmetry
+Real
+Conjugate anti symmetry
+Imaginary
+X()
+x(t)
+RE
+RE
+RO
+IO
+IE
+IE
+IO
+RO
+Parseval's Energy Theorem -
+
+
+
+1
+
+
+
+=
+-
+=
+-
+
+
+
+( ) ( )
+( )
+(
+)
+( )
+(
+)
+x t h t dt
+X
+H
+d
+X f H
+f df
+(1)
+
+2
+-
+-
+-
+
+
+
+1
+
+
+
+=
+-
+=
+-
+
+
+
+2
+( )
+( )
+(
+)
+( )
+(
+)
+x t dt
+X
+X
+d
+X f X
+f df
+(2)
+
+2
+-
+-
+-
+
+
+
+1
+
+
+
+=
+=
+
+
+
+*
+*
+*
+( )
+( )
+( )
+( )
+( )
+( )
+x t h t dt
+X
+H
+d
+X f H
+f df
+(3)
+
+2
+-
+-
+-
+
+
+
+1
+
+
+
+
+
+
+=
+=
+*
+*
+*
+( )
+( )
+( )
+( )
+( )
+( )
+x t x t dt
+X
+X
+d
+X f X
+f df
+(4)
+
+2
+-
+-
+-
+F.T of Gaussian Pulse
+2
+
+
+
+-
+
+2
+2t
+-
+⎯\to
+-
+
+=
+at
+e
+e
+e
+dt
+4
+a
+a
+-
+2
+2
+
+
+-
+-
+⎯\to
+t
+f
+e
+e
+LTI System
+⎯⎯\to
+⎯⎯\to
+=
+( )
+( )
+( )
+( )* ( )
+x t
+h t
+y t
+x t
+h t
+
+
+
+( )
+( )
+( )
+X
+H
+Y
+=
+
+
+
+( )
+( )
+( )
+Y
+H
+X
+
+
+
+
+= 
++
+( )
+( )
+( )
+Y
+X
+H
+
+
+1
+1
+
+
+2
+2
+2
+=
+=
+
+
+
+
+
+( )
+( )
+( )
+E
+y
+d
+H
+X
+d
+➢
+y
+
+
+2
+2
+-
+-
+
+
+
+
+2
+2
+2
+=
+( )
+( )
+( )
+Y f
+df
+H f
+X f
+df
+=
+-
+-
+Eigen values and eigen function -
+eigen value of LTI System
+⎯⎯⎯
+\to
+⎯⎯\to
+=
+( )
+x t
+( )
+LTIht
+y t
+( )
+Kx t
+Eigen function of LTI S/S
+Real or complex or 1
+(
+)
+=
+⎯⎯\to
+⎯⎯\to
+=
+S t
+S t
+( )
+( )
+( )
+x t
+e
+H S
+y t
+e H S
+0
+o
+0
+(
+)
+
+
+=
+⎯⎯\to
+⎯⎯\to
+=
+
+
+j
+t
+j
+t
+( )
+( )
+( )
+x t
+e
+H
+y t
+e
+H
+0
+0
+0
+(
+)
+⎯⎯\to
+\to
+⎯⎯\to
+=
+
+
+
+
+cos
+( )
+( )
+( )
+cos
+A
+t
+h t
+H
+y t
+A
+t H
+0
+0
+0
+even
+eigen value
+(
+)
+⎯⎯\to
+
+⎯⎯\to
+=
+
+
+
+
+sin
+( )
+( )
+( )
+sin
+A
+t
+h t
+H
+y t
+A
+t H
+0
+0
+0
+H 
+( )
+( )
+h t
+R E
+R E
+R O
+I O
+I E
+I E
+I O
+R O
+(
+)
+( )
+(
+)
+(
+)
++
+⎯⎯\to
+
+⎯⎯\to
++
+
+
+
+
+
+
+cos
+( )
+cos
+A
+t
+h t
+H
+A
+t
+H
+0
+0
+0
+(
+)
+( )
+(
+)
+(
+)
++
+⎯⎯\to
+
+⎯⎯\to
++
+
+
+
+
+
+
+sin
+( )
+sin
+A
+t
+h t
+H
+A
+t
+H
+0
+0
+0
+(
+)
+(
+)
+(
+)
+(
+)
++
++
+
+
+
+
++
+
+
+cos
+A H
+t
+H
+Real
+cos
+A
+t
+( )
+0
+0
+0
+⎯⎯\to
+
+⎯⎯\to
+
+0
+( )
+h t
+H
+(
+)
+(
+)
+(
+)
+(
+)
++
+
+
++
++
+
+
+
+
+sin
+A
+t
+sin
+A H
+t
+H
+0
+0
+0
+0
+
+not an eigen function
+H  is even
+( )
+( )
+h t is even /
+Case 1
+Both A sin (
+)
+, A cos (
+)
+
+
++
+
+
++
+ot
+ot
+➢
+will be eigen function with same eigen value
+H 
+(
+)
+not necessarily real .
+o
+( )
+h t is real and even
+Case 2
+
+
++
+
+
++
+H 
+sin(
+)
+t
+cos(
+)
+t
+(
+)
+➢
+A
+and A
+are eigen function with same real eigen value
+0
+0
+0
+( )
+h t is real .
+Case 3
+
+
++
+
+
++
+cos(
+)
+t
+sin(
+)
+t
+➢
+A
+and A
+is not an eigen function.
+0
+0
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p040_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p041_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p041_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p041_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p041_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p041_fig_5.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p041_fig_6.png}\end{center}
+
+\subsection*{4.1. Introduction}
+
+
+F T x t e 
+-
+-
+=
+=
+st
+t
+( )
+( )
+. [ ( )
+]
+X S
+x t e
+dt
+Bilateral T.F
+-
+
+= 
+-
+st
+Unilateral T.F
+( )
+( )
+X S
+x t e
+dt
+-
+0
+( )
+X S to be finite or for
+( )
+X S to converge
+Note:
+for
+x t e 
+-
+-
+t
+1
+( )
+S
+must be absolutely integrable .
+
+
+
+-
+\to
+t
+( )
+finite
+x t e
+dt
+-
+
+= 
+-
+st
+( )
+( )
+X S
+x t e
+dt
+S - 2
+-
+
+1
+
+=
+-
+
+( )
+When Re
+X s
+S
+
+0
++
+-
+=
+⎯⎯\to 
+S
+S
+os t
+. .
+B L T
+( )
+( )
+x t
+e
+u t
+0
+
+
+= 
+-
+
+( )
+When Re
+X s
+S
+
+0
+1
+
+
+-
+⎯\to
+=
+= -
+St
+( )
+( )
+ROC: Re
+Re
+e
+u t
+X S
+S
+S
+➢
+o
+0
++
+S
+S
+0
+
+
+-
+= -
+Re
+Re
+RHP
+S
+S
+S
+S
+Pole :
+0
+0
+1
+⎯\to
+=
+St
+( )
+( )
+e u t
+X S
+0
+-
+S
+S
+0
+
+
+=
+=
+Re
+Re
+S
+S
+S
+S
+Pole :
+0
+0
+
+
+
+Re
+Re
+S
+S
+RHP
+0
+1
+
+
+-
+-⎯\to
+
+
+Sto
+(
+)
+:
+Re
+Re
+e u
+t
+ROC
+S
+S
+0
+-
+S
+S
+0
+Properties
+⎯\to
+( )
+( )
+:
+x t
+X S
+ROC R
+(1)
+Linearity -
+1
+1
+1
+⎯\to
+( )
+( )
+:
+x t
+X
+S
+ROC R
+2
+2
+2
+=
++
+⎯\to
+=
++
+( )
+( )
+( )
+( )
+( )
+( ):
+:
+g t
+Ax t
+Bx t
+G S
+AX S
+BX
+S
+ROC R
+R
+Case 1
+1
+2
+1
+2
+1
+2
+\to
+. .
+R S R
+\to
+. .
+L S S
+\to
+Double sided
+=
++
+⎯\to
+=
++
+( )
+( )
+( )
+( )
+( )
+( )
+g t
+Ax t
+Bx t
+G S
+AX S
+BX
+S
+Case 2:
+1
+2
+1
+2
+Finite duration + absolutely
+ROC - entire S plane
+Inferable too
+⎯⎯\to
+BLT
+( )
+( )
+:
+x t
+X S
+ROC R
+(2)
+Time Shifting -
+1
+-
+-
+⎯\to
+st
+(
+)
+( )
+:
+x t
+t
+e
+X S
+ROC R
+o
+1
+o
+-
+⎯\to
+st
+(
+)
+( )
+:
+x t
+t
+e
+X S
+ROC R
+o
+1
+o
+(3)
+Multiplication with complex exponential
+⎯\to
+( )
+( )
+:Re[ ]
+x t
+X S
+ROC
+S
+
+
+⎯\to
+-
+-
+S t
+( )
+(
+)
+:Re
+e x t
+X S
+S
+ROC
+S
+S
+o
+0
+0
+
+
+-
+⎯\to
++
++
+S t
+( )
+(
+)
+:Re
+e
+x t
+X S
+S
+ROC
+S
+S
+o
+0
+0
+➢
+B.L.T always have associated ROC with them .
+Properties of R.O.C
+(1)
+R.O.C may or may not include zeros of x(s).
+(2)
+R.O.C can not includes poles of x(s)
+=
+⎯⎯\to  ROC is either
+(
+)
+X S
+S
+be cause
+(1) Right ward of pole
+p
+(2) Left ward of pole
+(3) Bounded between poles
+x t is absolutely integrable then ROC of X(s) must include j axis.
+If ( )
+(3)
+x t \to finite duration + absolutely integrable . ROC of X(s) will be entire s plane
+( )
+(4)
+(
+)
+
+-
++
+(i)
+Impulse signal
+(ii)
+finite duration + finite amplitude
+
+( ) does not exist even for single value of
+X S
+( )
+. .
+x t is R S S
+(5)
+( ) exist then ROC will be right of right most pole
+If X S
+
+( ) doesnotexist even forsingle value of
+X S
+( ) is L.S.S
+x t
+(6)
+( ) exist then ROC is left of the left most pole.
+If X S
+
+( ) doesnotexistevenforsingle value of
+X S
+( ) isB.S.S
+x t
+(7)
+If
+( ) existthen ROC will be in strip formboundedbetweenpoles.
+X S
+Some Important Results:
+
+⎯⎯\to
+( )
+1
+ROC:entire S plane
+t
+(1)
+1
+
+S 
+⎯⎯\to
+Re
+0
+( )
+u t
+(2)
+S
+1
+
+S 
+-
+-
+⎯⎯\to
+Re
+0
+(
+)
+u
+t
+(3)
+S
+1
+
+-
+-
+⎯⎯\to
+Re S
+a
+at
+( )
+e
+u t
+(4)
++
+S
+a
+1
+
+
+⎯⎯\to
+Re S
+a
+at
+( )
+e u t
+(5)
+-
+S
+a
+1
+
+-
+-
+-
+-
+⎯⎯\to
+Re S
+a
+at
+(
+)
+e
+u
+t
+(6)
++
+S
+a
+2
+a
+
+-
+
+-
+⎯⎯\to
+a t
+Re
+a
+S
+a
+e
+(7)
+-
+2
+2
+a
+S
+1
+
+S 
+-
+
+⎯⎯\to
+j
+t
+:Re
+0
+( )
+e
+u t
+(8)
+
+o
++
+S
+j
+0
+S
+
+S 
+⎯⎯\to
+
+ROC:Re
+0
+cos
+( )
+tu t
+(9)
+o
++
+
+2
+2
+S
+0
+
+
+S 
+⎯⎯\to
+
+ROC:Re
+0
+0
+sin
+( )
+t u t
+(10)
+0
++
+
+2
+2
+S
+0
++
+(
+)
+S
+a
+-
+⎯⎯\to
+
++
+
+. .
+B L T
+at
+cos
+( )
+e
+tu t
+Re{
+}
+0
+S
+a
+0
++
++
+
+2
+2
+(
+)
+S
+a
+0
+
+-
+⎯⎯\to
+
++
+
+. .
+B L T
+at
+0
+sin
+( )
+e
+tu t
+Re{
+}
+0
+S
+a
+0
++
++
+
+2
+2
+(
+)
+S
+a
+0
+
+⎯\to
+:Re
+ROC
+S
+Time Reversal - ( )
+( )
+x t
+X S
+
+
+-
+-⎯\to
+-
+:Re
+ROC
+S
+(
+)
+(
+)
+x
+t
+X
+S
+⎯\to
+Multiplication by t ( )
+( )
+x t
+X S
+!
+n
+
+S 
+⎯\to
+:Re
+0
+ROC
+n
+( )
+t u t
+S +
+1
+n
+d
+⎯⎯\to -
+( )
+( )
+tx t
+X S
+ds
+
+=
+-
+-
+( )
+sin [ ( )
+(
+)]
+x t
+A
+t u t
+u t
+
+-
++
+S
+(1
+)
+A
+e
+=
+( )
+X S
+ROC : entire S plane .
++
+2
+1
+S
+Laplace Transform of Causal Periodic Signal :
+=
++
+-
++
+-
+---
+( )
+( )
+(
+)
+(
+2 )
+x t
+p t
+p t
+T
+p t
+T
+( )
+P S
+= -
+
+( )
+X S
+only when
+0
+e-
+ST
+1
+⎯⎯\to
+BLT
+( )
+( )
+x t
+X S
+:Re[ ]
+ROC
+S
+Time Scaling
+
+:Re S
+
+
+1
+S
+⎯⎯\to
+BLT
+ROC
+(
+)
+x at
+X
+
+
+
+
+a
+
+
+a
+a
+⎯\to
+( )
+( )
+x t
+X S
+ROC:Re( )
+S
+Divide by T property
+
+( )
+x t
+⎯\to 
+ROC:Re[ ]
+S
+( )
+X S ds
+t
+-
+Inverse Laplace Transform:
+-
+-
+When
+Re{ }
+S
+a
+at
+(. )
+e
+u t
+1
+(1)
+-
++
+-
+-
+When
+Re{ }
+S
+a
+at
+(
+)
+S
+a
+( )
+e
+u t
+-
+-
+Re{ }
+S
+a
+at
+( )
+te
+u t
+1
+(2)
+-
++
+-
+-
+-
+2
+Re{ }
+S
+a
+at
+(
+)
+S
+a
+(
+)
+te
+u
+t
+
+Re{ }
+0
+S
+( )
+u t
+1
+(3)
+
+-
+-
+Re{ }
+0
+S
+S
+(
+)
+u
+t
+
+
+Re{ }
+0
+S
+
+sin
+( )
+tu t
+0
+0
+(4)
+
++ 
+-
+
+-
+2
+2
+Re{ }
+0
+S
+S
+sin
+(
+)
+tu
+t
+0
+0
+
+
+Re{ }
+0
+S
+cos
+( )
+tu t
+S
+0
+(5)
+
++ 
+-
+
+-
+2
+2
+Re{ }
+0
+S
+S
+cos
+(
+)
+tu
+t
+0
+0
+Important Tables:
+(1)
+Table 1 : X(S) : Rational/ Irrational
+ROC is known and x(t) to be calculated
+ROC
+x(t)
+R. S. S
+R. H. P ⎯⎯\to
+L. S.S
+L. H. P ⎯⎯\to
+B.S.S
+STRIP ⎯⎯\to
+(2)
+Table 2 : X(S): Rational/ Irrational
+Nature of x(t) is known and ROC to be decided.
+x(t)
+ROC
+R. S. S
+R. H. P
+L. S.S
+L. H. P
+B.S.S
+STRIP
+(3)
+Table 3 : X(S): Rational
+ROC is known and x(t) to be calculated
+ROC
+x(t)
+Causal
+R. H. P ⎯⎯\to
+Anti causal
+L. H. P ⎯⎯\to
+Non causal
+STRIP ⎯⎯\to
+(causal + Anti causal)
+(4)
+Table 4
+X(S): Rational
+Nature of x(t)is known and ROC is to be decided
+x(t)
+ROC
+Causal
+R. H. P
+Anti causal
+L. H. P
+Non causal
+STRIP
+Note :
+(1)
+If ROC is entire s plane then x(t) will be finite duration finite amplitude
+(2)
+If X(S) is irritation then always calculate x(t) to check causal, anti-causal non causal nature.
+
+
+no.of non repeated
+
+
+complexconjugate
+
+
+
+
+poles
+
+
+(
+)
+=
+=
++
++
+No. of R.O.C
+No of I.L.T
+no of nonRepeated Realpoles
+1
+2
+LTI System
+
+\to
+= 
+. .
+ROC
+D N E
+R
+R
+1
+2
+⎯⎯\to
+⎯⎯\to
+( ):
+( ):
+( )
+X S
+R
+H S
+R
+Y S
+1
+2
+Exist
+=
+( )
+( )
+( )
+ROC:
+Y S
+X S H S
+R
+R
+1
+2
+Differentiation in time domain .
+⎯⎯⎯\to
+. .
+B L T
+( )
+( )
+:
+x t
+X S
+ROC R
+1
+( )
+dx t
+⎯⎯⎯\to
+. .
+B L T
+( )
+:at leas
+SX S
+ROC
+t R
+1
+dt
+Integration in time domain .
+t
+
+
+⎯⎯\to
+( )
+x
+d
+-
+. .
+D N E
+⎯⎯\to
+( )* ( )
+x t
+u t
+
+
+Re
+0
+R
+S
+1
+( )
+X S ROC R
+
+
+
+:
+Re
+0
+S
+
+
+1
+S
+Stability of an LTI system - for an LTI system to be stable
+( )
+h t must be absolutely integrable
+(1)
+H S must include j axis.
+For ( )
+h t must be absolutely integrable,
+( )
+(2)
+Causality of an LTI system-
+( )
+h t must be causal signal .
+(1)
+(2)
+For an LTI system having rational H(S) : ROC of H(S) must be right of right most pole.
+⎯⎯\to anti causal
+Anti causal of an LTI system - ( )
+h t
+H S ⎯⎯\to Left of left most pole
+( )
+ROC of rational
+h t ⎯⎯\to Non casual
+Non causality of an LIT system - ( )
+( ):ROCmustbeinstripform.
+H S
+For rational
+H S rational \to All the poles of
+( )
+( )
+H S must be in left hand side S plane
+Causal and stable -
+H S Irrational \to (ROC include j axis)
+( )
+h t
+( )
+is causal .
+( )
+H S rational : All poles of
+( )
+H S must be strictly on right half side of S - plane.
+Anti causal and Stable
+(
+) (
+)
+
+( )Irrational
+ROC include j\omega axis
+( )is anti causal
+H S
+h t
+H S must be located on either side of j axis
+( )
+H S rational : Poles of
+( )
+Non casual and stable -
+H S Irrational : (ROC includes j axis)
+( )
+( ( )
+h t is non causal)
+Important Table
+(1)
+H(S) : Rational
+ROC
+LTI System
+R.H.P
+Causal
+L.H.P
+Anti causal
+STRIP
+Non causal
+(2)
+LTI System
+ROC
+Causal
+RHP
+Anti causal
+LHP
+Non causal
+STRIP
+
+= 
+-
+St
+Unilateral L.T
+( )
+( )
+No ROC exist
+X S
+x t e
+dt
+-
+0
+
+
+
+
+=
+( )
+( ) ( )
+ULT x t
+BLT x t u t
+Properties of ULT
+(1) Differentiation property
+( )
+dx t
+-
+⎯⎯\to
+-
+ULT
+( )
+(0 )
+SX S
+x
+dt
+-
+2
+( )
+(0 )
+d x t
+dx
+-
+⎯⎯\to
+-
+-
+ULT
+2
+( )
+(0 )
+S X S
+Sx
+2
+dt
+dt
+(2) Integration Property -
+
++ 
+
+
+( )
+x
+d
+t
+( )
+X S
+
+-
+⎯\to
+
+
+0
+( )
+x
+d
+S
+S
+-
+(3) Time Shift -
+-
+-
+⎯⎯\to
+st
+ULT
+(
+)
+( )
+x t
+t
+e
+X s
+0
+0
+
+Causal
+=
++
+=
++
+( )
+( )* (
+1)
+(
+1)
+x t
+u t
+u t
+r t
+(4) Convolution:
+1
+1
+1
+=
+
+=
+( )
+X S
+2
+S
+S
+S
+Linear constant coefficient differential equation -
+A D.E will represent a liner system if and only if
+(i)
+No higher power of x(t) and its derivative and y(t) and its derivative are allowed.
+(ii)
+No product term of x(t) and y(t) and their derivatives are allowed.
+(iii)
+No addition of constant term
+Transfer function by ULT
+⎯⎯\to
+⎯⎯\to
+( )
+( )
+( )
+X S
+H S
+Y S
+( )
+Y S
+=
+( )
+H S
+( )
+X S
+If initial conditions are zero:
+(1) T.F can be calculated
+( )
+y t can be calculated from T.F
+(2)
+(3) If initial condition not zero - T.F can be calculated but ( )
+y t can not be calculated from T.F.
+Types of Responses :
+Transient Response
+
+=
+⎯⎯\to
+\to
+⎯⎯\to
+=
+( )
+0
+( )
+( )
+( )
+( )
+x t
+h t
+H s
+y t
+y
+s
+Case 1.
+ZIR
+
+Zero input Response
+
+I.C
+0
+Steady state Response
+
+
+⎯⎯\to
+
+⎯⎯\to
+=
+( )
+0
+( )
+( )
+( )
+( )
+x t
+h t
+H S
+y t
+Y
+S
+ZSR
+
+Zero State Response
+I.C = 0
+⎯⎯\to
+
+⎯⎯\to
+( )
+( )
+( )
+( ) :
+x t
+h t
+H S
+y t
+Poles of input forced Response,
+1
+⎯⎯\to
+
+⎯⎯\to
+( )
+( )
+( )
+( ):
+x t
+h t
+H S
+y t
+Poles of system Natural Response,
+Initial value Theorem on ULT -
+(1) Applicable only when x(t) is causal.
++ not initial condition (0 )
+-
+(2) Helps in calculation of initial value (0 )
+x
+x
+( )
+N s
+=
+( )
+X s
+( )
+D s
+Note: while applying I.V.T common factors in N(S) and D(S) must be cancelled out .
+( )
+is casual
+x t
+=
+lim ( )
+lim
+( )
+o x t
+SX S
+\to
+
+r
+r
+( )
+x s
+D
+N
++
+\to 
+\to
+S
+t
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p048_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p048_fig_2.png}\end{center}
+
+\subsection*{4.2. Final value Theorem}
+(1) Applicable only when x(t) is casual .
+(2) While applying F.V.T common factor must cancelled out.
+=
+lim ( )
+lim
+( )
+x t
+SX S
+\to 
+\to
+0
+t
+S
+( )
+SX S lies strictly in LHP .
+Case : 1. If all poles of
+(i)
+Final value is finite
+(ii)
+FVT applicable
+( )
+SX S as shown below .
+Case : 2. If poles location of is
+(i)
+Final value is indeterminate.
+(ii)
+FVT is not applicable.
+Case : 3. In all other cases
+Final value is 
+(i)
+(ii)
+F.V.T is not applicable
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p053_fig_1.png}\end{center}
+
+\subsection*{5.1. Introduction}
+- 
+Z domain signal
+( )
+N Z
+=
+- 
+( )
+X Z
+( )
+X Z
+Laplace Tx
+Z.T
+
+
+=
++
+S
+j
+re 
+=
+j
+Z
+=
++
+:Point
+S
+a
+jb
+r e 
+=
+j
+: Point
+Z
+o
+o
+=
+Line parallel to jaxis
+Re[ ]
+:
+s
+a
+=
+Z =
+Circle concentric to unity circle
+:
+Z
+r
+1
+o
+
+Region parallel to jaxis
+
+
+Region concentric to unity circle.
+Z
+r
+Re
+:
+S
+a
+o
+Relation between Z.T and L.T
+
+= 
+-
+=
+st
+n
+( )
+( )
+Y z
+x n z
+Z
+e
+s
+=-
+n
+e
+=
+sT
+Z
+
+
+=
+Z
+T
+s
+Mapping
+
+0
+Left Half of s plane
+Family of circles having radius less then 1.
+
+
+0
+1
+Z
+
+0
+Right half of s plane
+Family of circles having radius greater then 1.
+
+
+1
+Z
+=
+j axis
+0
+Unity circle
+Z =
+1
+Vertical line in s plane \to A circle in A.C.W in Z-plane
+(1)
+Left half side of s plane \to Inside unity circle in Z-plane
+(2)
+Left side nature \to ln ward nature in Z - plane
+(3)
+(4)
+Right hand side of s plane - outside of unity circle in z - plane
+Right side nature \to outside nature in z- plane.
+(5)
+j axis mapped onto unity circle.
+(6)
+=
+=
+ST
+1
+z
+e
+(7)
+origin in s plane is mapped
+Important Analogy
+C.T signal D.T Signal
+u(t)
+u(n)
+-
+at
+n
+( )
+e
+u t
+( )
+a u n
+u(-t)
+u(-n-1)
+-
+-
+-
+--
+at
+n
+( )
+e
+u t
+(
+1)
+a u
+n
+B.Z.T
+Z
+
+⎯⎯\to
+:
+ROC Z
+Z
+n
+(
+)
+( )
+z
+u n
+0
+0
+-
+Z
+Z
+0
+Z
+
+-
+--
+⎯\to
+:
+ROC Z
+Z
+n
+(
+)
+(
+1)
+z
+u
+n
+0
+0
+-
+Z
+Z
+0
+Z
+⎯\to
+
+n
+( )
+:
+a u n
+ROC Z
+a
+(1)
+-
+Z
+a
+1
+Z
+-
+⎯\to
+
+n
+( )
+:
+a u n
+ROC Z
+(2)
+
+
+1
+a
+-
+Z
+
+
+
+a
+Z
+-
+⎯\to
+-
+n
+(3)
+(
+)
+( )
+:
+a u n
+ROC Z
+a
+--
+(
+)
+Z
+a
+1
+Z
+-
+-
+⎯\to
+
+n
+(
+)
+( )
+:
+a
+u n
+ROC Z
+(4)
+-
+-
+
+
+1
+a
+-
+Z
+
+
+
+a
+Z
+-
+--
+⎯\to
+
+n
+(5)
+(
+1)
+:
+a u
+n
+ROC Z
+a
+-
+(
+)
+Z
+a
+1
+Z
+-
+-
+--
+⎯\to
+
+n
+( )
+(
+1)
+:
+a
+u
+n
+ROC Z
+(6)
+
+
+1
+a
+-
+Z
+
+
+
+a
+Z
+--
+--
+⎯\to
+-
+n
+(7)
+(
+)
+(
+1)
+:
+a u
+n
+ROC Z
+a
+--
+(
+)
+Z
+a
+1
+Z
+--
+--
+⎯\to
+
+n
+(
+)
+(
+1)
+:
+a u
+n
+ROC Z
+(8)
+-
+-
+
+
+1
+a
+-
+Z
+
+
+
+a
+Z
+⎯\to
+
+(9)
+( )
+:
+1
+u n
+ROC Z
+-
+(
+1)
+Z
+Z
+-
+--
+⎯\to
+
+(10)
+(
+1)
+:
+1
+u
+n
+ROC Z
+-
+(
+1)
+Z
+Properties
+⎯\to
+( )
+( )
+x n
+X z
+:
+ROC R
+(1)
+Linearity:
+1
+1
+1
+⎯\to
+( )
+( )
+x n
+X
+z
+:
+ROC R
+2
+2
+2
+
+=
++
+=
+
+Case :1
+( )
+( )
+( ) (
+)
+.
+. .
+g n
+Ax n
+Bx n
+R
+R
+Z T
+D N E
+1
+2
+1
+2
+
+
+
+L.S.S
+
++
+( )exist
+( )
+( )
+X Z
+AX z
+BX
+z
+R.S.S
+1
+2
+B.S.S
+=
++
+⎯⎯\to
+=
++
+( )
+( )
+( )
+( )
+( )
+( )
+g n
+Ax n
+Bx n
+G z
+AX z
+BX
+z
+1
+2
+1
+2
+Case:2
++
+
+.
+F D Abs
+ROC:entirezplane except
+⎯\to
+( )
+( )
+:
+x n
+X Z
+ROC R
+(2)
+Time Shifting:
+1
++
+⎯\to
+(
+1)
+( )
+:
+,exceptpossibly
+x n
+ZX Z
+ROC R
+1
+=
+= 
+0 or
+Z
+Z
+inclusion/declusion.
+(3)
+Multiplication by complex exponential:
+⎯\to
+( )
+( )
+:
+x n
+X Z
+ROC Z
+
+
+Z
+Z
+⎯\to
+n
+( )
+:
+Z x n
+X
+ROC
+
+
+0
+Z
+Z
+
+
+0
+0
+Z
+=
+
+( )
+,
+1
+u n
+Z
+-
+1
+Z
+Z
+(
+)
+n
+
+⎯\to
+
+j
+( )
+1
+e
+u n
+Z
+o
+
+-
+j
+Z
+e
+0
+
+-
+2
+cos
+Z
+Z
+
+⎯\to
+
+0
+cos
+( )
+:
+1
+n u n
+ROC Z
+o
+
+-
++
+2
+2 cos
+1
+Z
+Z
+0
+
+sin
+Z
+
+⎯\to
+
+0
+sin
+( )
+1
+n u n
+Z
+0
+
+-
++
+2
+2 cos
+1
+Z
+Z
+0
+
+-
+2
+cos
+Z
+az
+
+⎯\to
+
+n
+0
+cos
+( )
+a
+n u n
+Z
+a
+0
+
+-
++
+2
+2
+2
+cos
+Z
+az
+a
+0
+
+sin
+az
+
+⎯\to
+
+n
+o
+sin
+( )
+a
+n u n
+Z
+a
+0
+
+-
++
+2
+2
+2
+Z
+azcas
+a
+0
+Properties of ROC
+(1)
+ROC may or may not include zeros of x(z).
+(2)
+Will not include poles of x(z).
+If x(n) absolutely summable \to ROC of x(z) includes unity circle.
+(3)
+( )
+⎯⎯\to
+( )
+ROC of X Z , will be entire Z plane
+x n
+(4)
++
+
+= 
+F.D
+Abs
+except possibly
+= 0 AND / OR
+Z
+Z
+X(z) maynotexist,evenforsignal Value of Z
+( )is
+. .
+x n
+L S S
+(5)
+If X(z):exist, ROCwill insidethe innermost circle
+havingradiusformed by magnitude of innermost non-zeropole
+( )may not exist, even for signal value of
+X Z
+Z
+( ) is L.S.S
+x n
+(6)
+If ( ):exist, ROC will inside the innermost circle having
+X Z
+radius formed by magnitude of innermost non - zero pole
+( )may not exist, even for signal value of
+/
+X Z
+Z
+r
+( ) is B.S.S
+x n
+(7)
+If ( ):exist, ROC will be in form of ring
+X Z
+bounded by magnitude of finite/non zero poles
+Time Scaling
+⎯\to
+( )
+( )
+:
+x n
+X Z
+ROC Z
+
+⎯\to
+n
+K
+K
+(
+)
+:
+x
+X Z
+ROC Z
+
+
+
+
+K
+Area or Summation property-
+
+= 
+-
+st
+( )
+( )
+X S
+x t e
+dt
+-
+
+
+=
+( )
+when
+0is part of ROC
+x t dt
+S
+-
+X S =
+(
+0)
+
+, when S = 0 is notpartof ROC
+Z
+\to
+
+n
+( )
+a u n
+Z
+a
+➢
+-
+Z
+a
+Z
+-
+\to
+
+1
+n
+( )
+na
+u n
+Z
+a
+-
+2
+(
+)
+Z
+a
+Multiplication by n
+( )
+dx z
+⎯\to -
+( )
+: ROC-Remains Same
+nx n
+z dz
+az
+=
+
+➢
+n
+( )
+na u n
+z
+a
+-
+2
+(
+)
+z
+a
+Or
+na u n -
+n
+(
+1)
+2
+az
++
++
++
+⎯\to
+
+1
+n
+➢
+(
+1)
+(
+1)
+n
+a
+u n
+z
+a
+-
+2
+(
+)
+z
+a
+Or
++
++
+1
+n
+(
+1)
+( )
+n
+a
+u n
+z
+⎯\to
+
+➢
+n
+( )
+a u n
+z
+a
+-
+(
+)
+z
+a
+-
+1
+n
+( )
+na
+u n
+z
+⎯\to
+
+:
+z
+a
+-
+2
+1!
+(
+)
+z
+a
+-
+-
+-
+3
+n
+(
+1)(
+2)
+( )
+n n
+n
+a
+u n
+z
+⎯\to
+
+:
+z
+a
+-
+4
+3!
+(
+)
+z
+a
+Analogy between L.T and Z. T
+z-
+
+-
+1
+(1
+) analogy
+S
+=
+ST
+equivalent
+z
+e
+Inverse Z.T
+Table 1 X(Z) : Rational , ROC Known and x(n) to be Calculated
+( )
+x n
+ROC
+Outside outmost finite pole
+R.S.S
+Inside Innermost nonzero pole
+L.S.S
+Ring from, bounded by non zero and finite poles
+B.S.S
+Table 2 X(Z) : Rational x(n) is given and ROC is to be decided .
+x(n)
+R.O.C
+R.S.S
+Outside outermost finite pole
+L.S.S
+Inside Innermost nonzero pole
+B.S.S
+Ring from bounded by finite non zero pole
+Table 3 : X(Z) : Rational nature of ROC known and x(n) to be calculated .
+ROC
+x(n)
+Causal
+Outside outermost finite pole, including Z = 
+Anti casual
+Z =
+Inside Innermost non zero pole, including
+0
+Ring form bounded by non zero and finite pole
+Non causality
+Table 4 : X(Z) : Rational
+x(n)
+R.O.C
+Casual
+Outside outermost finite pole including Z = 
+Anti causal
+Z =
+Inside innermost non - zero pole including
+0
+Non causal
+Ring from bounded by finite and non zero pole .
+Methods to calculate I.Z.T
+=
+( )
+( ) /
+( )
+X Z
+D
+D Z
+(1)
+By Long division
+
+( )
+( )
+D Z
+N Z
+(i)
+\to
+casual:
+( ),
+( )
+decreasing power of
+.
+N Z
+D Z
+Z
+( )
+x n
+(ii)
+\to
+Anticausal:
+( ),
+( )
+Increasing power of
+.
+N Z
+D Z
+Z
+(2)
+Partial fraction
+( ):
+X Z
+(i)
+pole - zero cancellation .
+(ii)
+Plot Pole diagram and obtain all possible ROC.
+
+
+( )
+X Z
+(iii)
+Perform partial fraction of
+if needed and calculate I.Z.T for each ROC.
+
+
+
+
+Z
+Convolution Property:
+
+( )
+( )
+x n
+X Z R
+1
+
+( )
+( )
+h n
+H Z R
+2
+
+⎯⎯\to
+=
+
+y(n)=x(n)*h(n)
+( ) . .
+R
+R
+Y Z D N E
+1
+2
+
+
+=
+
+( )
+( )
+( )
+R
+R
+y z
+X z H Z
+1
+2
+R
+R
+ROC :
+1
+2
+Accumulation
+⎯\to
+-
+( )
+( ):
+x n
+X Z
+ROC
+R
+( )* ( )
+x n
+u n
+Case 1.
+( )
+x z
+n
+(
+)
+
+⎯\to
+
+[ ]
+:
+1
+x K
+ROC R
+z
+Z -
+-
+1
+(1
+)
+=-
+K
+( )* ( )
+x n
+u n
+
+0
+n
+( )
+X z
+n
+n
+
+
+x n =
+=
+⎯\to
+( )
+0,
+[ ]
+[ ]
+x K
+x K
+or
+Case 2.
+-
+-
+1
+(1
+)
+Z
+=-
+=
+0
+K
+K
+-
+1
+n
+-
+1
+n
+Generalized eigen function for D.T LTI s/s-
+D.T LTI system : exponential (
+)
+n
+Z
+0
+Real
+=
+⎯⎯\to
+⎯⎯\to
+=
+n
+n
+( )
+( )
+( )
+(
+)
+x n
+Z
+h n
+y n
+z
+H z
+0
+0
+o
+
+
+Complex
+eigen function
+scalareigenvalue
+
+
+-
+=
+n
+K
+( )
+[
+]
+y n
+z
+h K Z
+0
+0
+
+=-
+K
+(
+)
+H z
+o
+Important Table:
+x(n)
+ROC
+R.S.S + causal
+Outside outermost finite pole including Z = 
+Finite duration + causal
+Entire Z plane including Z = and possibly including
+Z =
+0
+L.S.S + Anti causal
+Z =
+Inside Innermost +Non zero pole including
+0
+Finite duration + Anti causal
+Z =
+Entire Z plane including
+0
+R.S.S + Non causal
+Outside outmost finite pole , including Z = 
+L.S.S + Non Causal
+Z =
+Inside innermost non zero pole not including
+0
+B.S.S + Non causal
+Ring from bounded by finite & Non zero pole.
+Finite duration + Non causal
+Z =
+& Z = 
+Entire Z plane not including
+0
+Stability of an LTI S/S.
+h n \to must be absolutely summable
+( )
+ROC \to will include unity circle.
+Causality:
+h n \to Must be causal signal
+( )
+ROC \to Either outside of outmost pole including Z = or entire Z plane including Z = 
+Anti Causality :
+h n \to Anti causal
+( )
+ROC \to Either inside the innermost pole or entire z plane including
+Z =
+0
+Non Causality:
+h n \to non causal
+( )
++
+RSS
+NC
+H Z \to Has finite and non zero poles
+\to
++
+( )
+LSS
+NC
++
+BSS
+NC
+H Z \to Does not have any finite - non zero pole. ROC entire Z plane not including
+=
+=
+( )
+0 &
+Z
+Z
+Causal + Stable - All poles must be strictly inside unity circle H(Z) has finite and non zero pole, if not then decide based
+on common portion of ROC [causal
+stable]
+Anti causal + Stable
+H(Z) finite and non zero pole ⎯⎯\to All the poles must be strictly outside unity circle.
+H(Z) does not have finite and non zero pole ⎯⎯\to (ROC of Stable)
+(ROC of anti causal)
+Unilateral Z. T
+⎯\to
+( )
+( )
+x n
+X Z
+
+=
+-
+n
+[ ]
+( )
+X Z
+x n Z
+=
+0
+n
+
+
+
+
+=
+( )
+( ) ( )
+UZT x n
+BZT x n u n
+Z
+⎯⎯\to
+1
+(1)
+-
+1
+Z
+Z
+⎯⎯\to
+n
+2
+(2)
+-
+2
+Z
+-
+
+2
+cos
+Z
+Z
+n
+
+⎯⎯⎯
+\to
+UZT
+0
+cos
+n
+(3)
++
+0
++
+
+2
+2 cos
+1
+Z
+Z
+n
+0
+Properties of UZT
+(1)
+Time Shifting
+-
+-
+⎯\to
++
+-
+1
+(
+1)
+( )
+( 1)
+x n
+Z X Z
+x
+-
+-
+-
+⎯\to
++
+-
++
+-
+2
+1
+(
+2)
+( )
+( 1)
+( 2)
+x n
+Z
+X Z
+Z x
+x
+Types of Response
+⎯⎯\to
+⎯⎯\to
+( )
+( )
+( ) ZIR
+x n
+h n
+y n
+
+.
+0
+I C
+( )
+x n
+⎯⎯\to
+⎯⎯\to
+( )
+( ) ZSR
+h n
+y n
+
+0
+I.C = 0
+If y(n) is only due to input  Forced Response y(n) is only due to system pole  Natural response
+Transfer function
+If I.C = 0
+( )
+Y Z
+=
+( )
+H z
+( )
+X Z
+Note :
+(1) I.C = 0
+(a)
+H(z) can be calculated.
+(b)
+Y(n) can be calculated from T.F
+I C 
+(2)
+.
+0
+(a)
+H(z) can be calculated
+(b)
+Y(n) can not be calculated from T.F
+Initial Value Theorem
+Final Value Theorem
+=
+-
+=
+-
+lim ( )
+lim
+( )
+x n
+X z
+1
+lim ( )
+lim(1
+)
+( )
+x n
+Z
+X Z
+\to
+\to 
+0
+n
+Z
+\to 
+\to
+1
+n
+Z
+Valid only when
+=
+-
+lim ( )
+lim(
+1)
+( )
+x n
+Z
+X Z
+\to 
+\to
+1
+n
+Z
+
+x n is casual Dr
+r
+N
+(1) ( )
+Valid it (a) x(n) is causal
+=
+( )
+( ) /
+( )
+X z
+N Z
+D Z
+(2)
+(b) all the poles of
+-
+-
+-
+1
+(1
+)
+( )or(
+1)
+( )
+z
+X z
+z
+X z
+Should strictly be inside unity circle
+( )
+X Z .
+Note:
+Before using this theorem , common factors must be cancelled out in
+Multiplication by n
+( )
+dX z
+⎯\to -
+( )
+nx n
+z
+dz
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p054_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p055_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p058_fig_1.png}\end{center}
+
+\subsection*{6.1. Introduction}
+Important Table:
+Time domain
+Frequency domain
+Continuous
+Non Periodic
+Discrete
+Periodic
+Periodic
+Discrete
+Non Periodic
+Continuous
+Transform
+Time domain
+Frequency domain
+C.T.F.S
+C + P
+Discrete + Np
+C.T.F.T
+C + Np
+C + Np
+DTFS
+D + p
+D + p
+DTFT
+D + Np
+C + p
+
+=
+-
+
+ well defined DTFT, calculates from B.Z.T at unity circle
+j
+j n
+(
+)
+( )
+X e
+x n e
+-
+n
+- 
+For well defined DTFT to converge ( )
+x n must be absolutely summable.
+For well defined DTFT
+(a)
+Includes all energy signal .
+(b)
+Formula of DTFT applicable
+(c)
+Properties of DTFT applicable .
+X e will be defined for each and every value of .
+j
+
+(
+)
+(d)
+Limitedly defined DTFT
+(a)
+Includes all power signal
+(b)
+Formula not applicable .
+(c)
+properties applicable.
+X e  will be ⎯⎯\to  for any one value of .
+j
+(
+)
+(d)
+X e is periodic with
+j
+(
+)
+
+
+
+-
+
+,
+Note:
+
+1
+
+
+
+=
+
+j
+j n
+( )
+(
+)
+x n
+X e
+e
+d
+
+2
+-
+
+1
+a 
+⎯\to -
+1
+n
+( )
+a u n
+When
+
+-
+j
+1
+ae
+1
+
+⎯\to -
+periodic with 2
+j
+(
+)
+X e
+
+-
+j
+1
+ae
+DTFT of signals
+
+sin
+cn
+=
+⎯⎯\to
+DTFT
+( )
+x n
+➢
+
+n
+
+
+
+Only valid when
+c
+2
+
+
+
+sin
+cn
+= 
+( )
+x n
+➢
+
+
+n
+
+
+
+
+c
+2
+Properties of DTFT :
+
+
++
+⎯\to
++
+j
+j
+( )
+( )
+(
+)
+(
+)
+Ax n
+Bx n
+Ax e
+BX e
+(1)
+Linearity -
+1
+2
+1
+2
+
+-
+
+-
+⎯\to
+j n
+j
+(
+)
+(
+)
+x n
+n
+e
+X e
+(2)
+Time shifting
+o
+0
+
+
++
+⎯\to
+j n
+j
+(
+)
+(
+)
+x n
+n
+e
+X e
+o
+0
+(3)
+Frequency shifting
+
+
+-
+⎯\to
+(
+)
+j
+n
+j
+( )
+(
+)
+e
+x n
+X e
+o
+o
+
+
+-
++
+⎯\to
+(
+)
+j
+n
+j
+( )
+(
+)
+e
+x n
+X e
+o
+o
+
+
+
+
+
+
+
+
+⎯\to
+-
++
++
+-
+
+
+cos
+[ (
+)
+(
+)]
+n
+o
+o
+o
+
+
+
+
+
+
+
+
+
+
+
+⎯\to
+-
+-
++
+-
+
+
+sin
+(
+)
+(
+)
+n
+o
+o
+o
+j
+-
+
+
+
+-
+=
+⎯\to
+⎯\to
+-
+(
+)
+n
+j n
+j
+j
+( 1)
+( )
+( )
+(
+)
+(
+)
+x n
+e
+x n
+x e
+X
+e
+(
+)
+-
+
+
+-
+⎯\to
+=
+j
+j
+(
+)
+(
+)
+(
+)*
+x
+n
+x e
+X
+e
+(4)
+Time Reversal -
+(
+)
+e-
+
+
+⎯\to
+=
+*
+*
+j
+j
+*( )
+(
+)*
+(
+)
+x
+n
+X
+e
+X
+(5)
+Complex conjugate -
+X(ej)
+x(n)
+E
+E
+O
+O
+NENO
+NENO
+X(ej)
+x(n)
+R+E
+R+E
+R+O
+I+O
+I+E
+I+E
+I+O
+R+O
+X(ej)
+x(n)
+Real
+C.S
+I
+C.A.S
+C.S
+Real
+C.A.S
+I
+
+⎯\to
+n
+
+j K
+(1) Time Expansion -
+(
+)
+x
+X e
+
+
+
+
+K
+1st difference or successive difference -
+-
+
+
+-
+-
+⎯\to -
+j
+j
+( )
+(
+1)
+(1
+)
+(
+)
+x n
+x n
+e
+X e
+1
+
+
+
+
+⎯⎯\to
++
+-
+
+
+DTFT
+( )
+( )
+u n
+
+-
+-
+j
+(1
+)
+e
+or
+
+1
+
+
+
+-
++
+(
+2
+)
+K
+
+-
+-
+j
+(1
+)
+e
+=-
+K
+d
+
+⎯\to +
+j
+( )
+(
+)
+nx n
+j
+X e
+Multiplication with n -
+
+d
+
+
+
+=
+
+⎯\to
+=
+j
+j
+j
+Convolution - ( )
+( )
+( )
+(
+)
+(
+)
+(
+)
+y n
+x n
+h n
+y e
+X e
+H e
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p065_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p065_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p065_fig_3.png}\end{center}
+
+\subsection*{6.1.1. Parseval Energy Theorem}
+
+
+1
+
+
+
+
+-
+
+=
+j
+j
+( ) ( )
+(
+)
+(
+)
+x n h n
+X e
+H e
+d
+(1)
+
+2
+=-
+n
+
+-
+
+
+1
+
+
+
+
+
+=
+*
+*
+j
+j
+( )
+( )
+(
+)
+(
+)
+x n h n
+X e
+H e
+d
+(2)
+
+2
+=-
+n
+
+-
+
+
+1
+
+
+-
+
+
+=
+
+j
+j
+( ) ( )
+(
+)
+(
+)
+x n x n
+X e
+X e
+d
+(3)
+
+2
+=-
+n
+-
+
+
+
+1
+
+2
+
+
+
+=
+*
+j
+( )
+( )
+(
+)
+x n x n
+X e
+d
+(4)
+
+2
+=-
+n
+
+-
+
+
+\subsection*{7.1. Introduction}
+Instantaneous sampling in time domain:
+=
+( )
+( ) ( )
+m t
+m t c t
+s
+
+1
+
+=
+
+-
+=
+( )
+( )
+(
+)
+m t
+m t
+t
+nT
+T
+s
+s
+S
+f
+=-
+n
+s
+:
+sT
+sampling interval
+:
+sf
+Sampling frequency
+Instantaneous sampling in frequency domain
+M 
+⎯\to
+( )
+( )
+m t
+
+
+
+
+-
+⎯\to
+-
+
+
+
+( )
+(
+)
+(
+)
+m t
+t
+nT
+f
+M
+n
+S
+s
+s
+=-
+=-
+n
+n
+⎯\to
+( )
+( )
+m t
+M f
+
+
+
+
+
+-
+⎯\to
+-
+( )
+(
+)
+(
+)
+m t
+t
+nT
+f
+M f
+nf
+S
+S
+S
+=-
+=-
+n
+n
+Spectral analysis of Instantaneous Frequency
+
+2
+
+
+-
+⎯\to
+-
+
+
+
+(
+)
+(
+)
+t
+nT
+n
+S
+S
+T
+S
+
+
+
+
+
+
+-
+⎯\to
+-
+(
+)
+(
+)
+t
+nT
+f
+f
+nf
+S
+S
+S
+=-
+=-
+n
+n
+
+-oversampling
+2
+:
+f
+f
+If
+S
+m
+Tx : No aliasing PBG = TS
+
+
+-
+f
+f
+f
+f
+Rx: practical LPF , Ideal LPF with
+m
+c
+s
+m
+
+
+
+-
+Recovery - (
+2
+)
+(
+)
+f
+f
+f
+f
+f
+f
+S
+m
+m
+C
+S
+m
+=
+2
+:
+f
+f
+If
+critical sampling
+S
+m
+Tx : Aliasing on verge (No aliasing)
+=
+Rx : Ideal LPF with (
+)
+f
+f
+ST
+& PBG =
+s
+m
+Recovery - (
+) (
+)
+=
+=
+2
+f
+f
+f
+f
+S
+m
+C
+m
+
+2
+f
+f
+Case 3:
+under sampling
+S
+m
+Tx : Aliasing
+Rx : Recovery not possible.
+Low Pass Sampling Theorem-
+mf
+Hz can be sampled and reconstructed form its samples if and only
+A lowpass signal bandlimited to
+
+
+
+-
+2
+(
+)
+f
+f
+f
+f
+f
+f
+If
+S
+m
+m
+c
+S
+m
+
+2
+f
+f
+Sampling rate.
+s
+m
+Nyquist rate = minimum sampling rate
+=
+(
+)
+2
+f
+f
+min
+S
+m
+1
+1
+=
+=
+Nyquist interval
+T
+s
+(
+)
+2
+f
+f
+min
+s
+m
+( )
+m t
+f
+NY
+sin
+( )
+c t
+1Hz
+sin (
+)
+c at
+a Hz
+Ka Hz
+K
+sin
+( )
+c
+at
++
+(
+,
+)
+Max aHz bHz
+sin (
+)
+sin ( )
+c at
+c bt
+
++
+sin (
+) sin ( )
+c at
+c bt
+(
+)
+a
+b Hz
+sin (
+)*sin ( )
+c at
+c bt
+min(
+,
+)
+aHz bHz
+1Hz
+d
+sin ( )
+c t
+dt
+1Hz
+t
+-
+
+
+sin ( )
+c
+d
+Sampling using general carrier pulse train-
+⎯\to
+( )
+( )
+m t
+M f
+
+
+⎯\to
+=
+-
+
+( )
+( )
+(
+)
+c t
+C f
+C
+f
+nf
+n
+s
+=-
+n
+
+
+=
+-
+( )
+(
+)
+M
+f
+C M f
+nf
+s
+n
+s
+-
+n
+
+
+
+-
+If (
+2
+)
+(
+)
+f
+f
+f
+f
+f
+f
+s
+m
+m
+c
+s
+m
+L.P.F(P.B.G)
+y(t)
+0 ( )
+c m t
+1
+( )
+m t
+1/
+C
+o
+0 ( )
+L C m t
+L
+When c(t) is rectangular pulse train -
+
+
+
+
+2
+2
+A
+=
+sin
+C
+c n
+
+
+
+
+n
+
+
+a
+a
+
+
+
+
+
+
+
+2
+2
+A
+n
+
+=
+-
+
+( )
+sin
+(
+)
+M
+f
+c
+f
+nf
+
+
+
+
+S
+s
+
+
+
+
+a
+a
+=-
+n
+Sampling of Sinusoidal Signal:
+
+2
+f
+f
+Note:
+Recovery is possible through BPF
+s
+m
+
+2
+f
+f
+Recovery not possible through BPF
+s
+m
+Calculation of Frequency:
+=
+
+( )
+cos2
+m t
+A
+f t
+(i)
+m
+m
+\to
+---
+0,
+,2
+,3
+,
+T
+f
+f
+f
+( ):
+C t
+Impulse train with period
+S
+s
+s
+s
++
+0
+f
+=
+⎯⎯\to
+
+m
+( )
+( ) ( )
+0
+m t
+m t c t
+fm
+same
+s
+-
+0
+f
+m
++
+f
+f
+s
+m
+
+f
+f
+s
+m
+-
+f
+f
+s
+m
++
+2
+f
+f
+s
+m
+
+2
+f
+f
+s
+m
+-
+2
+f
+f
+s
+m
+=
++
+⎯⎯\to
+
+
+( )
+cos2
+cos2
+,
+m t
+A
+f t
+A
+f t
+f
+f
+(ii)
+1
+1
+2
+2
+1
+2
+C t = Impulse train , 0,
+2
+,3
+f
+f
+f
+( )
+s
+s
+s
+
+
+0
+0
+f
+f
+1
+2
+
+
+f
+f
+f
+f
+1
+2
+s
+s
+
+
+2
+2
+fs
+f
+fs
+f
+1
+2
+=
+⎯⎯\to
+
+( )
+cos2
+m t
+A
+f t
+f
+(iii)
+m
+m
+m
+=
+
+
+
+
+( )
+0
+,
+,2
+,3
+m t
+f
+f
+f
+f
+f
+f
+f
+S
+m
+s
+m
+s
+m
+s
+m
+=
+
+( )
+cos 2
+m t
+Am
+f t
+(iv)
+m
+
+f
+f
+s
+m
+
+2
+f
+f
+s
+m
+
+3
+f
+f
+s
+m
+Band pass sampling
+
+
+2
+f
+f
+
+\to
+
+= 
+GIF
+H
+f
+K
+H
+
+S
+-
+f
+f
+K
+
+
+H
+L
+=
+Nyauist rate
+2
+Hf
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p071_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p071_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p071_fig_3.png}\end{center}
+
+\subsection*{8.1. DFT (Disrete Fourier Transform)}
+X e 
+⎯⎯\to
+DTFT
+j
+( )
+(
+)
+x n
+
+
+discrete in time
+Continuous in frequency
+DFT:
+Discrete in time + discrete in frequency .
+⎯⎯\to
+DFT
+( )
+( )
+x n
+X K
+(i)
+x(n) periodic with length n .
+(ii)
+x(K) periodic with length K
+Information of one period of either ( ) or
+( )
+x n
+X K will be given .
+(iii)
+N point ( )
+x n is given calculate n point X(K)
+
+-
+
+
+2
+1
+N
+
+=
+---
+-
+-
+=
+j
+0,1,2,
+1
+K
+N
+( )
+( )
+X K
+x n e
+Kn
+
+
+
+
+N
+=
+0
+n
+⎯⎯\to
+DFT
+( )
+( )
+x n
+X K
+
+
+
+2
+-
+1
+1
+N
+j
+Kn
+
+
+
+=
+=
+---
+-
+
+
+N
+( )
+( )
+0,1,2,
+1
+x n
+X K e
+n
+N
+N
+=
+0
+K
+⎯⎯\to
+IDFT
+( )
+( )
+x K
+x n
+
+2
+-
+j N
+=
+W
+e
+Twiddle factor:
+N
++ =
+2A
++
+=
+=
+1
+N
+(
+)
+n lN
+n
+0
+W
+W
+W
+W
+-
+1
+W
+j N
+=
+W
+e
+N
+n
+N
+N
+N
+N
+N
+-=
+=
+=
+=
+lN
+N
+1
+*
+N
+1
+W
+W
+W
+W
++
+1
+W
+n
+= -
+n
+W
+W
+2
+N
+N
+N
+N
+N
+N
+N
+N
++
+= -
+=
+/2
+N
+n N
+n
+1
+W
+W
+W
++
+(2
+1) 2
+l
+= -
+1
+W
+N
+N
+N
+N
+Matrix Method :
+=
+n
+[
+( )]
+[
+][ ( )]
+X K
+W
+x n
+- 
+DFT:
+N
+1
+1
+-
+=
+=
+- 
+1
+*
+n
+n
+[ ( )]
+[
+] [
+( )]
+[
+] [
+( )]
+x n
+W
+X K
+W
+X K
+IDFT:
+N
+N
+N
+N
+2 point DFT / IDFT (N=2)
+
+
+
+
+
+
+
+
+
+0
+0
+(0)
+(0)
+1
+1
+(0)
+X
+x
+x
+W
+W
+=
+=
+2
+2
+
+
+
+
+
+
+
+
+
+-
+0
+1
+(1)
+(1)
+1
+1
+(1)
+X
+x
+x
+W
+W
+
+
+
+
+
+
+
+
+
+2
+2
+
+
+-
+-
+
+
+
+
+0
+0
+(0)
+(0)
+x
+X
+W
+W
+1
+=
+N
+N
+
+
+
+
+
+
+-
+-
+0
+1
+(1)
+(1)
+x
+X
+2
+W
+W
+
+
+
+
+
+
+N
+N
+3 point DFT / IDFT N=3
+
+
+
+
+
+(0)
+1
+1
+1
+(0)
+X
+x
+
+
+
+
+
+=
+1
+2
+(1)
+1
+(1)
+X
+W
+W
+x
+
+
+
+
+
+3
+3
+
+
+
+
+
+2
+1
+(2)
+1
+(2)
+X
+W
+W
+x
+
+
+
+
+
+3
+3
+
+
+
+
+
+(0)
+1
+1
+1
+(0)
+x
+x
+1
+
+
+
+
+
+-
+-
+=
+1
+2
+(1)
+1
+(1)
+x
+W
+W
+x
+
+
+
+
+
+3
+3
+3
+
+
+
+
+
+-
+-
+2
+4
+(2)
+1
+(2)
+x
+W
+W
+x
+
+
+
+
+
+3
+3
+4 point DFT / IDFT
+N=4
+
+
+
+
+
+(0)
+1
+1
+1
+1
+(0)
+x
+x
+
+
+
+
+
+-
+-
++
+(1)
+1
+1
+(1)
+x
+j
+j
+x
+
+
+
+
+
+=
+
+
+
+
+
+-
+-
+(2)
+1
+1
+1
+1
+(2)
+x
+x
+
+
+
+
+
++
+-
+-
+(3)
+1
+1
+(3)
+x
+j
+j
+x
+
+
+
+
+
+
+
+
+
+
+(0)
+1
+1
+1
+1
+(0)
+x
+X
+
+
+
+
+
++
+-
+-
+(1)
+1
+1
+(1)
+x
+j
+j
+X
+1
+
+
+
+
+
+=
+
+
+
+
+
+-
+-
+(2)
+1
+1
+1
+1
+(2)
+x
+X
+4
+
+
+
+
+
+-
+-
+(3)
+1
+1
+(3)
+x
+j
+j
+X
+
+
+
+
+
+=
+-
+\to
+If ( )
+(
+)
+circle
+x n
+x
+n
+➢
+(
+) (
+) 
+
+
+
+
+⎯⎯\to
+( )
+( )
+DFT DFT x n
+N
+N
+x n
+
+
+
+
+
+
+(
+)
+4
+
+
+
+
+=
+
+
+( )
+( )
+DFT
+DFT DFT DFT x n
+N
+x n
+
+
+
+
+
+
+
+
+
+
+
+
+-
+=
+(
+)
+( )
+X
+K
+X K
+➢
+If
+4
+
+
+1
+= 
+[
+[
+[
+[ ( )]]]]
+[
+( )]
+IDFT IDFT IDFT IDFT x K
+X K
+
+
+
+N
+-
+1
+1
+N
+
+-
+=
+Kn
+( )
+( )
+X K
+x n W
+➢
+N
+2
+N
+=
+0
+K
+=
+-
+If ( )
+(
+)
+x n
+x
+n
+(
+)
+
+
+( )
+( )
+x n
+x n
+2
+=
+=
+[
+( ( ))]
+DFT DFT x n
+N
+
+
+4
+3
+
+
+N
+N
+Properties of DFT:
++
+⎯\to
++
+( )
+( )
+( )
+( )
+Ax n
+Bx n
+AX K
+BX
+K
+(1)
+Linearity:
+1
+2
+1
+2
++
+=
+(
+)
+( )
+x n
+N
+x n
+(2)
+Periodicity:
++
+=
+(
+)
+( )
+X K
+N
+X K
+⎯\to
+[ ( )]
+[
+( )]
+x n
+X K
+(3)
+Time Reversal:
+N
+N
+-
+⎯\to
+-
+( (
+))
+(
+(
+))
+x
+n
+X
+K
+N
+N
+-
+⎯\to
+-
+(
+)
+(
+)
+x N
+n
+X N
+K
+⎯\to
+( )
+( )
+x n
+X K
+(4)
+Circular frequency shift
+
+
+
+2
+( )
+j
+l n
+
+
+⎯\to
+-
+
+
+N
+( )
+( (
+))
+e
+x n
+x K
+l
+MODN
+⎯\to
+( )
+( )
+x n
+X K
+Complex conjugate property
+⎯\to
+-
+*( )
+*(
+)
+x
+n
+X
+K
+(
+)
+⎯\to
+-
+=
+-
+2
+*( )
+(
+(
+))
+*(
+)
+x
+n
+X
+K
+X
+N
+K
+MODN
+MODN
+x(n)
+X(K)
+R+E
+R+E
+R+O
+I+O
+I+E
+I+E
+I+O
+R+O
+x(n)
+X(K)
+Real
+C.S
+Image
+CAS
+C.S
+Real
+C.A.S
+Img.
+Circular convolution
+
+
+=
+1( )
+, , ,
+x n
+a b c d
+Case 1: Column Method
+
+
+=
+2( )
+, , ,
+x n
+p q r s
+
+
+
+=
+=
+( )
+( )*
+( )
+, , ,
+x n
+x n
+x n
+1
+2
+
+
+
+
+a
+d
+c
+b
+p
+
+
+
+
+b
+a
+d
+c
+q
+
+
+
+=
+
+
+
+
+c
+b
+a
+d
+r
+
+
+
+
+d
+c
+b
+a
+s
+
+
+
+Case 2: Row Method
+
+
+a
+b
+c
+d
+
+
+d
+a
+b
+c
+
+
+
+=
+[ , , , ]
+[
+&]
+p q r
+
+
+c
+d
+a
+b
+
+
+b
+c
+d
+a
+
+
+
+⎯⎯\to
+DFT
+( )
+( )
+( )
+( )
+x n
+x n
+X K X
+K
+➢
+1
+2
+1
+2
+
+⎯⎯\to
+DFT
+2
+( )
+( )
+( )
+x n
+x n
+X
+K
+Multiplication in time domain:
+1
+
+
+⎯⎯\to
+
+DFT
+( ).
+( )
+(
+)
+(
+)
+x n x n
+X K
+X
+K
+1
+2
+1
+2
+N
+1
+
+
+⎯⎯\to
+
+DFT
+2
+( )
+( )
+( )
+x n
+X K
+X K
+N
+Parseval's Theorem
+-
+-
+1
+1
+1
+N
+N
+
+
+=
+( )
+( )
+( )
+( )
+x n x n
+X K X K
+(1)
+1
+2
+1
+2
+N
+=
+=
+0
+0
+n
+K
+-
+-
+1
+1
+1
+N
+N
+
+
+=
+*
+*
+( )
+( )
+( )
+( )
+x n x n
+X K X
+K
+(2)
+1
+2
+1
+2
+N
+=
+=
+0
+0
+n
+K
+-
+-
+-
+-
+1
+1
+1
+1
+N
+N
+1
+1
+N
+N
+
+
+
+
+2
+=
+=
+-
+2
+( )
+(
+)
+x n
+X K
+( )
+( )
+(
+)
+x n
+X K X
+K
+(3)
+N
+N
+=
+=
+=
+=
+0
+0
+n
+K
+0
+0
+n
+K
+-
+-
+1
+1
+1
+N
+N
+
+
+=
+*
+*
+( )
+( )
+( )
+( )
+x n x n
+X K X
+K
+(4)
+N
+=
+=
+0
+0
+n
+K
+Time Expansion
+
+
+int
+N po
+⎯⎯\to
+. .
+D F T
+( )
+( )
+x n
+X K
+➢
+N point
+
+⎯⎯\to
+n
+
+
+2
+int
+N po
+. .
+D F T
+2N point
+( ),
+( )
+x
+X K X K
+
+
+
+
+2
+
+
+⎯⎯\to
+IDFT
+( )
+( )
+X K
+x n
+➢
+N point:
+
+⎯⎯\to
+1
+K
+
+
+IDFT
+2N point:
+( ), ( )
+X
+x n x n
+
+
+
+
+2
+2
+Discrete Time Fourier Series
+
+-
+
+
+2
+1
+N
+
+=
+jn
+( )
+x n
+C e
+K
+
+
+K
+
+
+N
+
+=
+0
+K
+PeriodicN
+
+-
+
+
+1
+2
+1
+N
+
+-
+=
+jn
+( )
+C
+x n e
+K
+
+
+K
+
+
+N
+N
+=
+0
+n
+(
+)
+X K
++ =
+=
+C
+C
+C
+K N
+K
+K
+N
+(
+)
+⎯⎯\to
+=
+DFT
+( )
+( )
+N x n
+X K
+N C
+K
+
+
+
+
+C
+K
+
+
+⎯\to
+=
+2
+( ), ( )
+2
+2 2
+N
+x n x n
+X
+N
+K
+
+
+
+
+
+
+2
+2
+
+
+Drawback of DFT Calculation :
+-
+1
+N
+=
+Kn
+(
+)
+( )
+X K
+x n W
+n
+=
+0
+n
+⎯⎯\to
+2
+2
+Complexmultiplication
+4
+Real Multiplication
+N
+N
+N Point DFT
+-
+\to
+-
+(
+1)Complex
+(4
+2)Real
+N N
+N
+N
+addition
+additions
+DIT algorithm in FFT :
+
+
+=
+( )
+( ), (1), (2), (3)
+x n
+x o x
+x
+x
+4 point DFT :
+3
+=
+Kn
+( )
+( )
+X K
+x n W
+➢
+N
+=
+0
+n
+3
+
+=
+=
+-
++
+-
+1
+n
+(1)
+( )
+[ (0)
+(2)]
+[ (1)
+(3)]
+X
+x n W
+x
+x
+W x
+x
+4
+4
+=
+0
+n
+
+
+x n =
+( )
+0,1,2,3
+
+
+=
+( )
+(0), (1), (2), (3), (4), (5)
+x n
+x
+x
+x
+x
+x
+x
+6 point DFT :
+5
+=
+Kn
+( )
+( )
+X K
+x n W
+6
+=
+0
+n
+5
+
+=
+=
+-
++
+-
++
+-
+1
+2
+n
+(1)
+( )
+[ (0)
+(3)] ( (1)
+(4))
+( (2)
+(5))
+X
+x n W
+x
+x
+x
+x
+W
+x
+x
+W
+6
+6
+6
+=
+0
+n
+Summary:
+-
+Radix 2
+Radix Non
+2
+
+
+Symm
+use formula
+Butlerfly
+togenerateButterfly
+DIF algorithm
+6 point DIF :
+For Radix N Butterfly for calculation of N point DFT
+N
+log
+- 
+No of stages =
+2
+=
+- 
+/ 2
+N
+No of Butterfly in each stage
+N
+- 
+=
+N
+Total no. of Butterflies
+log
+2
+2
+N
+- 
+=
+N
+Total no of complex multiplication
+log
+2
+2
+=
+- 
+log
+N
+N
+Total number of complex addition
+2
+
+For more questions, kindly visit the library section: Link for web: https://smart.link/sdfez8ejd80if
+PW Mobile APP: https://smart.link/7wwosivoicgd4
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p074_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p076_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p077_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p077_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p077_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p078_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p078_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p079_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p079_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p079_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p079_fig_3.png}\end{center}
+\end{document}

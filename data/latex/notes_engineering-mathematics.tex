@@ -1,0 +1,6228 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,graphicx}
+\title{GATE EC Short Notes — Engineering Mathematics}
+\begin{document}
+\maketitle
+
+\section{1. Engineering Mathematics}
+
+\subsection*{1.1.1 Limits, Continuity and Differentiability}
+(a) As x tends to a (x \to a)  x is moving towards a
+A value l is said to be limit of a function f(x) at x \to a if f(x) \to l as x \to a.
+It is mathematically defined as
+𝑥\to 𝑎+𝑓(𝑥)
+𝑥\to 𝑎𝑓(𝑥) = 𝑙= 𝑙𝑖𝑚
+𝑥\to 𝑎-𝑓(𝑥) = 𝑙𝑖𝑚
+𝑙𝑖𝑚
+That is, Limit exist at any point, if LHL = RHL
+A function f(x) is said to be continuous at x = a, if
+𝑙𝑖𝑚
+𝑥\to 𝑎𝑓(𝑥) = 𝑙= 𝑓(𝑎) = 𝑓(𝑥)|𝑥=𝑎
+That is, for a function to be continuous at any point, RHL = LHL = Value of function at point x = a.
+- 
+Note:
+For 𝑙𝑖𝑚
+𝑥\to 𝑎 𝑓(𝑥) to exist, the function need not be continuous at x = a.
+- 
+But for f(x) to be continuous at x = a, 𝑙𝑖𝑚
+𝑥\to 𝑎𝑓(𝑥) should exist.
+( )
+( )
+=
+lim
+f x
+f a
+- 
+Continuity from Left :
+-
+\to
+x
+a
+=
+Continuity from Right : If lim
+( )
+( )
+f x
+f a
+- 
++
+\to
+x
+a
+Continuity in an Open Interval
+A function 'f ' is said to be continuous in open interval (a, b), if it is continuous at each point of open interval.
+Continuity in a Closed Interval
+Let 'f ' be a function defined on the closed interval (a, b) then 'f ' is said to be continuous on the closed interval [a, b], if
+it is :
+1.
+Continuous from the right at a and
+2.
+Continuous from the left at b and
+3.
+Continuous on the open interval (a, b).
+Fig. 1.1
+(b) Concept of differentiability
+𝑓(𝑥)-𝑓(𝑎)
+A continuous function f(x) is said to be differentiable at x = a, if 𝑙𝑖𝑚
+exists, that is, RHL and LHL exist at a point
+𝑥-𝑎
+𝑥\to 𝑎
+under consideration in 𝑓′(𝑥).
+𝑓(𝑥)-𝑓(𝑎)
+𝑓′(𝑥)|𝑥=𝑎= 𝑓′(𝑎) = 𝑙𝑖𝑚
+𝑥-𝑎
+𝑥\to 𝑎
+𝑓′(𝑎) = 𝑡𝑎𝑛𝜃, where 𝜃 is the angle made by the tangent to the curve at x=a with x - axis.
+(c) Some Standard Derivatives
+𝑑
+𝑑𝑥(𝑥𝑛) = 𝑛. 𝑥𝑛-1
+(i)
+𝑑
+(ii)
+𝑑𝑥(𝑠𝑖𝑛𝑥) = 𝑐𝑜𝑠𝑥
+𝑑
+(iii)
+𝑑𝑥(𝑐𝑜𝑠𝑥) = -𝑠𝑖𝑛𝑥
+𝑑
+𝑑𝑥(𝑡𝑎𝑛𝑥) = 𝑠𝑒𝑐2 𝑥
+(iv)
+𝑑
+𝑑𝑥(𝑐𝑜𝑡𝑥) = -𝑐𝑜𝑠𝑒𝑐2𝑥
+(v)
+𝑑
+(vi)
+𝑑𝑥(𝑠𝑒𝑐𝑥) = 𝑠𝑒𝑐𝑥. 𝑡𝑎𝑛𝑥
+𝑑
+(vii)
+𝑑𝑥(𝑐𝑜𝑠𝑒𝑐 𝑥) = - 𝑐𝑜𝑠𝑒𝑐 𝑥𝑐𝑜𝑡𝑥
+𝑑
+1
+𝑑𝑥(𝑠𝑖𝑛-1 𝑥) =
+(viii)
+\sqrt{}1-𝑥2 ; -1 < 𝑥< 1
+𝑑
+-1
+𝑑𝑥(𝑐𝑜𝑠-1 𝑥) =
+(ix)
+\sqrt{}1-𝑥2 , -1 < 𝑥< 1
+𝑑
+1
+𝑑𝑥(𝑡𝑎𝑛-1 𝑥) =
+(x)
+1+𝑥2
+𝑑
+-1
+𝑑𝑥(𝑐𝑜𝑡-1 𝑥) =
+(xi)
+1+𝑥2
+𝑑
+1
+𝑑𝑥(𝑠𝑒𝑐-1 𝑥) =
+(xii)
+|𝑥|\sqrt{}𝑥2-1
+𝑑
+-1
+𝑑𝑥(𝑐𝑜𝑠𝑒𝑐-1 𝑥) =
+(xiii)
+|𝑥|\sqrt{}𝑥2-1 ; |x| > 1
+𝑑
+1
+(xiv)
+𝑥𝑙𝑜𝑔𝑒𝑎
+𝑑𝑥(𝑙𝑜𝑔𝑎𝑥) =
+𝑑
+1
+(xv)
+𝑥
+𝑑𝑥(𝑙𝑜𝑔𝑒𝑥) =
+𝑑
+𝑑𝑥(𝑎𝑥) = 𝑎𝑥. 𝑙𝑜𝑔𝑒𝑎
+(xvi)
+𝑑
+𝑑𝑥(𝑒𝑥) = 𝑒𝑥
+(xvii)
+𝑑
+|𝑥|
+(xviii)
+𝑥, (𝑥\neq 0)
+𝑑𝑥(|𝑥|) =
+𝑑
+𝑑𝑥(𝑥𝑥) = 𝑥𝑥(1 + 𝑙𝑜𝑔𝑒𝑥)
+(xix)
+𝑑
+(xx)
+𝑑𝑥(𝑠𝑖𝑛ℎ𝑥) = 𝑐𝑜𝑠ℎ𝑥
+(d) Product rule of differentiation
+𝑑
+(i)
+𝑑𝑥(𝑓(𝑥). 𝑔(𝑥)) = 𝑓(𝑥). 𝑔′(𝑥) + 𝑓′(𝑥). 𝑔(𝑥)
+(ii) 𝑑(𝑢𝑣𝑤) = 𝑢𝑣𝑤′ + 𝑢𝑣′𝑤+ 𝑢′𝑣𝑤
+(e) Quotient rule of differentiation
+𝑔(𝑥).𝑓′(𝑥)-𝑓(𝑥).𝑔′(𝑥)
+𝑓(𝑥)
+𝑑
+, (𝑔(𝑥) \neq 0)
+𝑑𝑥(
+𝑔(𝑥)) =
+2
+(𝑔(𝑥))
+(f) Logarithmic differentiation:
+u
+=
+Taking log might help in differentiation of a function. For example if
+then we can take log both side and
+y
+v
+differentiable to get dy
+dx
+(g) Differentiation in parametric from :
+/
+dy
+dy dt
+=
+If we write x and y in term of find variable 't' that is x = f(t), y = (t), then
+/
+dx
+dx dt
+(h) Greatest Integer function / step function / integer part function
+𝑓(𝑥) = [𝑥] = 𝑛, ∀ 𝑛\le 𝑥< 𝑛+ 1where, 𝑛\in 𝑍
+( ∄ = do not exist)
+𝑥\to 𝑎[𝑥] = ∄ if a is an integer
+𝑙𝑖𝑚
+L.H.L. = 𝑙𝑖𝑚
+𝑥\to 𝑎-[𝑥] = 𝑎-1
+R.H.L. = 𝑙𝑖𝑚
+𝑥\to 𝑎+[𝑥] = 𝑎
+Fig.1.2. Greatest Integer
+(i) Properties of Limits
+(i) 𝑙𝑖𝑚
+𝑥\to 𝑎𝑔(𝑥)
+𝑥\to 𝑎(𝑓(𝑥) \pm 𝑔(𝑥)) = 𝑙𝑖𝑚
+𝑥\to 𝑎𝑓(𝑥) \pm 𝑙𝑖𝑚
+(ii) 𝑙𝑖𝑚
+𝑥\to 𝑎𝑔(𝑥)
+𝑥\to 𝑎(𝑓(𝑥). 𝑔(𝑥)) = 𝑙𝑖𝑚
+𝑥\to 𝑎𝑓(𝑥). 𝑙𝑖𝑚
+𝑥\to 𝑎𝑓(𝑥)
+𝑙𝑖𝑚
+𝑓(𝑥)
+(iii) 𝑙𝑖𝑚
+𝑥\to 𝑎𝑔(𝑥) \neq 0)
+𝑥\to 𝑎𝑔(𝑥) , (𝑙𝑖𝑚
+𝑔(𝑥) =
+𝑙𝑖𝑚
+𝑥\to 𝑎
+(iv) If 𝑙𝑖𝑚
+𝑥\to 𝑎𝑓(𝑥) exists and 𝑙𝑖𝑚
+𝑥\to 𝑎𝑔(𝑥) = ∄, then 𝑙𝑖𝑚
+𝑥\to 𝑎𝑓(𝑥). 𝑔(𝑥) may exist
+1
+1
+Example:
+Let 𝑓(𝑥) = 𝑠𝑖𝑛𝑥, 𝑔(𝑥) =
+𝑥, 𝑙𝑖𝑚
+𝑥\to 0𝑓(𝑥) = 0, 𝑙𝑖𝑚
+𝑥= ∄
+𝑥\to 0
+1
+But 𝑙𝑖𝑚
+𝑥= 1
+𝑥\to 0 𝑠𝑖𝑛𝑥.
+(v) Indeterminate form III (00, 1, 0)
+
+
+
+( )
+x
+=
+lim
+( )
+y
+f x
+If
+\to
+x
+a
+
+
+=
+
+Then,
+log
+lim
+( )log
+( )
+y
+x
+f x
+\to
+x
+a
+Thus 00, 1, 0 will convert into \times 0 from which can be solved easily.
+𝑓′(𝑥)
+𝑓(𝑥)
+𝑓(𝑥)
+0
+0 (or) \infty
+0
+(vi) If 𝑙𝑖𝑚
+\infty , then 𝑙𝑖𝑚
+0)
+𝑔′(𝑥) \neq (
+𝑔(𝑥) =
+𝑔(𝑥) = 𝑙𝑖𝑚
+𝑥\to 𝑎
+𝑥\to 𝑎
+𝑥\to 𝑎
+𝑓′(𝑥)
+𝑓′(𝑥)
+𝑓′′(𝑥)
+0
+\infty
+If 𝑙𝑖𝑚
+\infty , then 𝑙𝑖𝑚
+𝑔′′(𝑥)and so on
+𝑔′(𝑥) =
+0 (or)
+𝑔′(𝑥) = 𝑙𝑖𝑚
+𝑥\to 𝑎
+𝑥\to 𝑎
+𝑥\to 𝑎
+𝑓(𝑥)
+0
+(vii)
+If 𝑙𝑖𝑚
+𝑥\to 𝑎(𝑓(𝑥). 𝑔(𝑥)) = 0 \times \infty \Rightarrow 𝑙𝑖𝑚
+0 (Apply L- Hospital Rule again)
+𝑔(𝑥)) =
+( 1
+𝑥\to 𝑎
+(j) Some Standard Limits
+𝑠𝑖𝑛𝑥
+(i)
+= 1
+𝑙𝑖𝑚
+𝑥
+𝑥\to 0
+𝑡𝑎𝑛𝑥
+(ii)
+= 1
+𝑙𝑖𝑚
+𝑥
+𝑥\to 0
+𝑎2
+1-𝑐𝑜𝑠𝑎𝑥
+(iii)
+2
+𝑙𝑖𝑚
+=
+𝑥2
+𝑥\to 0
+𝑠𝑖𝑛𝑥
+(iv)
+= 0
+𝑙𝑖𝑚
+𝑥
+𝑥\to \infty
+𝑐𝑜𝑠𝑥
+(v)
+= 0
+𝑙𝑖𝑚
+𝑥
+𝑥\to \infty
+𝑥\to 0(1 + 𝑎𝑥)𝑏/𝑥= 𝑒𝑎𝑏
+(vi)
+𝑙𝑖𝑚
+𝑏𝑥
+𝑎
+= 𝑒𝑎𝑏
+(vii)
+𝑥\to \infty (1 +
+𝑥)
+𝑙𝑖𝑚
+1/𝑥
+𝑎𝑥+𝑏𝑥
+(viii)
+= \sqrt{}𝑎𝑏
+𝑥\to 0 (
+)
+𝑙𝑖𝑚
+2
+1/𝑥
+1𝑥+2𝑥+3𝑥+....+𝑛𝑥
+𝑛
+(ix)
+𝑥\to 0 (
+)
+𝑙𝑖𝑚
+= \sqrt{}𝑛!
+𝑛
+𝑎𝑥-1
+𝑒𝑥-1
+(x)
+= 1
+𝑙𝑖𝑚
+= 𝑙𝑜𝑔𝑒𝑎; 𝑙𝑖𝑚
+𝑥
+𝑥
+𝑥\to 0
+𝑥\to 0
+1
+(xi)
+𝑥) = 0
+𝑥\to 0𝑥. 𝑠𝑖𝑛(
+𝑙𝑖𝑚
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p005_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p007_fig_1.png}\end{center}
+
+\subsection*{1.2.1 Lagrange's Mean Value Theorem (LMVT):}
+If 𝑓(𝑥) is continuous in [a, b] and it is differentiable in (a, b) then ∃ at least one point 'c' such that c  (a, b) and
+𝑓′(𝑐) = 𝑓(𝑏) -𝑓(𝑎)
+𝑏-𝑎
+Here 𝑓′(𝑐) slope of tangent to f(x) at x = c.
+Tangent at x = c is parallel to the line connecting the points A and B
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p008_fig_1.png}\end{center}
+
+\subsection*{1.2.2 Rolle's Mean Value Theorem}
+If 𝑓(𝑥) is continuous in [a, b] and differentiable in (a, b) and f(a) = f(b) then  at least one-point c  (a, b) such that 𝑓′(𝑐) = 0.
+Fig. 1.4. Rolle's mean value
+1.2.3
+Cauchy's Mean Value Theorem
+If f(x) and g(x) are continuous in [a, b] and differentiable in (a, b) then  at least one value of 'c' such that c  (a, b) and
+𝑔′(𝐶)
+𝑔(𝑏)-𝑔(𝑎)
+𝑓(𝑏)-𝑓(𝑎)
+𝑓′(𝐶) =
+1.3
+Increasing and Decreasing Functions
+1.3.1
+Increasing Functions
+A function f(x) is said to be increasing, if 𝑓(𝑥1) < 𝑓(𝑥2) ∀ 𝑥1 < 𝑥2
+Or
+A function f(x) is said to be increasing, if f(x) increases as x increases.
+For a function 𝑓(𝑥) to be increasing at the point x=a, 𝑓′(𝑎) > 0.
+Example:
+ex, log ex \to Monotonically increasing functions
+sin x in (0, /2) \to non-monotonic functions
+1.3.2
+Decreasing Functions
+A function f(x) is said to be a decreasing function, if 𝑓(𝑥1) > 𝑓(𝑥2)∀𝑥1 < 𝑥2
+A function 𝑓(𝑥) is said to be decreasing function, if 𝑓(𝑥) decreases as x increases.
+𝜋
+Example: 𝑒-𝑥 \to Monotonically decreasing function, sin 𝑥 in (
+2 , 𝜋)
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p009_fig_1.png}\end{center}
+
+\subsection*{1.4. Concept of Maxima and Minima}
+Let f(x) be a differentiable function, then to find the maximum (or) minimum of f(x).
+(1) Find f (x) and equate to zero.
+(2) Solve the resulting equation for x. Let its roots be a1, a2, . . . then f(x) is stationary at x = a1, a2, . . . . . . Thus x = a1, a2, . . .
+. . . are the only points at which f(x) can be maximum or a minimum.
+(3) Find f (x) and substitute in it by terms x = a1, a2, . . . . . . wherever f (x) is negative, we have a maximum and wherever
+f (x) is positive, we have a minimum.
+(4) If f (a1) = 0, find f (x) put x = a1 in it. If f (a1)  0, there is neither a maximum nor a minimum at x = a1. If f (a1) = 0,
+find f iv(x) and put x = a1 in it. If f iv(a1) is negative, we have maximum at x = a1, if it is positive there is a minimum at
+x = a1. If f iv(a1) is zero, we must find f v(x), and so on. Repeat the above process for each root of the equation f (x) = 0.
+x = 0 is a critical point of f(x) = x3
+Example:
+Fig. 1.5. Graph of 𝒙𝟑
+𝑓(𝑥) = 𝑥3
+ 𝑓′(𝑥) = 3𝑥2 = 0  x = 0
+𝑓′′(𝑥) = 6𝑥\Rightarrow 𝑓′′(0) = 6(0) = 0
+- 
+Global maxima and minima :
+We first find local maxima and minima and then calculate the value of 'f' at boundary points of interval given e.g. (a, b)
+we find f(a) and f(b) and compare it with the values of local maxima and minima. The absolute maxima and minima can
+be decided then.
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p010_fig_1.png}\end{center}
+
+\subsection*{1.5. Taylor Series}
+If f(x) is continuously differentiable (𝑓′(𝑥), 𝑓"(𝑥), 𝑓′′′(𝑥), . . . . . exists) then the Taylor series expansion of f(x) about the
+point x = a is given by
+𝑓′(𝑎)
+𝑓′′(𝑎)
+𝑓′′′(𝑎)
+(𝑥-𝑎)2 +
+(𝑥-𝑎)3. +. . . \infty
+𝑓(𝑥) = 𝑓(𝑎) +
+1! (𝑥-𝑎) +
+2!
+3!
+𝑓′(0)
+𝑓′′(0)
+𝑓′′′(0)
+𝑥2 +
+𝑥3+. . . . . \infty (Remember that Mc-Lauren Series is same as Taylor
+If a = 0, then 𝑓(𝑥) = 𝑓(0) +
+1! 𝑥+
+2!
+3!
+Series if a = 0)
+𝑓𝑛(𝑎)
+The coefficient of (x - a)n in the Taylor series expansion of f(x) is
+𝑛! .
+𝑓′(𝑥)
+𝑓′′(𝑥)
+𝑓′′′(𝑥)
+1! + ℎ2.
++ ℎ3.
+The general expansion of Taylor series is given by 𝑓(𝑥+ ℎ) = 𝑓(𝑥) + ℎ.
++. . . . . . \infty
+2!
+3!
+Finding the expansion of ex about x = 0
+- 
+𝑓(𝑥) = 𝑒𝑥\Rightarrow 𝑓(0) = 𝑒0 = 1
+𝑓′(𝑥) = 𝑒𝑥\Rightarrow 𝑓′(0) = 𝑒0 = 1; 𝑓"(0) = 𝑓′′′(0) = 𝑓′′′′(0) =. . . . . = 1
+𝑓(𝑥) = 𝑒𝑥= 1 + (𝑥-0) 1
+1
+1
+1! + (𝑥-0)2.
+2! + (𝑥-0)3.
+3! +. . . . ..
+𝑥2
+𝑥3
+𝑥
+ 𝑒𝑥= 1 +
+3! +. . . ..
+1! +
+2! +
+1.6
+Integral Calculus
+𝑥=𝑏
+If F(x) is anti-derivative of f(x). That is, continuous and differentiable in (a, b), then we write \int
+𝑓(𝑥)
+𝑑𝑥= 𝐹(𝑏) -
+𝑥=𝑎
+𝐹(𝑎). Here f(x) is integrand
+𝑏
+If 𝑓(𝑥) > 0 ∀𝑎\le 𝑥\le 𝑏, 𝑡ℎ𝑒𝑛 \int 𝑓(𝑥) 𝑑𝑥
+represents the shaded area in the given figure.
+𝑎
+y = f x( )
+x=a
+x=b
+Fig.1. 6. Integration of continuous function
+
+\subsection*{1.6.1 Mean Value Theorem of Integration}
+If f(x) is continuous in [a, b] and differentiable in (a, b) then '' atleast one-point c (a, b) such that
+𝑏
+\int 𝑓(𝑥)
+𝑑𝑥
+(𝑏-𝑎)
+𝑎
+𝑓(𝑐) =
+Fig. 1.7. Mean value of integration
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p011_fig_1.png}\end{center}
+
+\subsection*{1.7. Newton-Leibnitz Rule}
+If f(x) is continuously differentiable and (x), (x) are two functions for which the 1st derivative exists, then
+𝜓(𝑥)
+𝑑
+) = 𝑓(𝜓(𝑥)). 𝜓′(𝑥) -𝑓(𝜙(𝑥)). 𝜙′(𝑥)
+𝑓(𝑥)𝑑𝑥
+𝑑𝑥(\int
+𝜙(𝑥)
+𝑥2
+𝑑
+𝑑𝑥) = 𝑠𝑖𝑛(𝑥2) . 2𝑥-𝑠𝑖𝑛𝑥. 1 = 2𝑥𝑠𝑖𝑛(𝑥2) -𝑠𝑖𝑛𝑥
+Example:
+𝑑𝑥(\int
+𝑠𝑖𝑛𝑥
+𝑥
+
+\subsection*{1.8. Some Standard Integrals}
+𝑥𝑛+1
+\int 𝑥𝑛𝑑𝑥=
+1.
+𝑛+1 + 𝐶, (𝑛\neq -1)
+1
+2.
+𝑥𝑑𝑥= 𝑙𝑜𝑔𝑒| 𝑥| + 𝐶
+\int
+3.
+\int 𝑠𝑖𝑛𝑥𝑑𝑥= -𝑐𝑜𝑠𝑥+ 𝐶
+4.
+\int 𝑐𝑜𝑠𝑥𝑑𝑥= 𝑠𝑖𝑛𝑥+ 𝐶
+𝑓′(𝑥)
+5.
+𝑓(𝑥) 𝑑𝑥= 𝑙𝑜𝑔𝑒|𝑓(𝑥)| + 𝐶
+\int
+𝑠𝑖𝑛𝑥
+6.
+𝑐𝑜𝑠𝑥𝑑𝑥= -𝑙𝑜𝑔𝑒|𝑐𝑜𝑠𝑥| + 𝐶
+\int 𝑡𝑎𝑛𝑥𝑑𝑥= -\int -
+ \int 𝑡𝑎𝑛𝑥𝑑𝑥= 𝑙𝑜𝑔𝑒| 𝑠𝑒𝑐𝑥| + 𝐶
+𝑐𝑜𝑠𝑥
+7.
+𝑠𝑖𝑛𝑥𝑑𝑥= 𝑙𝑜𝑔𝑒|𝑠𝑖𝑛𝑥| + 𝐶= -𝑙𝑜𝑔𝑒|𝑐𝑜𝑠𝑒𝑐 𝑥| + 𝐶
+\int 𝑐𝑜𝑡𝑥𝑑𝑥= \int
+𝑠𝑒𝑐𝑥(𝑠𝑒𝑐𝑥+𝑡𝑎𝑛𝑥)
+8.
+𝑑𝑥 = 𝑙𝑜𝑔𝑒|𝑠𝑒𝑐𝑥+ 𝑡𝑎𝑛𝑥| + 𝐶
+\int 𝑠𝑒𝑐𝑥𝑑𝑥= \int
+(𝑠𝑒𝑐𝑥+𝑡𝑎𝑛𝑥)
+9.
+\int 𝑐𝑜𝑠𝑒𝑐 𝑥𝑑𝑥= 𝑙𝑜𝑔𝑒|𝑐𝑜𝑠𝑒𝑐 𝑥-𝑐𝑜𝑡𝑥| + 𝐶
+𝑎𝑥
+10. \int 𝑎𝑥𝑑𝑥=
+𝑙𝑜𝑔𝑒𝑎+ 𝐶
+1
+11. \int
+𝑥.𝑙𝑜𝑔𝑒𝑎𝑑𝑥= 𝑙𝑜𝑔𝑎𝑥+ 𝐶
+12. \int 𝑥𝑥(1 + 𝑙𝑜𝑔𝑒𝑥) 𝑑𝑥= 𝑥𝑥+ 𝐶
+2 + 𝐶
+1
+13. \int 𝑓(𝑥) . 𝑓′(𝑥)𝑑𝑥=
+2 (𝑓(𝑥))
+𝑓′(𝑥)
+14. \int
+\sqrt{}𝑓(𝑥) 𝑑𝑥= 2. \sqrt{}𝑓(𝑥) + 𝐶
+15. If f(x), g(x) are two functions. that are differentiable, then
+\int 𝑓(𝑥) 𝑔(𝑥)𝑑𝑥= 𝑓(𝑥). \int 𝑔(𝑥) 𝑑𝑥-\int [𝑓′(𝑥) 𝑔(𝑥)]𝑑𝑥+ 𝐶
+Before integrating the product, the functions f(x) and g(x) are to be arranged according to the ILATE Principle.
+Here, ILATE stands for INVERSE LOGARITHMIC ALGEBRAIC TRIGONOMETRIC EXPONENTIAL.
+
+\subsection*{1.9 Properties of Definite Integrals}
+𝑏
+𝑎
+1.
+If f(x) is differentiable in interval (a, b), then \int 𝑓(𝑥)
+𝑑𝑥
+𝑑𝑥= -\int 𝑓(𝑥)
+𝑎
+𝑏
+If  a point c  (a, b) such that f(x) is not differentiable, then
+2.
+𝑏
+𝑐
+𝑏
+𝑑𝑥
+\int 𝑓(𝑥)
+𝑑𝑥= \int 𝑓(𝑥)
+𝑑𝑥+ \int 𝑓(𝑥)
+𝑎
+𝑎
+𝑐
+3.
+If f(x) is continuously differentiable function,
+𝑎
+𝑎
+𝑑𝑥; if 𝑓(-𝑥) = 𝑓(𝑥), ("f(x) is even function")
+𝑓(𝑥)
+𝑑𝑥= 2 \times \int 𝑓(𝑥)
+\int
+-𝑎
+0
+= 0; if 𝑓(-𝑥) = -𝑓(𝑥), ("𝑓(𝑥) is odd function")
+2𝑎
+𝑎
+4.
+𝑑𝑥, if 𝑓(2𝑎-𝑥) = 𝑓(𝑥)
+𝑓(𝑥)
+𝑑𝑥= 2 \times \int 𝑓(𝑥)
+\int
+0
+0
+𝑏
+𝑏
+5.
+𝑑𝑥
+\int 𝑓(𝑥)
+𝑑𝑥= \int 𝑓(𝑎+ 𝑏-𝑥)
+𝑎
+𝑎
+𝑓(𝑥)
+𝑏
+𝑏-𝑎
+6.
+2 )
+= (
+\int
+𝑎
+𝑓(𝑥)+𝑓(𝑎+𝑏-𝑥)
+Example:
+𝜋/2
+𝑠𝑖𝑛𝑥
+𝜋
+(i) \int
+𝑠𝑖𝑛𝑥+𝑐𝑜𝑠𝑥=
+0
+4
+𝜋/2
+𝜋/2
+𝜋/2
+1
+1
+\sqrt{}𝑐𝑜𝑠𝑥
+𝜋
+(ii) \int
+1+\sqrt{}𝑡𝑎𝑛𝑥𝑑𝑥= \int
+𝑑𝑥= \int
+\sqrt{}𝑐𝑜𝑠𝑥+\sqrt{}𝑠𝑖𝑛𝑥𝑑𝑥=
+0
+0
+0
+1+(\sqrt{}𝑠𝑖𝑛𝑥
+4
+\sqrt{}𝑐𝑜𝑠𝑥)
+3
+\sqrt{}𝑥
+3-2
+1
+(iii) \int
+2
+= (
+2 ) =
+2
+\sqrt{}𝑥+\sqrt{}5-𝑥
+𝜋/2
+\sqrt{}𝑡𝑎𝑛𝑥
+𝜋
+(iv) \int
+4
+𝑑𝑥=
+0
+\sqrt{}𝑡𝑎𝑛𝑥+\sqrt{}𝑐𝑜𝑡𝑥
+(𝑚-1)\times (𝑚-3)\times (𝑚-5)
+𝜋/2
+𝜋/2
+1
+2) (or) 2
+𝑠𝑖𝑛𝑚𝑥
+𝑐𝑜𝑠𝑚𝑥 𝑑𝑥
+7.
+3 \times 𝐾
+\times . . . (
+𝑑𝑥= \int
+=
+\int
+0
+0
+𝑚\times (𝑚-2)\times (𝑚-4)
+Where K = /2 if m is even
+= 1 if m is odd.
+𝜋
+𝑑𝑥
+𝜋
+8.
+𝑎𝑏
+=
+\int
+𝑎2 𝑐𝑜𝑠2 𝑥+𝑏2 𝑠𝑖𝑛2 𝑥
+0
+𝜋/2
+𝑑𝑥
+𝜋
+9.
+2𝑎𝑏
+=
+\int
+𝑎2 𝑐𝑜𝑠2 𝑥+𝑏2 𝑠𝑖𝑛2 𝑥
+0
+
+\subsection*{1.10 Length of a Curve}
+
+
+2
+
+
+dy
+b
+
+=
++
+
+
+(a) The length of the arc of the curve y = f(x) between the points where x = a and x = b is
+1
+s
+dx
+
+
+
+
+dx
+a
+
+
+
+
+Fig.1.8. Length of the curve
+
+
+2
+
+
+dx
+b
+
+
+
+=
+=
++
+( )
+x
+f y
+1
+s
+dy
+(b) The length of the arc of the curve
+between the points where y = a and y = b, is
+
+
+
+dy
+a
+
+
+
+
+=
+=
+( ),
+( )
+x
+f t y
+f t
+(c) The length of the arc of the curve
+between the points where t = a and t = b, is
+2
+2
+
+
+
+
+dx
+dy
+b
+
+=
++
+s
+dt
+
+
+
+
+
+
+
+
+dt
+dt
+a
+
+
+2
+
+
+dr
+
+=
+ between the points where  =  and  = , is
+
+2
+( ),
+r
+f
+(d) The length of the arc of the curve
+=
++
+
+
+
+s
+r
+d
+
+
+
+
+
+
+d
+
+
+
+
+1.11 Surface Area of Solid generated by revolving a curve about a fixed axis.
+Elemental Surface Area
+𝑑𝐴= 2𝜋𝑦\times 𝑑𝑠= 2𝜋𝑦𝑑𝑠
+2
+𝑥=𝑏
+𝑑𝑦
+ Total surface area = A = \int
+\sqrt{}1 + (
+𝑑𝑥
+𝑑𝑥)
+2𝜋𝑦
+𝑥=𝑎
+Fig.1.9. Surface area
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p014_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p014_fig_2.png}\end{center}
+
+\subsection*{1.12 Volume of the solid}
+A. The volume of the solid obtained by revolving the curve y = f (x) between the lines x = a and x = b is given by
+𝑥=𝑏
+ 𝑉\approx \int
+𝜋𝑦2𝑑𝑥
+𝑥=𝑎
+Fig. 1.10. Volume of the solid
+B. Revolution about the y-axis. Interchanging x and y in the above formula, we see that the volume of the solid generated
+=
+( ),
+x
+f y
+by the revolution, about y-axis, of the area, bounded by the curve
+the y-axis and the abscissa y = a, y = b is
+b
+
+2
+
+a x dy
+.
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p015_fig_1.png}\end{center}
+
+\subsection*{1.13 Gamma Function}
+\infty
+\infty
+𝑒-𝑥. 𝑥𝑛-1
+𝑑𝑥, (𝑛> 0) is called Gamma function of n. It is denoted by \Gamma 𝑛= \int 𝑒-𝑥𝑥𝑛-1𝑑𝑥
+The integral \int
+.
+0
+0
++
++
+
+
+
+1
+1
+m
+n
+
+
+
+
+
+
+/2
+
+
+
+2
+2
+
+m
+n
+=
+sin
+cos
+x
+xdx
+Note :
++
++
+
+
+2
+m
+n
+
+2
+0
+
+2
+
+
+Where (x) is called the gamma function.
+
+\subsection*{1.13.1 Properties of Gamma Function}
+(i) \Gamma 𝑛= (𝑛-1)!
+(ii)
+\Gamma (𝑛+ 1) = (𝑛)!
+1
+(iii) \Gamma (𝑛+ 1) = 𝑛\Gamma 𝑛
+(iv)
+2) = \sqrt{}𝜋
+\Gamma (
+
+\subsection*{1.14 Beta Function}
+1
+The function  (m, n) = \int 𝑥𝑚-1. (1 -𝑥)𝑛-1
+𝑑𝑥 (m, n > 0) is called  function of m and n.
+0
+
+\subsection*{1.14.1 Properties of  function}
+\Gamma 𝑚.\Gamma 𝑛
+(i) 𝛽(𝑚, 𝑛) =
+\Gamma (m+𝑛)
+(ii) 𝛽(𝑚, 𝑛) = 𝛽(𝑛, 𝑚)
+𝑥𝑚-1
+\infty
+(iii) 𝛽(𝑚, 𝑛) = \int
+𝑑𝑥
+(1+𝑥)𝑚+𝑛
+0
+𝑥𝑛-1
+\infty
+𝑑𝑥
+𝛽(𝑛, 𝑚) = \int
+(1+𝑥)𝑚+𝑛
+0
+1
+𝑝+1
+𝑞+1
+(iv) 𝑠𝑖𝑛𝑝𝜃. 𝑐𝑜𝑠𝑞𝜃𝑑𝑥=
+2 ) , (𝑝, 𝑞> -1)
+2 𝛽(
+2 ,
+
+\subsection*{1.15 Area between the curves}
+If the function f(x) > g(x) for all values of x between x=a and x=b then
+𝑏
+𝑏
+𝑏
+𝑑𝑥
+𝐴= \int 𝑓(𝑥)𝑑𝑥
+-\int 𝑔(𝑥)𝑑𝑥
+𝐴= \int (𝑓(𝑥) -𝑔(𝑥))
+\Rightarrow
+𝑎
+𝑎
+𝑎
+Fig. 1.11. Area under curve
+1
+
+
+2
+
+=
+ between =  and  is
+r d
+( )
+r
+f
+Note : Area bounded by curve
+
+2
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p016_fig_1.png}\end{center}
+
+\subsection*{1.16. Multi Variable Calculus}
+(a) Continuity of a function
+A function f(x, y) is said to be continuous at (a, b), if 𝑙𝑖𝑚
+𝑓(𝑥, 𝑦) = 𝑓(𝑎, 𝑏)
+𝑥\to 𝑎
+𝑦\to 𝑏
+(b) Differentiation of a two-variable function
+If f(x, y) is a continuous function, then the derivative of f(x, y) with respect to x treating y as constant is given by
+𝑓(𝑥+ℎ,𝑦)-𝑓(𝑥,𝑦)
+𝜕𝑓
+p =
+𝜕𝑥= 𝑙𝑖𝑚
+ℎ
+ℎ\to 0
+The derivative of f(x, y) with respect to y treating x as constant is given by
+𝑓(𝑥, 𝑦+ 𝑘) -𝑓(𝑥, 𝑦)
+𝑞= 𝜕𝑓
+𝜕𝑦= 𝑙𝑖𝑚
+𝑘
+𝑘\to 0
+(c) Homogenous Function
+A function f (x, y) is said to be homogenous function of degree 'n' if 𝑓(𝑘𝑥, 𝑘𝑦) = 𝑘𝑛. 𝑓(𝑥, 𝑦).
+𝑓(𝑥, 𝑦) = 𝑥3 -3𝑥2𝑦+ 3𝑥𝑦2 + 𝑦3
+Example:
+ 𝑓(𝑘𝑥, 𝑘𝑦) = (𝑘𝑥)3 -3(𝑘𝑥)2(𝑘𝑦) + 3(𝑘𝑥). (𝑘𝑦)2 + (𝑘𝑦)3
+𝑘3(𝑥3 -3𝑥2𝑦+ 3𝑥𝑦2 + 𝑦3)
+=
+𝑘3. 𝑓(𝑥, 𝑦)  𝑓(𝑥, 𝑦) is a homogenous function of degree '3'.
+=
+(d) Euler's Theorem
+If f (x, y) is a homogeneous function of degree 'n' then
+𝜕𝑓
+𝜕𝑓
+(i) 𝑥.
+𝜕𝑦= 𝑛𝑓
+𝜕𝑥+ 𝑦.
+𝜕2𝑓
+𝜕2𝑓
+𝜕𝑥𝜕𝑦+ 𝑦2 𝜕2𝑓
+(ii) 𝑥2.
+𝜕𝑦2 = 𝑛(𝑛-1)𝑓
+𝜕𝑥2 + 2𝑥𝑦
+If f(x, y) = g(x, y) + h(x, y) + (x, y) where g (x, y), h (x, y) and (x, y) are homogenous functions of degrees m, n and
+p respectively, then
+𝜕𝑓
+𝜕𝑓
+𝜕𝑦= 𝑚. 𝑔(𝑥, 𝑦) + 𝑛. ℎ(𝑥, 𝑦) + 𝑝. 𝜙(𝑥, 𝑦)
+𝑥.
+𝜕𝑥+ 𝑦.
+𝜕2𝑓
+𝜕2𝑓
+𝜕2𝑓
+𝑥2.
+𝜕𝑥𝜕𝑦+ 𝑦2.
+𝜕𝑦2 = 𝑚(𝑚-1). 𝑔(𝑥, 𝑦) + 𝑛(𝑛-1). ℎ(𝑥, 𝑦) + 𝑝(𝑝-1). 𝜙(𝑥, 𝑦)
+𝜕𝑥2 + 2𝑥𝑦.
+(e) Total derivative:
+
+
+du
+u dx
+u dy
+=
++
+(i) If u = f(x, y) and if x = (t), y = v(t) then
+.
+.
+
+
+dt
+x dt
+y dt
+
+
+du
+u
+u dy
+=
++
+.
+(ii) If u be a function of x and y, where y is a function of x, then
+
+
+dx
+x
+y dx
+=
+=
+( , )
+x
+f t t
+( , ),
+y
+f t t
+(iii) If u = f(x, y) and
+and
+then
+1 1 2
+2 1 2
+
+
+
+
+
+
+
+
+
+
+u
+u
+x
+u
+y
+u
+u
+x
+u
+y
+=
++
+=
++
+.
+.
+.
+.
+and
+
+
+
+
+
+
+
+
+
+
+t
+x
+t
+y
+t
+t
+x
+t
+y
+t
+1
+1
+1
+2
+2
+2
+
+
+/
+dy
+f
+x
+= -
+(iv) If x and y are connected by an equation of the form f(x, y) = 0, then
+
+/
+dx
+f
+y
+(f) Concept of Maxima and Minima in Two Variables
+If f(x, y) is a two-variable differentiable function, then to find the maxima (or) minima.
+𝜕𝑓
+𝜕𝑓
+Step-1: Calculate 𝑝=
+𝜕𝑥 and 𝑞=
+𝜕𝑦 and equate p = 0, q = 0
+Let (x0, y0) be a stationary point.
+𝜕2𝑓
+𝜕2𝑓
+𝜕2𝑓
+Step-2: Calculate r, s, t where 𝑟=
+(𝑥0,𝑦0); 𝑠=
+(𝑥0,𝑦0); 𝑡=
+(𝑥0,𝑦0)
+𝜕𝑥2|
+𝜕𝑥.𝜕𝑦|
+𝜕𝑦2|
+If 𝑟𝑡-𝑠2 > 0 and r > 0, then the function f (x, y) has minimum at (x0, y0) and the minimum value is f(x0, y0).
+Case (i):
+If 𝑟𝑡-𝑠2 > 0 and r < 0, then the function f (x, y) has maximum at (x0, y0) and the maximum value is
+Case (ii):
+f(x0, y0).
+If 𝑟𝑡-𝑠2 < 0 ; then we cannot comment on the existence of maxima and minima.
+Case (iii):
+Such stationary points where 𝑟𝑡-𝑠2 = 0 are called saddle points.
+(g) Concept of Constraint Maxima and Minima (Method of Lagrange's unidentified multipliers).
+If f(x, y, z) is a continuous and differentiable function, such that the variables x, y and z are related/constrained by the
+equation (x, y, z) = C then to calculate the extreme value of f(x, y, z) using Lagrange's Method of unidentified multipliers.
+Step-1: Form the function F(x, y, z) = f(x, y, z) + {(x, y, z) - C}, where 𝜆 is a multiplier.
+𝜕𝐹
+𝜕𝐹
+𝜕𝐹
+Step-2: Calculate
+𝜕𝑥,
+𝜕𝑦 and
+𝜕𝑧 and equate them to zero
+Step-3: Equate the values of  from the above 3 equations and obtain the relation between the variables x, y and z.
+Step-4: Substitute the relation between x, y and z in (x, y, z) = C and get the values of x, y, z. Let they be (x0, y0, z0).
+Step-5: Calculate f(x0, y0, z0)
+The value f(x0, y0, z0) is the extreme value of f(x, y, z).
+(h) Multiple Integrals
+If f(x, y) is continuous and differentiable at every point within a region 'R' bounded by some curves is given by
+𝑑𝑥𝑑𝑦
+𝐼= ∬𝑓(𝑥, 𝑦)
+𝑅
+If there is a double integral,
+𝑦=𝜓(𝑥)
+𝑥=𝑏
+[Let (x) > (x)]
+𝑓(𝑥, 𝑦)𝑑𝑦𝑑𝑥
+𝐼= \int
+\int
+𝑦=𝜙(𝑥)
+𝑥=𝑎
+Then I = area of the region bounded by the curves, y = (x); y = (x), x = a and x = b if f(x, y) = 1
+Value of x - co-ordinate of centroid of the region bounded by y = (x); y = (x); x = a, x = b if f(x, y) = x
+(i) Change of Orders of Integration
+𝑥=ℎ(𝑦)
+𝑦=𝜓(𝑥)
+𝑥=𝑏
+𝑦=𝑑
+\to 𝐼= \int
+𝑓(𝑥, 𝑦)𝑑𝑦𝑑𝑥
+𝑓(𝑥, 𝑦)𝑑𝑥𝑑𝑦
+𝐼= \int
+\int
+\int
+𝑦=𝜙(𝑥)
+𝑥=𝑎
+𝑥=𝑔(𝑦)
+𝑦=𝑐
+In change of order of Integration, the order of the Integrating variables changes and the limits as well.
+Note :
+When limits are constants, the order of integration does not matter,
+=
+=
+=
+=
+y d
+y d
+x b
+x b
+
+
+
+
+=
+( , )
+( , )
+f x y dxdy
+f x y dydx
+=
+=
+=
+=
+y c
+x a
+x a
+y c
+
+\subsection*{1.17 Jacobian of the Transformation}
+(
+)
+=
+=
+,
+,
+( , )
+x
+f u v y
+f u v
+(i) The Jacobian of the transformation,
+is defined as,
+1
+2
+x
+x
+
+( , )
+x y
+u
+v
+=
+=
+J
+
+y
+y
+( , )
+u v
+u
+v
+(ii) The Jacobian of the transformation,
+=
+=
+=
+( , , ),
+( , , ),
+( , , )
+x
+f u v w y
+f u v w z
+f u v w
+is defined as
+1
+2
+3
+x
+x
+x
+u
+v
+w
+
+( , , )
+x y z
+=
+=
+J
+y
+y
+y
+u
+v
+w
+
+( , , )
+u v w
+z
+z
+z
+u
+v
+w
+
+\subsection*{1.18 Change of Variables Formula}
+
+
+=
+( , )
+(
+( , ),
+( , )|
+|
+f x y dx dy
+f f u v
+f
+u v
+J du dv
+(i)
+1
+2
+R
+R
+
+
+=
+( , , )
+(
+( , , ),
+( , , ),
+( , , ))|
+|
+f x y z dxdydz
+f f u v w f
+u v w f u v w
+J du dv dw
+(ii)
+1
+2
+3
+R
+R
+
+\subsection*{1.19 Change of Variables}
+(i) Cartesian to polar co-ordinates :
+=
+
+cos
+x
+r
+=
+
+sin
+y
+r
+J = r
+=
+
+dx dy
+rdrd
+(ii) Cartesian to cylindrical polar co-ordinate :
+=
+
+cos
+x
+r
+=
+
+sin
+y
+r
+z = z
+J = r
+=
+
+dxdydz
+rdr d dz
+(iii) Cartesian to spherical polar co-ordinates :
+x = 
+
+
+sin cos
+y = 
+
+
+sin sin
+z = 
+
+cos
+2 sin
+J =
+
+2 sin
+=
+
+dxdydz
+d d d
+❑❑❑
+
+\subsection*{2.1 Differential Equation}
+The equation involving differential coefficients is called a Differential Equation (DE).
+𝑑𝑦
+𝑑𝑥+ 𝑦2 = 0
+1. 𝑥2.
+𝜕2𝑇
+𝜕𝑇
+2.
+𝜕𝑥
+𝜕𝑥2 = 𝑘\cdot
+𝜕2𝑢
+𝜕2𝑢
+𝑥2.
+𝜕𝑥2 + 𝑦2.
+3.
+𝜕𝑦2 = 0
+
+\subsection*{2.1.1 Ordinary Differential Equations (ODE)}
+The DEs involving only one independent variable is called ordinary differential equation.
+Example:
+(1) 𝑥2 𝑑𝑦
+𝑑𝑥+ 𝑦2 = 0;
+𝑑𝑦
+𝑑𝑥+ 𝑦2 = 𝑒𝑥
+(2) 𝑒-𝑥\cdot
+
+\subsection*{2.1.2 Partial Differential Equations}
+The DEs involving two (or) more independent variables are called Partial Differential Equations (PDEs).
+Example:
+𝜕2𝑢
+𝜕2𝑢
+𝜕𝑥2 = 𝐶2 \cdot
+𝜕𝑡2
+𝜕2𝑢
+𝜕2𝑢
+1
+𝜕𝑢
+𝜕𝑡
+𝜕𝑥2 +
+𝜕𝑦2 =
+𝐾\cdot
+𝜕2𝑢
+𝜕2𝑢
+𝜕𝑦2 = 0
+𝜕𝑥2 +
+
+\subsection*{2.1.3 Order of a Differential Equation}
+The order of the highest derivative that occurs in a DE is called order of a DE.
+Example:
+3
+𝑑2𝑦
+𝑑𝑦
+\to Order = 2
+(1)
+-𝑦= 0
+𝑑𝑥2 + (
+𝑑𝑥)
+𝑑2𝑦
+𝑑3𝑦
+𝑑𝑦
+𝑑𝑥3 -3𝑥2 = 𝑒𝑥 \to Order = 3
+(2)
+𝑑𝑥+ 2 \cdot
+𝑑𝑥2 +
+𝜕2𝑢
+𝜕2𝑢
+1
+\to Order = 2
+(3)
+𝜕𝑡2
+𝜕𝑥2 =
+𝐶2 .
+𝜕2𝑢
+1
+𝜕𝑢
+\to Order = 2
+(4)
+𝜕𝑡
+𝜕𝑥2 =
+𝛼
+
+\subsection*{2.1.4 Degree of a Differential Equation}
+The Degree of the highest order derivative that occurs in a DE, when the DE is free from fractional (or) radical powers.
+Example:
+1
+3
+𝑑2𝑦
+𝑑𝑦
+(1) The Degree of the DE (
+-3𝑦= 0 is 1.
+𝑑𝑥2)
++ 2 (
+𝑑𝑥)
+1
+3
+𝑑2𝑦
+𝑑𝑦
++ \sqrt{}(
+(2) The Degree of the DE (
++ 4𝑦= 0 is 2
+𝑑𝑥2)
+𝑑𝑥)
+2
+2
+3
+𝑑2𝑦
+𝑑𝑦
+ (
+= (-\sqrt{}(
+𝑑𝑥2)
+𝑑𝑥)
++ 4𝑦)
+2
+3
+𝑑2𝑦
+𝑑𝑦
+ (
++ 4𝑦
+𝑑𝑥2)
+= (
+𝑑𝑥)
+(3) It is not possible every time that we can find the degree of a given differential equation. The degree of any differential
+equation can be found, when it is in the form of a polynomial; otherwise, the degree cannot be defined.
+Example degree of the DE is not defined
+2
+2
+d y
+d y
++
+=
+cos
+5
+x
+2
+2
+dx
+dx
+
+\subsection*{2.2. Formation of Differential Equations}
+If a solution y = f(x) contains n arbitrary constants in it, then differentiate y for n times and calculate 𝑦′, 𝑦", 𝑦′′′, . . . . 𝑦(𝑛) So, from
+the (n + 1) equations available, try to eliminate the arbitrary constants in y = f(x)
+The different equation formed for the solution, 𝑦= 𝐶1𝑒𝐾1𝑥+ 𝐶2𝑒𝐾2𝑥 where C1, C2 are arbitrary constants is
+- 
+𝑑2𝑦
+𝑑𝑥2 -(𝐾1 + 𝐾2) 𝑑𝑦
+𝑑𝑥+ (𝐾1. 𝐾2)𝑦
+If the solution is 𝑦= 𝐶1𝑒𝐾1𝑥+ 𝐶2𝑒𝐾2𝑥+ 𝐶3𝑒𝐾3𝑥 where C1, C2, C3 are arbitrary constants, then the DE is 𝑦′′′ -
+- 
+(𝐾1 + 𝐾2 + 𝐾3)𝑦" + (𝐾1𝐾2 + 𝐾2𝐾3 + 𝐾3𝐾1)𝑦′ -(𝐾1𝐾2𝐾3)𝑦= 0
+2.2.1
+First Order DE
+𝑑𝑦
+The general form of a 1st order DE is given by
+𝑑𝑥= 𝑓(𝑥, 𝑦)
+𝑑𝑦
+𝑀(𝑥,𝑦)
+If
+𝑁(𝑥,𝑦) = 𝑓(𝑥, 𝑦)
+𝑑𝑥= -
+- 
+𝑁(𝑥, 𝑦)𝑑𝑦+ 𝑀(𝑥, 𝑦)𝑑𝑥= 0
+- 
+𝑀𝑑𝑥+ 𝑁𝑑𝑦= 0 where M, N are functions of x and y.
+
+\subsection*{2.2.2 Linear ODE:}
+An ODE is said to be linear, if it do not contains the higher power terms of dependent variable
+2
+3
+𝑑𝑦
+𝑑𝑦
+(𝑦2, 𝑦3, 𝑦4, . . . . , (
+, . . . . ) and also the terms containing the product of dependent variable and its differential
+𝑑𝑥)
+, (
+𝑑𝑥)
+2
+𝑑𝑦
+𝑑𝑥, 𝑦2 𝑑𝑦
+𝑑𝑦
+coefficient (𝑦.
+, . . . . . )
+𝑑𝑥, 𝑦(
+𝑑𝑥)
+Example:
+𝑑2𝑦
+𝑑𝑦
+(1) 𝑥2.
+𝑑𝑥+ 6𝑦= 0
+𝑑𝑥2 -5𝑥
+𝑑𝑦
+(2)
+𝑑𝑥 - 5𝑦= 𝑠𝑖𝑛𝑥
+𝑑2𝑦
+𝑑𝑦
+- 
+𝑑𝑥+ 𝑠𝑖𝑛𝑦= 0 \to Non-linear DE
+𝑑𝑥2 -5.
+𝑦3
+𝑦5
+o Here, 𝑠𝑖𝑛𝑦= 𝑦-
+5! . . ..
+3! +
+𝑑2𝑦
+𝑑𝑦
+- 
+𝑑𝑥+ 𝑠𝑖𝑛𝑥= 4𝑦 \to Linear DE
+𝑑𝑥2 -5.
+
+\subsection*{2.3 Solving of Differential Equations}
+2.3.1
+Solving of 1st Order DE
+(i) Variable-separable form
+𝑑𝑦
+If the 1st order DE is given by
+𝑑𝑥= 𝜙(𝑥). 𝜓(𝑦)
+1
+ \int
+𝛹(𝑦) 𝑑𝑦= \int 𝜙(𝑥)𝑑𝑥
+On integrating we have solution of the given DE
+(ii) Homogenous 1st Order
+𝑑𝑦
+𝑀(𝑥,𝑦)
+If the 1st order DE is of the form
+𝑁(𝑥,𝑦)
+𝑑𝑥=
+Such that both M(x, y) and N(x, y) are homogenous functions of same degree, then we say that the DE is homogeneous.
+Example:
+𝑥2+𝑦2
+𝑑𝑦
+(1)
+𝑥𝑦
+𝑑𝑥=
+𝑑𝑦
+𝑎𝑥+𝑏𝑦
+(2)
+𝑎′𝑥+𝑏′𝑦
+𝑑𝑥=
+(a and b are not zero at the same time)
+𝑑𝑦
+𝑀(𝑥,𝑦)
+If the DE
+𝑁(𝑥,𝑦) is a homogeneous DE, then the equation can be converted to Variable Separable form if we
+𝑑𝑥=
+substitute y = Vx ; dy
+dV
+=
++
+V
+x
+dx
+dx
+
+\subsection*{2.3.2 Exact Differential Equations}
+The DE 𝑀𝑑𝑥+ 𝑁𝑑𝑦= 0 where M, N are functions of x and y is said to be an Exact Differential Equation, if there exist a
+function f(x,y) such that 𝑀𝑑𝑥+ 𝑁𝑑𝑦= 𝑑(𝑓(𝑥, 𝑦))
+Mathematical condition to check the Exactness of a differential equation is
+𝜕𝑁
+𝜕𝑀
+𝜕𝑦
+𝜕𝑥=
+(i) Solution of an Exact DE
+If M(x, y) dx + N (x, y) dy = 0 is an Exact differential Equation, then the solution of the DE is given by \int
+𝑀(𝑥, 𝑦)𝑑𝑥
++
+𝑦=const
+\int (terms not containing x in 𝑁) 𝑑𝑦= 𝐶
+(ii) Integrating Factor
+The function which, when multiplied to a non-exact DE converts the DE to exact DE.
+Example:
+1
+(1)
+𝑦2 is an integrating factor of 𝑦𝑑𝑥-𝑥𝑑𝑦= 0
+1
+𝑦 is an integrating factor of 𝑥2𝑑𝑦-𝑥𝑦𝑑𝑥= 0
+(2)
+2.3.3
+Methods of Writing the Integrating Factors (I.F.)
+1
+(i) If M(x, y)dx + N(x, y)dy = 0 is a homogeneous DE, then I.F. =
+𝑀𝑥+𝑁𝑦 , (𝑀𝑥+ 𝑁𝑦\neq 0)
+1
+(ii) If 𝑀𝑑𝑥+ 𝑁𝑑𝑦= 0 is of the form 𝑦𝑓(𝑥𝑦)𝑑𝑥+ 𝑥𝑔(𝑥𝑦)𝑑𝑦= 0 then I.F. =
+𝑀𝑥-𝑁𝑦, (𝑀𝑥-𝑁𝑦\neq 0)
+1
+𝜕𝑀
+𝜕𝑁
+𝜕𝑥) = 𝑓(𝑥), then 𝑒\int 𝑓(𝑥)𝑑𝑥 is the integrating factor.
+(iii) For a DE, 𝑀𝑑𝑥+ 𝑁𝑑𝑦= 0, If
+𝑁(
+𝜕𝑦-
+1
+𝜕𝑁
+𝜕𝑀
+𝜕𝑦) = 𝑔(𝑦) then 𝑒\int 𝑔(𝑦)𝑑𝑦 is the integrating factor.
+(iv) For the DE, 𝑀𝑑𝑥+ 𝑁𝑑𝑦= 0, if
+𝑀(
+𝜕𝑥-
+
+\subsection*{2.3.4 Leibnitz Linear Equation}
+𝑑𝑦
+The DE of the form
+𝑑𝑥+ 𝑃𝑦= 𝑄, where P, Q are functions of x alone, is called Leibnitz Linear Equation
+Integrating factor of the equation is 𝑒\int 𝑃𝑑𝑥
+Solution of the Differential Equation is : 𝑦. 𝑒\int 𝑃𝑑𝑥= \int 𝑄. (𝑒\int 𝑃𝑑𝑥) 𝑑𝑥+ C, where C is arbitrary constant.
+
+\subsection*{2.3.5. Non-linear Equations Convertible to Leibnitz Linear Form}
+Bernoullis Equation
+𝑑𝑦
+𝑑𝑥+ 𝑃𝑦= 𝑄. 𝑦𝑛, (𝑛> 1, 𝑛\neq 1)
+(P, Q are functions of x alone)
+𝑄𝑦𝑛
+1
+𝑑𝑦
+1
+
+𝑦𝑛
+𝑑𝑥+
+𝑦𝑛𝑃𝑦=
+𝑦𝑛
+𝑑𝑦
+ 𝑦-𝑛\cdot
+𝑑𝑥+ 𝑦1-𝑛𝑃= 𝑄
+Let 𝑦1-𝑛= 𝑧
+𝑑𝑧
+
+𝑑𝑥+ (1 -𝑛)𝑃𝑧= (1 -𝑛)𝑄 [Leibnitz Linear Equation]
+
+\subsection*{2.3.6 Applications of 1st order DE}
+Newton's Law of Cooling
+The rate of change of temperature of a body placed in an ambience of temperature T is directional proportional to the
+temperature difference between the body and the ambience.
+𝑑𝑇
+𝑑𝑡\propto -(𝑇-𝑇\infty ) where T \to Ambient Temperature (T > T)
+𝑑𝑇
+𝑑𝑡\propto (𝑇\infty -𝑇)
+𝑑𝑇
+𝑑𝑡= -𝐾(𝑇-𝑇\infty )
+Radioactive Growth / Decay
+The rate of growth/decay on any radioactive substance at any instant is directly proportional to concentration of the substance
+that is available at that instant.
+𝑑𝑁
+𝑑𝑡\propto 𝑁 \to For growth
+- 
+𝑑𝑁
+
+𝑑𝑡= 𝐾𝑁
+1
+ \int
+𝑁𝑑𝑁= \int 𝐾𝑑𝑡
+𝑑𝑁
+𝑑𝑡\propto -𝑁 \to For decay
+- 
+𝑑𝑁
+
+𝑑𝑡= -𝐾𝑁
+ 𝑙𝑜𝑔𝑒𝑁= 𝐾𝑡+ 𝐶
+ 𝑁= 𝑒𝐾𝑡𝐶
+
+\subsection*{2.4 Higher Order Differential Equations}
+The general form of Higher order Differential Equations is given by
+𝑑𝑛𝑦
+𝑑𝑛-1𝑦
+𝑑𝑛-2𝑦
+𝑑𝑥𝑛-2 +. . . . +𝐾𝑛𝑦= 𝑋
+…(1)
+𝐾1
+𝑑𝑥𝑛+ 𝐾2
+𝑑𝑥𝑛-1 + 𝐾3
+- If K1, K2, K3, K4, ….Kn, X are functions of x alone then (1) is called Linear Higher Order Linear DE with variable coefficients.
+- If K1, K2, K3, K4, ….Kn are constants and X is a function of 'x' alone, then (1) is called Higher Order Linear DE with constant
+coefficients.
+
+\subsection*{2.5 Higher Order Linear Differential Equations with Constant Coefficients}
+𝑑𝑛𝑦
+𝑑𝑛-1𝑦
+𝑑𝑛-2𝑦
+The DE 𝐾1
+𝑑𝑥𝑛-2 +. . . . +𝐾𝑛𝑦= 𝑋 …. (1) is said to be a higher order linear DE with constant coefficients
+𝑑𝑥𝑛+ 𝐾2
+𝑑𝑥𝑛-1 + 𝐾3
+if K1, K2, K3, K4, ….Kn are constants and 'X' is a function of x alone.
+If X = 0, then (1) is called Homogeneous DE
+If X  0, then (1) is called Non-Homogeneous DE.
+
+\subsection*{2.5.1 Solution of Higher Order Linear Differential Equation}
+Y =yc + yp
+𝑦𝑐 \to Complimentary function; 𝑦𝑝 \to Particular Integral
+(Solution of homogeneous part; (X = 0); (Solution of Non-Homogeneous Part; (X  0))
+𝑑𝑛𝑦
+𝑑𝑛-1𝑦
+𝑑𝑦
+If 𝐾1
+𝑑𝑥+ 𝐾𝑛𝑦= 𝑋 …. (1) is a linear DE with constant coefficients.
+𝑑𝑥𝑛+ 𝐾2
+𝑑𝑥𝑛-1 +. . . . +𝐾𝑛-1
+
+\subsection*{2.5.2 Rules for Writing the Complete Solution of (𝒇(𝑫))𝒚= 𝑿:}
+(i) Form the auxiliary equation of (𝑓(𝐷))𝑦= 𝑋 i.e. 𝑓(𝑀) = 0
+(ii) Depending on the roots of the auxiliary equation (𝑓(𝑀) = 0), we write the complimentary function.
+1
+(iii) Calculate the Particular Integral, 𝑦𝑃=
+(𝑓(𝐷)) 𝑋.
+(iv) Write the total solution of the equation 𝑦= 𝑦𝐶+ 𝑦𝑃.
+
+\subsection*{2.5.3 Rules for Writing the Complementary Function}
+(i) If the roots of 𝑓(𝑀) = 0 are 𝑀1, 𝑀2, 𝑀3, …. (𝑀1, 𝑀2, 𝑀3, …  Rational)
+Then 𝑦𝐶= 𝐶1𝑒𝑀1𝑥+ 𝐶2𝑒𝑀2𝑥+ 𝐶3𝑒𝑀3𝑥+. . . .. where C1, C2, C3,…. Are arbitrary constants)
+(ii) If the roots of 𝑓(𝑀) = 0 are 𝑀1, 𝑀1, 𝑀3. . . . . . (𝑀1, 𝑀3. . . . . . \in Rational)
+Then 𝑦𝐶= (𝐶1𝑥+ 𝐶2)𝑒𝑀1𝑥+ 𝐶3. 𝑒𝑀3𝑥+. . . . .. Where C1, C2, C3, …. are arbitrary constants).
+(iii) If the roots of 𝑓(𝑀) = 0 are 𝑀1, 𝑀1, 𝑀1, 𝑀4. . .. (Where 𝑀1, 𝑀4. . . . . \in Rational)
+Then 𝑦𝐶= (𝐶1𝑥2 + 𝐶2𝑥+ 𝐶3)𝑒𝑀1𝑥+ 𝐶4𝑒𝑀4𝑥+. . . . .. (where C1, C2, C3 …. Are arbitrary constants)
+(iv) If the roots of 𝑓(𝑀) = 0 are 𝛼+ 𝑖𝛽, 𝛼-𝑖𝛽, 𝑀3, 𝑀4. . . .. then, 𝑦𝐶= 𝑒𝛼𝑥(𝐶1 𝑐𝑜𝑠𝛽𝑥+ 𝐶2 𝑠𝑖𝑛𝛽𝑥) + 𝐶3𝑒𝑀3𝑥+
+𝐶4𝑒𝑀4𝑥+. . . ..
+(v) If the roots of 𝑓(𝑀) = 0 are 𝛼+ 𝑖𝛽, 𝛼-𝑖𝛽, 𝛼+ 𝑖𝛽, 𝛼-𝑖𝛽, 𝑀5, 𝑀6, . . .. then
+𝑦𝑐= 𝑒𝛼𝑥((𝐶1𝑥+ 𝐶2) 𝑐𝑜𝑠𝛽𝑥+ (𝐶3𝑥+ 𝐶4) 𝑠𝑖𝑛𝛽𝑥) + 𝐶5𝑒𝑀5𝑥+ 𝐶6𝑒𝑀6𝑥+. . . ..
+(vi) If the roots of 𝑓(𝑀) = 0 are 𝛼+ \sqrt{}𝛽, 𝛼-\sqrt{}𝛽, M3, M4, …. then 𝑦𝐶= 𝑒𝛼𝑥{𝐶1 𝑠𝑖𝑛ℎ\sqrt{}𝛽𝑥+ 𝐶2 𝑐𝑜𝑠ℎ\sqrt{}𝛽𝑥} + 𝐶3𝑒𝑀3𝑥+
+𝐶4𝑒𝑀4𝑥+. . . ..
+(vii) If the roots of 𝑓(𝑀) = 0 are 𝛼+ \sqrt{}𝛽, 𝛼-\sqrt{}𝛽, 𝛼+ \sqrt{}𝛽, 𝛼-\sqrt{}𝛽, 𝑀5, 𝑀6, . . .. then 𝑦𝐶= 𝑒𝛼𝑥{(𝐶1𝑥+ 𝐶2) 𝑠𝑖𝑛ℎ\sqrt{}𝛽𝑥+
+(𝐶3𝑥+ 𝐶4) 𝑐𝑜𝑠ℎ\sqrt{}𝛽𝑥} + 𝐶5𝑒𝑀5𝑥+ 𝐶6. 𝑒𝑀6𝑥+. . ..
+2.5.4
+Rules for writing the Particular Integral
+(i) If 𝑋= 𝑒𝑎𝑥,
+1
+1
+𝑓(𝐷) 𝑒𝑎𝑥=
+𝑓(𝑎) 𝑒𝑎𝑋, (if 𝑓(𝑎) \neq 0)
+𝑦𝑃=
+1
+𝑓′(𝑎) 𝑒𝑎𝑥 (if 𝑓′(𝑎) \neq 0)
+If 𝑓(𝑎) = 0, then 𝑦𝑃= 𝑥
+1
+If 𝑓′(𝑎) = 0, then 𝑦𝑝= 𝑥2.
+𝑓"(𝑎) 𝑒𝑎𝑥 (if 𝑓"(𝑎) \neq 0) and so on.
+𝑑2𝑦
+𝑑𝑦
+𝑑𝑥+ 6𝑦= 𝑒2𝑥
+Solve
+𝑑𝑥2 -5.
+Sol. Aux. Eqn \to 𝑀2 -5𝑀+ 6 = 0 \Rightarrow 𝑀= 2,3
+𝑦𝐶= 𝐶1𝑒2𝑥+ 𝐶2𝑒3𝑥
+1
+𝐷2-5𝐷+6 𝑒2𝑥 𝑠𝑖𝑛𝑐𝑒 𝑓(2) = 0
+𝑦𝑃=
+1
+1
+ 𝑦𝑃= 𝑥
+(2𝐷-5) 𝑒2𝑥= 𝑥.
+(2(2)-5) 𝑒2𝑥
+𝑥
+-1 𝑒2𝑥= -𝑥. 𝑒2𝑥
+(ii) If 𝑋= 𝑠𝑖𝑛(𝑎𝑥+ 𝑏) (𝑜𝑟) cos(𝑎𝑥+ 𝑏)
+1
+𝑓(𝐷) 𝑠𝑖𝑛(𝑎𝑥+ 𝑏)
+𝑦𝑃=
+Replace D2 by -a2 in f(D)
+If the denominator is the form cD + d then rationalize the denominator and replace D2 by -a2
+𝑑2𝑦
+𝑑𝑦
+Solve
+𝑑𝑥+ 6𝑦= 𝑠𝑖𝑛(2𝑥+ 3)
+𝑑𝑥2 -5
+1
+𝐷2-5𝐷+6 \cdot 𝑠𝑖𝑛(2𝑥+ 3)
+𝑦𝑝=
+a = 2  - a2 = - 4
+1
+ 𝑦𝑝=
+-4-5𝐷+6 𝑠𝑖𝑛(2𝑥+ 3)
+1
+2+5𝐷
+ 𝑦𝑝=
+2+5𝐷. 𝑠𝑖𝑛(2𝑥+ 3)
+2-5𝐷\times
+2+5𝐷
+2+5𝐷
+1
+ 𝑦𝑝=
+4-25𝐷2 𝑠𝑖𝑛(2𝑥+ 3)=
+104 (2. sin(2𝑥+ 3) + 10. cos (2𝑥+ 3))
+4-25(-4) sin(2𝑥+ 3) =
+𝑋= 𝑥𝑚
+(iii) If
+1
+𝑓(𝐷) 𝑥𝑚
+𝑦𝑃=
+ 𝑦𝑃= [𝑓(𝐷)]-1𝑥𝑚
+𝑑2𝑦
+𝑑𝑦
+𝑑𝑥+ 6𝑦= 𝑥2
+Calculate 𝑦𝑃 for the DE
+𝑑𝑥2 -5
+1
+𝐷2-5𝐷+6 𝑥2
+𝑦𝑃=
+1
+𝑥2
+=
+6(1+(𝐷2-5𝐷
+))
+6
+-1
+𝐷2-5𝐷
+1
+𝑥2
+6 (1 + (
+))
+=
+6
+2
+3
+𝐷2-5𝐷
+𝐷2-5𝐷
+𝐷2-5𝐷
+1
++. . . . . . } 𝑥2
+=
+6 . {1 -(
+) + (
+)
+-(
+)
+6
+6
+6
+1
+1
+1
+6 {𝑥2 -
+=
+36 {25(2)}}
+6 (2 -5(2𝑥)) +
+1
+1
+5𝑥
+25
+6 𝑥2 -
+=
+108
+18 +
+18 +
+1
+5𝑥
+19
+6 𝑥2 +
+=
+108
+18 +
+(iv) If 𝑋= 𝑒𝑎𝑥𝑉, then
+1
+1
+𝑓(𝐷) \cdot 𝑒𝑎𝑥\cdot 𝑉= 𝑒𝑎𝑥
+𝑓(𝐷+𝑎) 𝑉
+𝑦𝑃=
+2.6 Euler Cauchy Equation (Higher order linear DE with Variable Coefficients)
+𝑥𝑛𝑑𝑛𝑦
+𝑑𝑛-1𝑦
+𝑑𝑛-2𝑦
+𝑑𝑦
+𝑑𝑥𝑛+ 𝐾1 \cdot 𝑥𝑛-1 \cdot
+𝑑𝑥𝑛-1 + 𝐾2 \cdot 𝑥𝑛-2 \cdot
+The
+DE
+of
+the
+form
+Where
+𝑑𝑥𝑛-2 +. . . . . +𝐾𝑛-1 \cdot 𝑥\cdot
+𝑑𝑥+ 𝐾𝑛𝑦= 𝑋
+𝐾1, 𝐾2, 𝐾3, . . . . 𝐾𝑛 are constants is called Euler-Cauchy Equation
+
+\subsection*{2.6.1 Procedure to solve Euler Cauchy Equations}
+Let 𝑥𝑛𝑑𝑛𝑦
+𝑑𝑥𝑛+ 𝐾1𝑥𝑛-1 𝑑𝑛-1𝑦
+𝑑𝑥𝑛-1 + 𝐾2 𝑥𝑛-2 𝑑𝑛-2𝑦
+𝑑𝑦
+𝑑𝑥+ 𝐾𝑛𝑦= 𝑋 …(1)
+𝑑𝑥𝑛-2 +. . . . . +𝐾𝑛-1 𝑥
+(𝑥𝑛𝑑𝑛
+𝑑𝑥𝑛+ 𝐾1𝑥𝑛-1 𝑑𝑛-1
+𝑑𝑥𝑛-1 + 𝐾2 𝑥𝑛-2 𝑑𝑛-2
+𝑑
+𝑑𝑥+ 𝐾𝑛) 𝑦= 𝑋
+𝑑𝑥𝑛-2 +. . . . . +𝐾𝑛-1 𝑥
+Let 𝑥= 𝑒𝑧  𝑧= log𝑒𝑥
+𝑑
+𝑑
+𝑑𝑧= 𝐷
+𝑥
+𝑑𝑥=
+𝑑2
+𝑑
+𝑑
+𝑥2 \cdot
+𝑑𝑧-1) = 𝐷(𝐷-1)
+𝑑𝑧(
+𝑑𝑥2 =
+𝑑3
+𝑥3 \cdot
+𝑑𝑥3 = 𝐷(𝐷-1)(𝐷-2) and so, on
+(1)  {𝐷(𝐷-1)(𝐷-2). . . . . . . (𝐷-(𝑛-1)) + 𝐾1𝐷(𝐷-1)(𝐷-2). . . . . (𝐷-(𝑛-2)) +. . . . . 𝐾𝑛-1𝐷+ 𝐾𝑛}𝑦= 𝑋
+𝑑
+Where 𝐷=
+𝑑𝑧
+ (𝑓(𝐷))𝑦= 𝑧 \to Higher order linear DE with constant
+𝑓(𝐷) \to Polynomial in terms of D with constant coefficients.
+(2) If the differential equation is of form
+-
+
+
+
+
+1
+n
+n
+d y
+d
+y
+
++
+dy
+-
+(
+)
+(
+)
+(
+)
+1
+n
+n
+( )
++
++
++
++
++
++
+
+
+
+
+=
+...
+ax
+b
+k ax
+b
+k
+ax
+b
+k y
+f x
+
+
+-
+
+
+
+
+1
+1
+n
+n
+-
+1
+n
+n
+
+
+dx
+dx
+dx
+
+
+
+
+-
+-
+
+
+1
+1
+n
+n
+n
+n
++
++
++
++
++
++
++
+=
+i.e.,
+(
+)
+(
+)
+....
+(
+)
+( )
+ax
+b
+D
+k ax
+b
+D
+k
+ax
+b D
+k
+y
+f x
+
+
+-
+1
+n
+1
+n
+where, f(x) is a function of 'x'.
+z
++
+=
+It can be reduced to linear differential equations with constant coefficients, by putting(
+)
+ax
+b
+e
+Or z = log (ax + b)
+Then, (ax + b) Dy = aD1y
+(
+)
+(
+)
+2
+2
+2
++
+=
+-
+1
+ax
+b
+D y
+a D D
+y
+1
+1
+(
+)
+(
+)(
+)
+3
+3
+3
++
+=
+-
+-
+1
+2
+ax
+b
+D y
+a D D
+D
+y
+1
+1
+1
+d
+d
+=
+=
+D
+D
+Where,
+and
+1
+dx
+dz
+❑❑❑
+
+\subsection*{3.1 Basics of Vectors}
+1.
+Equality of Vectors: If two vectors have equal length and same direction then they are equal.
+Vector between two points P, Q : Initial point P : (
+)
+(
+)
+,
+,
+x y z
+:
+,
+,
+Q
+x y z
+2.
+and terminal point
+the three numbers,
+1
+1
+1
+2
+2
+2
+=
+-
+=
+-
+=
+-
+,
+,
+a
+x
+x a
+y
+y a
+z
+z
+(a)
+: are called the components of the vector a with respect to that coordinate system,
+1
+2
+1
+2
+2
+1
+3
+2
+1
+=
+[ ,
+,
+].
+a
+a a a
+and we write simply
+1
+2
+3
+2
+2
+2
+=
++
++
+a
+a
+a
+a
+(b)
+1
+2
+3
+(c) Position vector: The vector with origin as start point and A (x, y, z) as end point.
+3.
+Vector addition and multiplication:
+(a) Addition of vector:
+
+
+
+
++
+=
+=
+a
+b
+,
+,
+a
+a a a
+,
+,
+b
+b b b
+of two vector
+and
+1
+2
+3
+1
+2
+3
+
+
+
++
+=
++
++
++
+,
+,
+a
+b
+a
+b a
+b a
+b
+1
+1
+2
+2
+3
+3
++
+=
++
+(b) Vector addition is commutative i.e., a
+b
+b
+a
+(c) Vector addition is associative i.e., (
+)
+(
+)
++
++
+=
++
++
+a
+b
+c
+a
+b
+c
+A
+=
+,
+A
+this vector is in direction of A
+4. Unit vector : Unit vector along
+but has unit magnitude
+|
+|
+A
+Note :
+Length and Direction of Vectors
+Any vector a
+may be written as a product of its length and direction as follows :
+
+
+a
+=
+a
+a
+
+
+
+
+a
+
+
+is the length of vector and a
+Here a
+is a unit vector in direction of ' a
+'.
+a
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_6.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_11.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_16.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_21.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_26.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_31.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_36.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_41.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_46.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_51.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_56.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_61.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_66.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_71.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_7.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_12.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_17.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_22.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_27.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_32.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_37.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_42.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_47.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_52.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_57.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_62.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_67.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_72.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_8.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_13.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_18.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_23.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_28.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_33.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_38.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_43.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_48.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_53.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_58.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_63.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_68.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_73.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_9.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_14.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_19.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_24.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_29.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_34.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_39.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_44.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_49.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_54.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_59.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_64.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_69.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_74.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_5.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_10.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_15.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_20.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_25.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_30.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_35.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_40.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_45.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_50.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_55.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_60.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_65.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_70.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p029_fig_75.png}\end{center}
+
+\subsection*{3.2 Vector Product / Cross Product}
+If 𝑎⃗ and 𝑏⃗⃗ are two vectors, then the cross product of the two vectors is denoted by 𝑎⃗\times 𝑏⃗⃗ and it is given by 𝑎⃗\times 𝑏⃗⃗= |𝑎⃗| \cdot |𝑏⃗⃗| \cdot
+𝑠𝑖𝑛𝜃\cdot 𝑛̂
+Fig. 3.1. Cross product
+𝑛̂ \to unit vector passes through the intersection point of intersection of 𝑎 and 𝑏 and lies perpendicular to the plane
+containing 𝑎⃗ and 𝑏⃗⃗.
+𝑘̂
+𝑖̂
+𝑗̂
+If 𝑎⃗= 𝑎1𝑖̂ + 𝑎2𝑗̂ + 𝑎3𝑘̂ and 𝑏⃗⃗= 𝑏1𝑖̂ + 𝑏2𝑗̂ + 𝑏3𝑘̂, then, 𝑎⃗\times 𝑏⃗⃗= |
+|
+𝑎1
+𝑎2
+𝑎3
+𝑏1
+𝑏2
+𝑏3
+Properties :
+(
+)
+
+= -
+
+a b
+b
+a
+(a)
+not commutative rather anti commutative
+(
+) (
+)
+
+
+
+
+
+a
+b
+c
+a b
+c
+(b)
+Note :
+1
+1
+- 
+=
+
+=
+
+Area of triangle
+OAB
+OA OB
+a
+b
+2
+2
+=
+
+- 
+a b
+Area of rectangle or parallelogram
+If , ,
+a b c
+
+
+- 
+= 𝑎⃗\cdot (𝑏⃗⃗\times 𝑐⃗) = [𝑎⃗𝑏⃗⃗𝑐⃗]
+= 
+are the vectors then, volume of parallelepiped
+, ,
+a b c
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p030_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p030_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p030_fig_3.png}\end{center}
+
+\subsection*{3.3 Dot / Scalar Product:}
+(i) If 𝑎⃗ and 𝑏⃗⃗ are two vectors, then the dot /scalar product of the two vectors is denoted by 𝑎⃗. 𝑏⃗⃗ and it is given by 𝑎⃗. 𝑏⃗⃗= |𝑎⃗| \cdot
+|𝑏⃗⃗| \cdot 𝑐𝑜𝑠𝜃 where 𝜃is the angle between the vectors 𝑎⃗ 𝑎𝑛𝑑 𝑏⃗⃗.
+Note:
+2 + |𝑎⃗\times 𝑏⃗⃗|
+2 = |𝑎⃗|2 \cdot |𝑏⃗⃗|
+2 \cdot 𝑠𝑖𝑛2 𝜃= |𝑎⃗|2 \cdot |𝑏⃗⃗|
+2. 𝑐𝑜𝑠2 𝜃+ |𝑎⃗|2 \cdot |𝑏⃗⃗|
+2
+|(𝑎⃗\cdot 𝑏⃗⃗)|
+If 𝑎⃗= 𝑎1𝑖̂ + 𝑎2𝑗̂ + 𝑎3𝑘̂
+𝑏⃗⃗= 𝑏1𝑖̂ + 𝑏2𝑗̂ + 𝑏3𝑘̂
+𝑎1
+𝑏1
+𝑐1
+𝑐⃗= 𝑐1𝑖̂ + 𝑐2𝑗̂ + 𝑐3𝑘̂ then 𝑎⃗\cdot (𝑏⃗⃗\times 𝑐⃗) = [𝑎⃗𝑏⃗⃗𝑐⃗]  [𝑎⃗𝑏⃗⃗𝑐⃗] = |
+|
+𝑎2
+𝑏2
+𝑐2
+𝑎3
+𝑏3
+𝑐3
+=
++
++
+.ab
+a b
+a b
+a b
+(ii)
+1 1
+2 2
+3 3
+a b =
+(iii) If .
+0
+, then the two vectors are orthogonal
+(iv) Properties of dot product:
+(a) (
+).
++
+=
++
+.
+.
+a
+b c
+a c
+b c
+(Distributive)
+=
+.
+.
+a b
+b a
+(b)
+(Symmetry)
+a a 
+(c)
+(Positive-definiteness)
+.
+0
+a a =
+(d)
+if and only if a = 0
+.
+0
+
+.a b
+a b
+(e)
+(Schwarz inequality)
++
+
++
+a
+b
+a
+b
+(f)
+(Triangle inequality)
+
+
+2
+2
+2
+2
++
++
+-
+=
++
+2
+a
+b
+a
+b
+a
+b
+(g)
+(Parallelogram equality)
+
+
+
+
+
+
+. .
+A B B
+
+
+(v) Projection of vector A
+on B
+is
+|
+|
+B
+
+
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_11.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_21.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_31.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_41.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_51.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_61.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_71.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_81.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_91.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_101.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_111.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_121.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_131.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_141.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_151.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_161.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_171.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_181.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_191.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_201.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_211.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_221.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_231.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_241.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_251.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_261.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_271.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_281.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_12.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_22.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_32.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_42.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_52.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_62.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_72.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_82.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_92.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_102.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_112.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_122.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_132.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_142.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_152.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_162.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_172.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_182.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_192.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_202.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_212.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_222.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_232.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_242.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_252.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_262.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_272.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_282.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_13.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_23.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_33.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_43.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_53.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_63.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_73.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_83.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_93.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_103.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_113.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_123.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_133.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_143.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_153.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_163.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_173.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_183.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_193.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_203.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_213.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_223.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_233.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_243.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_253.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_263.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_273.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_283.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_14.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_24.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_34.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_44.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_54.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_64.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_74.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_84.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_94.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_104.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_114.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_124.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_134.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_144.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_154.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_164.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_174.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_184.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_194.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_204.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_214.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_224.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_234.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_244.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_254.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_264.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_274.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_284.png}\end{center}
+
+\subsection*{3.4 Scalar/ Vector triple product}
+Scalar Triple Product
+a
+a
+a
+1
+2
+3
+(
+)
+
+
+
+=
+=
+- 
+.
+, ,
+a b
+c
+a b c
+b
+b
+b
+
+
+1
+2
+3
+c
+c
+c
+1
+2
+3
+(
+)
+(
+)
+(
+)
+
+=
+
+=
+
+- 
+.
+.
+a b
+c
+b c
+a
+c a b
+
+
+
+
+
+
+
+
+= -
+= -
+= -
+- 
+, ,
+, ,
+, ,
+, ,
+a b c
+b a c
+c b a
+a c b
+
+
+
+
+
+
+
+
+
+.(
+)
+a b c
+= volume of parallelepiped created by , ,
+a b c
+- 
+.
+
+=
+If .(
+)
+0
+a b c
+- 
+then the three vectors are coplanar
+
+=
+If .(
+)
+0
+a b c
+- 
+then the three vectors are linearly dependent.
+Vector triple product:
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_5.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_15.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_25.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_35.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_45.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_55.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_65.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_75.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_85.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_95.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_105.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_115.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_125.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_135.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_145.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_155.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_165.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_175.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_185.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_195.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_205.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_215.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_225.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_235.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_245.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_255.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_265.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_275.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_285.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_6.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_16.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_26.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_36.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_46.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_56.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_66.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_76.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_86.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_96.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_106.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_116.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_126.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_136.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_146.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_156.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_166.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_176.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_186.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_196.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_206.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_216.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_226.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_236.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_246.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_256.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_266.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_276.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_286.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_7.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_17.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_27.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_37.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_47.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_57.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_67.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_77.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_87.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_97.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_107.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_117.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_127.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_137.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_147.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_157.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_167.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_177.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_187.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_197.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_207.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_217.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_227.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_237.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_247.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_257.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_267.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_277.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_287.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_8.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_18.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_28.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_38.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_48.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_58.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_68.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_78.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_88.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_98.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_108.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_118.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_128.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_138.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_148.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_158.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_168.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_178.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_188.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_198.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_208.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_218.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_228.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_238.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_248.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_258.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_268.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_278.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_288.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_9.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_19.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_29.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_39.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_49.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_59.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_69.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_79.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_89.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_99.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_109.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_119.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_129.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_139.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_149.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_159.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_169.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_179.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_189.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_199.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_209.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_219.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_229.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_239.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_249.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_259.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_269.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_279.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_289.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_10.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_20.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_30.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_40.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_50.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_60.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_70.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_80.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_90.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_100.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_110.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_120.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_130.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_140.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_150.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_160.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_170.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_180.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_190.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_200.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_210.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_220.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_230.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_240.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_250.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_260.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_270.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_280.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p031_fig_290.png}\end{center}
+
+\subsection*{3.5 Differentiation of Vector Point functions}
+If 𝑅⃗⃗(𝑡) is a vector point function, then the derivative of 𝑅⃗⃗(𝑡) is given by
+𝑑𝑅⃗⃗(𝑡)
+𝑅⃗⃗(𝑡+𝛥𝑡)-𝑅⃗⃗(𝑡)
+= 𝑙𝑖𝑚
+𝑑𝑡
+𝛥𝑡
+𝛥𝑡\to 0
+𝑑𝑅⃗⃗(𝑡)
+If 𝑅⃗⃗(𝑡) = 𝑓(𝑡) 𝑖̂ + 𝑔(𝑡) 𝑗̂ then
+= 𝑓′(𝑡)𝑖̂ + 𝑔′(𝑡)𝑗̂
+𝑑𝑡
+Example:
+𝑑𝑅⃗⃗(𝑡)
+If 𝑅⃗⃗(𝑡) = 𝑠𝑖𝑛𝑡𝑖̂ + 𝑐𝑜𝑠𝑡𝑗̂ 
+= 𝑐𝑜𝑠𝑡𝑖̂ -𝑠𝑖𝑛𝑡𝑗̂
+𝑑𝑡
+Fig. 3.2
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p032_fig_1.png}\end{center}
+
+\subsection*{3.5.1. Differentiation of Product of two vectors}
+𝑑𝑏⃗⃗(𝑡)
+𝑑𝑎⃗⃗(𝑡)
+𝑑
+𝑑𝑡(𝑎⃗(𝑡) \cdot 𝑏⃗⃗(𝑡)) = 𝑎⃗(𝑡) \cdot
+𝑑𝑡. 𝑏⃗⃗(𝑡)
++
+𝑑𝑡
+𝑑𝑏⃗⃗(𝑡)
+𝑑𝑎⃗⃗(𝑡)
+𝑑
+𝑑𝑡(𝑎⃗(𝑡) \times 𝑏⃗⃗(𝑡)) = 𝑎⃗(𝑡) \times
+\times 𝑏⃗⃗(𝑡)
++
+𝑑𝑡
+𝑑𝑡
+𝑑
+If 𝐹⃗(𝑡) is a vector point function with constant magnitude, then 𝐹⃗(𝑡) \cdot
+𝑑𝑡𝐹⃗(𝑡) = 0.
+𝑑
+𝑑𝑡𝐹⃗(𝑡) = 0⃗⃗.
+If 𝐹⃗(𝑡) is a vector point function with constant direction, then 𝐹⃗(𝑡) \times
+3.6
+Dell operator
+\partial
+\partial
+\partial
+\partial 𝑧𝑘⃗⃗ is called the differential operator in vector and it is denoted as Del (or) \nabla
+The Vector operator
+\partial 𝑥𝑖⃗+
+\partial 𝑦𝑗⃗+
+\partial
+\partial
+\partial
+\partial 𝑧𝑘⃗⃗.
+\nabla =
+\partial 𝑥𝑖⃗+
+\partial 𝑦𝑗⃗+
+3.6.1
+Gradient of a Scalar Point function:
+If 𝜙(𝑥, 𝑦, 𝑧) is a Scalar Point function, then the gradient (change) of 𝜙(𝑥, 𝑦, 𝑧) is denoted by grad 𝜙(𝑜𝑟)\nabla 𝜙 and it is given
+by
+\partial
+\partial
+\partial
+\partial 𝜙
+\partial 𝜙
+\partial 𝜙
+\partial 𝑧𝑘⃗⃗) 𝜙=
+\partial 𝑧𝑘⃗⃗.
+\nabla 𝜙= (
+\partial 𝑥𝑖⃗+
+\partial 𝑦 𝑗⃗+
+\partial 𝑥𝑖⃗+
+\partial 𝑦𝑗⃗+
+\partial 𝜙
+\partial 𝜙
+\partial 𝜙
+\partial 𝑧𝑘⃗⃗.
+\nabla 𝜙=
+\partial 𝑥𝑖⃗+
+\partial 𝑦𝑗⃗+
+If 𝐹⃗(𝑥, 𝑦, 𝑧) is an irrotational vector field (\nabla \times 𝐹⃗= 0⃗⃗), then definitely there exists a scalar point function
+Note:
+∅(𝑥, 𝑦, 𝑧) such that 𝐹⃗(𝑥, 𝑦, 𝑧) = 𝑔𝑟𝑎𝑑 ∅.
+If 𝜙(𝑥, 𝑦, 𝑧) = 𝑐 is a level surface then \nabla 𝜙|𝑃(𝑥0,𝑦0,𝑧0) gives the gradient of 𝜙(𝑥, 𝑦, 𝑧) at Point ' 𝑃 '.
+2
+2
+2
+\partial 𝜙
+\partial 𝜙
+\partial 𝜙
+.
+|\nabla 𝜙|𝑃∣= \sqrt{}(
+\partial 𝑥|
+𝑃)
++ (
+\partial 𝑦|
+)
++ (
+\partial 𝑧|
+𝑃)
+𝑃
+Fig. 3.3
+\to \nabla 𝜙|𝑝 gives the change of 𝜙(𝑥, 𝑦, 𝑧) in the direction Normal to the surface 𝜙(𝑥, 𝑦, 𝑧) = 𝑐 at 𝑃(x, y, z).
+Note:
+- 
+Angle between two surfaces:
+=
+=
+( , , )
+f x y z
+C
+( , , )
+g x y z
+C
+and be two surfaces and '' be the angle between them, then
+Let
+and
+1
+2
+
+.
+f
+g
+= 
+cos
+.
+
+f
+g
+- 
+f x y z is maximum in the direction of f.
+( , , )
+The directional derivative of
+= 
+Maximum value of directional derivative ( , , )
+f x y z
+f
+- 
+.
+- 
+Gradient of a scalar field is normal to the surface given by scalar field.
+If any vector A =
+- 
+f x y z is called potential of A
+. Vector A
+( , , ),
+f x y z
+( , , )
+Gradient of scalar field
+then
+is called
+conservative field.
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p033_fig_1.png}\end{center}
+
+\subsection*{3.7 Directional Derivative:}
+If 𝜙(𝑥, 𝑦, 𝑧) = 𝑐 is a level surface, then the derivative of 𝜙(𝑥, 𝑦, 𝑧) at Point ' 𝑃 ' in the direction of 𝑎⃗ is called Directional
+Derivative of 𝜙(𝑥, 𝑦, 𝑧) in the direction of 𝑎⃗.
+It is given by
+
+cos
+a
+
+= 
+
+= 
+
+
+= 
+
+
+cos
+a
+p
+p
+a
+a
+p
+The directional Derivative of 𝜙(𝑥, 𝑦, 𝑧) at 𝑃 in the direction of 𝑎⃗ is
+Fig. 3.4
+Directional derivative
+𝐷𝐷= |\nabla 𝜙|𝑝∣\cdot cos 𝜃 where ' 𝜃 ' is the angle between \nabla 𝜙|𝑝 and 𝑎⃗.
+For 𝐷irectional derivative to be maximum cos 𝜃= 1 \Rightarrow 𝜃= 0^\circ
+ The change of 𝜙(𝑥, 𝑦, 𝑧) at Point ' 𝑃 ' is Maximum in the direction of Normal to 𝜙(𝑥, 𝑦, 𝑧)
+Maximum Change of 𝜙(𝑥, 𝑦, 𝑧) at ′𝑝′ = |\nabla 𝜙|𝑝|
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p034_fig_1.png}\end{center}
+
+\subsection*{3.8. Del operated-on Vector Point functions}
+If 𝐷𝑒𝑙 is a differential operator and 𝐹⃗(𝑥, 𝑦, 𝑧) is a vector Point function then the Del operator is operated on 𝐹⃗(𝑥, 𝑦, 𝑧) in two
+Ways.
+(i) 𝛻\cdot 𝐹⃗\to Divergence
+(ii) 𝛻\times 𝐹⃗\to Curl
+(i) Divergence of a Vector Point function:
+If 𝐹⃗(𝑥, 𝑦, 𝑧) is a Vector Point function, then the divergence of 𝐹⃗(𝑥, 𝑦, 𝑧) is denoted by div 𝐹⃗(or)\nabla \cdot 𝐹⃗ and for any
+𝐹⃗(𝑥, 𝑦, 𝑧) = 𝐹𝑥𝑖⃗+ 𝐹𝑦𝑗⃗+ 𝐹𝑧𝑘⃗⃗ the divergence is given by
+𝜕𝑥+ 𝜕𝐹𝑦
+div \cdot 𝐹⃗= ( 𝜕
+𝜕𝑥𝑖⃗+ 𝜕
+𝜕𝑦𝑗⃗+ 𝜕
+𝜕𝑧𝑘⃗⃗) \cdot (𝐹𝑥𝑖⃗+ 𝐹𝑦𝑗⃗+ 𝐹𝑧𝑘⃗⃗) = 𝜕𝐹𝑥
+𝜕𝑦+ 𝜕𝐹𝑧
+𝜕𝑧
+If div \cdot 𝐹⃗= 0, then 𝐹⃗(𝑥, 𝑦, 𝑧) is called a Solenoidal (or) Incompressible flow Vector.
+(ii) Curl of a Vector Point Function:
+If 𝐹⃗(𝑥, 𝑦, 𝑧) is a Vector Point function, then the curl of 𝐹⃗(𝑥, 𝑦, 𝑧) is denoted by 𝐶𝑢𝑟𝑙 𝐹⃗(𝑜𝑟)𝛻\times 𝐹
+⃗⃗⃗⃗and for any
+𝐹⃗(𝑥, 𝑦, 𝑧) = 𝐹𝑥𝑖⃗+ 𝐹𝑦𝑗⃗+ 𝐹𝑧𝑘⃗⃗, the curl of 𝐹⃗(𝑥, 𝑦, 𝑧)is given by
+𝑘⃗⃗
+𝑖⃗
+𝑗⃗
+𝜕
+𝜕
+𝜕
+𝜕
+𝜕
+𝜕
+𝜕𝑧𝑘⃗⃗) \times (𝐹𝑥𝑖⃗+ 𝐹𝑦𝑗⃗+ 𝐹𝑧𝑘⃗⃗) = |
+curl 𝐹⃗= 𝛻\times 𝐹⃗= (
+|
+𝜕𝑥𝑖⃗+
+𝜕𝑦𝑗⃗+
+𝜕𝑥
+𝜕𝑦
+If curl 𝐹⃗= 0⃗⃗; then 𝐹⃗ is called Irrotational Flow Vector.
+Note : Geometric interpretation of divergence:
+Divergence (div) is the amount of flux per unit volume entering or leaving.
+
+
+.
+0
+F
+(i)
+at point P, then P is source.
+When the divergence is positive it gives the rate at which fluid is flowing away from the point per unit volume.
+
+
+.
+0
+F
+(ii)
+at point P, then P is sink.
+When the divergence is negative it gives the rate at which fluid is flowing towards the point per unit volume.
+
+=
+.
+0
+F
+(iii)
+at point P, then P is neither source or sink.
+(iii) Properties of div, Curl & Grad:
+If 𝜙(𝑥, 𝑦, 𝑧) and 𝐹⃗(𝑥, 𝑦, 𝑧) are a scalar point function and a vector point function respectively, then
+(a) curl (grad 𝜙)=0⃗⃗
+(b) div(curl 𝐹⃗) = 0
+𝜕2𝜙
+𝜕2𝜙
+𝜕2𝜙
+𝜕𝑧2 = 𝛻2𝜙
+(c) div(grad 𝜙) =
+𝜕𝑥2 +
+𝜕𝑦2 +
+Note : Curl measures the rotatory effects of the vector field.
+(i) If curl F > 0 rotation is anticlockwise direction.
+(ii) If curl F < 0 rotation is clockwise direction.
+
+=
+0
+F
+(iii) If there is no rotation of fluid anywhere then,
+. Such a vector field is said to be irrotational or conservative.
+1 curl
+=
+(iv) Angular velocity
+v
+2
+(iv) Angle between two Intersecting Surfaces:
+If 𝜙1(𝑥, 𝑦, 𝑧) = 𝑐1 & 𝜙2(𝑥, 𝑦, 𝑧) = 𝑐2 are two surfaces intersecting at 'P', then the angle of Intersection '' is given by
+𝛻𝜙1|𝑝\cdot 𝛻𝜙2|𝑝
+|𝛻𝜙1|𝑝|\cdot |𝛻𝜙2|𝑝|
+𝑐𝑜𝑠𝜃=
+3.9
+Vector Integration:
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_6.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_11.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_16.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_21.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_7.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_12.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_17.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_22.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_8.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_13.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_18.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_23.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_9.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_14.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_19.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_24.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_5.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_10.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_15.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_20.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p035_fig_25.png}\end{center}
+
+\subsection*{3.9.1 Line Integrals}
+If 𝐹⃗(𝑥, 𝑦, 𝑧) = 𝐹𝑥𝑖⃗+ 𝐹𝑦𝑗⃗+ 𝐹𝑧𝑘⃗⃗ is a continuous & differentiable Vector Point function at every point along the path C, then the
+𝐵
+Integral of 𝐹⃗(𝑥, 𝑦, 𝑧) from Point 'A' to point 'B' along a path is given by \int
+𝐹⃗\cdot 𝑑𝑟⃗
+𝐴,𝐶
+where 𝑟⃗= 𝑥𝑖⃗+ 𝑦𝑗⃗+ 𝑧𝑘⃗⃗.
+𝐵
+𝐵
+\int (𝐹𝑥𝑖⃗+ 𝐹𝑦𝑗⃗+ 𝐹𝑧𝑘⃗⃗)
+\cdot (𝑑𝑥𝑖⃗+ 𝑑𝑦𝑗⃗+ 𝑑𝑧𝑘⃗⃗)
+\int 𝐹⃗\cdot 𝑑𝑟⃗=
+𝐴,𝐶
+𝐴,𝐶
+Fig. 3.5. Line Integral
+B
+
+
+If 𝐹⃗(𝑥, 𝑦, 𝑧) is an Irrotational Vector Point Function, (i.e., Curl 𝐹⃗= 0⃗⃗), then
+A F dr
+is independent of the path between
+points A and B.
+If 𝐹⃗(𝑥, 𝑦, 𝑧) is an Irrotational Vector Point Function, then
+𝐵
+𝐵
+\int 𝐹⃗\cdot 𝑑𝑟⃗= \int 𝛻𝜙\cdot 𝑑𝑟⃗ where𝐹⃗= 𝛻𝜙
+𝐴
+𝐴
+= 𝜙|𝐵-𝜙|𝐴
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p036_fig_1.png}\end{center}
+
+\subsection*{3.9.2 Surface Integral}
+If 𝐹⃗(𝑥, 𝑦, 𝑧) = 𝐹𝑥𝑖⃗+ 𝐹𝑦𝑗⃗+ 𝐹𝑧𝑘⃗⃗ is a continuous & differentiable Vector Point function at every point on a surface 'S', then
+the surface integral of 𝐹⃗(𝑥, 𝑦, 𝑧) on the surface 'S' is given by \int 𝐹⃗\cdot 𝑑𝑠⃗
+𝑆
+Where 𝑑𝑠⃗= 𝑑𝑠. 𝑛̂ and 𝑛̂ is the outward unit normal vector to the surface at 𝑑𝑠 and
+𝑑𝑥.𝑑𝑦
+𝑑𝑦.𝑑𝑧
+𝑑𝑥.𝑑𝑧
+|𝑛̂.𝑗|̂ :
+𝑑𝑠=
+̂ =
+|𝑛̂.𝑖|̂ =
+|𝑛̂.𝑘|
+
+\subsection*{3.9.3 Volume Integral}
+If 𝐹⃗(𝑥, 𝑦, 𝑧) = 𝐹𝑥𝑖⃗+ 𝐹𝑦𝑗⃗+ 𝐹𝑧𝑘⃗⃗ is a continuous & differentiable Vector Point function at every point over a volume V, then
+the volume integral of 𝐹⃗(𝑥, 𝑦, 𝑧) on the volume 'V' is given by \int 𝐹⃗\cdot 𝑑𝑣
+.
+𝑉
+
+\subsection*{3.9.4 Greens Theorem: (Connects closed line Integral to surface Integral)}
+If 𝐹⃗(𝑥, 𝑦) = 𝐹𝑥𝑖⃗+ 𝐹𝑦𝑗⃗ and if the first order derivatives of 𝐹𝑥& 𝐹𝑦are continuous at every point with in a region 'R' bounded
+by a closed path 'C', then
+= ∮𝐹𝑥𝑑𝑥+ 𝐹𝑦𝑑𝑦= ∬(𝜕𝐹𝑦
+𝜕𝑥-𝜕𝐹𝑥
+∳𝐹⃗𝑑𝑟⃗
+𝜕𝑦) 𝑑𝑥𝑑𝑦
+𝐶
+𝑅
+𝐶
+∳(𝑀𝑑𝑥+ 𝑁𝑑𝑦) = ∬(𝜕𝑁
+𝜕𝑥-𝜕𝑀
+𝜕𝑦) 𝑑𝑥𝑑𝑦
+𝑅
+𝐶
+3.9.5 Gauss - Divergence Theorem: (Connects closed surface integral to a Volume Integral)
+If 'S' is a closed surface enclosing a volume 'V' and 𝐹⃗ is continuous and differentiable at every point on the closed surface
+'S', then the closed surface integral ∮𝐹⃗. 𝑑𝑠⃗
+= ∭𝑑𝑖𝑣 𝐹⃗. 𝑑𝑉
+𝑠
+𝑉
+
+\subsection*{3.9.6 Stokes Theorem: (Connect Closed line integral to surface Integral)}
+If 𝐹⃗ is continuous and differentiable at every point with in a region 'R' (on a surface S) bounded by a closed path 'C',
+3.10
+Properties of Position Vector
+ˆ
+ˆ
+ˆ
+=
++
++
+r
+xi
+yj
+zk
+Position vector of a point (x, y, z) in space
+.
+2
+2
+2
+=
++
++
+r
+x
+y
+z
+Length :
+Results :
+=
+(ii) r
+y
+=
+=
+(a) (i) r
+x
+(iii) r
+z
+
+
+
+y
+r
+x
+r
+z
+r
+r
+= =
+(b) grad( )
+r
+r
+r
+= 
+=
+(c) div( )
+.
+3
+r
+r
+==
+(d) curl( )
+0
+r
+r
+
+=
+
+( )
+'( )
+f r
+f r
+r
+(e)
+-
+1
+n
+=
+n
+F
+r
+r
+=
+F
+r
+(f)
+if and only if
+(
+)
+n
+
+=
+(g)
+if n = -3
+.
+0
+r r
+❑❑❑
+ Matrix
+An array of elements in horizontal lines (Rows) and Vertical Lines (Columns) is called a Matrix.
+𝐴= [𝑖
+𝑛
+𝑑
+𝑖
+𝑎
+Example:
+𝑛]
+𝑗
+𝑎
+𝑝
+𝑎
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_5.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_7.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_9.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_11.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_13.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_15.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_6.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_8.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_10.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_12.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_14.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p037_fig_16.png}\end{center}
+
+\subsection*{4.1.1 Size of Matrix}
+If a matrix has 'm' rows and 'n' columns, then we say that the size of the matrix is m \times n (read as m by n)
+𝑎11
+𝑎12
+𝑎13. . . . . . . . . 𝑎1𝑛
+𝑎21
+𝑎22
+𝑎23. . . . . . . . . 𝑎2𝑛
+.
+.
+. .
+; 𝐴= [𝑎𝑖𝑗]𝑚\times 𝑛 such that 1 \le 𝑖\le 𝑚, 1 \le 𝑗\le 𝑛 and 𝑎𝑖𝑗= 𝑓(𝑖, 𝑗)
+𝐴=
+.
+.
+. .
+[
+𝑎𝑚3. . . . . . . . . 𝑎𝑚𝑛]
+𝑎𝑚1
+𝑎𝑚2
+
+\subsection*{4.1.2 Addition of Matrices:}
+(i) Two matrices 𝐴= [𝑎𝑖𝑗]𝑚\times 𝑛 & 𝐵= [𝑏𝑖𝑗]𝑝\times 𝑞can be added only if m = p & n = q.
+(ii) Matrix Addition is commutative (A + B = B + A)
+(iii) Matrix Addition is Associative. A + (B + C) = (A + B) + C
+(iv) Existence of additive identity : If O be m \times n matrix each of whose elements are zero. Then, A + O = A = O + A for every
+m \times n matrix A.
+
+
+
+
+= 
+-
+A
+a
+a
+(v) Existence of additive inverse : Let
+then the negative of matrix A is defined as matrix
+and is
+
+
+
+ij m n
+ij m n
+
+
+denoted by -A.
+ Matrix -A is additive inverse of A. Because (-A) + A = O = A + (-A). Here O is null matrix of order m \times n.
+(vi) Cancellation laws holds good in case of addition of matrices, which is X = -A.
+ A + X = B + X  A = B
+ X + A = X + B  A = B
+(vii) The equation A + X = 0 has a unique solution in the set of all m \times n matrices.
+
+\subsection*{4.1.3 Multiplication of Matrices:}
+The multiplication of two matrices 𝐴= [𝑎𝑖𝑗]𝑚\times 𝑛 and 𝐵= [𝑏𝑖𝑗]𝑝\times 𝑞 (\Rightarrow 𝐴𝐵𝑚\times 𝑞) is feasible only if n = P.
+𝐴𝑚\times 𝑛\cdot 𝐵𝑝\times 𝑞= 𝐶
+𝑎11
+𝑎12
+𝑎13
+𝑏11
+𝑏12
+𝑎21
+𝑎22
+𝑎23
+A = [
+𝐵= [
+𝐴3\times 3 \times 𝐵3\times 2
+𝑏21
+𝑏22
+]
+]
+𝑎31
+𝑎32
+𝑎33
+𝑏31
+𝑏32
+3\times 3
+3\times 2
+𝑎11. 𝑏11 + 𝑎12 \cdot 𝑏21 + 𝑎13. 𝑏31
+𝑎11𝑏12 + 𝑎12𝑏22 + 𝑎13𝑏32
+𝑎21. 𝑏11 + 𝑎22. 𝑏21 + 𝑎23. 𝑏31
+𝑎21𝑏12 + 𝑎22𝑏22 + 𝑎23𝑏32
+\Rightarrow
+[
+]
+𝑎31.𝑏11 + 𝑎32 \cdot 𝑏21 + 𝑎33 \cdot 𝑏31
+𝑎31𝑏12 + 𝑎32𝑏22 + 𝑎33𝑏32
+3\times 2
+
+\subsection*{4.1.4 Properties of Multiplication of Matrices:}
+(i) Matrix Multiplication Need not be commutative.
+(ii) Matrix Multiplication is Associative (A(BC)) = ((AB)C)
+(iii) Matrix Multiplication is distributive A(B + C) = (AB + AC)
+(iv) The product of two Matrices 𝐴𝑚\times 𝑛, 𝐵𝑛\times 𝑞 (i.e. 𝐴𝐵𝑚\times 𝑞) can be a zero matrix even if 𝐴\neq 𝑂&𝐵\neq 𝑂.
+Example: 𝐴= [3
+0
+0] ; 𝐵= [0
+0
+4] \Rightarrow 𝐴𝐵= [0
+0
+0]
+0
+0
+0
+- 
+For the multiplication of two matrices 𝐴𝑚\times 𝑛 & 𝐵𝑛\times 𝑞
+(i) The No. of Multiplications required = m n q
+(ii) The number of Additions required = m (n -1) q
+
+\subsection*{4.2 Types of Matrices:}
+(1) Upper triangular Matrix: A matrix 𝐴= [𝑎𝑖𝑗]; 1 \le 𝑖, 𝑗\le 𝑛 is said to be an upper triangular matrix if
+𝑎𝑖𝑗= 0 ∀ 𝑖> 𝑗
+(2) Lower Triangular Matrix: A matrix 𝐴= [𝑎𝑖𝑗]𝑛\times 𝑛; 1 \le 𝑖, 𝑗\le 𝑛 is said to be a lower Triangular Matrix
+if 𝑎𝑖𝑗= 0 ∀ 𝑖< 𝑗
+(3) Diagonal Matrix: A matrix 𝐴= [𝑎𝑖𝑗], ∀ 1 \le 𝑖, 𝑗\le 𝑛 is said to be a diagonal matrix if 𝑎𝑖𝑗= 𝑂 ∀ 𝑖\neq 𝑗
+𝑑1
+0
+0
+Example: 𝐴= [
+]. The diagonal Matrix is also denoted as 𝐴= 𝑑𝑖𝑎𝑔 [𝑑1, 𝑑2, 𝑑3]
+0
+𝑑2
+0
+0
+0
+𝑑3
+(4) Scalar Matrix: A Matrix 'A' = [𝑎𝑖𝑗] ; 1 \le 𝑖, 𝑗\le 𝑛 is said to be a scalar Matrix if 𝑎𝑖𝑗= {𝐾; 𝑖= 𝑗
+0; 1 \neq 𝑗
+If K = 1, then A \to Identity Matrix,
+If K = 0, then A \to Null Matrix.
+(5) Idempotent Matrix:
+A Matrix '𝐴𝑛\times 𝑛' is said to be an idempotent matrix if 𝐴2 = 𝐴.
+Example: 𝐴= [ 4
+-1
+-3]
+12
+\Rightarrow 𝐴\cdot 𝐴= [ 4
+-1
+-3] [ 4
+-1
+-3] = [ 4
+-1
+-3] = 𝐴
+12
+12
+12
+(6) Nilpotent Matrix: A matrix A is said to be nilpotent of class x or index if Ax = 0 and Ax- 1  0 i.e. x is the smallest index
+which makes Ax = 0.
+
+
+1
+1
+3
+
+
+is nilpotent class 3, since A  0 and A2  0, but A3 = 0.
+Example: The matrix A =
+5
+2
+6
+
+
+
+
+-
+-
+-
+2
+1
+3
+
+
+(7) Orthogonal Matrix: A matrix A is said to be orthogonal if A. AT = I
+Example: [cos 𝜃
+-sin 𝜃
+cos 𝜃]
+sin 𝜃
+(8) Involutory Matrix: A matrix A is said to be involutory if A2 = I
+Example: [ 2
+3
+-2]
+-1
+
+\subsection*{4.3 Transpose of a Matrix:}
+For a given matrix = [𝑎𝑖𝑗]; 1 \le 𝑖\le 𝑚, 1 \le 𝑗\le 𝑛, we can say that 'B' where 𝐵= [𝑏𝑖𝑗], 𝑖\le 𝑖\le 𝑛 𝑖\le 𝑗\le 𝑚 is the
+transpose of the Matrix 'A' if 𝑎𝑖𝑗= 𝑏𝑗𝑖
+
+\subsection*{4.3.1 Properties of Transpose of a Matrix:}
+(i) (𝐴𝑇)𝑇= 𝐴
+(ii) (𝐴𝐵)𝑇= 𝐵𝑇\cdot 𝐴𝑇
+(iii) (𝐾𝐴)𝑇= 𝐾𝐴𝑇 where 'K' is a scalar.
+
+\subsection*{4.4 Conjugate of a matrix}
+The matrix obtained by replacing each element of matrix by its complex conjugate.
+
+\subsection*{4.4.1 Properties of conjugate matrix}
++
+=
++
+(b) (
+)
+A B
+A B
+=
+(a) (A)
+A
+=
+=
+(d) (
+)
+AB
+AB
+(c) (
+)
+KA
+KA
+=
+(e) A
+A
+if A is real matrix
+= -
+A
+A
+if A is purely imaginary matrix
+
+\subsection*{4.5 Transposed Conjugate of a Matrix}
+The transpose of conjugate of a matrix is called transposed conjugate. It is represented by A.
+=
+
+
+
++
+=
++
+(
+)
+A
+B
+A
+B
+(a) (
+)
+A
+A
+(b)
+
+
+
+(c) (KA) = KA (K : Complex number)
+=
+(
+)
+AB
+B A
+(d)
+
+\subsection*{4.6 Trace of a Matrix}
+Trace is simply sum of all diagonal elements of a matrix.
+
+\subsection*{4.6.1 Properties of Trace of a matrix}
+Let A and B be two square matrices of order  and  is scalar then
+
+= 
+(
+)
+( )
+Tr
+A
+Tr A
+1.
++
+=
++
+(
+)
+( )
+( )
+Tr A
+B
+Tr A
+Tr B
+2.
+=
+(
+)
+(
+)
+Tr AB
+Tr BA
+3.
+[If both AB and BA are defined]
+
+\subsection*{4.7. Type of Real Matrix}
+(a) Symmetric matrix : (A)T = A
+(b) Skew symmetric matrix : (AT) = -A
+(c) Orthogonal matrix : (AT = A-1, AAT = I)
+Note :
+(a) If A and B are symmetric, then (A + B) and (A - B) are also symmetric.
+(b) For any matrix AAT is always symmetric.
+
+
+
+
+T
+T
++
+-
+A
+A
+A
+A
+(c) For any matrix,
+is symmetric and
+is skew symmetric.
+
+
+
+
+
+
+
+
+2
+2
+
+
+
+
+(d) For orthogonal matrices, |A| =  1
+T
+T
++
+-
+A
+A
+A
+A
+=
++
+A
+(e) We can write any matrix A as a sum of symmetric and skew symmetric matrix
+2
+2
+
+\subsection*{4.8. Type of complex matrix}
+(a) Hermitian matrix : (A = A)
+(b) Skew-Hermitian matrix: A = -A
+(c) Unitary matrix : (A = A-1, AA = I)
+A
+A
++
+-
+A
+A
+Note :
+(a)
+is Hermitian and
+is skew Hermitian matrix.
+2
+2
+
+
++
+-
+A
+A
+A
+A
+=
++
+A
+(b) We can write any matrix as a sum of Hermitian and skew Hermitian matrix
+2
+2
+
+\subsection*{4.9. Determinant}
+The summation of the product of elements of a row(or) column of a matrix with their corresponding Co-factors.
+𝐴\cdot 𝑎𝑑𝑗(𝐴) = |𝐴| \cdot I
+Determinant can be calculated only if matrix is a square matrix.
+Suppose, we need to calculate a 3 \times 3 determinant,
+3
+3
+3
+
+
+
+=
+=
+=
+(
+)
+(
+)
+(
+)
+a cof a
+a cof a
+a cof a
+1
+1
+2
+2
+3
+3
+j
+j
+j
+j
+j
+j
+=
+=
+=
+1
+1
+1
+j
+j
+j
+We can calculate determinant along any row or column of the matrix.
+Properties of Determinants
+4.9.1
+(i)
+If 'A' is a Square Matrix of size ' 𝑛\times 𝑛 ' and 'k' is a Scalar then
+|𝐾\cdot 𝐴𝑛\times 𝑛| = 𝐾𝑛\cdot |𝐴𝑛\times 𝑛|
+|𝑎𝑑𝑗(𝐴)| = |𝐴|(𝑛-1)
+(ii)
+(iii) |𝑎𝑑𝑗(𝑎𝑑𝑗(𝐴))| = (|𝐴|)(𝑛-1)2
+(iv) |𝐴𝐵| = |𝐴| \cdot |𝐵|
+|(𝐴𝐵)𝑇| = |𝐵𝑇| \cdot |𝐴𝑇|
+(v)
+(vi)
+If two rows (or) two columns of a determinant are interchanged, then the determinant changes its sign.
+(vii) The determinant of an upper triangular Matrix/a lower triangular Matrix/a diagonal Matrix is the product of the
+principal diagonal elements of the Matrix.
+(viii) The determinant of Every Skew-Symmetric Matrix of odd order (𝐴𝑛\times 𝑛)(′𝑛′′𝑖𝑠 𝑜𝑑𝑑) is zero.
+(ix)
+The determinant of an orthogonal Matrix 𝐴𝑛\times 𝑛 is \pm 1
+(x)
+The determinant of an Idempotent Matrix is either 0 (or) 1.
+(xi)
+The determinant of an Involuntary Matrix is \pm 1
+(xii) The determinant of a Nilpotent Matrix is always zero.
+(xiii) If the product of two Non-zero Matrices 𝐴𝑛\times 𝑛\neq 0; 𝐵𝑛\times 𝑛\neq 0 is a zero Matrix ((𝐴𝐵)𝑛\times 𝑛= 0), then both |𝐴| = 0 &
+|𝐵| = 0.
+(xiv) If two rows (or) two columns of a Matrix are either equal or Proportional, then the determinant of the Matrix is equal to
+zero.
+(xv) The number of terms in the general expansion of an 'n \times n' determinant is 𝑛!
+T
+=
+(xvi)
+Value of the determinant is invariant under row and column interchange i.e.,
+A
+A
+(xvii) If any row or column is completely zero, then |A| = 0.
+(xviii) If any single row or column of the matrix is multiplied by k then the determinant the of new matrix = K|A|
+(xix)
+In a determinant the sum of the product of the element of any row or column with its cofactor gives a determinant of
+the matrix.
+(xx)
+In determinant the sum of the product of the element of any row or column with a cofactor of another row or column
+will give zero.
+(xxi)
+|AB| = |A| \times |B|
+=
++
+R
+R
+KR
+i
+i
+j
+⎯⎯⎯⎯⎯\to
+A
+B
+(xxii) Elementary operations don't effect the determinant that is
+then |A| = |B|
+=
++
+C C
+KC
+i
+i
+j
+⎯⎯⎯⎯⎯\to
+A
+B
+then |A| = |B|
+
+\subsection*{4.10. Minors, Cofactor and Adjoint of a Matrix}
+Minor of an element is equal to the determinant of the remaining elements of the matrix, after excluding the row and column
+containing the particular element. The cofactor of an element can be calculated from the minor of the element. The cofactor of
+an element is equal to the product of the minor of the element, and -1 to the power of position values of row and column of the
+element.
++
+Cofactor of an Element (
+)1 i
+j
+= -
+ Minor of an Element
+Here i and j are the positional values of the row and column of the element.
+Example :
+a
+a
+a
+11
+12
+13
+=
+a
+a
+a
+If
+21
+22
+23
+a
+a
+a
+31
+32
+33
+a
+a
+12
+13
+=
+a
+M
+Minor of element
+:
+21
+21
+a
+a
+32
+33
++
+(
+)1 i j
+= -
+a
+M
+Co-factor of an element,
+ij
+ij
+- 
+To design co-factor matrix, we replace each element by its co-factor.
+- 
+Adjoint of a matrix = transpose of cofactor matrix
+( )
+Adj A
+-=
+1
+- 
+A
+|
+|
+A
+4.11
+Inverse of a matrix
+Inverse of a matrix only exists for square matrices.
+(
+)
+( )
+Adj A
+-
+1
+A 
+=
+0
+A
+and
+A
+Properties:
+-
+-
+1
+1
+=
+=
+AA
+A
+A
+I
+(a)
+-
+-
+-
+1
+1
+1
+=
+(
+)
+AB
+B A
+(b)
+-
+-
+-
+-
+1
+1
+1
+1
+=
+(
+)
+ABC
+C B A
+(c)
+-
+-
+1
+1
+T
+T
+=
+(
+)
+(
+)
+A
+A
+(d)
+(e) The inverse of 2 \times 2 matrix should be remembered,
+-
+1
+-
+
+
+
+
+a
+b
+d
+b
+1
+=
+
+
+
+
+(
+)
+-
+-
+c
+d
+c
+a
+ad
+bc
+
+
+
+
+(i) Interchange the diagonal elements and put negative sign on the rest.
+(ii) Divide by determinant.
+
+\subsection*{4.12. Rank of a Matrix}
+- 
+The rank of the matrix refers to the number of linearly independent rows or columns in the matrix. \rho (A) is used to denote
+the rank of matrix A.
+- 
+A matrix is said to be of rank zero when all of its elements become zero.
+- 
+The rank of the matrix is the dimension of the vector space obtained by its columns.
+- 
+The rank of a matrix cannot exceed more than the number of its rows or columns. The rank of the null matrix is zero.
+- 
+The nullity of a matrix is defined as the number of vectors present in the null space of a given matrix. In other words, it
+can be defined as the dimension of the null space of matrix A called the nullity of A. Rank + Nullity is the number of all
+columns in matrix A.
+A real Number 'r' is said to be the rank of a matrix '𝐴𝑚\times 𝑛' if
+(1) There is at least one square sub-matrix of A of order r whose determinant is not equal to zero.
+(2) If the matrix A contains any square sub-matrix of order (r + 1) and above, then the determinant of such a matrix
+should be zero.
+It is mathematically denoted by 𝜌(𝐴) = 𝑟
+
+\subsection*{4.12.1 Properties of Rank of a Matrix:}
+(i)
+𝜌(𝐴𝑚\times 𝑛) \le (𝑚, 𝑛)
+(ii)
+𝜌(𝐴𝐵) \le 𝑚𝑖𝑛{𝜌(𝐴), 𝜌(𝐵)}
+(iii)
+Rank of transpose of matrix is equal to rank of matrix
+(iv)
+Elementary operations do-not affect the rank the matrix
+(v)
+{𝜌(𝐴) + 𝜌(𝐵)}
+𝜌(𝐴+ 𝐵) \le
+
+\subsection*{4.12.2 Row Echelon Form}
+A Matrix 𝐴𝑚\times 𝑛 is said to be in row-echelon form if
+(i) Number of zeroes before the 1st Non-zero element in any row is less than the number of such zeroes in its succeeding row.
+(ii) Zero rows (if any) should lie at the bottom of the Matrix.
+𝜌(𝐴𝑚\times 𝑛) = Number of non-zero rows in the Row-Echelon form of A.
+ System of Equations:
+The given system of equations
+𝑎11𝑥1 + 𝑎12𝑥12 + 𝑎13𝑥3 = 𝑏1
+𝑎21𝑥1 + 𝑎22𝑥2 + 𝑎23𝑥3 = 𝑏2
+𝑎31𝑥1 + 𝑎32𝑥2 + 𝑎33𝑥3 = 𝑏3
+can be written in Matrix form as
+𝑎11
+𝑎12
+𝑎13
+𝑥1
+𝑏1
+𝑎21
+𝑎22
+𝑎23
+𝑥2
+]
+𝑏2
+[
+] [
+] = [
+𝑎31
+𝑎32
+𝑎33
+𝑥3
+𝑏3
+𝑎11
+𝑎12
+𝑎13
+𝑥1
+𝑏1
+𝑎21
+𝑎22
+𝑎23
+𝑥2
+]
+𝑏2
+[
+] [
+] = [
+𝑎31
+𝑎32
+𝑎33
+𝑥3
+𝑏3
+Ax = B
+Coefficient Variable Constants
+Matrix Matrix Matrix
+The system Ax = B is said to be a homogeneous system if B = 0.
+The system of Ax = B is said to be a non-homogeneous system if 𝐵\neq 0.
+
+\subsection*{4.13.1 Consistency of a non-homogeneous system of Equations:}
+𝑎11
+𝑎12
+𝑎13
+𝑏1
+For the above system of non - homogeneous equations, Ax = B; Augmented Matrix = [A/B] = [
+]
+𝑎21
+𝑎22
+𝑎23
+𝑏2
+𝑎31
+𝑎32
+𝑎33
+𝑏3
+(i) If 𝜌(𝐴) = 𝜌(𝐴/𝐵) = Number of unknowns, then the system Ax = B has a unique solution.
+(ii) If 𝜌(𝐴) = 𝜌(𝐴/𝐵) < Number of unknowns, then the system has infinitely many solutions.
+(iii) If 𝜌(𝐴) \neq 𝜌(𝐴/𝐵), then the system has no solution.
+Number of linearly independent solutions for a system of 'n' equations given by Ax = B is 𝑛-𝜌(𝐴)
+
+\subsection*{4.13.2 Consistency of Homogeneous System of Equations:}
+𝑎11𝑥+ 𝑎12𝑦+ 𝑎13𝑧= 0
+𝑎21𝑥+ 𝑎22𝑦+ 𝑎23𝑧= 0
+𝑎31𝑥+ 𝑎32𝑦+ 𝑎33𝑧= 0
+𝑎11
+𝑎12
+𝑎13
+𝑎11
+𝑎12
+𝑎13
+0
+𝑥
+0
+𝑎21
+𝑎22
+𝑎23
+Ax = 0\Rightarrow [
+] [𝐴/𝐵] = [
+𝑎21
+𝑎22
+𝑎23
+0
+𝑦
+] [
+] = [
+]
+0
+𝑎31
+𝑎32
+𝑎33
+𝑧
+𝑎31
+𝑎32
+𝑎33
+0
+0
+3\times 4
+If 𝜌(𝐴) = 𝜌(𝐴/𝐵) = 𝑛 (𝑖. 𝑒 |𝐴| \neq 0); the system has a unique solution.
+(Trivial solution; x = 0, y = 0, z = 0)
+If 𝜌(𝐴) = 𝜌(𝐴/𝐵) < 𝑛(|𝐴| = 0); the system has infinitely many solutions (Non-trivial solution exists for the system).
+
+\subsection*{4.14 Linear Combination of Vectors:}
+If 𝑥1, 𝑥2, 𝑥3, . . . . . . , 𝑥𝑛 are 'n' rows vectors, then the combination 𝑘1𝑥1 + 𝑘2𝑥2 + 𝑘3𝑥3+. . . . . +𝑘𝑛𝑥𝑛 is called a linear
+combination of 𝑥1, 𝑥2, . . . . , 𝑥𝑛(𝑘1, 𝑘2, 𝑘3, . . . . . 𝑘𝑛 are scalars)
+(1) The linear combination 𝑘1𝑥1 + 𝑘2𝑥2 + 𝑘3𝑥3+. . . . . +𝑘𝑛𝑥𝑛is said to be linearly dependent if 𝑘1𝑥1 + 𝑘2𝑥2 +
+𝑘3𝑥3+. . . . . +𝑘𝑛𝑥𝑛= 0 when 𝑘1, 𝑘2, 𝑘3, . . . . . , 𝑘𝑛 (NOT All zeroes).
+If 𝑥1 = [𝑎1
+𝑐3], then the vectors 𝑥1, 𝑥2, 𝑥3are said to be linearly dependent if
+𝑐1]; 𝑥2[𝑎2
+𝑐2]; 𝑥3 = [𝑎3
+𝑏3
+𝑏1
+𝑏2
+𝑎1
+𝑏1
+𝑐1
+| = 0.
+𝑎2
+𝑏2
+𝑐2
+|
+𝑎3
+𝑏3
+𝑐3
+(2) The combination 𝑘1𝑥1 + 𝑘2𝑥2+. . . . . . +𝑘𝑛𝑥𝑛is said to be linearly independent if 𝑘1𝑥1 + 𝑘2𝑥2+. . . . . . . . +𝑘𝑛𝑥𝑛= 0 when
+𝑘1 = 𝑘2 = 𝑘3 =. . . . . 𝑘𝑛= 0
+
+\subsection*{4.14.1 Eigen Values and Eigen Vectors}
+For any square Matrix 𝐴𝑛\times 𝑛, the equation |𝐴-𝜆𝐼| = 0 where '' is a scalar is called the characteristic equation.
+The roots of the characteristic equation of a Matrix are called Eigen Values.
+
+\subsection*{4.14.2 Properties of Eigen Values}
+(i) If 𝜆1, 𝜆2, 𝜆3, . . . . . . , 𝜆𝑛are 'n' Eigen Values of 𝐴𝑛\times 𝑛, then
+= Sum of Principal diagonal elements
+𝑛
+(a) Sum of Eigen Values of 'A' = 𝜆1 + 𝜆2 + 𝜆3+. . . . +𝜆𝑛= \sum
+𝜆𝑖= 𝑡𝑟𝑎𝑐𝑒(𝐴)
+𝑖=1
+𝑛
+(b) Product of all the Eigen Values of 'A' = 𝜆1 \cdot 𝜆2 \cdot 𝜆3 \cdot . . . . . . 𝜆𝑛= \prod
+𝜆𝑖= |𝐴|
+𝑖=1
+𝑚, 𝜆2
+𝑚, 𝜆3
+𝑚, . . . . . . 𝜆𝑛𝑚
+(c) Eigen Values of 𝐴𝑚 are 𝜆1
+|𝐴|
+|𝐴|
+|𝐴|
+|𝐴|
+(d) Eigen Values of adj(A) are
+𝜆𝑛
+𝜆1 ,
+𝜆2 ,
+𝜆3 , . . . . . . ,
+(e) Eigen Values of A & AT are the same.
+(f) Eigen Values of 𝑘1𝐴+ 𝑘2𝐼 (Where 𝑘1and 𝑘2are scalar) are
+𝑘1𝜆1 + 𝑘2, 𝑘1𝜆2 + 𝑘2, 𝑘1𝜆3 + 𝑘2, 𝑘1𝜆4 + 𝑘2, . . . . . . . . 𝑘1𝜆𝑛+ 𝑘2
+(ii) '0' is always an Eigen Value of an odd-order Skew-Symmetric Matrix.
+(iii) Eigen Values of a Real Symmetric Matrix are always real.
+(iv) Eigen Values of the Skew-Symmetric Matrix are either zero (or) purely Imaginary.
+(v) The Eigen values of an Orthogonal Matrix are of unit modulus.
+(vi) If the sum of all the elements in a row (or Column) is constant (= k) for all the rows (or columns) in the matrix
+respectively, then 'k' is an Eigen Value of the Matrix.
+𝑎1
+𝑏1
+𝑐1
+Example: If 𝐴= [
+] and if 𝑎1 + 𝑏1 + 𝑐1 = 𝑎2 + 𝑏2 + 𝑐2 = 𝑎3 + 𝑏3 + 𝑐3 = 𝑘,
+𝑎2
+𝑏2
+𝑐2
+𝑎3
+𝑏3
+𝑐3
+then 'k' is an Eigen Value of 'A'.
+(vii) The Eigen Values of an upper triangular Matrix, a lower triangular Matrix, a diagonal Matrix are the Principal diagonal
+elements of the Matrix.
+ Eigen Vector
+A non-zero column vector 𝑋𝑛\times 1 is said to be an Eigen Vector of 𝐴𝑛\times 𝑛 corresponding to the Eigen Value '',
+if 𝐴𝑋= 𝜆𝑋(𝑋\neq 0).
+
+\subsection*{4.15.1 Properties of Eigen Vectors:}
+(i) Eigen Vectors of A & AT are not the same.
+(ii) Eigen Vectors of A & AM are same.
+(iii) The Eigen Vectors of a Real Symmetric Matrix are always orthogonal.
+(iv) The number of linearly independent Eigen Vectors of '𝐴𝑛\times 𝑛' is equal to the number of distinct Eigen Values of '𝐴𝑛\times 𝑛'.
+
+\subsection*{4.15.2 Cayley Hamilton Theorem:}
+Every Matrix satisfies its characteristic equation.
+-
+1
+n
++ 
++
++
++
+=
+...
+0
+c
+c
+c
+c
+This means that, if
+is the characteristic equation of a square matrix A of order n, then
+-
+0
+1
+1
+n
+n
+-
++
++
++
++
+=
+1
+n
+n
+…(i)
+...
+0
+c A
+c A
+c
+A
+c I
+-
+0
+1
+1
+n
+n
+Note:
+When 𝜆 is replaced by A in the characteristic equation, the constant term cn should be replaced by cnI to get the result
+of the Cayley-Hamilton theorem, where I is the unit matrix of order n.
+Also, 0 in the R.H.S. of (i) is a null matrix of order n.
+
+\subsection*{4.16.1 Vector}
+An ordered n-tuple of numbers is called an n-vector.
+
+\subsection*{4.16.2 Linearly Independent and Dependent Vector}
+Let X1 and X2 be the non-zero vectors:
+- 
+{x1, x2, …., xk} are linearly independent if r1x1 + r2x2 + … + rk xk = 0 only for r1 = r2 = … + rk = 0.
+- 
+The vectors x1, r2, …., xk = are linearly dependent if they are not linearly independent; that is, if there exist scalars r1, r2,
+… , rk which are not all zero such that
+r1x1 + r2x2 + …. + rk xk = 0
+Note:
+Let X1, X2…….Xn be 'n' vector of matrix A.
+- 
+If rank (A) = number of vectors then vector X1, X2…..Xn are linearly independent.
+- 
+If rank (A) \neq number of vectors then vector X1, X2 ….. Xn are linearly dependent.
+
+\subsection*{4.16.3 Vector Space Rn:}
+If n positive integer, then an ordered n-tuple is a sequence of n real numbers (\alpha 1, \alpha 2,…. \alpha n). the set of all ordered n-tuples is
+called n-space and is denoted by ℝn.
+
+\subsection*{4.16.4 Subspaces of an N-vector space Vn}
+A non-empty set S, of vectors of Vn(F) ,is called a subspace of Vn(F), if
+- 
+𝜉1, 𝜉2 are any two members of S, then \xi 1 + \xi 2 is also a member of S; and
+- 
+𝜉 is a member of S, and k is a scalar then k\xi is also a member of S.
+Briefly, we may say that a set S of vectors Vn(F) is a subspace of Vn(F) it closed w.r.t. the compositions of "addition" and
+"multiplication with scalars".
+Every subspace of Vn contains the zero vector; being the product of any vector with the scalar zero.
+
+\subsection*{4.16.5 Construction of Subspaces}
+- 
+A subspace Spanned by a Set of Vectors: A subspace that arises as a set of all linear combinations of any given set of
+vectors is said to be spanned by the given set of vectors.
+- 
+Basis of a subspace: A set of vectors is said to be a basis of a subspace, if
+➢
+The subspace is spanned by the set, and
+➢
+The set is linearly independent.
+Note: If we have N vectors and they are independent then they span N-dimension space. But if they are dependent then they
+span only a subspace of N-dimension space.
+
+\subsection*{4.16.6 Orthogonality of Vectors}
+X =
+T
+- 
+Two vectors are orthogonal if each is non-zero and
+0
+X
+1
+2
+- 
+If n vectors X1, X2 …. Xn each of n dimensions is orthogonal then they are surely linearly independent and form the basis
+for n-dimension space.
+- 
+The set of the vector is orthonormal if they are orthogonal and have unit magnitude.
+
+\subsection*{4.17. Similar Matrices}
+- 
+Two matrix A and B are similar if there exist a non singular matrix P such that B = P-1AP
+- 
+Similar matrix has same eigen valves
+- 
+If A is similar to B then B is also similar to A
+- 
+If A is similar to B and B is similar to C then A is similar to C.
+
+\subsection*{4.18. Diagonalization of a matrix:}
+Finding a matrix D which is a diagonal matrix and which is similar to A is called diagonalization i.e., we wish to find a non-
+singular matrix M such that A = M-1DM where D is a diagonal matrix.
+Condition for a Matrix to be Diagonalizable
+1.
+A necessary and sufficient condition for a matrix An \times n to be diagonalizable is that the matrix must have n linearly
+independent eigen vectors.
+2.
+A sufficient (but not necessary) condition for a matrix An \times n to be diagonalizable is that the matrix must have n linearly
+independent eigen values.
+This is because if a matrix has n linearly independent eigen values then it surely has n linearly independent eigen vectors
+(although the converse of this is not true).
+❑❑❑
+
+\subsection*{5.1. Random Experiment:}
+The experiment in which the outcome is uncertain is called a Random Experiment (RE).
+Example:
+Flipping a coin, rolling a pair of dice, Picking a ball from a bag.
+
+\subsection*{5.1.1 Sample Space}
+The set contains all the possible outcomes of a random experiment. It is denoted by 'S'.
+If RE is flipping a coin, S = {Head, Tail}
+If RE is rolling a dice, S = {1,2,3,4,5,6}
+
+\subsection*{5.2. Event}
+Any subset of sample space 'S' is called an Event.
+Example:
+If RE is flipping a coin, then the occurring of a Head is an Event.
+If RE is rolling a dice, then getting an odd number is an Event.
+
+\subsection*{5.2.1 Probability of an Event:}
+If 'A' is any event with in the sample space 'S' of a Random experiment, then the probability of event 'A' is given by
+( )
+n A
+No.of outcomes favouring event 'A' to happen
+( )
+=
+=
+P A
+( )
+Total number of elements in 'S'
+n S
+Probability of getting an Even Number when a dice is rolled.
+3
+P(Even Number) =
+6 = 0.5
+S = {1,2,3,4,5,6},
+A = {2,4,6}
+Note:
+Probability can also be expressed as odds if favour and odds against an event:
+- 
+Odds is favour of an event:
+Odds in favour of an event = Number of successes : Number of failures = m: (n - m).
+- 
+Odds against an event:
+Odds against an event = Number of failures : Number of successes = (n - m) : m.
+
+\subsection*{5.2.2 Axioms Probability:}
+(i) If 'A' is any event with in the sample space 'S' of a RE, then 0 \le 𝑃(𝐴) \le 1
+
+0
+n(A)
+n(S)
+
+n(S)
+n(S)
+n(S)
+0 \le 𝑃(𝐴) \le 1
+(ii) P(S) = 1
+When a RE is conducted the experiment yields a possible outcome.
+
+\subsection*{5.2.3 Types of Events:}
+(i) Mutually Exclusive Events:
+If A, B are two events within a sample space 'S', then A & B are said to be mutually exclusive if A∩B = .
+Example:
+If 'A' is the event of getting a prime number when a dice is rolled and 'B' is the event of getting a composite
+number when a dice is rolled then
+S = {1,2,3,4,5,6}, A = {2,3,5},B = {4,6}  A  B =   P(A  B) = 0
+Fig. 5.1. Mutually exclusive event
+(ii) Mutually Exhaustive Events:
+If 'A', and 'B' are two events within a sample space 'S', then 'A' & 'B' are said to be mutually exhaustive if A  B = S
+Example:
+If 'A' is the event of getting an odd number when a dice is rolled and 'B' is the event of getting an Even
+Number, then
+   = S
+S = {1,2,3,4,5,6}
+A = {1,3,5}, B ={2,4,6}
+
+  B = S
+Fig. 5.2. Mutually exhaustive event
+(iii) Independent Events:
+Two events 'A' & 'B' within the sample space 'S' (or) within two different sample spaces 'S1' & 'S2' are said to be independent
+if P(  ) = P(A)  P(B).
+Fig. 5.3. Independent Event
+(iv) Impossible Event ():
+The event with zero probability is called an Impossible Event P() = 0.
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p051_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p051_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p052_fig_1.png}\end{center}
+
+\subsection*{5.3. Addition Theorem of Probability}
+If A, and B are two events with a sample space 'S' of a Random Experiment, then
+P(  ) = P(A) + P(B) - P(  )
+
+
+=
++
+n(A
+B)
+n(A)
+n(B)
+n(A
+B)
+-
+n(S)
+n(S)
+n(S)
+n(S)
+Fig. 5.4. Addition theorem
+
+P(A  B) = P(A) + P(B) - P(A  B)
+When A, and B are mutually exclusive events, A  B = .
+
+P(A  B) = 0
+P(  ) = P(A) + P(B)
+If E1, E2, E3,…….En are mutually exclusive events (Ei  j = ), then P(E1  E2  E3  …….  En ) = \sum
+𝑛
+- 
+𝑃(𝐸𝑖)
+𝑖=1
+= P(E1) + P(E2) + P(E3) + …… p(En)
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p052_fig_2.png}\end{center}
+
+\subsection*{5.3.1. De Morgan's Law}
+(
+)C
+C
+C
+- 
+
+=
+
+A
+B
+A
+B
+(
+)C
+C
+C
+- 
+
+=
+
+A
+B
+A
+B
+
+\subsection*{5.3.2. Union and Intersection properties}
+For any two events A and B:
+
+=
++
+-
+
+(
+)
+( )
+( )
+(
+)
+P A
+B
+P A
+P B
+P A
+B
+(a)
+c
+c
+
+= -
+
+(b) (
+) 1
+(
+)
+P A
+B
+P A
+B
+For any three events A, B and C:
+
+
+=
++
++
+-
+
+-
+
+-
+
++
+
+
+(
+)
+( )
+( )
+( )
+(
+)
+(
+)
+(
+)
+(
+)
+P A
+B
+C
+P A
+P B
+P C
+P A
+B
+P B
+C
+P C
+A
+P A
+B
+C
+(a)
+c
+c
+c
+
+
+= -
+
+
+(b) (
+) 1
+(
+)
+P A
+B
+C
+P A
+B
+C
+
+\subsection*{5.3.3 Conditional Probability:}
+The probability of the happening of event 'A' when it is known that event 'B' has already occurred is given by P(A/B)
+𝑃(𝐴/𝐵) = 𝑃(𝐴∩𝐵)
+= 𝑛(𝐴∩𝐵)
+𝑃(𝐵)
+𝑛(𝐵)
+5.3.4
+Joint Probability:
+➢
+f(x, y) is the joint probability of two RV'S x, y.
+➢
+If the two RV are Independent then
+f(x, y) = f(x) \cdot f(y)
+b d
+=
+
+
+
+
+(
+,
+)
+( , )
+P a
+x
+b c
+y
+d
+f x y dydx
+➢
+a c
+
+= 
+( )
+( , )
+f x
+f x y dy
+➢
+-
+
+= 
+( )
+( , )
+f y
+f x y dx
+➢
+-
+5.3.5
+Multiplication Theorem of Probability:
+If A, and B are two events within a sample space 'S', then P(A/B)  P(B) = P(B/A)  P(A)
+𝑃(𝐴∩𝐵)
+𝑃(𝐵) \Rightarrow 𝑃(𝐴∩𝐵) = 𝑃(𝐴/𝐵) \cdot 𝑃(𝐵) \to (1)
+P(A/B) =
+𝑃(𝐵∩𝐴)
+P(B/A) =
+𝑃(𝐴) \Rightarrow 𝑃(𝐵∩𝐴) = 𝑃(𝐵/𝐴) \cdot 𝑃(𝐴) \to (2)
+From (1) & (2)
+𝑃(𝐴/𝐵) \cdot 𝑃(𝐵) = 𝑃(𝐵/𝐴) \cdot 𝑃(𝐴)
+5.3.6
+Total Theorem of Probability:
+If E1, E2, E3,……En are 'n' mutually exclusive (𝐸𝑖∩𝐸𝑗= 𝜙; ∀𝑖\neq 𝑗) and collectively exhaustive event (E1  E2  E3
+ ……  En = S) and 'A' is any event with in the sample space 'S', then
+𝑃(𝐴) = 𝑃(𝐸1) \cdot 𝑃(𝐴/𝐸1) + 𝑃(𝐸2) \cdot 𝑃(𝐴/𝐸2)+. . . . . . +𝑃(𝐸𝑛) \cdot 𝑃(𝐴/𝐸𝑛)
+5.3.7.
+Baye's Theorem:
+If E1,E2,E3,……En are mutually exclusive (𝐸𝑖∩𝐸𝑗= 𝜙∀𝑖\neq 𝑗) and collectively exhaustive event (𝐸1 ∪𝐸2 ∪𝐸3 ∪. . . . . . .∪
+𝐸𝑛= 𝑆) and 'A' is any event with in the sample space 'S', then
+𝑃(𝐸𝑖) \cdot 𝑃(𝐴/𝐸𝑖)
+𝑃(𝐸𝑖/𝐴) =
+𝑛
+\sum
+𝑃(𝐸𝑖) \cdot 𝑃(𝐴/𝐸𝑖)
+𝑖=1
+Fig. 5.5. Baye's theorem
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p054_fig_1.png}\end{center}
+
+\subsection*{5.3.8. Use of permutation and combination}
+What is combination?
+A combination of 'n' objects taken 'r' at a time (r-combination of 'n' objects is an unordered selection of 'r' of the objects).
+Number of ways of combining of 'r' object out of 'n' objects without repetition
+!
+n
+
+=
+C
+r
+-
+(
+)! !
+n
+r r
+What is permutation?
+A combination of 'n' objects taken 'r' at a time (r-combination of 'n' objects is an ordered selection of 'r' of the objects).
+Number of ways of selection of r object out of n objects without repetition
+!
+n
+
+=
+P
+r
+-
+(
+)!
+n
+r
+Result :
+n
+n
+=
+C
+C -
+(i)
+r
+n r
+n
+n
+n
+n
+n
++
++
++
++
+=
+....
+2
+C
+C
+C
+C
+(ii)
+0
+1
+2
+n
+-
+1
+n
+n
+n
+n
++
++
++
++=
+....
+2
+C
+C
+C
+(iii)
+0
+2
+4
+-
+1
+n
+n
+n
+n
++
++
++
++=
+....
+2
+C
+C
+C
+(iv)
+1
+3
+5
+-
+1
+n
+n
+n
+n
+n
++
++
++
++
+=
+0.
+1.
+2.
+....
+.
+.2
+C
+C
+C
+n C
+n
+(v)
+0
+1
+2
+n
+Permutations with Repetition
+The number of permutations of n objects, where p objects are of one kind, q objects are of another kind and the rest, if any, are
+n
+rP
+of a different kind is
+p q .
+! !
+Combination with Repetition
+Number of combinations of 'n' distinct things taking 'r' at a time when each thing may be repeated any number of times is
+-+
+1
+n
+r
+C
+given by
+.
+r
+5.4 . STATISTICS
+Statistics \to Collection and Analysis of Data
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p055_fig_1.png}\end{center}
+
+\subsection*{5.4.1. Analysis of Ungrouped Data:}
+If x1, x2, x3, …….,xn are 'n' observations, then
+(1) The range of the data = R = max{x1, x2, …….,xn} - min{x1, x2, x3, ….., xn}
+(2) Arithmetic mean : Mean of the data is equal to sum of observaions divided by the total number of observations.
+𝑛
+\sum
+𝑥̄(𝑜𝑟)𝜇= 𝑥1 + 𝑥2+. . . . . . +𝑥𝑛
+𝑥𝑖
+𝑖=1
+= 𝑥̄ = 𝜇
+=
+𝑛
+𝑛
+(𝑛(𝑛+1)
+)
+𝑛+1
+The mean of 1st 'n' natural numbers =
+- 
+2
+2
+=
+𝑛
+𝑛2
+The mean of 1st 'n' odd numbers =
+- 
+𝑛= 𝑛
+The mean of 1st 'n' even numbers = n +1
+-
+
+\subsection*{5.4.2 Median:}
+The middle most observation of the data (𝑥1, 𝑥2, 𝑥3, . . . . . 𝑥𝑛) When the data is arranged in either ascending or descending order.
+If 𝑥1, 𝑥2, 𝑥3, 𝑥4, . . . . . . . 𝑥𝑛 are 'n' observations that are arranged in ascending/descending order then
+𝑡ℎ
+𝑛+1
+(i) Median of the Data = (
+observation, if 'n' is odd.
+2 )
+𝑡ℎ
+𝑡ℎ
+𝑛
+𝑛
+(ii) Median of the Data = Mean of (
+observations, if 'n' is even.
+2)
+& (
+2 + 1)
+
+\subsection*{5.4.3 Mode:}
+The observation with highest frequency is called mode.
+Any Data with two Modes is called \to Bimodel Data
+𝑥1+𝑥2+.......+𝑥𝑛
+If 𝑥1, 𝑥2,𝑥3, . . . . . . , 𝑥𝑛 are 'n' data points,
+𝑥̄ = 𝜇=
+𝑛
+Mean Deviation of the observation (𝑥𝑖) = 𝑑𝑖= 𝑥𝑖-𝑥̄
+Fig. 5.6. Discrete data
+Sum of derivations of all the observations = 𝛴𝑑𝑖= (𝑥1 -𝑥̄) + (𝑥2 -𝑥̄)+. . . . . .0 + (𝑥𝑛-𝑥̄)
+= 𝛴𝑑𝑖= (𝑥1 + 𝑥2+. . . . . +𝑥𝑛) -𝑛𝑥̄
+𝛴𝑑𝑖= 0
+The sum of mean deviations of all the observations is equal to zero.
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p056_fig_1.png}\end{center}
+
+\subsection*{5.4.4 Absolute Mean Deviation:}
+If x1, x2, x3,…….,xn are 'n' data points with Mean = 𝑥̄, then the absolute mean deviation of 𝑥𝑖 about 𝑥̄ is given by |𝑑𝑖| = |𝑥-𝑥̄|
+The sum of absolute mean derivations of given data is not zero.
+(𝛴|𝑑𝑖| \neq 0) \Rightarrow (|𝑥1 -𝑥̄| + |𝑥2 -𝑥̄|+. . . . . . . . +|𝑥𝑛-𝑥̄| \neq 0)
+
+\subsection*{5.4.5 Standard Deviation:}
+If x1, x2, x3,……,xn ('n' is very large), then the standard deviation of the data is given by
+Population Standard Deviation 𝜎= \sqrt{}1
+𝑛𝛴(𝑥𝑖-𝑥̄)2 , n \to size of population
+1
+(𝑛-1) 𝛴(𝑥𝑖-𝑥̄)2 , n\to size of sample
+Sample Standard derivation: 𝜎= \sqrt{}
+Generally (n > 29 \to population) (n < 29 \to sample)
+Note:
+Measures of skewness (The degree of asymmetry)
+A lack of symmetry is skewness.
+- 
+For symmetric distribution mean (M) = Median (Md) = Mode (Me)
+- 
+For negatively skewed distribution mean (M) < Median (Md) < Mode (Me)
+- 
+For positively skewed distribution Mean (M) > Median (Md) > Mode Me).
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p056_fig_2.png}\end{center}
+
+\subsection*{5.5. Random Variables}
+The variable that connects the outcome of a Random Experiment to a real number.
+Example:
+'x' is the value of the number that a dice shows when it is rolled.
+\to The RV whose value is obtained by counting, defined by PMF
+Discrete RV
+Random Variable
+\to The RV whose value is obtained by Measuring, defined by PDF
+Continuous RV
+If a data consists of 'f1' data points with value ′𝑥1′, ′𝑓2′ data points with value ′𝑥2′. . . . . . ′𝑓𝑛′ data point with value ′𝑥𝑛′ , then
+- 
+𝑛
+(i) Expectation of 'x' = 𝐸(𝑥) = \sum
+𝑥𝑖𝑃(𝑥= 𝑥𝑖)
+𝑖=1
+(ii) Variance of 'x' = 𝜎2 = 𝐸(𝑥2) -(𝐸(𝑥))2 and \sigma is the standard deviation.
+
+\subsection*{5.5.1 Probability Mass Function (PMF)}
+,
+,..... n
+x x
+x is defined such that,
+The PMF p(x) of a discrete random variable X taking values 1
+2
+
+(
+)
+0
+p x
+(i)
+i
+n
+
+=
+( )
+1
+p x
+(ii)
+i
+=
+1
+i
+=
+=
+(iii) ( )
+(
+)
+p x
+p X
+x
+i
+i
+
+\subsection*{5.5.2 Probability Density Function (PDF)}
+The pdf f(x) of a continuous random variable X is defined such that,
+f x 
+( )
+0
+(i)
+
+
+=
+(ii)
+( )
+1
+f x dx
+-
+b
+=
+
+
+(iii)
+(
+)
+( )
+P a
+X
+b
+f x dx
+a
+
+\subsection*{5.5.3 Expected Value}
+
+
+( );
+X is discrete rv
+xp x
+
+Expected value of a random variable X, E [X], is defined as, 
+
+E X
+1.
+
+
+( )
+;
+X is continuous rv
+xf x dx
+
+
+-
+Expected value of X2 is,
+2.
+
+
+2
+( );
+X is discrete rv
+x p x
+
+2
+
+= 
+[
+]
+E X
+
+2
+( )
+;
+X is continuous rv
+x f x dx
+
+
+-
+n
+Note: [
+]
+E X
+is called nth moment.
+
+\subsection*{5.5.4 Mean of Random Variable 'X'}
+= =
+[
+]
+E X
+Mean
+
+\subsection*{5.5.5 Variance of a Random Variable 'X'}
+2
+=
+-
+( )
+[(
+) ]
+X
+E X
+Var
+2
+2
+=
+-
+( )
+[
+]
+X
+E X
+Or, Var
+
+\subsection*{5.5.6 Properties of Expectation}
+(i) E[c] = c, c is a constant.
+(ii) E[ax] = aE[X]
+(iii) E(aX + b) = aE(X) + b
+(iv) If X and Y are random variable E[X  Y] = E(x)  E(Y).
+(v) If X and Y are random variables E(X. Y) = E(X). E(Y / X).
+(vi) If X and Y independent random variables E(X. Y) = E(X). E (Y).
+
+\subsection*{5.5.7 Properties of Variance}
+(i) Var[C] = 0, C is constant.
+(ii) Var (aX) = a2V(X) where X is random variable and 'a' constant.
+Var(-X) = (-1)2 Var(X) = Var(X) Variance is always positive.
+(iii) Var(ax + b) = a2 Var(X) + 0
+(iv) If X and Y are independent random variables.
+Var(X + Y) = Var(X) + Var(Y)
+Var(X - Y) = Var(X) + Var(Y)
+(v) Var(ax + by) = a2 v(x) + b2 v(y) + 2ab Cov (x, y)
+(vi) Cov (x, y) = E(x, y) - E(x) E(y)
+(vii) For independent random variables Cov(x, y) = 0
+
+\subsection*{5.5.8 Continuous RV}
+The value of the Random Variable is obtained by Measuring.
+
+\subsection*{5.6. Probability Distribution Function (PDF)}
+A continuous & differentiable function P(x) is said to be a probability distribution/density function of a continuous random
+𝑏
+variable 'x' if 𝑃(𝑎\le 𝑥\le 𝑏) = \int 𝑃(𝑥)𝑑𝑥
+𝑎
+
+\subsection*{5.6.1 Mean (or) Expectation}
+\infty
+If P(x) is a probability distribution/density function of a continuous Random Variable 'x' then the Mean of 'x' = E(x) = \int
+𝑥\cdot
+-\infty
+𝑃(𝑥)𝑑𝑥
+
+\subsection*{5.6.2 Median}
+The value of 'x' for which the total probability is exactly divided into two equal halves is called Median.
+
+\subsection*{5.6.3 Mode}
+The valueof 'x' at which P(x) is maximum is called mode.
+
+\subsection*{5.6.4 Variance}
+= 𝜎2 = 𝐸(𝑥2) -(𝐸(𝑥))2
+)
+(
+2
+
+
+( )
+( )
+
+
+
+=
+
+-
+
+
+2
+2x
+P x dx
+x P x dx
+-
+-
+Fig. 5.7. Continuous random variables
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p059_fig_1.png}\end{center}
+
+\subsection*{5.7. Continous RV distributions}
+(1) Gaussian/Normal Distributon:
+If 'x' is a continuous Random variable with mean '' and standard deviation '', then the probability distribution/density
+function of normally distributed variable 'x' is given by
+Mean = Median = Mode = 
+𝑃(𝜇-𝜎\le 𝑥\le 𝜇+ 𝜎) = 0.6828
+𝑃(𝜇-2𝜎\le 𝑥\le 𝜇+ 2𝜎) = 0.9544
+𝑃(𝜇-3𝜎\le 𝑥\le 𝜇+ 3𝜎) = 0.9973
+-(𝑥-𝜇)2
+1
+2𝜎2
+𝑃(𝑥) =
+. 𝑒
+𝜎\cdot \sqrt{}2𝜋
+(2) Standard Normal Distribution:
+-𝑧2
+𝑥-𝜇
+1
+2
+Assuming 𝑧=
+𝜎; 𝜇= 0; 𝜎= 1, 𝑃(𝑧) =
+\sqrt{}2𝜋\cdot 𝑒
+𝑃(-1 \le 𝑧\le 1) = 0.6828
+𝑃(-2 \le 𝑧\le 2) = 0.9544
+𝑃(-3 \le 𝑧\le 3) = 0.9973
+Note:
+1.
+The normal distribution curve is bell shaped curve
+2.
+The points of infelection of the normal distribution curve are at 𝑥= 𝜇+ 𝜎 𝑎𝑛𝑑 𝑥= 𝜇-𝜎.
+3.
+The cumulative function graph is of 'S' Shape.
+4.
+For a given normal distribution, Mean = median = Mode
+(3) Uniform Distribution:
+If 'x' is a uniformly distrbuted random variable such that 𝑎\le 𝑥\le 𝑏 then the Pdf is given by
+1
+(𝑏-𝑎)
+𝑃(𝑥) =
+𝑏
+𝑏
+𝑏
+1
+1
+Mean = \int 𝑥\cdot 𝑃(𝑥)𝑑𝑥=
+\int 𝑥\cdot
+𝑏-𝑎𝑑𝑥=
+\int 𝑥\cdot 𝑑𝑥
+𝑎
+𝑎
+𝑎
+(𝑏-𝑎)
++
+
+=
+b
+a
+Mean
+
+
+2
+
+
+(𝑏-𝑎)2
+ 𝑉𝑎𝑟𝑖𝑎𝑛𝑐𝑒= 𝜎2 =
+12
+(𝑏-𝑎)
+Std. deviation = 𝜎=
+\sqrt{}12
+Fig. 5.9. Uniform Distribution
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p059_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p060_fig_1.png}\end{center}
+
+\subsection*{5.7.1 Properties of Mean and Variance:}
+𝐸(𝑎𝑥+ 𝑏𝑦) = 𝑎\cdot 𝐸(𝑥) + 𝑏\cdot 𝐸(𝑦)
+𝑉(𝑎𝑥+ 𝑏𝑦) = 𝑎2 \cdot 𝑉(𝑥) + 𝑏2 \cdot 𝑉(𝑦) -2𝑎𝑏𝐶𝑂𝑉(𝑥, 𝑦)
+where 𝐶𝑂𝑉(𝑥, 𝑦) = 𝐸(𝑥𝑦) -𝐸(𝑥) \cdot 𝐸(𝑦)
+If x,y are indpendent random variables, then 𝐸(𝑥𝑦) = 𝐸(𝑥) \cdot 𝐸(𝑦) \Rightarrow 𝐶𝑂𝑉(𝑥, 𝑦) = 0
+(1) Exponential Dirtibution:
+1
+If 'x' is a continous random variable with mean as
+𝜆 then the exponential distribution of 'x' is
+given by the function
+𝑓(𝑥) = {𝜆\cdot 𝑒-𝜆𝑥
+; 𝑥\ge 0
+: 𝑜𝑡ℎ𝑒𝑟𝑤𝑖𝑠𝑒
+0
+1
+Mean =
+𝜆
+Fig. 5.10. Exponential distribution
+1
+𝜎2 =
+𝜆2
+1
+Mean = Standard Deviation =
+𝜆
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p061_fig_1.png}\end{center}
+
+\subsection*{5.8. Discrete Random Variable Distributions}
+If a Random experiment has only two Possible outcomes, (one is Success & other is failure) and the Probability of Success
+doesn't depend on time, then the probability of occuring of exactly 'r-successes' in 'n-trials' is given by
+𝑃(𝑋= 𝑟) =𝑛𝐶𝑟\cdot 𝑃𝑟\cdot 𝑞𝑛-𝑟
+Where, P \to Probability of Success,
+q \to Probability of Failure
+p + q = 1
+=
+npq
+Mean = np,Variance = npq = 2, standard deviation =
+
+\subsection*{5.8.1 Poisson Distribution:}
+If a random experiment has only two possible outcomes, and the average number of successes in a given time 't' is , then the
+probability that exactly 'r' successes occur within the same time 't' given by
+𝑒-𝜆\cdot 𝜆𝑟
+𝑃(𝑥= 𝑟)
+𝑟!
+Mean = .
+Mean = Variance = 𝜆
+\Rightarrow 𝜎= \sqrt{}𝜆
+❑❑❑
+A number of the form z = x + iy where x, y  R is called a complex number.
+x is called real part of z, x = Re(z)
+y is called imaginary part of z, y = Im(z)
+
+\subsection*{6.1. Modulus - Amplitude form of a Complex Number}
+Every Complex number z = x + iy can be written as z = r.ei where
+2
+2
++
+x
+y
+r =
+is called the modulus of the complex number and
+-
+y
+1
+tan
+
+
+=
+is called the amplitude (or) argument of the complex number.
+
+x
+ei =
+cos  + i.sin  and
+e-i =
+cos  - i.sin 
+6.2 . Arithmetic Operations with Complex Numbers
+If z1 = x1 + iy1 and z2 = x2 + iy2 are two complex numbers then
+(i) z1 \pm z2 = (x1 \pm x2) + i(y1 \pm y2)
+(ii) z1  z2 = (x1 x2 - y1 y2) + i(x1y2 + x2y1)
++
++
+-
+z
+(
+)
+(
+)
+x x
+y y
+i x y
+x y
+1
+1 2
+1 2
+2 1
+1 2
+(iii)
+z =
+2
+2
++
+x
+y
+2
+2
+2
+(iv) |z1 + z2|  |z1| + |z2|
+-
+|
+| |
+|
+z
+z
+(v) |z1 - z2| 
+1
+2
+(vi) |z1 + z2|2 + |z1 - z2|2 = 2(|z1|2 + |z2|2)
+If r1, 1 are the modulus and angle of a complex number z1 and r2, 2 are the modulus and angle of a complex number z2
+respectively, then
+(i) The modulus of z1  z2 is r1  r2 and the angle of z1  z2 is 1 + 2
+z
+r
+z
+1
+z is 1
+1
+z is 1 - 2.
+(ii) The modulus of
+r and the angle of
+2
+2
+2
+If z = x + iy is a complex number, then the conjugate of the complex number is given by z* (or) z = x - iy.
+*
+*
++
+-
+z
+z
+z
+z
+Re(z) =
+and
+Img(z)
+=
+2
+2
+i
+z  z* =
+|z|2
+- 
+nth root of unity :
+( )
+1/
+n
+Z =
+
+2
+j
+k
+1
+=
+We write
+1
+e
+.... n-
+2
+3
+1
+
+
+
+1, ,
+,
+2 /
+i
+n
+=
+Thus we get nth root of unity equal to
+. Here
+e
+Properties :
+nth root of unity form a GP
+1.
+2.
+Sum of all nth root of unity = 0
+3. Product of all nth root of unity is (-1)n-1
+4. nth root of unity lie on circle of unit radius
+loge of a complex number
+
+
+j
+i
+=
+=
+=
++ 
+,log ( )
+log (
+)
+log
+.
+z
+re
+z
+re
+r
+i
+If z = x + iy, to find log ( )
+e z we write z in polar form so
+e
+e
+e
+=+
+
+2n
+Since angle
+=
++ +
+
+So log( )
+log
+(
+2
+)
+z
+r
+i
+n
+e
+
+\subsection*{6.3. De-moivre's Theorem}
+For any complex number x and any integer n,
+(r(cos  + i sin ))n = rn(cos(n) + i sin (n))
+The cube roots of unity when plotted on an argand plane form an equilateral triangle.
+
+\subsection*{6.4. Standard Complex Functions}
+If z = x + iy is a complex number, then
+-
+1 ln(
+y
+2
+2
+1
+
++
++ 
+)
+tan
+x
+y
+i
+
+(i) ln z =
+
+2
+x
+(ii) exp (z) = ex  (cos y + i sin y)
+
+\subsection*{6.5. Periodic function}
+A complex function f(z) is a periodic function if there exists a complex number 'k' such that f(z) = f(z + k)
+Example: The function f(z) = ez is a periodic function with period 2i.
+6.5.1
+Analytic Functions
+A function f(z) is said to be analytic at a point z = z0 if the fucntion f(z) is differentiable at the pount z = z0 and also at every
+point in the neighbourhood of z0.
+The mathematical conditions for a function f(z) = u(x, y) + i.v(x, y) to be analytic at a point z0 = x0 + i y0 is
+
+
+
+
+u
+u
+v
+v
+,
+,
+,
+(i)
+ are continuous and differentiable at (x0, y0)
+
+
+
+x
+y
+x
+y
+
+
+
+
+u
+v
+u
+v
+=
+= -
+and
+(ii)
+. These set of equations are called Cauchy - Riemann (C-R) Equations .
+
+
+
+x
+y
+y
+x
+Note:
+If the function f(z) = u(x, y) + i.v(x, y) is analytic then
+(i) Both u(x, y) and v(x, y) satisfy laplace equation.
+2
+2
+
+
+u
+u
++
+i.e.
+=
+0
+2
+2
+
+
+x
+y
+2
+2
+
+
+v
+v
++
+and
+=
+0
+2
+2
+
+
+x
+y
+(ii) The family of curves u(x, y) = c1 and v(x, y) = c2 are orthogonal to each other.
+Cauchy - Riemann Equations in polar form for the function f(z) = u(x, y) + i.v(x, y) are given by
+
+
+
+
+ = 1
+v
+v
+u
+ and u
+-
+r
+ =
+r
+r
+r
+
+\subsection*{6.6. Complex Integration}
+If f(z) = u + iv is continuous and differentiable at every point along a path 'C' , then the evaluation of f(z) along the pathe 'C'
+is given by
+
+
+
+
++
++
+=
+-
++
++
+( )
+c f z dz
+(
+) (
+)
+(
+)
+(
+)
+u
+iv
+dx
+idy
+u dx
+v dy
+i
+u dy
+v dx
+=
+c
+c
+c
+z
+
+2
+( )
+f z dz
+Note:
+If the function f(z) is analytic, then the integral
+is independent of the path connecting the complex
+z
+1
+numbers z1 and z2.
+6.6.1
+Cauchy Integral Theorem:
+
+( )
+C f z dz
+If the function f(z) is analytic at everypoint with in a closed path 'C' then
+= 0.
+Parametric integration of complex function:
+Consider a contour C parameterized by z(t) = x(t) + iy(t) for a  t  b. We defined the integral of the complex function along C
+to be the complex number
+b
+
+
+=
+( )
+( ( )) '( )
+f z dz
+f z t z t dt
+.
+C
+a
+b
+
+( )
+a F z dz
+Note : If F(z) is an analytic function then the integration
+is independent of path followed to move from point a to b
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p064_fig_1.png}\end{center}
+
+\subsection*{6.7. Taylor Series and Laurentz Series}
+(i) Taylor series: If the function f(z) is analytic at every point with in a circle with centre at z = z0, then for any point z with
+
+
+)n
+
+-
+f(z) =
+(
+a
+z
+z
+0
+n
+=
+0
+n
+
+
+1
+( )
+f z
+
+dz
+Where
+an
+=
+
+
+C
++
+
+1
+n
+
+
+2
+i
+-
+(
+)
+z
+z
+0
+(ii) Laurentz Series: If the function f(z) is analytic at every point with in a region bounded by two concetric circles C and C1
+with radii r, r1 respectively (r > r1) with centre at z = z0, then for any point z with in the region,
+
+
+
+
+-
+n
+n
+
+-
++
+
+-
+f(z) =
+(
+)
+(
+)
+a
+z
+z
+b
+z
+z
+0
+0
+n
+n
+=
+=
+0
+1
+n
+n
+
+
+1
+( )
+f z
+
+dz
+where
+an
+=
+
+
++
+
+1
+)n
+
+
+2
+i
+-
+C
+(
+z
+z
+0
+
+
+1
+( )
+f z
+
+dz
+and
+bn
+=
+
+
+-+
+
+1
+) n
+
+
+2
+i
+-
+C
+(
+z
+z
+0
+Note: All the formulaes above for the cyclic integrals are for counter clockwise case by default, if the questions are asked
+for clockwise case, the answer evaluted using above formulaes should be written with sign change.
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p065_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p065_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p065_fig_7.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p065_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p065_fig_5.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p065_fig_8.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p065_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p065_fig_6.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p065_fig_9.png}\end{center}
+
+\subsection*{6.8.1. Cauchy Residue Theorem:}
+If f(z) is analytic in closed curve C except at a finite number of singular points within C,
+
+
+=
+
+( )
+2
+(Sum of the residue at the singular points within )
+f z dz
+i
+C
+then
+C
+Note:
+In above formula the Contour is anti-clockwise. If the Contour is clockwise then we put a -ve sign in RHS of
+above equation.
+Applying Cauchy theorem we have
+=
++
++
++
+= 
++
++
++
+( )
+( )
+( )
+....
+( )
+2 [Res[ ( )] Res[ (
+)] .... Res[ (
+)]]
+f z dz
+f z dz
+f z dz
+f z dz
+i
+f a
+f a
+f a
+1
+2
+n
+
+
+
+
+C
+C
+C
+C
+1
+2
+n
+6.8.2
+Methods of Evaluating Residues
+=
+-
+If f(z) has a simple pole at z = 0 then Res[ ( )]
+lim(
+) ( )
+f a
+z
+a f z
+- 
+\to
+z
+a
+
+( )
+z
+=
+- 
+where \Psi (z) = (z - a) f(z), f(a) \neq 0
+If
+( )
+f z
+
+( )
+z
+
+( )
+a
+=
+Res
+( )
+f a
+
+
+( )
+a
+
+
+-
+1
+n
+1
+d
+=
+-
+n
+( )
+[(
+)
+( )]
+f a
+z
+a
+f z
+
+
+- 
+If f(z) has a pole of order n at z = a, then Res
+-
+-
+1
+n
+(
+1)!
+n
+dz
+
+
+=
+Z a
+
+\subsection*{6.9.1. Type of Singularities}
+- 
+Removable singularity: A removable singularity is a singular point z0 of a function f(z) for which it is possible to assign
+a complex number in such a way that f(z) becomes analytic. A more precise way of defining a removable singularity is as
+a singularity z0 of a function f(z) about which the function f(z) is bounded. For example, the point
+x0 = 0 is a removable singularity in the sin c function sin c(x) = sin x/x, since this function satisfies sin c(0) = 1.
+- 
+Isolated singularity: A point a in the domain D of function f(z) is said to be a point of isolated singularity, if f(z) is
+analytic at each point in some neighbourhood |z - a| < R of a, except not being analytic at a.
+Pole: Pole is another kind of singularity defined as if there exist a positive integer m such that z \to a(z - a)m f(z) \neq 0, then
+- 
+z = a is called a pole of order m.
+f(z) = 1/(z - 5)3, then
+For example, let
+1
+\to
+-
+= 
+3
+5(
+z
+z
+5)
+1
+0
+-
+3
+(
+5)
+z
+- 
+Isolated Essential Singularity: The definition of isolated essential singularity is, if their does not exist a finite value m
+such that z \to (z - a)m f(z) = k, where k is a non-zero finite constant. The point z = a is called an isolated essential singularity.
+For example, let f(z) = sin[1/(z - a)] where sin[1/(z - a)] = 1/(z - a) - 1/(z - a)3 3! + 1/(z - a)55!-….
+Here the function has infinite terms in negative power of (z - a), so it is not possible to find a finite value of m.
+❑❑❑
+For more questions, kindly visit the library section: Link for web: https://smart.link/sdfez8ejd80if
+PW Mobile APP: https://smart.link/7wwosivoicgd4
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p066_fig_3.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p066_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p066_fig_2.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p066_fig_1.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/engineering-mathematics/p066_fig_5.png}\end{center}
+\end{document}
