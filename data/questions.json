@@ -119448,7 +119448,9 @@
     ],
     "topics": [
       "Logic Families and Semiconductor Memories"
-    ]
+    ],
+    "answer": "A",
+    "solution_latex": "In the given CMOS circuit:\n• The **pull-up network** consists of two PMOS transistors connected in **series** with gate inputs $A$ and $B$. Thus, $Y = 1$ only when both $A = 0$ and $B = 0$.\n• The **pull-down network** consists of two NMOS transistors connected in **parallel** with gate inputs $A$ and $B$. Thus, $Y = 0$ whenever $A = 1$ or $B = 1$.\n\nTherefore, $Y = \\overline{A + B}$, which is a **NOR** gate.\nHence, the correct option is **(A)**."
   },
   {
     "uid": "digital-electronics_logic-families-and-semiconductor-memories_Q7.21.1",
