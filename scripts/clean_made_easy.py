@@ -31,9 +31,9 @@ def clean_me_text(s: str) -> str:
         )
         s = re.sub(r"\\textsubscript\{([^{}]*)\}", lambda m: f"$_{{{m.group(1).strip()}}}$", s)
         s = re.sub(r"\\textsuperscript\{([^{}]*)\}", lambda m: f"$^{{{m.group(1).strip()}}}$", s)
-        s = re.sub(r"\\textit\{([^{}]*)\}", lambda m: m.group(1).strip() if "$" in m.group(1) else f"${m.group(1).strip()}$", s)
-        s = re.sub(r"\\textbf\{([^{}]*)\}", lambda m: m.group(1), s)
-        s = re.sub(r"\\underline\{([^{}]*)\}", lambda m: m.group(1), s)
+        s = re.sub(r"\\textit\{((?:[^{}]|\{[^{}]*\})*)\}", lambda m: m.group(1).strip() if "$" in m.group(1) else f"${m.group(1).strip()}$", s)
+        s = re.sub(r"\\textbf\{((?:[^{}]|\{[^{}]*\})*)\}", lambda m: m.group(1), s)
+        s = re.sub(r"\\underline\{((?:[^{}]|\{[^{}]*\})*)\}", lambda m: m.group(1), s)
     # Merge adjacent $y$$_{n}$ or $y _{n}$ -> $y_{n}$
     s = re.sub(r"\$\s*\$([_^])", r"\1", s)
     s = re.sub(r"\$\s+([_^])", r"\1", s)
