@@ -19,7 +19,9 @@ function preprocessLatex(raw: string): string {
   return raw
     .replace(/\\begin\{center\}/g, "")
     .replace(/\\end\{center\}/g, "")
-    .replace(/\\raisebox\{[^}]*\}\{(\\includegraphics(?:\[[^\]]*\])?\{[^}]+\})\}/g, "$1");
+    .replace(/\\raisebox\{[^}]*\}\{(\\includegraphics(?:\[[^\]]*\])?\{[^}]+\})\}/g, "$1")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
 }
 
 function tokenizeLatex(input: string): Segment[] {
