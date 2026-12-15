@@ -923,7 +923,7 @@ export function TestSolver({
                   className="flex cursor-pointer items-center gap-2 bg-black px-5 py-2.5 text-sm font-semibold text-white hover:bg-neutral-800 disabled:opacity-40"
                 >
                   <Play className="h-4 w-4" />
-                  Start Timed Test
+                  {runMode === "practice" ? "Start Practice Test" : "Start Timed Test"}
                 </button>
               </div>
             </section>
@@ -1039,7 +1039,7 @@ export function TestSolver({
                 </div>
               ) : (
                 <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                  {curQ.options.map((opt) => {
+                  {curQ.options.map((opt, idx) => {
                     const curVal = responses[curQ.uid]?.response ?? "";
                     const selected =
                       curQ.type === "MSQ"
@@ -1047,7 +1047,7 @@ export function TestSolver({
                         : curVal === opt.label;
                     return (
                       <button
-                        key={opt.label}
+                        key={`${opt.label}-${idx}`}
                         type="button"
                         onClick={() =>
                           curQ.type === "MSQ"

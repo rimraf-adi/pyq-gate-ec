@@ -480,9 +480,9 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
 
         {q.options && q.options.length > 0 && (
           <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-            {q.options.map((opt) => (
+            {q.options.map((opt, idx) => (
               <div
-                key={opt.label}
+                key={`${opt.label}-${idx}`}
                 className="flex items-start gap-2 border border-neutral-200 bg-neutral-50/50 px-3 py-2 text-sm"
               >
                 <span className="mt-0.5 font-mono font-bold text-black">{opt.label}.</span>

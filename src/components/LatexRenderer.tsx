@@ -87,7 +87,9 @@ export function LatexRenderer({ content, className = "" }: LatexRendererProps) {
             .replace(/\\&/g, "&")
             .replace(/\\#/g, "#")
             .replace(/\\\{/g, "{")
-            .replace(/\\\}/g, "}");
+            .replace(/\\\}/g, "}")
+            .replace(/``/g, "“")
+            .replace(/''/g, "”");
           return <React.Fragment key={i}>{plain}</React.Fragment>;
         }
         if (seg.type === "image") {
