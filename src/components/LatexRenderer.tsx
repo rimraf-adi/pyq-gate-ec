@@ -74,6 +74,31 @@ function renderKatex(math: string, displayMode: boolean): string {
   }
 }
 
+function renderPlainWithFormatting(plain: string, keyPrefix: number): React.ReactNode {
+  if (!plain.includes("**") && !plain.includes("`")) return plain;
+  const parts = plain.split(/(\*\*[^*\n]+\*\*|`[^`\n]+`)/g);
+  return parts.map((part, idx) => {
+    if (part.startsWith("**") && part.endsWith("**") && part.length > 4) {
+      return (
+        <strong key={`${keyPrefix}-b-${idx}`} className="font-semibold text-black">
+          {part.slice(2, -2)}
+        </strong>
+      );
+    }
+    if (part.startsWith("`") && part.endsWith("`") && part.length > 2) {
+      return (
+        <code
+          key={`${keyPrefix}-c-${idx}`}
+          className="bg-neutral-100 px-1 py-0.5 font-mono text-[0.9em] text-black"
+        >
+          {part.slice(1, -1)}
+        </code>
+      );
+    }
+    return <React.Fragment key={`${keyPrefix}-t-${idx}`}>{part}</React.Fragment>;
+  });
+}
+
 export function LatexRenderer({ content, className = "" }: LatexRendererProps) {
   const segments = useMemo(() => tokenizeLatex(content || ""), [content]);
 
@@ -90,7 +115,7 @@ export function LatexRenderer({ content, className = "" }: LatexRendererProps) {
             .replace(/\\\}/g, "}")
             .replace(/``/g, "“")
             .replace(/''/g, "”");
-          return <React.Fragment key={i}>{plain}</React.Fragment>;
+          return <React.Fragment key={i}>{renderPlainWithFormatting(plain, i)}</React.Fragment>;
         }
         if (seg.type === "image") {
           if (seg.inline) {
