@@ -43,6 +43,40 @@ function normalizeMadeEasySubject(raw: string): string {
   return SUBJECT_NORM[raw.trim().toLowerCase()] ?? "Other";
 }
 
+const FLT_TOPIC_RULES: Array<[RegExp, string, string]> = [
+  [/\b(thevenin|norton|kcl|kvl|two-port|resonance|rlc|phasor|inductor|capacitor|resistor)\b/i, "Network Theory", "Circuit Analysis"],
+  [/\b(bode|nyquist|routh|root locus|transfer function|state space|pid|gain margin|phase margin|control)\b/i, "Control Systems", "Control Systems"],
+  [/\b(op-?amp|bjt|mosfet|diode|zener|oscillator|amplifier|rectifier|cmos)\b/i, "Analog Electronics", "Analog Circuits"],
+  [/\b(flip-?flop|counter|k-?map|boolean|multiplexer|mux|register|logic gate|adder|verilog)\b/i, "Digital Electronics", "Digital Logic"],
+  [/\b(fermi|semiconductor|pn junction|drift|diffusion|depletion|carrier|hall effect|bandgap)\b/i, "Electronic Devices and Circuits", "Semiconductor Physics"],
+  [/\b(fourier|laplace|z-transform|lti|impulse response|convolution|nyquist rate|sampling)\b/i, "Signals and Systems", "Signals & Transforms"],
+  [/\b(maxwell|waveguide|transmission line|smith chart|antenna|poynting|dipole|dielectric|magnetic)\b/i, "Electromagnetic Fields and Transmission Lines", "EMFT & Transmission Lines"],
+  [/\b(bpsk|qpsk|pcm|fm|am|entropy|channel capacity|snr|ber|psd|autocorrelation|modulat)\b/i, "Communications", "Communication Systems"],
+  [/\b(eigen|matrix|determinant|integral|differential equation|probability|taylor|vector|complex)\b/i, "Engineering Mathematics", "Engineering Mathematics"],
+];
+
+function inferFltMeta(q: PyqQuestion): { subject: string; chapter: string; topics: string[] } {
+  const txt = `${q.question_latex} ${(q.options ?? []).map((o) => o.text).join(" ")}`;
+  const matchedTopics: string[] = [];
+  let matchedSubj = "";
+  for (const [pat, subj, tag] of FLT_TOPIC_RULES) {
+    if (pat.test(txt)) {
+      if (!matchedSubj) matchedSubj = subj;
+      if (!matchedTopics.includes(tag)) matchedTopics.push(tag);
+    }
+    if (matchedTopics.length >= 3) break;
+  }
+  if (!matchedSubj) {
+    matchedSubj = "General Aptitude";
+    matchedTopics.push("General Aptitude");
+  }
+  return {
+    subject: matchedSubj,
+    chapter: `Made Easy FLT — ${matchedSubj}`,
+    topics: [...matchedTopics, "Made Easy FLT"],
+  };
+}
+
 export default async function HomePage() {
   const [pyqs, madeEasyTests, profilesState, cookieStore] = await Promise.all([
     readJson<PyqQuestion[]>("data/questions.json", []),
@@ -51,10 +85,11 @@ export default async function HomePage() {
     cookies(),
   ]);
 
-  // Only include Subjectwise & Topicwise Made Easy tests in Explore Archive (FLTs stay in /test only)
-  const madeEasyQs = madeEasyTests
-    .filter((t) => t.category === "Subjectwise" || t.category === "Topicwise")
-    .flatMap((t) => {
+  // Include all Made Easy tests in Explore Archive:
+  // Subjectwise & Topicwise map to their test subject; FLTs infer subject & topicwise tags (no FLT test-name clutter)
+  const madeEasyQs = madeEasyTests.flatMap((t) => {
+    const isSubjOrTopic = t.category === "Subjectwise" || t.category === "Topicwise";
+    if (isSubjOrTopic) {
       const rawSubj = t.subjects.find((s) => s !== "Technical (Core)") ?? t.subjects[0] ?? "Other";
       const mappedSubj = normalizeMadeEasySubject(rawSubj);
       const chapterLabel = `Made Easy ${t.category} — ${mappedSubj}`;
@@ -64,7 +99,17 @@ export default async function HomePage() {
         chapter: chapterLabel,
         topics: [t.category, mappedSubj, `Made Easy ${t.year === "gate_2026" ? "2026" : "2025"}`],
       }));
+    }
+    return t.questions.map((q) => {
+      const meta = inferFltMeta(q);
+      return {
+        ...q,
+        subject: meta.subject,
+        chapter: meta.chapter,
+        topics: meta.topics,
+      };
     });
+  });
 
   const questions = [...pyqs, ...madeEasyQs];
   const cookiePid = cookieStore.get("gate_ec_profile")?.value;
