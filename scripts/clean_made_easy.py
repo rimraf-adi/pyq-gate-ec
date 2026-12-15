@@ -37,6 +37,29 @@ def clean_me_text(s: str) -> str:
     # Merge adjacent $y$$_{n}$ or $y _{n}$ -> $y_{n}$
     s = re.sub(r"\$\s*\$([_^])", r"\1", s)
     s = re.sub(r"\$\s+([_^])", r"\1", s)
+    # Strip any inner $ inside _{...} or ^{...} (e.g. $V_{$ GS $1}$ or $e^{$ j$$\omega $ t}$)
+    for _ in range(4):
+        s = re.sub(
+            r"([_^])\{([^{}]*\$[^{}]*)\}",
+            lambda m: f"{m.group(1)}{{{m.group(2).replace('$', '').strip()}}}",
+            s,
+        )
+    # Merge consecutive superscripts/subscripts like ^{--}^{4}^{t} -> ^{-4t}
+    for _ in range(4):
+        s = re.sub(
+            r"\^\{([^{}]*)\}\s*\^\{([^{}]*)\}",
+            lambda m: f"^{{{m.group(1).replace('--', '-')}{m.group(2)}}}",
+            s,
+        )
+        s = re.sub(
+            r"_\{([^{}]*)\}\s*_\{([^{}]*)\}",
+            lambda m: f"_{{{m.group(1)}{m.group(2)}}}",
+            s,
+        )
+    # Fix `$\omega$' -> $\omega$ and `f$$' -> $f$
+    s = re.sub(r"`(\$[^$]+\$)'", r"\1", s)
+    s = s.replace("`f$$'", "$f$")
+    s = re.sub(r"\\times([A-Za-z])", r"\\times \1", s)
     # Ensure spaces around $...$ when adjacent to word chars
     s = re.sub(r"([A-Za-z0-9])(\$[^$]+\$)", r"\1 \2", s)
     s = re.sub(r"(\$[^$]+\$)([A-Za-z0-9])", r"\1 \2", s)

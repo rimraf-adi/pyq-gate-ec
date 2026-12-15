@@ -124,6 +124,11 @@ def fix_split_dollars_in_braces(s: str) -> str:
 
 def unwrap_prose_math(m: re.Match) -> str:
     inner = m.group(1)
+    # Unwrap fill-in-the-blank prose (e.g. "$ In this sentence, 'lemons' is ________.$" or "$ seen from b-b' is _____.$")
+    if re.search(r"_{2,}", inner) and not re.search(r"[\\=<>+*/^{}|]", inner):
+        words = re.findall(r"\b[A-Za-z]{2,}\b", inner)
+        if len(words) >= 2:
+            return inner.strip()
     # Keep if it contains real math syntax/operators
     if re.search(r"[\\=<>+\-*/^_{}|]", inner):
         return m.group(0)
@@ -132,6 +137,76 @@ def unwrap_prose_math(m: re.Match) -> str:
     if len(words) >= 2:
         return inner.strip()
     return m.group(0)
+
+
+_TOK = r"(?:\{(?:[^{}]|\{[^{}]*\})*\}|[A-Za-z0-9\\]+)"
+
+
+def sanitize_math_block(math: str) -> str:
+    # Remove stray $ inside $$...$$
+    math = math.replace("$", "")
+    # Escape bare # and % in math mode
+    math = re.sub(r"(?<!\\)#", r"\\#", math)
+    math = re.sub(r"(?<!\\)%", r"\\%", math)
+    # Normalize mangled underscores like \text{\_{\\\\\\}_} or \_{\\\\\\}_ inside math to clean blank
+    math = re.sub(r"\\text\{[\\_{}]*_[\\_{}]*\}", r"\\underline{\\hspace{2em}}", math)
+    math = re.sub(r"\\+_[\\_{}]*_", r"\\underline{\\hspace{2em}}", math)
+    math = re.sub(r"\\+_", r"\\_", math)
+    math = re.sub(r"(?<!\\)_{2,}", lambda m: r"\_" * len(m.group(0)), math)
+    # Fix \frac or \overline trapped at end of _{...} / ^{...}
+    math = re.sub(r"([_^]\{[^{}]*)\\frac\}", r"\1}\\frac", math)
+    math = re.sub(r"([_^]\{[^{}]*)\\overline\}\{([^{}]*)\}", r"\1}\\overline{\2}", math)
+    math = re.sub(r"\\frac(?=_)", "", math)
+    # Fix trailing 1-arg \frac{...} missing denominator
+    math = re.sub(r"\\frac(\{[^{}]*\})\s*$", r"\\frac\1{}", math)
+    # Replace PUA arrow shaft glyph
+    math = math.replace("y", r"\downarrow ").replace("", "|")
+    # Fix \h -> h
+    math = re.sub(r"\\h(?![a-zA-Z])", "h", math)
+    # Fix \sqrt_ -> \sqrt{}_
+    math = re.sub(r"\\sqrt(?=_)", r"\\sqrt{}", math)
+    # Merge double subscripts / superscripts caused by PDF span splitting
+    for _ in range(3):
+        math = re.sub(
+            rf"_({_TOK})(\s*\^{_TOK})?\s*_({_TOK})",
+            lambda m: f"_{{{m.group(1).strip('{}')}{m.group(3).strip('{}')}}}{m.group(2) or ''}",
+            math,
+        )
+        math = re.sub(
+            rf"\^({_TOK})(\s*_{_TOK})?\s*\^({_TOK})",
+            lambda m: f"^{{{m.group(1).strip('{}')}{m.group(3).strip('{}')}}}{m.group(2) or ''}",
+            math,
+        )
+    # Fix \sqrt followed by EOF or space without {}
+    math = re.sub(r"\\sqrt\s*$", r"\\sqrt{}", math)
+    math = re.sub(r"\\sqrt\s+(?=[^\{\[\w])", r"\\sqrt{} ", math)
+    # Close unclosed \sqrt[... without ]
+    if "\\sqrt[" in math and "]" not in math.split("\\sqrt[", 1)[1]:
+        math = math.replace("\\sqrt[", "\\sqrt{") + "}"
+    # Balance { and } inside this math block (ignoring \{ and \})
+    depth = 0
+    out = []
+    i = 0
+    while i < len(math):
+        ch = math[i]
+        if ch == "\\" and i + 1 < len(math):
+            out.append(ch)
+            out.append(math[i + 1])
+            i += 2
+            continue
+        if ch == "{":
+            depth += 1
+            out.append(ch)
+        elif ch == "}":
+            if depth > 0:
+                depth -= 1
+                out.append(ch)
+        else:
+            out.append(ch)
+        i += 1
+    if depth > 0:
+        out.append("}" * depth)
+    return "".join(out)
 
 
 def clean_latex_str(s: str) -> str:
@@ -148,12 +223,26 @@ def clean_latex_str(s: str) -> str:
         ("", r"\{"), ("", "|"), ("", r"\{"), ("", r"\}"),
     ]:
         s = s.replace(g, rep)
-    # Undo accidental \in t / \in fty split from earlier pass
-    s = s.replace(r"\in t", r"\int").replace(r"\in fty", r"\infty")
+    # Undo accidental \in t / \in fty / \le ft / \triangle q splits from earlier pass
+    s = (
+        s.replace(r"\in t", r"\int")
+        .replace(r"\in fty", r"\infty")
+        .replace(r"\le ft", r"\left")
+        .replace(r"\triangle q", r"\triangleq")
+        .replace(r"\getpd", r"\ge t_{pd}")
+    )
     # Fix soft hyphens across line breaks
     s = re.sub(r"([a-zA-Z])-\n([a-zA-Z])", r"\1\2", s)
-    # Fix glued LaTeX commands only when NOT followed by valid command suffix
+    # Fix glued LaTeX commands
     s = re.sub(rf"\\({LATEX_CMDS})(?=[A-Z])", r"\\\1 ", s)
+    s = re.sub(
+        r"\\(varepsilon|leftrightarrow|Rightarrow|parallel|partial|epsilon|omega|theta|alpha|beta|gamma|delta|sigma|kappa|lambda|approx|Delta|Sigma|Gamma|Theta|Omega|langle|lceil|lfloor|times|cdot|oplus|notin|neq|sum|ell|tau|rho|mu|pi|nu|xi)(?=[A-Za-z])",
+        r"\\\1 ",
+        s,
+    )
+    s = re.sub(r"\\int(?!(?:o\b|er|eg))(?=[A-Za-z])", r"\\int ", s)
+    s = re.sub(r"\\ge(?=[a-pr-z])", r"\\ge ", s)
+    s = re.sub(r"\\to(?=[a-oq-z])", r"\\to ", s)
     # Fix broken bare \sqrt without braces or \frac{\sqrt}{...}
     s = re.sub(r"\\frac\{\\sqrt\}\{([^}]*)\}", r"\\sqrt{\1}", s)
     s = re.sub(r"\\sqrt(?!\s*[\{\[])\b", r"\\sqrt{}", s)
@@ -178,6 +267,24 @@ def clean_latex_str(s: str) -> str:
             line = f"${line}$"
         fixed_lines.append(line)
     s = "\n".join(fixed_lines)
+    # Sanitize every $...$ and $$...$$ math block for KaTeX compatibility
+    # First normalize stray $$ when there's an odd count of $$
+    if s.count("$$") % 2 != 0:
+        s = s.replace("$$", "$")
+    s = re.sub(r"\$\$([\s\S]+?)\$\$", lambda m: f"$${sanitize_math_block(m.group(1))}$$", s)
+    s = re.sub(r"(?<!\$)\$(?!\$)((?:\\.|[^$\n])+?)\$(?!\$)", lambda m: f"${sanitize_math_block(m.group(1))}$", s)
+    # Remove any remaining stray unescaped single $ outside matched math blocks
+    def _strip_stray_dollars(text: str) -> str:
+        pat = re.compile(r"(\$\$[\s\S]*?\$\$|(?<!\\)\$(?!\$)(?:\\.|[^$\\])*(?<!\\)\$)")
+        out = []
+        last = 0
+        for m in pat.finditer(text):
+            out.append(re.sub(r"(?<!\\)\$", "", text[last:m.start()]))
+            out.append(m.group(0))
+            last = m.end()
+        out.append(re.sub(r"(?<!\\)\$", "", text[last:]))
+        return "".join(out)
+    s = _strip_stray_dollars(s)
     s = re.sub(r"\n{3,}", "\n\n", s)
     return s.strip()
 
