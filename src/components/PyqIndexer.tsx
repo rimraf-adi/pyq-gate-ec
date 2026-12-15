@@ -70,6 +70,12 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
   const [year, setYear] = useState("all");
   const [qType, setQType] = useState("all");
   const [diffFilter, setDiffFilter] = useState("all");
+  const [sortBy, setSortBy] = useState<
+    "default" | "year_desc" | "year_asc" | "chapter_asc" | "diff_asc" | "marks_asc" | "unsolved_first" | "custom_chapters"
+  >("default");
+  const [groupBy, setGroupBy] = useState<"none" | "chapter" | "year" | "difficulty" | "type">("none");
+  const [customChapterOrder, setCustomChapterOrder] = useState<string[]>([]);
+  const [showSeqEditor, setShowSeqEditor] = useState(false);
   const [viewMode, setViewMode] = useState<"list" | "focus">("list");
   const [focusIdx, setFocusIdx] = useState(0);
   const [autoAdvance, setAutoAdvance] = useState(true);
@@ -119,7 +125,7 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
 
   const filtered = useMemo(() => {
     const qLower = search.trim().toLowerCase();
-    return scopedBySource.filter((q) => {
+    const list = scopedBySource.filter((q) => {
       if (subject !== "all" && q.subject !== subject) return false;
       if (chapter !== "all" && q.chapter !== chapter) return false;
       if (topic !== "all" && !(q.topics ?? []).includes(topic)) return false;
@@ -146,7 +152,91 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
       }
       return true;
     });
-  }, [scopedBySource, subject, chapter, topic, year, qType, diffFilter, search, indexMap]);
+
+    if (sortBy === "default") return list;
+
+    const diffRank = (uid: string) => {
+      const d = indexMap[uid]?.difficulty;
+      if (d === "easy") return 0;
+      if (d === "medium") return 1;
+      if (d === "difficult") return 2;
+      return 3;
+    };
+    const chapRank = new Map(customChapterOrder.map((c, i) => [c, i]));
+
+    return [...list].sort((a, b) => {
+      if (sortBy === "year_desc") return b.year - a.year || a.id.localeCompare(b.id);
+      if (sortBy === "year_asc") return a.year - b.year || a.id.localeCompare(b.id);
+      if (sortBy === "chapter_asc") return a.chapter.localeCompare(b.chapter) || b.year - a.year;
+      if (sortBy === "diff_asc") return diffRank(a.uid) - diffRank(b.uid) || b.year - a.year;
+      if (sortBy === "marks_asc") {
+        const ma = parseInt(a.marks || "1", 10) || 1;
+        const mb = parseInt(b.marks || "1", 10) || 1;
+        return ma - mb || b.year - a.year;
+      }
+      if (sortBy === "unsolved_first") {
+        const sa = indexMap[a.uid]?.solved ? 1 : 0;
+        const sb = indexMap[b.uid]?.solved ? 1 : 0;
+        return sa - sb || b.year - a.year;
+      }
+      if (sortBy === "custom_chapters") {
+        const ra = chapRank.get(a.chapter) ?? 9999;
+        const rb = chapRank.get(b.chapter) ?? 9999;
+        return ra - rb || b.year - a.year;
+      }
+      return 0;
+    });
+  }, [
+    scopedBySource,
+    subject,
+    chapter,
+    topic,
+    year,
+    qType,
+    diffFilter,
+    search,
+    indexMap,
+    sortBy,
+    customChapterOrder,
+  ]);
+
+  const grouped = useMemo(() => {
+    if (groupBy === "none") return null;
+    const map = new Map<string, PyqQuestion[]>();
+    for (const q of filtered) {
+      let key = "";
+      if (groupBy === "chapter") key = q.chapter || "Uncategorized";
+      else if (groupBy === "year") key = String(q.year);
+      else if (groupBy === "type") key = q.type;
+      else if (groupBy === "difficulty") {
+        const d = indexMap[q.uid]?.difficulty;
+        key = d ? d.charAt(0).toUpperCase() + d.slice(1) : "Unindexed";
+      }
+      const arr = map.get(key);
+      if (arr) arr.push(q);
+      else map.set(key, [q]);
+    }
+    return Array.from(map.entries());
+  }, [filtered, groupBy, indexMap]);
+
+  const activeSequenceChapters = useMemo(() => {
+    const avail = Array.from(new Set(filtered.map((q) => q.chapter)));
+    const ordered = customChapterOrder.filter((c) => avail.includes(c));
+    for (const c of avail) {
+      if (!ordered.includes(c)) ordered.push(c);
+    }
+    return ordered;
+  }, [filtered, customChapterOrder]);
+
+  const moveChapter = (chap: string, dir: -1 | 1) => {
+    const list = [...activeSequenceChapters];
+    const idx = list.indexOf(chap);
+    const nextIdx = idx + dir;
+    if (idx < 0 || nextIdx < 0 || nextIdx >= list.length) return;
+    [list[idx], list[nextIdx]] = [list[nextIdx], list[idx]];
+    setCustomChapterOrder(list);
+    setSortBy("custom_chapters");
+  };
 
   const stats = useMemo(() => {
     let easy = 0;
@@ -1083,31 +1173,138 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
               </div>
             </div>
 
-            <div className="mt-3 flex flex-wrap items-center gap-1.5">
-              {[
-                ["all", "All"],
-                ["unindexed", "Unindexed"],
-                ["easy", "Easy"],
-                ["medium", "Medium"],
-                ["difficult", "Difficult"],
-                ["solved", "Solved"],
-                ["unsolved", "Unsolved"],
-                ["bookmarked", "Bookmarked"],
-              ].map(([val, label]) => (
+            <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center gap-1.5">
+                {[
+                  ["all", "All"],
+                  ["unindexed", "Unindexed"],
+                  ["easy", "Easy"],
+                  ["medium", "Medium"],
+                  ["difficult", "Difficult"],
+                  ["solved", "Solved"],
+                  ["unsolved", "Unsolved"],
+                  ["bookmarked", "Bookmarked"],
+                ].map(([val, label]) => (
+                  <button
+                    key={val}
+                    type="button"
+                    onClick={() => setDiffFilter(val)}
+                    className={`cursor-pointer border px-3 py-1 text-xs font-semibold transition ${
+                      diffFilter === val
+                        ? "border-black bg-black text-white"
+                        : "border-neutral-200 bg-white text-neutral-600 hover:border-black hover:text-black"
+                    }`}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+
+              {/* Sequence & Group Controls */}
+              <div className="flex flex-wrap items-center gap-2">
+                <select
+                  value={sortBy}
+                  onChange={(e) =>
+                    setSortBy(
+                      e.target.value as
+                        | "default"
+                        | "year_desc"
+                        | "year_asc"
+                        | "chapter_asc"
+                        | "diff_asc"
+                        | "marks_asc"
+                        | "unsolved_first"
+                        | "custom_chapters"
+                    )
+                  }
+                  className="border border-neutral-300 bg-white px-2.5 py-1 text-xs font-semibold text-black"
+                >
+                  <option value="default">Sequence: Default</option>
+                  <option value="year_desc">Sequence: Year (New → Old)</option>
+                  <option value="year_asc">Sequence: Year (Old → New)</option>
+                  <option value="chapter_asc">Sequence: Topic (A → Z)</option>
+                  <option value="diff_asc">Sequence: Easy → Difficult</option>
+                  <option value="marks_asc">Sequence: Marks (1M → 2M)</option>
+                  <option value="unsolved_first">Sequence: Unsolved First</option>
+                  <option value="custom_chapters">Sequence: Custom Topic Order</option>
+                </select>
+
+                <select
+                  value={groupBy}
+                  onChange={(e) =>
+                    setGroupBy(
+                      e.target.value as "none" | "chapter" | "year" | "difficulty" | "type"
+                    )
+                  }
+                  className="border border-neutral-300 bg-white px-2.5 py-1 text-xs font-semibold text-black"
+                >
+                  <option value="none">Group: Flat List</option>
+                  <option value="chapter">Group: By Chapter</option>
+                  <option value="year">Group: By Year</option>
+                  <option value="difficulty">Group: By Difficulty</option>
+                  <option value="type">Group: By Type (MCQ/MSQ/NAT)</option>
+                </select>
+
                 <button
-                  key={val}
                   type="button"
-                  onClick={() => setDiffFilter(val)}
-                  className={`cursor-pointer border px-3 py-1 text-xs font-semibold transition ${
-                    diffFilter === val
+                  onClick={() => setShowSeqEditor((s) => !s)}
+                  className={`cursor-pointer border px-2.5 py-1 text-xs font-semibold transition ${
+                    showSeqEditor
                       ? "border-black bg-black text-white"
-                      : "border-neutral-200 bg-white text-neutral-600 hover:border-black hover:text-black"
+                      : "border-neutral-300 bg-white text-black hover:border-black"
                   }`}
                 >
-                  {label}
+                  Custom Order
                 </button>
-              ))}
+              </div>
             </div>
+
+            {showSeqEditor && (
+              <div className="mt-3 border-t border-neutral-200 pt-3">
+                <div className="mb-2 flex items-center justify-between">
+                  <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-neutral-500">
+                    Reorder Topics / Chapters (use ↑ / ↓)
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => setShowSeqEditor(false)}
+                    className="cursor-pointer font-mono text-[11px] text-neutral-500 underline hover:text-black"
+                  >
+                    Done
+                  </button>
+                </div>
+                <div className="grid max-h-48 grid-cols-1 gap-1.5 overflow-y-auto sm:grid-cols-2">
+                  {activeSequenceChapters.map((c, idx) => (
+                    <div
+                      key={c}
+                      className="flex items-center justify-between border border-neutral-200 bg-neutral-50 px-2.5 py-1 text-xs"
+                    >
+                      <span className="truncate font-medium text-black">
+                        {idx + 1}. {c}
+                      </span>
+                      <div className="ml-2 flex shrink-0 gap-1">
+                        <button
+                          type="button"
+                          disabled={idx === 0}
+                          onClick={() => moveChapter(c, -1)}
+                          className="cursor-pointer border border-neutral-300 bg-white px-1.5 py-0.5 font-mono text-[11px] disabled:opacity-30"
+                        >
+                          ↑
+                        </button>
+                        <button
+                          type="button"
+                          disabled={idx === activeSequenceChapters.length - 1}
+                          onClick={() => moveChapter(c, 1)}
+                          className="cursor-pointer border border-neutral-300 bg-white px-1.5 py-0.5 font-mono text-[11px] disabled:opacity-30"
+                        >
+                          ↓
+                        </button>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
           </section>
 
           {filtered.length === 0 ? (
@@ -1160,6 +1357,25 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
                 </div>
               </div>
               {renderCard(filtered[focusIdx])}
+            </div>
+          ) : grouped ? (
+            <div className="space-y-8">
+              {grouped.map(([groupName, groupQs]) => {
+                const solvedInGrp = groupQs.filter((q) => indexMap[q.uid]?.solved).length;
+                return (
+                  <section key={groupName}>
+                    <div className="mb-3 flex items-center justify-between border-b border-black pb-1.5">
+                      <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-black">
+                        {groupName}
+                      </h3>
+                      <span className="font-mono text-xs text-neutral-500">
+                        {solvedInGrp}/{groupQs.length} solved
+                      </span>
+                    </div>
+                    <div className="space-y-4">{groupQs.map(renderCard)}</div>
+                  </section>
+                );
+              })}
             </div>
           ) : (
             <div className="space-y-4">{filtered.map(renderCard)}</div>
