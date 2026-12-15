@@ -1,1 +1,132 @@
-{}
+{
+  "digital-electronics_logic-gates-and-boolean-algebra_Q1.16.2": {
+    "updatedAt": "2026-12-15T05:04:12.489Z",
+    "solved": true,
+    "solvedCorrect": true
+  },
+  "digital-electronics_sequential-circuits_Q5.26.1": {
+    "updatedAt": "2026-12-15T05:25:16.237Z",
+    "solved": true,
+    "solvedCorrect": true,
+    "difficulty": "medium"
+  },
+  "digital-electronics_sequential-circuits_Q5.26.3": {
+    "updatedAt": "2026-12-15T05:42:51.659Z",
+    "solved": true,
+    "solvedCorrect": true,
+    "difficulty": "medium",
+    "note": "Tricky, be careful"
+  },
+  "digital-electronics_logic-gates-and-boolean-algebra_Q1.22.1": {
+    "updatedAt": "2026-12-15T05:23:56.502Z",
+    "difficulty": "easy",
+    "solved": true,
+    "solvedCorrect": true
+  },
+  "digital-electronics_sequential-circuits_Q5.26.2": {
+    "updatedAt": "2026-12-15T05:42:33.796Z",
+    "solved": true,
+    "solvedCorrect": false,
+    "difficulty": "easy",
+    "note": "easy tha but reh gya"
+  },
+  "digital-electronics_sequential-circuits_Q5.25.1": {
+    "updatedAt": "2026-12-15T05:43:03.820Z",
+    "difficulty": "medium",
+    "note": "Hojayega"
+  },
+  "digital-electronics_sequential-circuits_Q5.25.2": {
+    "updatedAt": "2026-12-15T05:29:19.655Z",
+    "solved": true,
+    "solvedCorrect": true,
+    "difficulty": "difficult"
+  },
+  "digital-electronics_sequential-circuits_Q5.24.1": {
+    "updatedAt": "2026-12-15T05:33:41.518Z",
+    "difficulty": "medium",
+    "solved": true,
+    "solvedCorrect": true
+  },
+  "digital-electronics_sequential-circuits_Q5.23.1": {
+    "updatedAt": "2026-12-15T05:38:57.691Z",
+    "difficulty": "difficult",
+    "solved": true,
+    "solvedCorrect": true
+  },
+  "digital-electronics_sequential-circuits_Q5.23.2": {
+    "updatedAt": "2026-12-15T05:39:09.084Z",
+    "solved": true,
+    "solvedCorrect": true
+  },
+  "digital-electronics_sequential-circuits_Q5.23.3": {
+    "updatedAt": "2026-12-15T05:40:05.304Z",
+    "solved": true,
+    "solvedCorrect": true,
+    "difficulty": "difficult"
+  },
+  "digital-electronics_sequential-circuits_Q5.22.1": {
+    "updatedAt": "2026-12-15T06:05:22.007Z",
+    "solved": true,
+    "solvedCorrect": true,
+    "difficulty": "medium"
+  },
+  "digital-electronics_sequential-circuits_Q5.22.2": {
+    "updatedAt": "2026-12-15T05:47:05.130Z",
+    "solved": true,
+    "solvedCorrect": true,
+    "difficulty": "medium"
+  },
+  "digital-electronics_sequential-circuits_Q5.20.2": {
+    "updatedAt": "2026-12-15T05:52:57.457Z",
+    "difficulty": "difficult",
+    "solved": true,
+    "solvedCorrect": true
+  },
+  "digital-electronics_sequential-circuits_Q5.19.1": {
+    "updatedAt": "2026-12-15T05:55:46.360Z",
+    "solved": true,
+    "solvedCorrect": true,
+    "difficulty": "medium"
+  },
+  "digital-electronics_sequential-circuits_Q5.19.2": {
+    "updatedAt": "2026-12-15T05:56:10.128Z",
+    "difficulty": "medium"
+  },
+  "digital-electronics_sequential-circuits_Q5.18.1": {
+    "updatedAt": "2026-12-15T05:56:27.128Z",
+    "difficulty": "difficult",
+    "note": "must do"
+  },
+  "digital-electronics_sequential-circuits_Q5.18.2": {
+    "updatedAt": "2026-12-15T05:56:45.326Z",
+    "difficulty": "difficult"
+  },
+  "digital-electronics_sequential-circuits_Q5.17.1": {
+    "updatedAt": "2026-12-15T05:57:07.860Z",
+    "difficulty": "medium"
+  },
+  "digital-electronics_sequential-circuits_Q5.17.2": {
+    "updatedAt": "2026-12-15T05:57:47.929Z",
+    "difficulty": "medium"
+  },
+  "digital-electronics_logic-families-and-semiconductor-memories_Q7.26.1": {
+    "updatedAt": "2026-12-15T06:06:35.421Z",
+    "solved": true,
+    "difficulty": "easy"
+  },
+  "digital-electronics_logic-families-and-semiconductor-memories_Q7.15.1": {
+    "updatedAt": "2026-12-15T06:10:34.562Z",
+    "solved": true,
+    "solvedCorrect": true
+  },
+  "digital-electronics_logic-families-and-semiconductor-memories_Q7.15.3": {
+    "updatedAt": "2026-12-15T06:11:23.861Z",
+    "solved": true,
+    "solvedCorrect": true
+  },
+  "digital-electronics_logic-families-and-semiconductor-memories_Q7.14.2": {
+    "updatedAt": "2026-12-15T06:11:57.594Z",
+    "solved": true,
+    "solvedCorrect": true
+  }
+}
