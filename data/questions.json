@@ -18161,8 +18161,29 @@
     "diagrams": [
       "/diagrams/electromagnetic-fields-and-transmission-lines/auto_electromagnetic-fields-and-transmission-lines_coordinate-geometry-maxwell-s-equation-basics_Q1.16.1_q_1.png"
     ],
-    "question_latex": "The parallel-plate capacitor shown in the figure has movable plates. The capacitor is charged so that the energy\nstored in it is $ E $ when the plate separation is $ d $. The capacitor is then isolated electrically and the plates are moved\nsuch that the plate separation becomes 2 $ d $.\n\nAt this new plate separation, what is the energy stored in\nthe capacitor, neglecting fringing effect?\n$\\sqrt{2  E}$\nA. 2 $ E $ B.\nC.$ E $ D.$ E/$ 2",
-    "options": [],
+    "question_latex": "The parallel-plate capacitor shown in the figure has movable plates. The capacitor is charged so that the energy\nstored in it is $ E $ when the plate separation is $ d $. The capacitor is then isolated electrically and the plates are moved\nsuch that the plate separation becomes 2 $ d $.\n\nAt this new plate separation, what is the energy stored in\nthe capacitor, neglecting fringing effect?",
+    "options": [
+      {
+        "label": "A",
+        "text": "$2E$",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$\\sqrt{2}E$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$E$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$E/2$",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Coordinate Geometry & Maxwell's Equation - Basics"
     ],
@@ -29532,8 +29553,29 @@
     "diagrams": [
       "/diagrams/network-theory/auto_network-theory_network-theorems-for-dc-miscellaneous-topics_Q3.13.1_q_1.png"
     ],
-    "question_latex": "Consider a delta connection of resistors and its equivalent\nstar connection is shown below. If all elements of the delta\nconnection are scaled by a factor $ k $,$ k>$ 0, the elements of\nthe corresponding star equivalent will be scaled by a factor\nof\n\n$\\sqrt{k}$\nA.$ k^2 $ B.$ k $ C. 1 $/k $ D.",
-    "options": [],
+    "question_latex": "Consider a delta connection of resistors and its equivalent\nstar connection is shown below. If all elements of the delta\nconnection are scaled by a factor $ k $,$ k>$ 0, the elements of\nthe corresponding star equivalent will be scaled by a factor\nof",
+    "options": [
+      {
+        "label": "A",
+        "text": "$k^2$",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$k$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$1/k$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$\\sqrt{k}$",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Network Theorems For DC & Miscellaneous Topics"
     ],
@@ -36858,13 +36900,34 @@
     "diagrams": [
       "/diagrams/analog-electronics/auto_analog-electronics_mosfets_Q2.21.1_q_1.png"
     ],
-    "question_latex": "In the circuit shown in the figure, the transistors $M_1 $ and\n$ M_2 $ are operating in saturation. The channel length modulation coefficients of both the transistors are non-zero. The\ntransconductance of the MOSFETs $ M_1 $ and $ M_2 $ are $ g_{m1}$\nand $ g_{m2}$, respectively, and the internal resistance of the\nMOSFETs $ M $ 1 and $ M $ 2 are $ ro $ 1 and $ ro $ 2, respectively.\nIgnoring the body effect, the ac small signal voltage gain\n($\\partial V_{out}/\\partial V_{in}$) of the circuit is\n$ A.$ -g_{m2}(r_{o1}||r_{o2})$ B.$ -g_{m2}$\n$\\frac{ 1}{ 1}_{gm1} ||r_{o2}$\n$  $ 1C.$ -g_{m1}$ D.$ -g_{m2}$\n$_{gm2} ||r_{o1}||r_{o2gm1} ||r_{o1}||r_{o2}",
-    "options": [],
+    "question_latex": "In the circuit shown in the figure, the transistors $M_1$ and $M_2$ are operating in saturation. The channel length modulation coefficients of both the transistors are non-zero. The transconductance of the MOSFETs $M_1$ and $M_2$ are $g_{m1}$ and $g_{m2}$, respectively, and the internal resistance of the MOSFETs $M_1$ and $M_2$ are $r_{o1}$ and $r_{o2}$, respectively. Ignoring the body effect, the ac small signal voltage gain ($\\partial V_{out}/\\partial V_{in}$) of the circuit is",
+    "options": [
+      {
+        "label": "A",
+        "text": "$-g_{m2}(r_{o1} \\parallel r_{o2})$",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$-g_{m2}\\left(\\frac{1}{g_{m1}} \\parallel r_{o2}\\right)$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$-g_{m1}\\left(\\frac{1}{g_{m2}} \\parallel r_{o1} \\parallel r_{o2}\\right)$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$-g_{m2}\\left(\\frac{1}{g_{m1}} \\parallel r_{o1} \\parallel r_{o2}\\right)$",
+        "diagram": null
+      }
+    ],
     "topics": [
       "MOSFETs"
     ],
     "answer": "D",
-    "solution_latex": "Method 1\nChannel length modulation coefficient $\\lambda\\neq $ 0, it means internal resistance of MOSFET $ M_1 $ and $ M_2 $ are not zero. That is\n$ r_{o1} \\neq $ 0, $ r_{o2} \\neq $ 0\nThe AC equivalent circuit is given by shorting DC voltage sources.\nFrom figure $ V_{g1} =$ 0 V, $ V_{s2} =$ 0 V and $ V_{d1} =$ 0 V, $ V_{s1} =V_{d2} =V_{out}$, $ V_{g2} =V_{in}$. So,\n$ V_{gs1} =V_{g1} - V_{s1} =$ 0 $- V_{out}=-V_{out}$\n$ V_{gs2} =V_{g2} - V_{s2} =V_i- $ 0 $=V_i $\nThe AC equivalent model of given circuit is shown below,\nApplying KCL at node $ N $,\n$\\frac{V_{out}}{r_{o1}} - g_{m1}V_{gs1} +g_{m2}V_{gs2} + Vr^{out}_{o2}=$ 0 $. . .($ i $)$\nHere,\n$ V_{gs1} =-V_{out}. . .($ ii $)$\n$ V_{gs2} =V_{in}. . .($ iii $)$\nSo, put equation (ii) and (iii) into equation (i),\n$ V_{out}\\frac{1}{r_{o1}} + r $ 1 $_{o2}+g_{m1}=-g_{m2}V_i $\nHere, $_{gm1}^1 ||r_{o1} = R_L $ work as load for MOS ($ M_2 $), so small signal voltage gain of MOS ($ M_2 $) is\n$(A_V)_{M2} =-g_{m2}(R_L||r_{o2})$\n$\\frac{1}{g_{m1}}$\n$\\frac{(A_V)_{M2} =-g_{m2} ||r_{o1} ||r_{o2}}{(D) - g_{m2} \\parallel r_{o1} \\parallel r_{o2}}$\n$\\frac{1}{g_{m1}}$\nKey Points\n• The internal output resistance of a MOSFET is finite ($ r_o\\neq\\infty $ ) when the channel length modulation effect is considered\n($\\lambda\\neq$ 0).",
+    "solution_latex": "Method 1\nChannel length modulation coefficient $\\lambda\\neq $ 0, it means internal resistance of MOSFET $ M_1 $ and $ M_2 $ are not zero. That is\n$ r_{o1} \\neq $ 0, $ r_{o2} \\neq $ 0\nThe AC equivalent circuit is given by shorting DC voltage sources.\nFrom figure $ V_{g1} =$ 0 V, $ V_{s2} =$ 0 V and $ V_{d1} =$ 0 V, $ V_{s1} =V_{d2} =V_{out}$, $ V_{g2} =V_{in}$. So,\n$ V_{gs1} =V_{g1} - V_{s1} =$ 0 $- V_{out}=-V_{out}$\n$ V_{gs2} =V_{g2} - V_{s2} =V_i- $ 0 $=V_i $\nThe AC equivalent model of given circuit is shown below,\nApplying KCL at node $ N $,\n$\\frac{V_{out}}{r_{o1}} - g_{m1}V_{gs1} +g_{m2}V_{gs2} + Vr^{out}_{o2}=$ 0 $. . .($ i $)$\nHere,\n$ V_{gs1} =-V_{out}. . .($ ii $)$\n$ V_{gs2} =V_{in}. . .($ iii $)$\nSo, put equation (ii) and (iii) into equation (i),\n$ V_{out}\\frac{1}{r_{o1}} + r $ 1 $_{o2}+g_{m1}=-g_{m2}V_i $\nHere, $_{gm1}^1 ||r_{o1} = R_L $ work as load for MOS ($ M_2 $), so small signal voltage gain of MOS ($ M_2 $) is\n$(A_V)_{M2} =-g_{m2}(R_L||r_{o2})$\n$\\frac{1}{g_{m1}}$\n$$(A_V)_{M2} = -g_{m2}\\left(\\frac{1}{g_{m1}} \\parallel r_{o1} \\parallel r_{o2}\\right)$\nHence, the correct option is **(D)**. \\parallel r_{o1} \\parallel r_{o2}}$\n$\\frac{1}{g_{m1}}$\nKey Points\n• The internal output resistance of a MOSFET is finite ($ r_o\\neq\\infty $ ) when the channel length modulation effect is considered\n($\\lambda\\neq$ 0).",
     "solution_diagrams": [
       "/diagrams/analog-electronics/sol_mosfets_Q2.21.1_1.png",
       "/diagrams/analog-electronics/sol_mosfets_Q2.21.1_2.png",
