@@ -122,6 +122,18 @@ def fix_split_dollars_in_braces(s: str) -> str:
     return "".join(out)
 
 
+def unwrap_prose_math(m: re.Match) -> str:
+    inner = m.group(1)
+    # Keep if it contains real math syntax/operators
+    if re.search(r"[\\=<>+\-*/^_{}|]", inner):
+        return m.group(0)
+    # Unwrap if it has 2+ multi-letter English words (e.g. "$ The Boolean inputs '0' and '1' are $")
+    words = re.findall(r"\b[A-Za-z]{2,}\b", inner)
+    if len(words) >= 2:
+        return inner.strip()
+    return m.group(0)
+
+
 def clean_latex_str(s: str) -> str:
     if not s:
         return s
@@ -147,6 +159,8 @@ def clean_latex_str(s: str) -> str:
     s = re.sub(r"\\sqrt(?!\s*[\{\[])\b", r"\\sqrt{}", s)
     # Fix stray $ inside \frac{...}{...}
     s = "\n".join(fix_split_dollars_in_braces(line) for line in s.splitlines())
+    # Unwrap $...$ blocks that are actually plain English prose
+    s = re.sub(r"(?<!\$)\$(?!\$)([^$]+?)\$(?!\$)", unwrap_prose_math, s)
     # Ensure spaces around $...$ when adjacent to word chars
     s = re.sub(r"([A-Za-z0-9])(\$[^$]+\$)", r"\1 \2", s)
     s = re.sub(r"(\$[^$]+\$)([A-Za-z0-9])", r"\1 \2", s)
