@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
 Fix LaTeX delimiters in data/notes.json:
-1. Strip all broken $...$ boundaries and re-wrap math tokens cleanly so English prose
-   never gets trapped inside $...$ (eliminating spaceless italic English sentences)
-   and zero raw LaTeX commands (\Omega, \mu, \nabla, \int, ^{}, _{}) leak outside $...$.
-2. Ensure headings with math symbols also wrap them in $...$.
+1. Separate ALL glued LaTeX commands (e.g., \piradians -> \pi radians, \Deltato -> \Delta to).
+2. Fix double superscripts/subscripts (e.g., 10^{-} ^4 -> 10^{-4}).
+3. Wrap every LaTeX command and sub/superscript expression cleanly in $...$
+   so zero raw LaTeX leaks into DOM text.
 """
 
 import json
@@ -14,48 +14,63 @@ from pathlib import Path
 ROOT = Path("/Users/adityakinjawadekar/Documents/100xcode/gate-ec")
 NOTES_PATH = ROOT / "data" / "notes.json"
 
-MATH_CMD_RE = re.compile(
-    r"(\\[A-Za-z]+(?:\{[^}]*\})?(?:\^\{[^}]*\}|_\{[^}]*\})*|"
-    r"[A-Za-z0-9\)\]]+(?:\^\{[^}]*\}|\^[A-Za-z0-9]|_\{[^}]*\}|_[A-Za-z0-9])+)"
+ALL_CMDS = sorted(
+    [
+        "Leftrightarrow", "leftrightarrow", "Rightarrow", "Leftarrow", "rightarrow", "leftarrow",
+        "varepsilon", "vartheta", "varsigma", "triangle", "parallel", "subseteq", "supseteq",
+        "emptyset", "partial", "Upsilon", "mapsto", "approx", "propto", "forall", "exists",
+        "subset", "supset", "upsilon", "varphi", "Lambda", "otimes", "oplus", "notin",
+        "equiv", "simeq", "infty", "nabla", "iiint", "angle", "alpha", "gamma", "delta",
+        "theta", "kappa", "omega", "Gamma", "Delta", "Theta", "Sigma", "Omega", "times",
+        "cdot", "circ", "cong", "iint", "oint", "prod", "sqrt", "frac", "land", "perp",
+        "hbar", "beta", "zeta", "iota", "sigma", "Alpha", "Beta", "neq", "sim", "int",
+        "sum", "cup", "cap", "neg", "lor", "ell", "eta", "rho", "tau", "phi", "chi",
+        "psi", "Xi", "Pi", "Phi", "Psi", "ge", "le", "pm", "mp", "to", "in", "mu", "nu",
+        "xi", "pi", "div",
+    ],
+    key=len,
+    reverse=True,
 )
+GLUED_RE = re.compile(rf"\\({'|'.join(ALL_CMDS)})(?=[A-Za-z])")
 
-# Common LaTeX commands that might appear glued to a word like \tocm
-GLUED_CMDS = sorted(
-    ["Omega", "sigma", "alpha", "beta", "gamma", "delta", "epsilon", "theta", "lambda",
-     "mu", "rho", "tau", "phi", "varphi", "psi", "omega", "nabla", "partial", "infty",
-     "times", "cdot", "propto", "approx", "equiv", "Rightarrow", "to", "le", "ge", "neq", "pm"],
-    key=len, reverse=True
+MATH_EXPR_RE = re.compile(
+    r"(?:\\[A-Za-z]+(?:\{[^}]*\})*|[A-Za-z0-9\)\]]+(?:[\^_](?:\{[^}]*\}|[A-Za-z0-9\-+]))+)"
+    r"(?:\s*(?:[=+\-*/<>]|\\[A-Za-z]+(?:\{[^}]*\})*)\s*"
+    r"(?:\\[A-Za-z]+(?:\{[^}]*\})*|[A-Za-z0-9\)\]]+(?:[\^_](?:\{[^}]*\}|[A-Za-z0-9\-+]))*|[0-9]+(?:\.[0-9]+)?))*"
 )
-GLUED_RE = re.compile(rf"\\({'|'.join(GLUED_CMDS)})(?=[A-Za-z])")
 
 
 def clean_and_rewrap_line(line: str) -> str:
     if not line.strip():
         return ""
-    # 1. Remove all existing $ so we re-delimit cleanly without inverted prose
     s = line.replace("$", "")
-    # 2. Separate glued LaTeX commands (e.g. \tocm -> \to cm, \etaVT -> \eta VT)
+    # Separate glued LaTeX commands
     s = GLUED_RE.sub(r"\\\1 ", s)
-    # 3. Fix stray ^ or _ with no base before them like ^{i(} -> i(
+    # Fix double superscripts/subscripts like 10^{-} ^4 -> 10^{-4}
+    s = re.sub(r"\^\{([^}]*)\}\s*\^\{?([A-Za-z0-9\-+]+)\}?", r"^{\1\2}", s)
+    s = re.sub(r"_\{([^}]*)\}\s*_\{?([A-Za-z0-9\-+]+)\}?", r"_{\1\2}", s)
+    # Fix stray ^ or _ with no base before them
     s = re.sub(r"(?<!\S)\^\{([^}]*)\}", r"\1", s)
     s = re.sub(r"(?<!\S)_\{([^}]*)\}", r"\1", s)
+    # Remove empty ^{} / _{}
+    s = s.replace("^{}", "").replace("_{}", "")
 
-    # 4. Wrap math expressions (commands, ^, _ expressions, and simple equations like A = B)
-    # Tokenize by math-containing chunks while keeping English prose outside $...$
-    def wrap_tok(m: re.Match) -> str:
-        tok = m.group(0).strip()
-        if not tok:
-            return m.group(0)
-        return f" ${tok}$ "
+    # Wrap math expressions
+    s = MATH_EXPR_RE.sub(lambda m: f" ${m.group(0).strip()}$ ", s)
 
-    # Wrap contiguous math tokens (commands, sub/sup chains, and adjacent operators)
-    math_expr_re = re.compile(
-        r"(?:\\[A-Za-z]+(?:\{[^}]*\})*|[A-Za-z0-9\)\]]+(?:[\^_](?:\{[^}]*\}|[A-Za-z0-9]))+)"
-        r"(?:\s*(?:[=+\-*/<>]|\\[A-Za-z]+)\s*(?:\\[A-Za-z]+(?:\{[^}]*\})*|[A-Za-z0-9\)\]]+(?:[\^_](?:\{[^}]*\}|[A-Za-z0-9]))*|[0-9]+(?:\.[0-9]+)?))*"
-    )
-    s = math_expr_re.sub(wrap_tok, s)
+    # Catch any remaining bare \cmd or x_{...} outside $...$
+    parts = s.split("$")
+    for i in range(0, len(parts), 2):  # even indices are outside $...$
+        parts[i] = re.sub(r"(\\[A-Za-z]+(?:\{[^}]*\})*)", r"$\1$", parts[i])
+        parts[i] = re.sub(r"([A-Za-z0-9]+(?:[\^_]\{[^}]+\})+)", r"$\1$", parts[i])
+    s = "$".join(parts)
+
     s = re.sub(r"\$\s+\$", " ", s)
+    s = re.sub(r"\$\$", "", s)
     s = re.sub(r" {2,}", " ", s)
+    if s.count("$") % 2 != 0:
+        idx = s.rfind("$")
+        s = s[:idx] + s[idx + 1:]
     return s.strip()
 
 
