@@ -4,6 +4,7 @@ import React, { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
   Bookmark,
+  Calculator,
   ChevronLeft,
   ChevronRight,
   Keyboard,
@@ -15,6 +16,7 @@ import {
 } from "lucide-react";
 import { LatexRenderer } from "./LatexRenderer";
 import { ProfileSwitcher } from "./ProfileSwitcher";
+import ScientificCalculator from "./ScientificCalculator";
 import type { Difficulty, ProfilesState, PyqIndexMap, PyqQuestion } from "@/types/pyq";
 
 interface PyqIndexerProps {
@@ -75,6 +77,7 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
   const [editingNoteUid, setEditingNoteUid] = useState<string | null>(null);
   const [noteDraft, setNoteDraft] = useState("");
   const [openSolutions, setOpenSolutions] = useState<Record<string, boolean>>({});
+  const [calcOpen, setCalcOpen] = useState(false);
   const [draftAnswers, setDraftAnswers] = useState<Record<string, string>>({});
   const [checkedFeedback, setCheckedFeedback] = useState<
     Record<string, { correct: boolean | null; submitted: string }>
@@ -749,28 +752,42 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
         </div>
         <div className="flex items-center gap-2">
           {stage === "questions" && (
-            <div className="flex border border-neutral-300 bg-white">
+            <>
               <button
                 type="button"
-                onClick={() => setViewMode("list")}
-                className={`flex cursor-pointer items-center gap-1.5 px-3 py-1.5 text-xs font-semibold ${
-                  viewMode === "list" ? "bg-black text-white" : "text-neutral-600 hover:text-black"
+                onClick={() => setCalcOpen((o) => !o)}
+                className={`flex cursor-pointer items-center gap-1.5 border px-3 py-1.5 text-xs font-semibold transition ${
+                  calcOpen
+                    ? "border-black bg-black text-white"
+                    : "border-neutral-300 bg-white text-black hover:border-black"
                 }`}
               >
-                <LayoutList className="h-3.5 w-3.5" />
-                List
+                <Calculator className="h-3.5 w-3.5" />
+                Calculator
               </button>
-              <button
-                type="button"
-                onClick={() => setViewMode("focus")}
-                className={`flex cursor-pointer items-center gap-1.5 px-3 py-1.5 text-xs font-semibold ${
-                  viewMode === "focus" ? "bg-black text-white" : "text-neutral-600 hover:text-black"
-                }`}
-              >
-                <Maximize2 className="h-3.5 w-3.5" />
-                Focus
-              </button>
-            </div>
+              <div className="flex border border-neutral-300 bg-white">
+                <button
+                  type="button"
+                  onClick={() => setViewMode("list")}
+                  className={`flex cursor-pointer items-center gap-1.5 px-3 py-1.5 text-xs font-semibold ${
+                    viewMode === "list" ? "bg-black text-white" : "text-neutral-600 hover:text-black"
+                  }`}
+                >
+                  <LayoutList className="h-3.5 w-3.5" />
+                  List
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setViewMode("focus")}
+                  className={`flex cursor-pointer items-center gap-1.5 px-3 py-1.5 text-xs font-semibold ${
+                    viewMode === "focus" ? "bg-black text-white" : "text-neutral-600 hover:text-black"
+                  }`}
+                >
+                  <Maximize2 className="h-3.5 w-3.5" />
+                  Focus
+                </button>
+              </div>
+            </>
           )}
           <Link
             href="/test"
@@ -1149,6 +1166,7 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
           )}
         </>
       )}
+      <ScientificCalculator open={calcOpen} onClose={() => setCalcOpen(false)} />
     </div>
   );
 }
