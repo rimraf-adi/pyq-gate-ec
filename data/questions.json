@@ -42670,22 +42670,22 @@
     "options": [
       {
         "label": "A",
-        "text": "$-\\beta $ RL",
+        "text": "$-\\frac{\\beta R_L}{R_S + r_{\\pi}}$",
         "diagram": null
       },
       {
         "label": "B",
-        "text": "$+\\beta $ RL",
+        "text": "$+\\frac{\\beta R_L}{R_S + r_{\\pi}}$",
         "diagram": null
       },
       {
         "label": "C",
-        "text": "$-\\beta $ RL",
+        "text": "$-\\frac{\\beta R_L}{r_{\\pi}}$",
         "diagram": null
       },
       {
         "label": "D",
-        "text": "$+\\beta $ RL",
+        "text": "$+\\frac{\\beta R_L}{r_{\\pi}}$",
         "diagram": null
       }
     ],
@@ -42694,7 +42694,7 @@
       "BJT"
     ],
     "answer": "A",
-    "solution_latex": "Given circuit is,\nFrom input loop,\n$I_b= \\frac{V_s}{R_s+r_{\\pi}}$\nFrom output loop,\n$ V_0 =-\\beta I_b\\times R_L $\n$ V_0 =-\\beta\\times\\frac{V_s}{R_s+r_{\\pi}} \\times R_L $\n$\\frac{∴  A_v= V^0 V_s = -\\beta RL R_S+r_{\\pi}}{(A)}$\n$\\frac{-\\beta R_L}{R_S+r_{\\pi}}$",
+    "solution_latex": "Given circuit is,\nFrom input loop,\n$$I_b = \\frac{V_s}{R_S + r_{\\pi}}$$\nFrom output loop,\n$$v_o = -\\beta I_b \\times R_L = -\\beta \\times \\frac{V_s}{R_S + r_{\\pi}} \\times R_L$$\n$$\\therefore A_v = \\frac{v_o}{v_s} = -\\frac{\\beta R_L}{R_S + r_{\\pi}}$$\nHence, the correct option is **(A)**.",
     "solution_diagrams": [
       "/diagrams/analog-electronics/sol_bjts_Q4.25.1_1.png",
       "/diagrams/analog-electronics/sol_bjts_Q4.25.1_2.png"
