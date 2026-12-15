@@ -95,6 +95,7 @@ export default async function HomePage() {
       const chapterLabel = `Made Easy ${t.category} — ${mappedSubj}`;
       return t.questions.map((q) => ({
         ...q,
+        source: "made-easy" as const,
         subject: mappedSubj,
         chapter: chapterLabel,
         topics: [t.category, mappedSubj, `Made Easy ${t.year === "gate_2026" ? "2026" : "2025"}`],
@@ -104,6 +105,7 @@ export default async function HomePage() {
       const meta = inferFltMeta(q);
       return {
         ...q,
+        source: "made-easy" as const,
         subject: meta.subject,
         chapter: meta.chapter,
         topics: meta.topics,
@@ -111,7 +113,8 @@ export default async function HomePage() {
     });
   });
 
-  const questions = [...pyqs, ...madeEasyQs];
+  const pyqTagged = pyqs.map((q) => ({ ...q, source: "pyq" as const }));
+  const questions = [...pyqTagged, ...madeEasyQs];
   const cookiePid = cookieStore.get("gate_ec_profile")?.value;
   const activeId =
     cookiePid && profilesState.profiles.some((p) => p.id === cookiePid)

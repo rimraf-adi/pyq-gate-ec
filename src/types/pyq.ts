@@ -23,6 +23,7 @@ export interface PyqQuestion {
   solution_latex?: string;
   solution_diagrams?: string[];
   is_ec_session?: boolean;
+  source?: "pyq" | "made-easy";
 }
 
 export interface IndexEntry {

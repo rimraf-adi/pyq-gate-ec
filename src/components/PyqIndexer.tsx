@@ -59,6 +59,7 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
     }
   };
   const [stage, setStage] = useState<"landing" | "explore" | "questions">("landing");
+  const [sourceTab, setSourceTab] = useState<"pyq" | "made-easy">("pyq");
   const [topicQuery, setTopicQuery] = useState("");
   const [search, setSearch] = useState("");
   const [subject, setSubject] = useState("all");
@@ -75,18 +76,24 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
   const [noteDraft, setNoteDraft] = useState("");
   const [openSolutions, setOpenSolutions] = useState<Record<string, boolean>>({});
 
+  const scopedBySource = useMemo(
+    () => questions.filter((q) => (q.source ?? "pyq") === sourceTab),
+    [questions, sourceTab]
+  );
+
   const subjects = useMemo(
-    () => Array.from(new Set(questions.map((q) => q.subject))).sort(),
-    [questions]
+    () => Array.from(new Set(scopedBySource.map((q) => q.subject))).sort(),
+    [scopedBySource]
   );
 
   const chapters = useMemo(() => {
-    const base = subject === "all" ? questions : questions.filter((q) => q.subject === subject);
+    const base =
+      subject === "all" ? scopedBySource : scopedBySource.filter((q) => q.subject === subject);
     return Array.from(new Set(base.map((q) => q.chapter))).sort();
-  }, [questions, subject]);
+  }, [scopedBySource, subject]);
 
   const topics = useMemo(() => {
-    const base = questions.filter(
+    const base = scopedBySource.filter(
       (q) =>
         (subject === "all" || q.subject === subject) &&
         (chapter === "all" || q.chapter === chapter)
@@ -96,16 +103,16 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
       for (const t of q.topics ?? []) set.add(t);
     }
     return Array.from(set).sort();
-  }, [questions, subject, chapter]);
+  }, [scopedBySource, subject, chapter]);
 
   const years = useMemo(
-    () => Array.from(new Set(questions.map((q) => q.year))).sort((a, b) => b - a),
-    [questions]
+    () => Array.from(new Set(scopedBySource.map((q) => q.year))).sort((a, b) => b - a),
+    [scopedBySource]
   );
 
   const filtered = useMemo(() => {
     const qLower = search.trim().toLowerCase();
-    return questions.filter((q) => {
+    return scopedBySource.filter((q) => {
       if (subject !== "all" && q.subject !== subject) return false;
       if (chapter !== "all" && q.chapter !== chapter) return false;
       if (topic !== "all" && !(q.topics ?? []).includes(topic)) return false;
@@ -130,7 +137,7 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
       }
       return true;
     });
-  }, [questions, subject, chapter, topic, year, qType, diffFilter, search, indexMap]);
+  }, [scopedBySource, subject, chapter, topic, year, qType, diffFilter, search, indexMap]);
 
   const stats = useMemo(() => {
     let easy = 0;
@@ -656,6 +663,42 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
 
       {stage === "explore" ? (
         <section className="space-y-8">
+          {/* Separate PYQ Index vs Made Easy Index */}
+          <div className="grid grid-cols-2 border border-neutral-300 bg-white">
+            <button
+              type="button"
+              onClick={() => {
+                setSourceTab("pyq");
+                setSubject("all");
+                setChapter("all");
+                setTopic("all");
+              }}
+              className={`cursor-pointer py-2.5 font-mono text-xs font-bold uppercase tracking-wider transition ${
+                sourceTab === "pyq"
+                  ? "bg-black text-white"
+                  : "bg-white text-neutral-600 hover:text-black"
+              }`}
+            >
+              GATE PYQs ({questions.filter((q) => (q.source ?? "pyq") === "pyq").length})
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setSourceTab("made-easy");
+                setSubject("all");
+                setChapter("all");
+                setTopic("all");
+              }}
+              className={`cursor-pointer border-l border-neutral-300 py-2.5 font-mono text-xs font-bold uppercase tracking-wider transition ${
+                sourceTab === "made-easy"
+                  ? "bg-black text-white"
+                  : "bg-white text-neutral-600 hover:text-black"
+              }`}
+            >
+              Made Easy ({questions.filter((q) => q.source === "made-easy").length})
+            </button>
+          </div>
+
           <div>
             <div className="mb-3 flex items-center justify-between">
               <h2 className="font-mono text-xs font-bold uppercase tracking-wider text-neutral-500">
@@ -672,12 +715,12 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
                 }}
                 className="cursor-pointer text-xs font-semibold text-black underline underline-offset-4"
               >
-                Browse all {questions.length} questions →
+                Browse all {scopedBySource.length} questions →
               </button>
             </div>
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {subjects.map((s) => {
-                const sqs = questions.filter((q) => q.subject === s);
+                const sqs = scopedBySource.filter((q) => q.subject === s);
                 const sIndexed = sqs.filter((q) => indexMap[q.uid]?.difficulty).length;
                 const sPct = sqs.length ? Math.round((sIndexed / sqs.length) * 100) : 0;
                 return (
@@ -717,7 +760,7 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
             </h2>
             <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
               {chapters.map((c) => {
-                const cqs = questions.filter((q) => q.chapter === c);
+                const cqs = scopedBySource.filter((q) => q.chapter === c);
                 const cIndexed = cqs.filter((q) => indexMap[q.uid]?.difficulty).length;
                 return (
                   <button
