@@ -11,21 +11,36 @@ interface LatexRendererProps {
 type Segment =
   | { type: "text"; value: string }
   | { type: "inline"; value: string }
-  | { type: "display"; value: string };
+  | { type: "display"; value: string }
+  | { type: "image"; src: string; inline: boolean };
+
+function preprocessLatex(raw: string): string {
+  if (!raw) return "";
+  return raw
+    .replace(/\\begin\{center\}/g, "")
+    .replace(/\\end\{center\}/g, "")
+    .replace(/\\raisebox\{[^}]*\}\{(\\includegraphics(?:\[[^\]]*\])?\{[^}]+\})\}/g, "$1");
+}
 
 function tokenizeLatex(input: string): Segment[] {
+  const cleaned = preprocessLatex(input);
   const segments: Segment[] = [];
-  // Match $$...$$, \[...\], or $...$ (non-greedy, respecting escaped \$)
-  const regex = /(\$\$[\s\S]*?\$\$|\\\[[\s\S]*?\\\]|(?<!\\)\$(?!\$)(?:\\.|[^$\\])*(?<!\\)\$)/g;
+  // Match \includegraphics[...]{...}, $$...$$, \[...\], or $...$
+  const regex =
+    /(\\includegraphics(?:\[[^\]]*\])?\{([^}]+)\}|\$\$[\s\S]*?\$\$|\\\[[\s\S]*?\\\]|(?<!\\)\$(?!\$)(?:\\.|[^$\\])*(?<!\\)\$)/g;
   let lastIdx = 0;
   let match: RegExpExecArray | null;
 
-  while ((match = regex.exec(input)) !== null) {
+  while ((match = regex.exec(cleaned)) !== null) {
     if (match.index > lastIdx) {
-      segments.push({ type: "text", value: input.slice(lastIdx, match.index) });
+      segments.push({ type: "text", value: cleaned.slice(lastIdx, match.index) });
     }
     const token = match[0];
-    if (token.startsWith("$$") && token.endsWith("$$")) {
+    if (token.startsWith("\\includegraphics")) {
+      const src = match[2];
+      const isInline = token.includes("height=1.");
+      segments.push({ type: "image", src, inline: isInline });
+    } else if (token.startsWith("$$") && token.endsWith("$$")) {
       segments.push({ type: "display", value: token.slice(2, -2).trim() });
     } else if (token.startsWith("\\[") && token.endsWith("\\]")) {
       segments.push({ type: "display", value: token.slice(2, -2).trim() });
@@ -35,8 +50,8 @@ function tokenizeLatex(input: string): Segment[] {
     lastIdx = regex.lastIndex;
   }
 
-  if (lastIdx < input.length) {
-    segments.push({ type: "text", value: input.slice(lastIdx) });
+  if (lastIdx < cleaned.length) {
+    segments.push({ type: "text", value: cleaned.slice(lastIdx) });
   }
   return segments;
 }
@@ -50,7 +65,6 @@ function renderKatex(math: string, displayMode: boolean): string {
       trust: true,
     });
   } catch {
-    // Graceful monochrome fallback if an edge-case expression isn't valid KaTeX
     return math
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
@@ -66,6 +80,27 @@ export function LatexRenderer({ content, className = "" }: LatexRendererProps) {
       {segments.map((seg, i) => {
         if (seg.type === "text") {
           return <React.Fragment key={i}>{seg.value}</React.Fragment>;
+        }
+        if (seg.type === "image") {
+          if (seg.inline) {
+            return (
+              <img
+                key={i}
+                src={seg.src}
+                alt="formula"
+                className="mx-0.5 inline-block h-5 w-auto align-middle"
+              />
+            );
+          }
+          return (
+            <div key={i} className="my-2">
+              <img
+                src={seg.src}
+                alt="diagram"
+                className="max-h-72 w-auto border border-neutral-200 bg-white p-1.5"
+              />
+            </div>
+          );
         }
         const html = renderKatex(seg.value, seg.type === "display");
         if (seg.type === "display") {

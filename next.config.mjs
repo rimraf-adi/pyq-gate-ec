@@ -4,7 +4,7 @@ const nextConfig = {
     unoptimized: true,
   },
   outputFileTracingExcludes: {
-    "*": ["./pdfs/**", "./parsed_pages/**", "./public/diagrams/**", "./scripts/**"],
+    "*": ["./pdfs/**", "./parsed_pages/**", "./public/diagrams/**", "./public/made-easy/**", "./scripts/**"],
   },
 };
 

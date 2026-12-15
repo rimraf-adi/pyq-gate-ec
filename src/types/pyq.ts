@@ -65,3 +65,16 @@ export interface ProfilesState {
   activeProfileId: string;
   profiles: Profile[];
 }
+
+export interface MadeEasyTest {
+  id: string;
+  year: string;
+  num: number;
+  title: string;
+  category: string;
+  questionCount: number;
+  totalMarks: number;
+  durationMinutes: number;
+  subjects: string[];
+  questions: PyqQuestion[];
+}
