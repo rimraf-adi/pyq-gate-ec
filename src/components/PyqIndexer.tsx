@@ -242,18 +242,21 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
   if (stage === "landing") {
     return (
       <div className="flex min-h-screen flex-col justify-between bg-white text-black">
-        <nav className="mx-auto flex w-full max-w-5xl items-center justify-between border-b border-neutral-200 px-6 py-4">
-          <span className="font-mono text-sm font-bold tracking-tight">GATE EC // PYQ</span>
+        <nav className="mx-auto flex w-full max-w-6xl items-center justify-between border-b border-neutral-200 px-6 py-4">
+          <div className="flex items-center gap-2 font-mono text-xs font-bold tracking-widest uppercase">
+            <span className="bg-black px-2 py-0.5 text-white">EC</span>
+            <span className="text-black">GATE ARCHIVE &amp; TEST LAB</span>
+          </div>
           <div className="flex items-center gap-5 text-xs font-medium">
             <button
               type="button"
               onClick={() => setStage("explore")}
-              className="cursor-pointer text-neutral-600 hover:text-black"
+              className="cursor-pointer text-neutral-600 transition hover:text-black"
             >
-              Explore
+              Archive
             </button>
-            <Link href="/test" className="text-neutral-600 hover:text-black">
-              Test Series
+            <Link href="/test" className="text-neutral-600 transition hover:text-black">
+              Test Lab
             </Link>
             <ProfileSwitcher
               profilesState={profilesState}
@@ -262,59 +265,110 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
           </div>
         </nav>
 
-        <main className="mx-auto flex w-full max-w-2xl flex-col items-center px-6 py-20 text-center">
-          <h1 className="text-4xl font-bold tracking-tight text-black sm:text-5xl">
-            GATE EC PYQs,
-            <span className="block text-neutral-500">indexed with precision.</span>
-          </h1>
-          <p className="mt-4 max-w-lg text-sm leading-relaxed text-neutral-600">
-            Classify previous year questions by Easy, Medium, and Difficult with topicwise tags,
-            or take full 3-hour year-wise GATE mock exams.
-          </p>
+        <main className="mx-auto w-full max-w-5xl px-6 py-16 sm:py-24">
+          <div className="mx-auto max-w-2xl text-center">
+            <h1 className="text-4xl font-bold tracking-tight text-black sm:text-6xl sm:leading-[1.05]">
+              Every GATE EC problem.
+              <span className="mt-1 block font-normal text-neutral-400">
+                One focused workspace.
+              </span>
+            </h1>
+            <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-neutral-600 sm:text-base">
+              Solve {stats.total.toLocaleString()} GATE EC past questions and test-series problems
+              with crisp LaTeX, original circuit diagrams, granular topic tags, and full 3-hour
+              exam simulations.
+            </p>
 
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-            <button
-              type="button"
-              onClick={() => setStage("explore")}
-              className="flex cursor-pointer items-center gap-2 bg-black px-6 py-3 text-sm font-semibold text-white transition hover:bg-neutral-800"
-            >
-              Explore PYQs
-              <ChevronRight className="h-4 w-4" />
-            </button>
-            <Link
-              href="/test"
-              className="flex items-center gap-2 border border-black bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-neutral-100"
-            >
-              <Play className="h-4 w-4" />
-              Test Series
-            </Link>
+            <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
+              <button
+                type="button"
+                onClick={() => setStage("explore")}
+                className="flex cursor-pointer items-center gap-2 border border-black bg-black px-7 py-3 text-sm font-semibold text-white transition hover:bg-neutral-800"
+              >
+                Explore Archive
+                <ChevronRight className="h-4 w-4" />
+              </button>
+              <Link
+                href="/test"
+                className="flex items-center gap-2 border border-black bg-white px-7 py-3 text-sm font-semibold text-black transition hover:bg-neutral-100"
+              >
+                <Play className="h-4 w-4" />
+                Open Test Lab
+              </Link>
+            </div>
           </div>
 
-          <div className="mt-14 grid w-full max-w-lg grid-cols-3 divide-x divide-neutral-200 border border-neutral-200 py-4">
-            <div className="px-4">
-              <div className="font-mono text-2xl font-bold text-black">{stats.total}</div>
-              <div className="text-[11px] uppercase tracking-wider text-neutral-500">Questions</div>
-            </div>
-            <div className="px-4">
-              <div className="font-mono text-2xl font-bold text-black">{subjects.length}</div>
-              <div className="text-[11px] uppercase tracking-wider text-neutral-500">Subjects</div>
-            </div>
-            <div className="px-4">
-              <div className="font-mono text-2xl font-bold text-black">{stats.indexed}</div>
-              <div className="text-[11px] uppercase tracking-wider text-neutral-500">
-                Indexed ({pct}%)
+          {/* Metrics Strip */}
+          <div className="mx-auto mt-16 grid max-w-3xl grid-cols-3 divide-x divide-neutral-200 border border-neutral-200 bg-white">
+            <div className="px-5 py-5 text-center">
+              <div className="font-mono text-2xl font-bold tracking-tight text-black sm:text-3xl">
+                {stats.total.toLocaleString()}
               </div>
+              <div className="mt-1 font-mono text-[10px] uppercase tracking-widest text-neutral-500">
+                Problems Loaded
+              </div>
+            </div>
+            <div className="px-5 py-5 text-center">
+              <div className="font-mono text-2xl font-bold tracking-tight text-black sm:text-3xl">
+                {subjects.length}
+              </div>
+              <div className="mt-1 font-mono text-[10px] uppercase tracking-widest text-neutral-500">
+                Domains
+              </div>
+            </div>
+            <div className="px-5 py-5 text-center">
+              <div className="font-mono text-2xl font-bold tracking-tight text-black sm:text-3xl">
+                {stats.indexed}
+              </div>
+              <div className="mt-1 font-mono text-[10px] uppercase tracking-widest text-neutral-500">
+                Tagged ({pct}%)
+              </div>
+            </div>
+          </div>
+
+          {/* 3-Pillar Editorial Grid */}
+          <div className="mx-auto mt-10 grid max-w-4xl grid-cols-1 divide-y divide-neutral-200 border border-neutral-200 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+            <div className="p-6">
+              <div className="font-mono text-[11px] font-bold tracking-widest text-neutral-400">
+                01 / CURATE
+              </div>
+              <h2 className="mt-2 text-sm font-bold text-black">Difficulty Triage</h2>
+              <p className="mt-1.5 text-xs leading-relaxed text-neutral-600">
+                Tag any problem Easy, Medium, or Difficult, attach formula notes, and reveal
+                step-by-step solutions on demand.
+              </p>
+            </div>
+            <div className="p-6">
+              <div className="font-mono text-[11px] font-bold tracking-widest text-neutral-400">
+                02 / SIMULATE
+              </div>
+              <h2 className="mt-2 text-sm font-bold text-black">Exam &amp; Practice Modes</h2>
+              <p className="mt-1.5 text-xs leading-relaxed text-neutral-600">
+                Attempt 180-minute year-wise GATE papers, 98 Made Easy tests, or custom drills on
+                wrong and unattempted questions.
+              </p>
+            </div>
+            <div className="p-6">
+              <div className="font-mono text-[11px] font-bold tracking-widest text-neutral-400">
+                03 / PERSIST
+              </div>
+              <h2 className="mt-2 text-sm font-bold text-black">Isolated Profiles</h2>
+              <p className="mt-1.5 text-xs leading-relaxed text-neutral-600">
+                Switch or create profiles anytime. Every tag, note, and test attempt is saved
+                directly to your git repository.
+              </p>
             </div>
           </div>
         </main>
 
-        <footer className="mx-auto w-full max-w-5xl border-t border-neutral-200 px-6 py-5 text-center font-mono text-[11px] text-neutral-400">
-          FILE-BACKED IN GIT · <code>data/questions.json</code> ·{" "}
-          <code>
+        <footer className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-2 border-t border-neutral-200 px-6 py-4 font-mono text-[11px] text-neutral-400">
+          <span>GATE EC // ARCHIVE &amp; TEST LAB</span>
+          <span>
+            SYNC:{" "}
             {profilesState.activeProfileId === "default"
               ? "data/index.json"
               : `data/profiles/${profilesState.activeProfileId}/index.json`}
-          </code>
+          </span>
         </footer>
       </div>
     );
@@ -552,12 +606,13 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
           <button
             type="button"
             onClick={() => setStage("landing")}
-            className="cursor-pointer font-mono text-base font-bold tracking-tight text-black hover:underline"
+            className="flex cursor-pointer items-center gap-2 font-mono text-sm font-bold tracking-widest uppercase text-black hover:opacity-75"
           >
-            GATE EC // PYQ
+            <span className="bg-black px-1.5 py-0.5 text-white">EC</span>
+            <span>GATE ARCHIVE</span>
           </button>
-          <p className="font-mono text-xs text-neutral-500">
-            Indexed {stats.indexed}/{stats.total} ({pct}%) · E:{stats.easy} M:{stats.medium} D:{stats.difficult}
+          <p className="mt-1 font-mono text-xs text-neutral-500">
+            Tagged {stats.indexed}/{stats.total} ({pct}%) · Easy {stats.easy} · Medium {stats.medium} · Difficult {stats.difficult}
           </p>
         </div>
         <div className="flex items-center gap-2">

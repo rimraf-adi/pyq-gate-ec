@@ -470,11 +470,15 @@ export function TestSolver({
     <div className="mx-auto max-w-6xl px-4 py-6">
       <header className="mb-6 flex flex-wrap items-center justify-between gap-4 border-b border-neutral-200 pb-4">
         <div>
-          <Link href="/" className="font-mono text-base font-bold tracking-tight text-black hover:underline">
-            GATE EC // TEST SERIES
+          <Link
+            href="/"
+            className="flex items-center gap-2 font-mono text-sm font-bold tracking-widest uppercase text-black hover:opacity-75"
+          >
+            <span className="bg-black px-1.5 py-0.5 text-white">EC</span>
+            <span>TEST LAB</span>
           </Link>
-          <p className="text-xs text-neutral-500">
-            Timed GATE interface · MCQ / MSQ / NAT · Git-saved attempt history
+          <p className="mt-1 font-mono text-xs text-neutral-500">
+            Year-wise 180-min papers · Made Easy series · Custom drills · Scientific calculator
           </p>
         </div>
         <div className="flex items-center gap-2">
