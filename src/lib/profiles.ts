@@ -131,22 +131,35 @@ async function readJsonFile<T>(relPath: string, fallback: T): Promise<T> {
   }
 }
 
+const writeQueues = new Map<string, Promise<void>>();
+
+function enqueueWrite(key: string, fn: () => Promise<void>): Promise<void> {
+  const prev = writeQueues.get(key) ?? Promise.resolve();
+  const next = prev.then(fn, fn);
+  writeQueues.set(key, next);
+  return next;
+}
+
 async function writeJsonFile<T>(relPath: string, data: T, commitMessage: string): Promise<void> {
   const serialized = JSON.stringify(data, null, 2) + "\n";
 
-  // Always try local fs write (works on localhost; silently ignored on read-only serverless fs)
-  try {
-    const abs = path.join(process.cwd(), relPath);
-    await fs.mkdir(path.dirname(abs), { recursive: true });
-    await fs.writeFile(abs, serialized, "utf-8");
-  } catch {
-    // Expected on read-only deployed filesystems (e.g. Vercel)
-  }
+  await enqueueWrite(relPath, async () => {
+    // Always try atomic local fs write (temp file + rename)
+    try {
+      const abs = path.join(process.cwd(), relPath);
+      await fs.mkdir(path.dirname(abs), { recursive: true });
+      const tmp = `${abs}.${process.pid}.${Date.now()}.tmp`;
+      await fs.writeFile(tmp, serialized, "utf-8");
+      await fs.rename(tmp, abs);
+    } catch {
+      // Expected on read-only deployed filesystems (e.g. Vercel)
+    }
 
-  // If GITHUB_TOKEN is configured, persist directly to GitHub repo
-  if (isGitHubStorageEnabled()) {
-    await githubPutFile(relPath, serialized, commitMessage);
-  }
+    // If GITHUB_TOKEN is configured, persist directly to GitHub repo
+    if (isGitHubStorageEnabled()) {
+      await githubPutFile(relPath, serialized, commitMessage);
+    }
+  });
 }
 
 export async function readProfilesState(): Promise<ProfilesState> {

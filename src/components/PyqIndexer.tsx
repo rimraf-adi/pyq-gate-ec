@@ -88,6 +88,118 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
   const [checkedFeedback, setCheckedFeedback] = useState<
     Record<string, { correct: boolean | null; submitted: string }>
   >({});
+  const [hydrated, setHydrated] = useState(false);
+
+  // Hydrate navigation/filter state from URL query params & profile localStorage on mount
+  useEffect(() => {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const st = params.get("stage");
+      if (st === "explore" || st === "questions" || st === "landing") setStage(st);
+      const src = params.get("source");
+      if (src === "pyq" || src === "made-easy") setSourceTab(src);
+      const subj = params.get("subject");
+      if (subj) setSubject(subj);
+      const chap = params.get("chapter");
+      if (chap) setChapter(chap);
+      const top = params.get("topic");
+      if (top) setTopic(top);
+      const yr = params.get("year");
+      if (yr) setYear(yr);
+      const qt = params.get("type");
+      if (qt) setQType(qt);
+      const df = params.get("diff");
+      if (df) setDiffFilter(df);
+      const sb = params.get("sort");
+      if (
+        sb === "default" ||
+        sb === "year_desc" ||
+        sb === "year_asc" ||
+        sb === "chapter_asc" ||
+        sb === "diff_asc" ||
+        sb === "marks_asc" ||
+        sb === "unsolved_first" ||
+        sb === "custom_chapters"
+      ) {
+        setSortBy(sb);
+      }
+      const gb = params.get("group");
+      if (gb === "none" || gb === "chapter" || gb === "year" || gb === "difficulty" || gb === "type") {
+        setGroupBy(gb);
+      }
+      const vm = params.get("view");
+      if (vm === "list" || vm === "focus") setViewMode(vm);
+      const idx = parseInt(params.get("idx") || "", 10);
+      if (!Number.isNaN(idx) && idx >= 0) setFocusIdx(idx);
+      const qStr = params.get("q");
+      if (qStr) setSearch(qStr);
+      const tqStr = params.get("tq");
+      if (tqStr) setTopicQuery(tqStr);
+
+      const pid = profilesState.activeProfileId || "default";
+      const savedOrder = localStorage.getItem(`gate_ec_chapter_order_${pid}`);
+      if (savedOrder) setCustomChapterOrder(JSON.parse(savedOrder));
+      const savedDrafts = localStorage.getItem(`gate_ec_draft_answers_${pid}`);
+      if (savedDrafts) setDraftAnswers(JSON.parse(savedDrafts));
+      const savedFeedback = localStorage.getItem(`gate_ec_checked_feedback_${pid}`);
+      if (savedFeedback) setCheckedFeedback(JSON.parse(savedFeedback));
+    } catch {
+      // ignore storage/URL parse errors
+    } finally {
+      setHydrated(true);
+    }
+  }, [profilesState.activeProfileId]);
+
+  // Sync navigation/filter state to URL so refresh preserves exact view
+  useEffect(() => {
+    if (!hydrated) return;
+    const params = new URLSearchParams();
+    if (stage !== "landing") params.set("stage", stage);
+    if (sourceTab !== "pyq") params.set("source", sourceTab);
+    if (subject !== "all") params.set("subject", subject);
+    if (chapter !== "all") params.set("chapter", chapter);
+    if (topic !== "all") params.set("topic", topic);
+    if (year !== "all") params.set("year", year);
+    if (qType !== "all") params.set("type", qType);
+    if (diffFilter !== "all") params.set("diff", diffFilter);
+    if (sortBy !== "default") params.set("sort", sortBy);
+    if (groupBy !== "none") params.set("group", groupBy);
+    if (viewMode !== "list") params.set("view", viewMode);
+    if (viewMode === "focus" && focusIdx > 0) params.set("idx", String(focusIdx));
+    if (search) params.set("q", search);
+    if (topicQuery) params.set("tq", topicQuery);
+    const qs = params.toString();
+    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    window.history.replaceState(null, "", nextUrl);
+  }, [
+    hydrated,
+    stage,
+    sourceTab,
+    subject,
+    chapter,
+    topic,
+    year,
+    qType,
+    diffFilter,
+    sortBy,
+    groupBy,
+    viewMode,
+    focusIdx,
+    search,
+    topicQuery,
+  ]);
+
+  useEffect(() => {
+    if (!hydrated) return;
+    try {
+      const pid = profilesState.activeProfileId || "default";
+      localStorage.setItem(`gate_ec_chapter_order_${pid}`, JSON.stringify(customChapterOrder));
+      localStorage.setItem(`gate_ec_draft_answers_${pid}`, JSON.stringify(draftAnswers));
+      localStorage.setItem(`gate_ec_checked_feedback_${pid}`, JSON.stringify(checkedFeedback));
+    } catch {
+      // ignore quota errors
+    }
+  }, [hydrated, profilesState.activeProfileId, customChapterOrder, draftAnswers, checkedFeedback]);
 
   const scopedBySource = useMemo(
     () => questions.filter((q) => (q.source ?? "pyq") === sourceTab),
@@ -137,6 +249,7 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
       if (diffFilter === "bookmarked" && !entry?.bookmarked) return false;
       if (diffFilter === "solved" && !entry?.solved) return false;
       if (diffFilter === "unsolved" && entry?.solved) return false;
+      if (diffFilter === "has_note" && !entry?.note?.trim()) return false;
       if (
         (diffFilter === "easy" || diffFilter === "medium" || diffFilter === "difficult") &&
         entry?.difficulty !== diffFilter
@@ -331,9 +444,18 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
         isCorrect = u === k;
       } else {
         const uNum = Number(userAns);
-        const kNum = Number(keyAns);
-        if (Number.isFinite(uNum) && Number.isFinite(kNum)) {
-          isCorrect = Math.abs(uNum - kNum) <= 0.02 * Math.max(1, Math.abs(kNum));
+        if (Number.isFinite(uNum)) {
+          const parts = keyAns.split(/\s*(?:\bor\b|;|\/)\s*/i);
+          isCorrect = parts.some((part) => {
+            const rangeMatch = part.match(/^\s*(-?\d+(?:\.\d+)?)\s*(?:to|:|-)\s*(-?\d+(?:\.\d+)?)\s*$/i);
+            if (rangeMatch) {
+              const lo = Number(rangeMatch[1]);
+              const hi = Number(rangeMatch[2]);
+              return uNum >= Math.min(lo, hi) - 1e-9 && uNum <= Math.max(lo, hi) + 1e-9;
+            }
+            const kNum = Number(part.trim());
+            return Number.isFinite(kNum) && Math.abs(uNum - kNum) <= 0.02 * Math.max(1, Math.abs(kNum));
+          });
         } else {
           isCorrect = userAns === keyAns;
         }
@@ -623,9 +745,12 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
           </div>
         )}
 
-        {q.options && q.options.length > 0 ? (
+        {(q.options && q.options.length > 0) || q.type === "MCQ" || q.type === "MSQ" ? (
           <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-            {q.options.map((opt, idx) => {
+            {(q.options && q.options.length > 0
+              ? q.options
+              : (["A", "B", "C", "D"] as const).map((label) => ({ label, text: "", diagram: null }))
+            ).map((opt, idx) => {
               const curVal = draftAnswers[q.uid] ?? "";
               const isSelected =
                 q.type === "MSQ"
@@ -716,18 +841,41 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
           )}
         </div>
 
+        {entry?.note && !isEditingNote && (
+          <div className="mt-3 border border-neutral-300 bg-neutral-50 px-3 py-2 text-xs">
+            <div className="mb-1 flex items-center justify-between">
+              <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-neutral-600">
+                Revision Hint / Note
+              </span>
+              <button
+                type="button"
+                onClick={() => {
+                  setEditingNoteUid(q.uid);
+                  setNoteDraft(entry.note ?? "");
+                }}
+                className="cursor-pointer font-mono text-[11px] font-semibold text-black underline underline-offset-2 hover:text-neutral-600"
+              >
+                Edit Hint
+              </button>
+            </div>
+            <div className="whitespace-pre-wrap text-neutral-900">
+              <LatexRenderer content={entry.note} />
+            </div>
+          </div>
+        )}
+
         <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-neutral-100 pt-2.5 text-xs text-neutral-500">
           {isEditingNote ? (
-            <div className="flex w-full items-center gap-2">
-              <input
-                type="text"
+            <div className="flex w-full flex-col gap-2">
+              <textarea
+                rows={2}
                 value={noteDraft}
                 onChange={(e) => setNoteDraft(e.target.value)}
-                placeholder="Add note..."
-                className="flex-1 border border-neutral-400 px-2.5 py-1 text-xs text-black focus:border-black focus:outline-none"
+                placeholder="Write a personal hint, trick, or formula reminder for revision (supports $LaTeX$)..."
+                className="w-full border border-neutral-400 px-2.5 py-1.5 text-xs text-black focus:border-black focus:outline-none"
                 autoFocus
                 onKeyDown={(e) => {
-                  if (e.key === "Enter") {
+                  if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) {
                     void saveEntry(q.uid, { note: noteDraft.trim() });
                     setEditingNoteUid(null);
                   } else if (e.key === "Escape") {
@@ -735,23 +883,42 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
                   }
                 }}
               />
-              <button
-                type="button"
-                onClick={() => {
-                  void saveEntry(q.uid, { note: noteDraft.trim() });
-                  setEditingNoteUid(null);
-                }}
-                className="cursor-pointer bg-black px-2.5 py-1 font-medium text-white"
-              >
-                Save
-              </button>
-              <button
-                type="button"
-                onClick={() => setEditingNoteUid(null)}
-                className="cursor-pointer px-2 py-1 text-neutral-500 hover:text-black"
-              >
-                Cancel
-              </button>
+              <div className="flex items-center justify-between">
+                <span className="font-mono text-[10px] text-neutral-400">
+                  Ctrl/Cmd + Enter to save · Esc to cancel
+                </span>
+                <div className="flex items-center gap-2">
+                  {entry?.note && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        void saveEntry(q.uid, { note: "" });
+                        setEditingNoteUid(null);
+                      }}
+                      className="cursor-pointer px-2 py-1 text-neutral-500 hover:text-black"
+                    >
+                      Clear
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => setEditingNoteUid(null)}
+                    className="cursor-pointer px-2 py-1 text-neutral-500 hover:text-black"
+                  >
+                    Cancel
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      void saveEntry(q.uid, { note: noteDraft.trim() });
+                      setEditingNoteUid(null);
+                    }}
+                    className="cursor-pointer bg-black px-3 py-1 font-medium text-white"
+                  >
+                    Save Hint
+                  </button>
+                </div>
+              </div>
             </div>
           ) : (
             <>
@@ -761,15 +928,9 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
                   setEditingNoteUid(q.uid);
                   setNoteDraft(entry?.note ?? "");
                 }}
-                className="cursor-pointer text-left text-neutral-500 hover:text-black"
+                className="cursor-pointer border border-neutral-200 px-2.5 py-1 font-mono text-[11px] text-neutral-700 transition hover:border-black hover:text-black"
               >
-                {entry?.note ? (
-                  <span>
-                    <strong className="text-black">Note:</strong> {entry.note}
-                  </span>
-                ) : (
-                  "+ Add note"
-                )}
+                {entry?.note ? "Update Hint / Note" : "+ Add Revision Hint / Note"}
               </button>
               <div className="flex items-center gap-3">
                 <button
@@ -1183,6 +1344,7 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
                   ["difficult", "Difficult"],
                   ["solved", "Solved"],
                   ["unsolved", "Unsolved"],
+                  ["has_note", "With Hint"],
                   ["bookmarked", "Bookmarked"],
                 ].map(([val, label]) => (
                   <button

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { BookOpen, Search } from "lucide-react";
 import { LatexRenderer } from "./LatexRenderer";
@@ -31,6 +31,39 @@ export function ShortNotes({ notes }: ShortNotesProps) {
   const [activeSlug, setActiveSlug] = useState<string>(notes[0]?.slug ?? "");
   const [activeChapId, setActiveChapId] = useState<string>("all");
   const [query, setQuery] = useState("");
+  const [hydrated, setHydrated] = useState(false);
+
+  useEffect(() => {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const s = params.get("subject") || localStorage.getItem("gate_ec_notes_slug");
+      if (s && notes.some((n) => n.slug === s)) setActiveSlug(s);
+      const c = params.get("chap") || localStorage.getItem("gate_ec_notes_chap");
+      if (c) setActiveChapId(c);
+      const q = params.get("q");
+      if (q) setQuery(q);
+    } catch {
+      // ignore
+    } finally {
+      setHydrated(true);
+    }
+  }, [notes]);
+
+  useEffect(() => {
+    if (!hydrated) return;
+    const params = new URLSearchParams();
+    if (activeSlug) params.set("subject", activeSlug);
+    if (activeChapId !== "all") params.set("chap", activeChapId);
+    if (query) params.set("q", query);
+    const qs = params.toString();
+    window.history.replaceState(null, "", qs ? `${window.location.pathname}?${qs}` : window.location.pathname);
+    try {
+      localStorage.setItem("gate_ec_notes_slug", activeSlug);
+      localStorage.setItem("gate_ec_notes_chap", activeChapId);
+    } catch {
+      // ignore
+    }
+  }, [hydrated, activeSlug, activeChapId, query]);
 
   const activeSubject = useMemo(
     () => notes.find((n) => n.slug === activeSlug) ?? notes[0],

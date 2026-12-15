@@ -363,14 +363,19 @@ def extract_page_items(page: fitz.Page, two_col: bool) -> list[dict]:
     used_bars = set()
     frac_synthetics = []
     for b_idx, (bx0, by0, bx1, by1) in enumerate(frac_bars):
+        bw = bx1 - bx0
+        if bw > 140:
+            continue
         bcol = 0 if (not two_col or (bx0 + bx1) / 2 < pw / 2) else 1
         num_lines, den_lines = [], []
         for idx, rl in enumerate(raw_lines):
             if idx in consumed or rl["col"] != bcol:
                 continue
+            if re.match(r"^Q\d+\.\d+\.\d+\b", rl["plain"].strip()):
+                continue
             if rl["x1"] < bx0 - 6 or rl["x0"] > bx1 + 6:
                 continue
-            if (rl["x1"] - rl["x0"]) > (bx1 - bx0) + 20:
+            if (rl["x1"] - rl["x0"]) > bw + 20:
                 continue
             if by0 - 15 <= rl["y1"] <= by0 + 3 and rl["y0"] < by0:
                 num_lines.append((idx, rl))
@@ -393,11 +398,14 @@ def extract_page_items(page: fitz.Page, two_col: bool) -> list[dict]:
 
     # Overline detection for remaining bars (e.g. Boolean \overline{B})
     for b_idx, (bx0, by0, bx1, by1) in enumerate(frac_bars):
-        if b_idx in used_bars:
+        bw = bx1 - bx0
+        if b_idx in used_bars or bw > 65:
             continue
         bcol = 0 if (not two_col or (bx0 + bx1) / 2 < pw / 2) else 1
         for idx, rl in enumerate(raw_lines):
             if idx in consumed or rl["col"] != bcol:
+                continue
+            if re.match(r"^Q\d+\.\d+\.\d+\b", rl["plain"].strip()):
                 continue
             if not (rl["y0"] - 4.0 <= by0 <= rl["y0"] + 4.0):
                 continue
@@ -406,29 +414,30 @@ def extract_page_items(page: fitz.Page, two_col: bool) -> list[dict]:
             # Find spans inside rl covered horizontally by [bx0 - 2.5, bx1 + 2.5]
             new_spans = []
             covered = []
+            def _flush_covered():
+                if not covered:
+                    return
+                inner = "".join(cs["text"] for cs in covered).strip()
+                cw = covered[-1]["bbox"][2] - covered[0]["bbox"][0]
+                if not re.fullmatch(r"[\d\s]+", inner) and bw <= cw * 2.0 + 4:
+                    new_spans.append({
+                        **covered[0],
+                        "text": rf"\overline{{{inner}}}",
+                        "bbox": (covered[0]["bbox"][0], covered[0]["bbox"][1], covered[-1]["bbox"][2], covered[-1]["bbox"][3]),
+                        "is_math": True,
+                    })
+                else:
+                    new_spans.extend(covered)
+                covered.clear()
+
             for s in rl["spans"]:
                 sx0, sy0, sx1, sy1 = s["bbox"]
                 if s["text"].strip() and sx0 >= bx0 - 2.5 and sx1 <= bx1 + 2.5 and (sy0 - 3.5 <= by0 <= sy0 + 4.0):
                     covered.append(s)
                 else:
-                    if covered:
-                        inner = "".join(cs["text"] for cs in covered).strip()
-                        new_spans.append({
-                            **covered[0],
-                            "text": rf"\overline{{{inner}}}",
-                            "bbox": (covered[0]["bbox"][0], covered[0]["bbox"][1], covered[-1]["bbox"][2], covered[-1]["bbox"][3]),
-                            "is_math": True,
-                        })
-                        covered = []
+                    _flush_covered()
                     new_spans.append(s)
-            if covered:
-                inner = "".join(cs["text"] for cs in covered).strip()
-                new_spans.append({
-                    **covered[0],
-                    "text": rf"\overline{{{inner}}}",
-                    "bbox": (covered[0]["bbox"][0], covered[0]["bbox"][1], covered[-1]["bbox"][2], covered[-1]["bbox"][3]),
-                    "is_math": True,
-                })
+            _flush_covered()
             rl["spans"] = new_spans
 
     active_lines = [rl for idx, rl in enumerate(raw_lines) if idx not in consumed] + frac_synthetics

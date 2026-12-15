@@ -69,9 +69,19 @@ function gradeQuestion(q: PyqQuestion, resp: QuestionAttempt | undefined): numbe
       return u === k ? m : 0;
     }
     const uNum = Number(userAns);
-    const kNum = Number(keyAns);
-    if (Number.isFinite(uNum) && Number.isFinite(kNum)) {
-      return Math.abs(uNum - kNum) <= 0.02 * Math.max(1, Math.abs(kNum)) ? m : 0;
+    if (Number.isFinite(uNum)) {
+      const parts = keyAns.split(/\s*(?:\bor\b|;|\/)\s*/i);
+      const matched = parts.some((part) => {
+        const rangeMatch = part.match(/^\s*(-?\d+(?:\.\d+)?)\s*(?:to|:|-)\s*(-?\d+(?:\.\d+)?)\s*$/i);
+        if (rangeMatch) {
+          const lo = Number(rangeMatch[1]);
+          const hi = Number(rangeMatch[2]);
+          return uNum >= Math.min(lo, hi) - 1e-9 && uNum <= Math.max(lo, hi) + 1e-9;
+        }
+        const kNum = Number(part.trim());
+        return Number.isFinite(kNum) && Math.abs(uNum - kNum) <= 0.02 * Math.max(1, Math.abs(kNum));
+      });
+      return matched ? m : 0;
     }
     return userAns === keyAns ? m : 0;
   }
@@ -137,6 +147,7 @@ export function TestSolver({
   const [remainingSec, setRemainingSec] = useState(0);
   const [totalDurationSec, setTotalDurationSec] = useState(0);
   const [activeAttemptId, setActiveAttemptId] = useState<string>("");
+  const [testHydrated, setTestHydrated] = useState(false);
 
   const years = useMemo(
     () => Array.from(new Set(questions.map((q) => q.year))).sort((a, b) => b - a),
@@ -144,6 +155,92 @@ export function TestSolver({
   );
 
   const [selectedGateYear, setSelectedGateYear] = useState<number>(years[0] ?? 2025);
+
+  // Restore active test session & setup preferences on mount so refresh never loses progress
+  useEffect(() => {
+    try {
+      const pid = profilesState.activeProfileId || "default";
+      const raw = localStorage.getItem(`gate_ec_test_session_${pid}`);
+      if (raw) {
+        const saved = JSON.parse(raw);
+        if (saved.setupMode) setSetupMode(saved.setupMode);
+        if (saved.runMode) setRunMode(saved.runMode);
+        if (saved.meYear) setMeYear(saved.meYear);
+        if (saved.meCategory) setMeCategory(saved.meCategory);
+        if (saved.selectedGateYear) setSelectedGateYear(saved.selectedGateYear);
+        if (saved.phase === "running" || saved.phase === "review") {
+          const qMap = new Map(questions.map((q) => [q.uid, q]));
+          for (const t of madeEasyTests) {
+            for (const q of t.questions) qMap.set(q.uid, q);
+          }
+          const restoredQs = (saved.activeQUids as string[] | undefined)
+            ?.map((uid) => qMap.get(uid))
+            .filter((x): x is PyqQuestion => Boolean(x));
+          if (restoredQs && restoredQs.length > 0) {
+            setActiveQs(restoredQs);
+            setCurIdx(Math.min(saved.curIdx ?? 0, restoredQs.length - 1));
+            setResponses(saved.responses ?? {});
+            setRevealedPractice(saved.revealedPractice ?? {});
+            setRemainingSec(saved.remainingSec ?? 0);
+            setTotalDurationSec(saved.totalDurationSec ?? 0);
+            setTestTitle(saved.testTitle ?? "GATE EC Test");
+            setActiveAttemptId(saved.activeAttemptId ?? "");
+            setPhase(saved.phase);
+          }
+        }
+      }
+    } catch {
+      // ignore restore errors
+    } finally {
+      setTestHydrated(true);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [profilesState.activeProfileId]);
+
+  useEffect(() => {
+    if (!testHydrated) return;
+    try {
+      const pid = profilesState.activeProfileId || "default";
+      localStorage.setItem(
+        `gate_ec_test_session_${pid}`,
+        JSON.stringify({
+          phase,
+          setupMode,
+          runMode,
+          meYear,
+          meCategory,
+          selectedGateYear,
+          testTitle,
+          activeAttemptId,
+          activeQUids: activeQs.map((q) => q.uid),
+          curIdx,
+          responses,
+          revealedPractice,
+          remainingSec,
+          totalDurationSec,
+        })
+      );
+    } catch {
+      // ignore quota errors
+    }
+  }, [
+    testHydrated,
+    profilesState.activeProfileId,
+    phase,
+    setupMode,
+    runMode,
+    meYear,
+    meCategory,
+    selectedGateYear,
+    testTitle,
+    activeAttemptId,
+    activeQs,
+    curIdx,
+    responses,
+    revealedPractice,
+    remainingSec,
+    totalDurationSec,
+  ]);
 
   const yearPool = useMemo(() => {
     return questions

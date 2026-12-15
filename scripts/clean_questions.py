@@ -212,6 +212,14 @@ def sanitize_math_block(math: str) -> str:
 def clean_latex_str(s: str) -> str:
     if not s:
         return s
+    # Unwrap fake option-box / prose fractions like \frac{A. 6}{B. 7} or \frac{.}{C. 64}
+    s = re.sub(
+        r"\$?\s*\\frac\{([A-D]\.\s*[^}]*|\.)\}\{([A-D]\.\s*[^}]*)\}\s*\$?",
+        lambda m: f"{m.group(1) if m.group(1) != '.' else ''}\n{m.group(2)}".strip(),
+        s,
+    )
+    # Strip trailing Answer Key tables accidentally captured at end of chapter
+    s = re.sub(r"\n+Answer Key\b[\s\S]*$", "", s)
     # Remove PrepFusion footer/watermark remnants & control/garbled chars
     s = re.sub(r"(?im)^.*(?:www\.prepfusion\.in|prepfusion™?).*$", "", s)
     s = re.sub(r"[\x00-\x08\x0b-\x1f\ufffd\ufe00-\ufe0f\u00ad☒ª®«]", "", s)
@@ -324,7 +332,7 @@ def clean_topics(q: dict) -> list[str]:
     else:
         tags = [chap] if chap else []
 
-    low = (q.get("question_latex", "") + " " + " ".join(q.get("topics", []))).lower()
+    low = q.get("question_latex", "").lower()
     for pat, tag in GENERAL_KW:
         if re.search(pat, low) and tag not in tags:
             tags.append(tag)
