@@ -9,3115 +9,416 @@
 \subsection*{1.1.1. Continuous Time Signal}
 When independent variable is it continuous in time
 Discrete Time Signal:
-- 
-Obtained from CTS by uniform sampling given a
-=
-t
-nT
-S
-(
-)
-(
-)
-=
-
-
-x nT
-f nT
-a
-nT
-b
-S
-S
-S
-a
-b
-( )
-(
-)
-=
-
-
-x n
-f nT
-n
-S
-T
-T
-S
-S
-( )
-&
-x t v
-t
-Continuous Time Signal
+$• $ Obtained from CTS by uniform sampling given a
+t $= $ nT $_S$
+x $($ nT $_S) = $ f $($ nT $_S) $ a $\le $ nT$_S\le$ b
+x $( $ n $) = $ f $($ nT $_S) $ Ta $_S\le$ n $\le $ Tb$_S$
+Continuous Time Signal x (t ) v &t
 On D.V.
-(1)
-Amplitude:
-Given x(t) vs t, plot Ax(t) vs t every vertical axis parameter is multiplied by A
--
-( )
-x t vs t
-(2)
-Amplitude Reversal:
-Given x(t) vs t, plot
-Take mirror image w. r. to horizontal axis
-(3)
-Modulus - |x(t)| vs t
-➢
-Retain graph above horizontal axis.
-➢
-Take the mirror image of graph below horizontal axis.
-(1)
-Addition or subtraction of dc value
-
-Plot ( )
-x t
-A vst
-+
-\to
-( )
-Shift up
-x t
-A
--
-\to
-( )
-Shift down
-x t
-A
+(1) Amplitude: Given x(t) vs t, plot Ax(t) vs t every vertical axis parameter is multiplied by A
+(2) Amplitude Reversal: Given x(t) vs t, plot $-$ x (t ) vs t Take mirror image w. r. to horizontal axis
+(3) Modulus - |x(t)| vs t
+➢ Retain graph above horizontal axis.
+➢ Take the mirror image of graph below horizontal axis.
+(1) Addition or subtraction of dc value
+Plot x (t ) $\pm$ A vst
+x (t ) $+ $ A $\to$ Shift up
+x( t ) $- $ A $\to$ Shift down
 Operation on independent variable: Let x(t) is given
-Every operation on t only (
-)
-t 
-0
-0
-- Plot (
-)
--
-+
-x
-or
-(
-)
-t
-t
-x t
-t
-(1)
-Time Shifting
-0
-0
-(
-)
--
-\to Shift x(t) vs to unit rightward
-&
-x t
-t
-v
-t
-0
+Every operation on t only $($ t $_0 $ 0 $)$
+(1) Time Shifting - Plot x $($ t $-$ t $_0) $ or x t($+ $ t $_0$)
+x $($ t $- $ t $_0) $ v &t $\to$ Shift x(t) vs to unit rightward
 (Delay)
-(
-)
-+
-\to Shift x(t) vs t to unit leftward
-&
-x t
-t
-v
-t
-0
+x $($ t $+ $ t $_0) $ v & t $\to$ Shift x(t) vs t to unit leftward
 (Advance)
-(2)
-Time scaling
-Plot x(at) vs t a > 0
+(2) Time scaling Plot x(at) vs t a > 0
 Divide time axis by a
-(3)
-Time Reversal
-Plot x(-t) v & t
+(3) Time Reversal Plot x(-t) v & t
 Mirror image w.r. to vertical axis
-Natural : Time shifting \to Time scaling \to Time Reversal
+Natural : Time shifting $\to $ Time scaling $\to$ Time Reversal
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p004_fig_1.png}\end{center}
 
 \subsection*{1.1.1. Standard Signals:}
-(1)
-Unit impulse
-
-=
-
-( )
-0
-0
-t
-t
-
-= 
-=
-( )
-0
-t
-t
-
-
-
-=
-( )
-1
-t dt
--
-
-
-0
-0
-t
-
-=
-
-=
-\to 
-
-( )
-0
-0
-t
-t
-
-
-+
-0
-
-=
-
-( )
-1
-t dt
--
-0
+(1) Unit impulse
+$\delta $ (t ) $= $ 0 t $\neq$ 0
+$\delta $ (t ) $= \infty $ t $= $ 0
+$\int_{-\infty}^{\infty\delta(t)dt=1}$
+0 t $\neq$ 0
+$\delta $ (t ) $= \neq $ 0 t $= $ 0 $\to \infty$
+$\int_0^0-^{+\delta(t)dt=1}$
 Properties
-=
--
-
-
-( )
-(
-):
-t
-t
-(1)
-Even signal
-
-
-
-(
-)
-t
-t
-(2)
-Not even signal
-o
-1
-
-
-=
-( )
-( )
-bt
-t
-(3)
-b
-1
-
-
--
-= -
-(
-)
-( )
-bt
-t
-(4)
-b
-
-
-1
-c
--
-+
-=
--
-
-
-(
-)
-bt
-c
-t
-(5)
-
-
--
-
-
-b
-b
-
-
-1
-c
-
--
--
-=
-+
-(
-)
-bt
-c
-t
-(6)
-
-
--
-
-
-b
-b
-
-
-1
-c
-
--
-=
--
-(
-)
-bt
-c
-t
-(7)
-
-
-
-
-b
-b
-
-
-1
-c
-
-+
-=
-+
-(
-)
-bt
-c
-t
-(8)
-
-
-
-
-b
-b
--
-= 
-(
-)
-t
-t
-
-g t =
-i
-[ ( )]
-g t
-where it is root of ( )
-0
-(9)
-( )
-g t
-i
-i
-
-
-=
-( ) ( )
-(0) ( )
-x t
-t
-x
-t
-
+(1) $\delta $ (t ) $=\delta $ ($-$ t): Even signal
+(2) $\delta $ (t $\pm $ t$_o $) $\Rightarrow$ Not even signal
+(3) $\delta $ (bt ) $= $ b1 $\delta$ ( )t
+(4) $\delta $ ($-$ bt) $= -$ 1b $\delta$ (t )
+(5) $\delta $ ($-$ bt $+ $ c) $= -$ 1b $\delta $ t $- $ bc
+(6) $\delta $ ($-$ bt $- $ c) $= -$ 1b $\delta $ t $+ $ bc
+(7) $\delta $ (bt $- $ c) $= $ 1 $\delta $ t $- $ c
+b b
+(8) $\delta $ (bt $+ $ c) $= $ 1 $\delta $ t $+ $ c
+b b
+(9) $\delta $ [ g (t )] $= \sum_i\delta $ (gt ($-$ t $_i $)t$^i $) where t $_i $ is root of g (t ) $= $ 0
+x (t )$\delta $ (t ) $= $ x(0)$\delta$ (t )
 (10)
-=
-0
-t
-b
-b
-
-
-
-
-=
-( ) ( )
-(0)
-( )
-x t
-t dt
-x
-t dt
-(11)
-a
-a
-
-
-1:
-0
-t
-= 
-Unit step signal:
-( )
-u t
-
-0:
-0
-t
-
+t $= $ 0
+b b
+$^{(11)}\int^{x(t)\delta(t)dt=x(0)}\int^{\delta(t)dt}$
+a a
+Unit step signal: u (t ) $=$ 1:0:tt $\ge$ 00
 Property:
-=
-(1)
-(
-)
-( )
-u at
-u t
--=
-2 (
-) 1
-(
-)
-u at
-Sgn at
-(2)
-
-
-0
-0
-t
-=
-= 
-( )
-( )
-r t
-tu t
-t
-Unit Ramp signal :
-
-1
-0
-t
-
-=
-(
-)
-( )
-r at
-ar t
-
-
-b
-+
-=
-+
-(
-)
-r at
-b
-ar t
-
-
-
-
+(1) u (at) $= $ u (t )
+(2) 2u (at) $-=$ 1 Sgn( at)
+Unit Ramp signal : r (t ) $= $ tu (t ) $= $ t 10 tt 00
+r (at) $= $ ar (t )
+r (at $+ $ b) $= $ ar t $+ $ b
 a
-
-
-b
--
-+
-=
--+
-(
-)
-r
-at
-b
-ar
-t
-
-
-
-
+r($-$ at $+ $ b) $= $ ar $-+$ t b
 a
-Impulse
-Ramp
-(1)
-divide by a
-Divide by a
-
+Impulse Ramp
+(1) divide by a Divide by a
 Horizontal axis
-(2)
-Divide by a
-multiplied by a
-(Area)
-(Slope)
-
+(2) Divide by a multiplied by a
+(Area) (Slope)
 Vertical axis
 Unit Parabola Signals:
+p (t ) $= $ t $^2$ u (t )
 2
-t
-=
-( )
-( )
-p t
-u t
-2
-
-⎯⎯⎯
-\to
-⎯⎯⎯
-\to
-⎯⎯⎯
-\to
-/
-/
-/
-d dt
-d dt
-d dt
-( )
-( )
-( )
-( )
-p t
-r t
-u t
-t
-t
-t
-t
-
-
-
-dt
-dt
-dt
-
-⎯⎯⎯
-\to
-⎯⎯⎯
-\to
-⎯⎯⎯
-\to
-( )
-( )
-( )
-( )
-t
-u t
-r t
-p t
--
--
--
+p (t ) $⎯⎯⎯^{d/dt}\to $ r (t ) $⎯⎯⎯^{d/dt}\to $ u (t ) $⎯⎯⎯^{d/dt}\to\delta$ (t )
+t t t
+$\int^{dt}\int^{dt}\int^{dt}$
+$\delta $ ( )t $⎯⎯⎯^{-\infty}\to $ u ( )t $⎯⎯⎯^{-\infty}\to $ r ( )t $⎯⎯⎯^{-\infty}\to$ p t( )
 Gate pulse or Rectangular Pulse :
-
-
-/ 2
-A
-t
-T
-= 
-( )
-x t
-(i)
-0
-else
-
-
-
-
-
-T
-T
-=
-+
--
--
-(ii)
-( )
-x t
-Au t
-Au t
-
-
-
-
-
-
-
-
-2
-2
-(
-)
-=
-( )
-rect
-/
-x t
-A
-t T
-
-
+(i) x (t ) $=$ A0 t $\le$ elseT / 2
+(ii) x( t ) $= $ Au t $+ $ T $- $ Au t $- $ T
+2 2
+x( t ) $= $ Arect $($ t /T $)$
 (iii)
-amplitude
-duration
+amplitude duration
 Triangular Pulse :
-
-
-t
--
-
-1
-:
-A
-t
+(i) x (t ) $=$ A 1 $- $ Tt: t $\le$ T
+0: else
+x (t ) $= $ A tri t
 T
-
-
-= 
-( )
-x t
-T
-(i)
-
-
-0
-:
-else
-
-
-t
-=
-( )
-x t
-A tri
-
-
-
-
-T
-
-
 (ii)
-peak
-duration / 2
-+
--
-
-(1
-/ )
-0
-A
-t T
-T
-t
-
-=
-=
-( )
-0
-x t
-A
-t
-(iii)
-
-
--
-
-(1
-/ )
-0
-A
-t T
-t
-T
-
-2
-A
-A
-A
-=
-+
--
-+
--
-( )
-(
-)
-( )
-(
-)
-x t
-r t
-T
-r t
-r t
-T
-(iv)
-T
-T
-T
-
-
-sin
-sin(
-)
-t
-K t
-=
-=
-sin
-sin (
-)
-ct
-c Kt
-SINC Function
-
-
-t
-K t
-
-
-
-
-sin
-at
-a
-at
-sin
-t
-t
-=
-=
-#
-#
-sin
-c
-sin
-c
-
-
-
-
-
-
-
-
-
-
-bt
-b
-t
-Properties of sin ( )
-c t -
-
-sin
-t
-=
-= =
-limsin ( )
-lim
-1
-sin (0)
-c t
-c
-(1)
-
-t
-\to
-0
-t
-
-sin
-t
-=
-=
-lim sin ( )
-lim
-0
-c t
-(2)
-
-t
-\to 
-\to +
-t
-t
--
-=
-sin (
-)
-sin ( )
-c
-t
-c t
-(3)
-Even graph
-
-
--
-sin (
-)
-sin
-t
-t
-=
-
-
--
-(
-)
-t
-t
-=
-
-= 
-,
-1
-t
-n
-n
-I n
-(4)
-
-= 
-0
-2
-n
-n
-
-
-
-
-=
-
-sin ( )
-1
-2
-sin ( )
-c t
-c t dt
-(5)
--
--
-
-
-=
-sin (
-)
-1/
-c Kt dt
-K
-(6)
--
-
-
-=
-2
-sin
-( )
-1
-c t dt
-(7)
--
-
-1
-
-=
-2
-sin
-(
-)
-c
-Kt dt
-(8)
-K
--
+peak duration / 2
+A(1 $+ $ t / T) $-\le$ T t 0
+(iii) x( ) t $= $ A t $= $ 0
+A(1 $- $ t / T) 0 $\le$ t T
+(iv) x (t ) $= $ Ar (t $+ $ T) $- $ 2Ar (t ) $+ $ Ar (t $-$ T)
+T T T
+SINC Function sin ct $= $ sin $\pi\pi$ t t sin c( Kt) $= $ sin(KK $\pi\pi$ t t)
+# sinbtat $= $ basinc $\pi $ at # sint t $= $ sinc $\pi$ t
+Properties of sin c (t )-
+(1) limsin c (t ) $=$ limsin $\pi$ t $= $ 1 $= $ sin c(0)
+$^{t\to0}\pi$ t
+(2) lim sin c (t ) $= $ lim sin $\pi$ t $= $ 0
+$^{t\to \pm \inftyt\to +\infty}\pi$ t
+(3) sin c($-$ t) $= $ sin c( t ) Even graph
+sin $\pi\pi$ ($-$(t $-$)t) $= $ sin $\pi\pi$ t t
+(4) t $= $ n n $\in$ I , n $= \pm$ 1
+n $\neq $ 0 n $= \pm$ 2
+$\infty\infty$
+$^{(5)}\int^{sinc(t)=1\Rightarrow2}\int^{sinc(t)dt}$
+$-\infty-\infty$
+$\infty$
+$^{(6)}\int^{sinc(Kt)dt=1/K}$
+$-\infty$
+$\infty$
+$^{(7)}\int^{sinc2(t)dt=1}$
+$-\infty$
+$^{(8)}_{-\infty}^{\infty}\int^{sinc2(Kt)dt=}_K^1$
 Sampling Function:
-sin
-sin
-sin
-t
-Kt
-at
-a
-=
-=
-=
-( )
-,
-(
-)
-,
-[
-]
-Sa t
-Sa Kt
-Sa at
-t
-Kt
-bt
-b
-
-
-sin
-t
-t
-=
-=
-( )
-sin
-Sa t
-c
-
-
-
-
-
-t
+Sa (t ) $= $ sint,Sa (Kt) $= $ sinKt,sinat $= $ a Sa[ at]
+t Kt bt b
+Sa( t ) $= $ sint t $= $ sinc $\pi$ t
 Properties:
-=
-(1)
-lim
-( )
-1
-Sa t
-\to
-0
-t
-=
-(2)
-lim
-( )
-0
-Sa t
-\to 
-t
--
-=
-(
-)
-( )
-Sa
-t
-Sa t
-(3)
-n 
-
-=
-
-0
-(4)
-Zero crossover -
-,
-t
-n
-n
-I
-+
-
-
-=
-( )
-Sa t dt
-(5)
--
-
-
-
-=
-2( )
-Sa t dt
-(6)
--
+(1) limSa( t ) $= $ 1
+t $\to$ 0
+(2) lim Sa( t ) $= $ 0
+t $\to \pm \infty$
+(3) Sa($-$ t) $= $ Sa (t )
+(4) Zero crossover - t $= $ n $\pi$ ,n $\in$ I n $\neq$ 0
+$+\infty$
+$^{(5)}\int^{Sa(t)dt=\pi}$
+$-\infty$
+$\infty$
+$^{(6)}\int^{Sa2(t)dt=\pi}$
+$-\infty$
 Signum Function:
-
-
-1
-0
-t
-
-=
-=
-( )
-0
-0
-Sgn t
-t
-
--
-
-1
-0
-t
-
+1 t 0
+Sgn( t ) $= $ 0 t $= $ 0
+$-$ 1 t 0
 Sgn (Sgn (Sgn t)) = Sgn(t)
-t
-=
--=
-( )
-2 ( ) 1
-Sgn t
-u t
-t
+Sgn t( ) $= $ 2u (t ) $-=$ 1 tt
 Discrete Time Signal:
-Natural DTS
-DTS \to
-(
-)
-Converted DTS
+(DTS ) $\to$ Converted DTSNatural DTS
 Important Points:
-
-
-=
-( )
-1,2,3
-x n
-(1)
-Finite duration
-
-=
-0
-n
-
-
-x n =
------
-( )
-1,2,3
-(2)
-Infinite duration + Right sided
-
-
-
-= ----
-( )
-3,2,1
-x n
-
-(3)
-Infinite duration + left sided
-=
-0
-n
-
-
-x n = ---
----\to Duration infinite
-( )
-3,3,2,1,4,4
-(4)
--
-\to
-(
-)
-Left
-x n
-n
-0
--
-\to Mirror image about vertical axis.
-(
-)
-x
-n VS n
-#
-#
-+
-\to
-(
-)
-Right
-x n
-n
-0
-Time Scaling: plot (
-)
-x an VS n
-
-
-
-
-
-= 
-Case 1.
-Decimation ,
-1
-( )
-1,2,3, 4 ,5,6,7,9
-a
-x n
-
-
-
-
-
-
--
-0
-n
-
-
-=
-(2 )
-2,4,6,8
-x
-n
-
-
-
-
-=
-1
-( )
-1,2,3,4
-a
-x n
-Case 2.
-
-x
-=
-n
-
-
-1 0 2 0 3 0 4
-
-
-
-
-2
-➢
-Interpolation of zero
+x ( n) $= $ 1,2,3
+(1) Finite duration
+n $=$ 0
+x ( n) $= $ 1,2,3 $-----$
+(2) Infinite duration + Right sided
+x ( n) $= ---- $ 3,2,1
+(3) Infinite duration + left sided
+n $= $ 0
+(4) x( n ) $= ---$ 3,3,2,1,4,4 $---\to$ Duration infinite
+# xx(( nn $-+ $ nn $^0_0$)) $\to\to $ LeftRight # x($-$ n VS) n $\to$ Mirror image about vertical axis.
+Time Scaling: plot x (an) VS n
+Case 1. a 1 x ( n) $=$ 1,2,3, 4 ,5,6,7,9 Decimation ,
+n $-$ 0
+x(2n ) $= $ 2,4,6,8
+Case 2. a 1 x( n) $= $ 1,2,3,4
+x n2 $= $ 1 0 2 0 3 0 4
+➢ Interpolation of zero
 Unit Impulse Signal :
-=
-
-1 :
-0
-n
-
-= 
-
-0 :
-0
-n
-
+$\delta=$ 10 :: nn $\neq= $ 00
 Properties:
-
-
--
-=
-(1)
-[
-]
-[ ]:
-n
-n
-Even
-
-
-=
-(2)
-[
-]
-[ ]
-an
-n
-
-
-b
-
-
--
-+
-=
--
--
-=
--
-(3)
-[
-]
-[
-(
-/ )]
-an
-b
-a n
-b a
-n
-
-
-
-
+(1) $\delta $ [$-$ n] $=\delta$ [ n]:Even
+(2) $\delta $ [an] $=\delta$ [ n]
+(3) $\delta $ [$-$ an $+ $ b] $=\delta $ [$-$ a( n $- $ b / a)] $=\delta $ n $- $ b
 a
-
-
-=
-(4)
-( ) ( )
-(0) ( )
-x n
-n
-x
-n
-=
-0
-n
-
-
--
-=
--
-(5)
-( ) (
-)
-(
-) (
-)
-x n
-n
-n
-x n
-n
-n
-0
-0
-0
-
-
-
-b
-b
-
-
--
-+
-=
--
-(6)
-( ) (
-)
-x n
-an
-b
-x
-n
-
-
-
-
-
-
-a
-a
-
-
-
-
-----=
-(7)
-( )
-( )
-( )
-n
-n
-n
-
-
-
-+
--
-=
-(8)
-[ ]
-[
-]
-2 [ ]
-n
-n
-n
-
-
--
--
-=
-(9)
-[ ]
-[
-]
-0
-n
-n
-
-
-
-=
-(10)
-( )
-1
-K
-=-
-K
-
-
-
-if
-[ ] lies between
-K
-n
-K
-n
-n
-=
-2
-1
-2
-
-(11)
-( )
-K
-0 else where
-K n
-1
-n
-n
-
-
-
-
-b
-b
-( / )
-x b a
-
-
-2
-2
-
-
--
-+
-=
--
-(12)
-( ) (
-)
-x n
-an
-b
-x
-n
-
-
-
-
-
-
-
-
-a
-a
-0
-=
--
-n n
-n n
-1
-1
+(4) x( n)$\delta $ ( n) $= $ x(0)$\delta$ ( n)
+n $= $ 0
+(5) x ( n)$\delta $ (n $- $ n $_0$) $= $ x (n $_0$)$\delta $ (n $- $ n $_0$)
+(6) x( n)$\delta $ ($-$ an $+ $ b) $= $ x b $\delta $ n $- $ b
+a a
+(7) $\delta $ ( n) $\times\delta $ ( n) $----=\delta$ ( n)
+(8) $\delta $ [ n] $+\delta $ [$-$ n] $= $ 2 $\delta$ [ n]
+(9) $\delta $ [ n] $-\delta $ [$-$ n] $= $ 0
+$\infty$
+$^{(10)}\sum^{\delta(K)=1}$
+K $=-\infty$
+$^{(11)}_K\sum^n_{=}^2_{n1}^{\delta(K)if}_0^{\delta}_{else where}^{[K] lies betweenn1\leK\len2}$
+$^{(12)}_n\sum_{}^n_{=}^2_{n1}^{x(n)\delta(-an+b)=xb}_{an}\sum_{}^n_{-}^2_{n1}^{\deltan-b}_{a0}^{x(b/a)}$
 Unit Step Signal:
-+
---
-=
-n
-(1)
-( )
-(
-1)
-(1)
-u n
-u
-n
--⎯⎯⎯
-\to
---
-(
-)
-(
-1)
-u
-t
-u
-n
-Analogy
---
-=
-(2)
-( ) (
-1)
-0
-u n u
-n
-=
-
-2 :
-0
-n
-+
--
-= 
-(3)
-[ ]
-[
-]
-u n
-u
-n
-
-1 :
-0
-n
-
-
-
--
-=
-(4)
-( )
-(
-)
-( )
-u n
-u
-n
-n
-+
---
-=
-(5)
-( )
-(
-1)
-1
-u n
-u
-n
-
-n
-
-
-
-
-
-=
--
-=
-=
--
--
-( )
-[
-]
-( )
-[ ]
-[ ]
-[ ]
-[
-1]
-u n
-n
-K
-u n
-K
-n
-u n
-u n
-=
-=-
-0
-K
-K
+(1) u ( n) $+ $ u($--$ n 1) $= $(1)$^n$
+u($-\leftarrow ⎯⎯⎯$ t) $_{Analogy}\to $ u($--$ n 1)
+(2) u ( n) u ($--$ n 1) $= $ 0
+(3) u[ n] $+ $ u[$-$ n] $=$ 12 :: nn $\neq= $ 00
+(4) u ( n) $\times $ u($-$ n) $=\delta$ ( n)
+(5) u ( n) $+ $ u($--$ n 1) $= $ 1
+$\infty$ n
+$^{u(n)=}\sum^{\delta[n-K]u(n)=}\sum^{\delta[K]\delta[n]=u[n]-u[n-1]}$
+K $=$ 0 K $=-\infty$
 Unit Ramp Sequence:
-
-
-=
--
--
-( )
-[
-1]
-r n
-u n
-K
-=
-0
-K
--
-= 
-1
-n
-( )
-[ ]
-r n
-u K
-=-
-K
+$\infty$
+$^{r(n)=}\sum^{u n[-K-1]}$
+K $=$ 0
+r ( n) $=\sum^{n-1}$ u[ K]
+K $=-\infty$
 Even /odd | N.E.N.O:
--
-=
-Even - (
-)
-( )
-x
-t
-x t
-(1)
--
-=
-(
-)
-( )
-x
-n
-x n
+(1) Even - x($-$ t) $= $ x (t )
+x($-$ n) $= $ x( n)
 graph , must be symmetrical about the vertical axis.
-
-
--
-( ), ( ),sin ( ), ,
-Eg
-t
-n
-c t
-t
-
-0
-=
-0
-
-
-=
-( )
-2
-( )
-x t dt
-x t dt
-cos , sin
-t
-t
-
-0
--
--
--
-= -
-Odd Signal, (
-)
-( )
-x
-t
-x t
-(2)
-Graph Must be Symmetrical about origin.
--
-= -
-(
-)
-( )
-x
-n
-x n
-sin , sgn( ), , 1/ ,
-, sin
-t
-t
-t
-t n
-n
-Eg-
-
-
-
-
-=
-=
-( )
-0,
-( )
-0
-x t dt
-x n
-=-
-n
--
-(3)
-Neither Even nor odd -
--
--
-
-
-( ), ( ) , ( ) , (
-2) ,
-(
-2)
-u t r t
-u n
-t
-n
-Eg-
-+
--
-+
--
-( )
-(
-)
-x t
-x
-t
-( )
-(
-)
-x n
-x
-n
-=
-=
-( )
-x t
-( )
-x n
-,
-e
-e
-2
-2
--
--
--
--
-( )
-(
-)
-x t
-x
-t
-( )
-(
-)
-x n
-x
-n
-=
-=
-( )
-x t
-( )
-x n
-,
-0
-0
-2
-2
-
-( )|
-( )
-x t
-x n
-( )|
-( )
-x t
-x n
-x
-x
-|
-x
-x
-1
-1
-2
-2
-1
-2
-1
-2
-E
-E
-E
-E
-E
-0
-0
-0
-0
-E
-0
-0
-0
-0
-E
-E
+$_{-\infty}^{\infty}\int^{x(t)dt=2}_{-\infty}\int^{0x(t)dt=}_{\neq}^0_0^{Eg-\delta}_{cos}^{(t}_{}^{),}_{t,}^{\delta}_{sin}^{(n),sin}_t^{c(t),t,}$
+(2) Odd Signal, x($-$ t) $= -$ x (t ) Graph Must be Symmetrical about origin.
+x($-$ n) $= -$ x( n)
+Eg- sin t, sgn(t ), t, 1/ t , n, sinn
+$\infty\infty$
+$\int^{x(t)dt=0,}\sum^{x(n)=0}$
+$-\infty $ n$=-\infty$
+(3) $Neither Even nor odd -$
+Eg- u (t ), r (t ) , u ( n) ,$\delta $ (t $- $ 2) , $\delta $ (n $- $ 2)
+x $_e $(t ) $= $ x (t ) $+$ 2x($-$ t) , x $_e $( n) $= $ x ( n) $+$ 2x($-$ n)
+x $_0 $(t ) $= $ x (t ) $-$ 2x($-$ t) , x $_0 $( n) $= $ x ( n) $-$ 2x($-$ n)
+x $_1 $(t )| x $_1 $( n ) x $_2 $(t )| x $_2 $( n ) x $_1\cdot$ x $_2$ x $_1$| x $_2 $
+E E E E
+E 0 0 0
+0 E 0 0
+0 0 E E
 Conjugate Symmetry :
-(1)
-Even Conjugate
--
-=
-Even Conjugate Re [ ( )]
-=Even
-*
-(
-)
-( )
-x
-t
-x t
-( ):
-x t
-x t
-(2)
--
-=
-=
-*
-(
-)
-( )
-x
-n
-x n
-( ):
-Im[ ( )]
-odd
-x n
-x t
-x n \to
-( )| ( )
-complex
-x t
+(1) Even Conjugate
+(2) x($-$ t) $= $ x $^{*}$(t ) x (t ):Even Conjugate $\Rightarrow $ Re [ x (t )] $= $ Even
+x($-$ n) $= $ x $^{*}$( n) x( n): Im[ x( t )] $= $ odd
+x( t )| x( n) $\to$ complex
 Conjugate Anti Symmetry :
-(1)
-odd conjugate
-
--
-= -
-*
-(
-)
-( )
-x
-t
-x t
-( )| ( ) complex
-x t
-x n
-
-(2)
--
-= -
-*
-
-(
-)
-( )
-x
-n
-x n
+(1) odd conjugate
+(2) x($-$ t) $= -$ x $^{*}$(t ) x (t )| x ( n) complex
+x($-$ n) $= -$ x $^{*}$( n)
 Periodic & Non periodic Signal :
-For continuous time signal -
--
--
-+:-
-t
-to
-(1)
-Graph must repeat itself from
-+
-=
--
-=
-(
-)
-(
-)
-( )
-x t
-T
-x t
-T
-x t
-(2)
-0
-0
-0
+$For continuous time signal -$
+(1) Graph must repeat itself from $-\infty $ to $+\infty $ :- $-\infty \infty$ t
+(2) x (t $+ $ T $_0$) $= $ x (t $_0- $ T $_0$) $= $ x (t )
 To = Smallest duration = fundamental Time period
 To = +ve and constant , integer or non integer , rational or Irrational
 Complex Exponential
-
-2
-+
-
-
-=
-=
-(
-)
-j
-t
-( )
-,T
-x t
-Ae
-0
-0
-
-0
-= 
-2
-+
-
-
-cos(
-)
-A
-t
-T
-0
-0
-
-0
-=
-+
-=
-( )
-( )
-( )
-x t
-x t
-x t
-( )
-x t
-x x
-1( )
-x t
-2( )
-x t
-1
-2
-1
-2
-P
-P
-?
-?
-N
-NP
-NP
-NP
-NP
-P
-NP
-NP
-NP
-NP
-NP
-NP
-)
-Continuous time sinusoids or complex exponential are always individually periodic (irrespective of
-0
+$_{j(\omegat+\phi)}$ 2 $\pi$
+x( ) t $= $ Ae $^0 $,T$_0= \omega_0$
+A cos($\omega_0 $ t $+\phi $ ) T$_0= \omega $ 2$\pi_0$
+x $_1 $( t ) x $_2 $(t ) x (t ) $= $ x $_1 $(t ) $+ $ x $_2 $(t ) x (t ) $= $ x x $_{12}$
+P P ? ?
+N NP NP NP
+NP P NP NP
+NP NP NP NP
+Continuous time sinusoids or complex exponential are always individually periodic (irrespective of $\omega_0$)
 The linear combination of above may or may not be period
-Periodicity of Liner combination of C.T sinusoidal -
-=
-+
-+
-+
-+
--
-+
-
-
-
-
-
-
-( )
-cos(
-)
-sin(
-)
-cos(
-)
-x t
-A
-B
-t
-C
-t
-D
-t
-1
-1
-2
-2
-3
-3
-
-
-
-
-
-
-2
-2
-2
-=
-=
-=
-T
-T
-T
-1
-2
-3
-
-
-
-1
-2
-3
-,
-,
-T T T
-S-1
-1
-2
-3
-T
-T
-S-2
-is periodic.
-: ,
-:
-( )
-R
-R
-x t
-1
-1
-T
-T
-2
-3
-LCMof Numeratar
-=
-=
-S-3
-( ,
-,
-)
-T
-LCM T T T
-0
-1
-2
-3
-HCFof Denominator
-
-r
-2
-HCF of
-N
-(
-)
-
-
-=
-=
-=
-,
-,
-HCF
-0
-1
-2
-3
-
-r
-LCM of
-D
-0
-
-
-=
-K
-K th
-Harmonic
-1
-1
-0
-1
-
-
-=
-K
-K
-2
-2
-0
-2th
-
-
-=
-K
-3
-3
-0
+$Periodicity of Liner combination of C.T sinusoidal -$
+x (t ) $= $ A $+ $ Bcos($\omega_1 $ t $+\phi_1 $) $+ $ Csin($\omega_2 $ t $+\phi_2 $) $- $ Dcos($\omega_3 $ t $+\phi_3$)
+T $_1=\omega$ 2 $\pi_1$ T $_2=\omega$ 2 $\pi_2$ T $_3=\omega$ 2 $\pi_3$
+S-1 T $_1 $, T $_2 $, T $_3 $
+S-2 T $^1$: R, T $^1$: R x( t ) is periodic.
+T $_2$ T $_3$
+S-3 T $_0= $ LCM (T $_1 $,T $_2 $,T $_3$) $= $ HCFof DenominatorLCMof Numeratar
+$\omega_0= \omega $ 2$\pi_0= $ HCF $(\omega \omega \omega_1 $, $_2 $, $_3) = $ LCM ofHCF of ND $^r_r$
+$\omega_1= $ K $_1\omega_0$ K th $_1$ Harmonic
+$\omega_2= $ K $_2\omega_0$ K $_{2th}$
+$\omega_3= $ K $_3\omega_0$
 Discrete Tie Periodic signal :
-Fundamental Time period - Minimum no of samples Which repeats itself
-+
-=
-(
-)
-( )
-x n
-n
-x n
-0
-
-
-= +
-= Integer
-0,
-,
-,
-N
-N
-N
-ve N
-N cannot be negative
-➢
-0
-0
-0
-0
-➢
-Discrete time sinusoids and complex exponential are not individually periodic always
-
-
-=
-+
-( )
-cos(
-)
-x n
-A
-n
-Steps -
-0
-R:periodic
-
-2
-=
-S-1
-N
-
-IR:Nonperiodic
-0
-Periodicity of under combination of discrete time signal -
- x1  x2
-x1
-x2
-P
-P
-P
-P
-NP
-NP
-NP
-P
-NP
-NP
-NP
-NP
-=
-+
-+
-+
-+
-+
-+
-
-
-
-
-
-
-n
-( )
-(1)
-cos(
-)
-cos(
-)
-sin(
-)
-x n
-A
-B
-n
-C
-n
-D
-n
-1
-1
-2
-2
-3
-3
-
-
-
-N
-N
-N
-0
-0
-0
-1
-2
-3
-=
-(
-,
-,
-)
-N
-LCM N
-N
-N
-0
-0
-0
-o
-1
-2
-3
+$Fundamental Time period - Minimum no of samples Which repeats itself$
+x (n $+ $ n $_0$) $= $ x ( n)
+➢ N $_0\neq$ 0, N $_0\neq \infty$ , N $= +$ ve, N $_0=$ Integer N $_0$ cannot be negative
+➢ Discrete time sinusoids and complex exponential are not individually periodic always
+$Steps -$ x ( n) $= $ Acos($\omega_0 $ n $+\phi$ )
+S-1 N $= \omega $ 2$\pi_0$ R:periodicIR:Nonperiodic
+$Periodicity of under combination of discrete time signal -$
+x1 x2 $\pm $ x1 $\pm$ x2
+P P P
+P NP NP
+NP P NP
+NP NP NP
+x( n) $= $ A(1)$^n+ $ Bcos($\omega_1 $ n$+\phi_1 $) $+ $ Ccos($\omega_2 $ n$+\phi_2 $) $+ $ Dsin($\omega_3 $ n$+\phi_3$)
+N $_{01}$ N $_{02}$ N $_{03}$
+N $_0= $ LCM (N $_{o1}$,N $_{02}$,N $_{03}$)
 Note:
-C.T.S
-D.T.S
-\to
-=
-( )
-x t
-T
-( )
-x n
-T
-0
-0
--
-+
-\to
-=
-T
-(
-)
-P check
-x
-an
-b
-T
--
-+
-=
-0
-0
-(
-)
-x
-at
-b
+C.T.S D.T.S
+x (t ) $\to $ T$_0 $ x ( n) $= $ T $_0$
+x($-$ at $+ $ b) $= $ T0 x($-$ an $+ $ b) $\to $ T0 $= $ P check
 a
-
-=
-
-=
-P
-NP
-NP
-P
-NP
-NP
-NP should not be constant
-NP should not be constant
-
-=
-( )
-cos[
-]
-x n
-A
-T n
-➢
-0
-S
-
-
-T
-2
-2
-=
-\to
-sT \to
-T \to
-,
-,
-0
-Rational
-N
-Rational
-Rational
-
-
-0
-0
-s
-Orthogonal - If inner product of two Signal is zero
-
-
-
-
-
-=
-=
-*
-*
-*
-( )
-( )
-0
-x n x n
-( ).
-( )
-0
-x t x t dt
-( )
-( )
-x t x t dt
-,
-,
-1
-2
-1
-2
-1
-2
-=-
-n
-
--
-T
-0
-
-=
-*
-( )
-( )
-0
-x n x n
-1
-2
-=
-
-n
-N
-0
+P $\times$ NP $= $ NP P $\times$ NP $= $ NP
+NP should not be constant NP should not be constant
+➢ x ( n) $= $ Acos[$\omega_0 $ T$_S $]n
+N $= \Omega $ 2$\pi_0\to $ Rational, $\omega $ 2$_0\pi $ T$_s \to $ Rational, TT$^0_s \to$ Rational
+$Orthogonal - If inner product of two Signal is zero$
+$\infty\infty$
+$_{-\infty}\int^x $ 1$^{(t).x}$ 2 $^{*(t)dt=0,}_T\int_0^x$ 1 $^{(t)x}$ 2 $^{*(t)dt,}_n\sum_{=-\infty}^x$ 1 $^{(n)x}$ 2 $^{*(n)=0}$
+$\sum^x $ 1$^{(n)x}$ 2 $^{*(n)=0}$
+n $=$ N $_0$
 Energy , Power, NENP:
-( )
-x t
-\to
-\to  at any signal value of t/n
-(1) N.E.N.P
-( )
-x n
-(2) Energy signal - Must have finite energy for infinite possible duration .
-(Joules)
-E
-finite
-=
-=
-0
-P
-sec
-T
-
-Infinite
-watt
-
-
-= 
-= 
-2
-2
-( )
-E
-x n
-( )
-E
-x t
-dt
-➢
-Formula -
-,
-x
-x
-=-
-n
--
-2
-=
-2
-for real value of ( )
-x t .
-( )
-( )
-x t
-x t
-➢
-=
-+
-( )
-( )
-( )
-x t
-x t
-x t
-➢
-If
-1
-2
-
-
-
-
-=
-+
-+
-+
-*
-*
-( )
-( )
-( )
-( )
-E
-E
-E
-x t x t dt
-x t x t dt
-1
-2
-1
-2
-x
-x
-x
-1
-2
--
--
-
-If
-and
-are orthogonal
-x
-x
-1
-2
-=
-+
-E
-E
-E
-x
-x
-x
-1
-2
-Note :
-Signal
-Energy
-⎯⎯\to
-E
-( )
-x t
-x
--
-⎯⎯\to
-(
-)
-x t
-t
-E
-0
-x
--
-⎯⎯\to
-E
-(
-)
-x
-t
-x
-E
-⎯⎯\to
-(
-)
-x at
-a
-x
-E
--
-+
-⎯⎯\to
-(
-)
-x
-at
-b
-a
-x
-E
-2
-⎯⎯\to
--
--
-+
-x
-K
-(
-)
-Kx
-at
-b
-a
+(1) N.E.N.P $\to $ x (t ) x ( n) $\to \pm \infty$ at any signal value of t/n
+$(2) Energy signal - Must have finite energy for infinite possible duration .$
+$_{watt}$ P $= $ TE (Joules)sec finiteInfinite $= $ 0
+$\infty\infty$
+➢ Formula - E $_x=\int$ x (t ) $^2 $ dt, E$_x=\sum $ x( n) $^2$
+$-\infty $ n$=-\infty$
+➢ x( t ) $^2= $ x $^2$(t ) for real value of x (t ).
+➢ If x (t ) $= $ x $_1 $(t ) $+ $ x $_2 $(t )
+$\infty\infty$
+$^E $ x $^{=E}$ x1 $^{+E}$ x2 $^{+}\int^x $ 1$^{(t)x}$ 2 $^{*(t)dt+}\int^x$ 1 $^{*(t)x}$ 2 $^{(t)dt}$
+$-\infty-\infty$
+If x $_1$ and x $_2$ are orthogonal
+E $_x= $ E $_{x1}+ $ E $_{x2}$
+Note : Signal Energy
+x (t ) $⎯⎯\to $ E $_x $
+x (t $- $ t $_0$) $⎯⎯\to $ E $_x $
+x($-$ t) $⎯⎯\to $ E $_x $
+x (at ) $⎯⎯\to $ E$^x$ a
+x($-$ at $+ $ b) $⎯⎯\to $ E$^x$ a
+$-$ Kx($-$ at $+ $ b) $⎯⎯\to $ K $^2 $ Ea$^x $
 Discrete time Energy Signal:
-
-= 
-2
-2
-=
-2
-( )
-E
-x n
-( )
-( ) for
-( ) real
-x n
-x n
-x n
-x
-=-
-n
-
-
-
-
-=
-+
-+
-+
-*
-*
-( )
-( )
-( )
-( )
-E
-E
-E
-x n x n
-x n x n
-1
-2
-1
-2
-x
-x
-x
-1
-2
-=-
-=-
-n
-n
+$\infty$
+E $_x=\sum$ x ( n) $^2 $ x( n ) $^2= $ x $^2$(n ) for x( n ) real
+n $=-\infty$
+$\infty\infty$
+$^E $ x $^{=E}$ x $_1^{+E}$ x $_2^{+}\sum^x$ 1 $^{(n)x}$ 2 $^{*(n)+}\sum^x$ 1 $^{*(n)x}$ 2 $^{(n)}$
+n $=-\infty$ n $=-\infty$
 Average Value
--
-1
-N
-1
-1
-T
-( )
-x t
-0
-
-
-\to
-=
-( )
-( ) , ( )
-( )
-x t
-x t dt x n
-x n
-x n is periodic
-0
-N
-( )
-T
-N
-T
-0
-0
-=
-0
-n
-0
-0
-+
-/2
-T
-
-
-=
-1
-/2
-n N
-( )
-x t
-
-
-
-=
-=
-( )
-lim
-( ) /
-, ( )
-lim
-( )
-x n
-x n
-N
-x t
-x t dt
-x n is non periodic
-
-
-( )
-T
-
-
-\to 
-\to 
-N
-T
-=-
-/2
-n
-N
--
-/2
-T
+$^{x( )t}_{x(n)}^{is periodicT0}_{N0}^{\tox(t)}_T^1_0\int_{T0}^{x(t)dt,x(n)=}_N^1_0^N\sum_n^0_{=}^{-}_0^{1x(n)}$
+$^{x( )t}_{x(n)}^{is non periodic\Rightarrowx(n)=}_N^{lim}_{\to \inftyn}^n_{=-}^{}\sum^{=N}_N^{/2}_{/2}^{x(n) /N,x(t)=}_T^{lim}_{\to \inftyT}^{1+}_{-T}^T\int_{/2}^{/2x(t)dt}$
 Power Signal
-Periodic (T0 / N0)
-Non Periodic
-1
-/2
-T
-1
-
-
-
-2
-=
-=
-
-2
-2
-( )
-/ ( )
-P
-x t
-dt
-MSV
-x
-t
-=
-=
-lim
-( )
-( )
-P
-x t
-dt
-x t
-x
-T
-x
-T
-\to 
-T
-
-
-
-0
-T
--
-/2
-T
-0
-2
+Periodic (T0 / N0) Non Periodic
+$^{Px=}_T^1_{0T}\int_0^{x(t)2dt=MSVx/ (t)}_2^P $ x $^{=}_T^{lim}_{\to \inftyT}^1_{-}^T_T\int^{/2}_{/2}^{x(t)2dt=x(t)2}$
 Avrage value of x(t)
-E
-Energy of 1T of ( )
-x t
-xT
-=
-=
-0
-P
-0
-x
-T
-T
-0
-0
-/2
-/2
-T
-T
-1
-
-
-=
-+
-+
-+
-*
-*
-lim
-( )
-( )
-lim
-( )
-( )
-P
-P
-P
-x t x t dt
-x t x t dt
-for non periodic
-1
+P $_x= $ ET $^{xT}_0$ 0 $= $ Energy of 1TT $_0$ 0 of x( t )
+$^P $ x $^{=P}$ x1 $^{+P}$ x2 $^{+}_T^{lim}_{\to \infty}^T_{-}\int^{/2}_T^x $ 1$^{(t)x}$ 2 $^{*(t)dt+}_T^{lim}_{\to \inftyT}^1_{-}^T_T\int^{/2}_{/2}^x$ 1 $^{*(t)x}$ 2 $^{(t)dtfor non periodic}$
 2
-1
-2
-x
-x
-x
-T
-\to 
-\to 
-1
-2
-T
-T
--
-T
--
-/2
-T
-2
-=
-+
-are orthogonal \to
-P
-P
-P
-1( )
-x t
-2( )
-x t
-If
-and
-x
-x
-x
-1
-2
+If x $_1 $(t ) and x $_2 $(t ) are orthogonal $\to $ P$_x= $ P $_{x1}+ $ P $_{x2}$
 Properties for Periodic Signal:
 (1) Power signal has finite Energy.
-\to 
-E
-=
-P
-\to 
-T
+P $= $ TE $\to \infty\to \infty$
 finite
-2
--
--
-+
-= -
-(
-)
-Kx
-at
-b
-K P
-(2)
-ET
-1
-
-2
-=
-=
-0
-( )
-Px
-x t
-dt
-(3)
-T
-T
-0
-0
-T
-0
+(2) $-$ Kx($-$ at $+ $ b) $= -$ K $^2$ P
+$^{(3)Px=}_T^1_{0T}\int_0^{x(t)2dt=ET}_{T0}^0$
 Discrete Time Power Signal:
 x(n) is power signal
-1
-N
-+ 
-2
-=
-x(n) is non periodic signal -
-lim
-( )
-P
-x n
-x
-(2
-1)
-N
-\to 
-N
-=-
-n
-N
-E
-N
-=
-P
-0
-x
-N
-0
+$^{x(n) is non periodic signal -P}$ x $^{=}_N^{lim}_{\to \infty(2N}^1_{+} _{1)n}\sum_{=-}^N_N^{x(n)2}$
+E $_N$
+Px $= $ N $_0^0$
 Causal non causal ant Causal:
-=
-
-(a) Causal signal ( )
-0 for
-0
-x t
-t
-=
-
--
-[ ]
-0 for
-0,
-1
-x n
-n
-n
-Part of graph for -ve value of time = 0
-(b) Non causal - Which is not causal
-=
-
-(c) Anti causal \to ( )
-0
-0
-x t
-t
-Graph should be zero for +ve value of time including 0
-=
-
-( )
-0
-0
-x n
-n
-Anti causal \to Non causal
--
-[ ]
-causal
-u n
---
-[
-1]
-u
-n
-- Anti causal
--
-[
-]
-u
-n
-- Non causal
-
-
-\to
-\to
-( )
-finite
-Integrable
-x t dt
--
-( )
-x t
-➢
-
-
-\to
-\to
-( )
-finite
-Absolutely integrable
-x t dt
--
-
-
-=
-\to
-( )
-finite
-summable
-x n
-➢
-=-
-n
-
-
-=
-\to
-( )
-finite
-Absolutely summable.
-x n
-=-
-n
-Bounded Signal - x(t) is Bounded
-
-
--
-( )
-x t
-M
-t
+(a) Causal signal x( t ) $= $ 0 for t 0
+x n[ ] $= $ 0 for n 0, n $\le -$ 1
+$Part of graph for -ve value of time = 0$
+$(b) Non causal - Which is not causal$
+(c) Anti causal $\to $ xx(( t n))$==$ 00 tn $\ge\ge$ 00 Graph should be zero for +ve value of time including 0
+u n[ ] $- $ causal Anti causal $\to$ Non causal
+u[$--$ n 1] - Anti causal
+u[$-$ n] - Non causal
+$\infty$
+$\int^{x(t)dt\tofinite\toIntegrable}$
+➢ x (t ) $^{-\infty}_{\infty}$
+$\int^{x(t)dt\tofinite\toAbsolutelyintegrable}$
+$-\infty$
+$\infty$
+$^{➢}\sum^{x(n)=finite\tosummable}$
+n $=-\infty$
+$\infty$
+$\sum^{x(n)=finite\toAbsolutely summable.}$
+n $=-\infty$
+$Bounded Signal - x(t) is Bounded$
+x (t ) $\le $ M $\infty-\infty \infty$ t
 (finite)
-
-
--
-( )
-x t
-M
-t
+x (t ) $\le $ M $\infty-\infty \infty$ t
 (finite)
--
--
-
-
-at
-Ex
-cos /sin , sgn( ), ( ),
-,
-0,
-[ ]
-t
-t
-t u t
-dc e
-a
-n
+Ex $- $ cos t /sin t, sgn( ),t u t( ), dc ,e $^{-at}$ a 0, $\delta$ [n ]
 Static and Dynamic System :
-Static - output should depends only on present value of input
--
-=
-=
-2
-( )
-sin[ ( )], ( )
-( )
-Ex
-y t
-x t
-y t
-x t
-Dynamic - Not static
-t
-= 
-d
--
-=
-=
-
-
-( )
-Even [ ( )], ( )
-( ), ( )
-( )
-Ex
-y t
-x t
-y t
-x t y t
-x
-d
-dt
--
+$Static - output should depends only on present value of input$
+Ex $- $ y (t ) $= $ sin[ x( t )], y (t ) $= $ x $^2$(t )
+$Dynamic - Not static$
+Ex $- $ y (t ) $= $ Even [ x (t )], y (t ) $= _{dt}^d $ x (t ), y (t ) $=\int_{-\infty}^t $ x($\tau $ )d$\tau$
 Causal and Non causal :
-- 
-Causal - output at any instant of time depends on either input at same instant of time or input at past instant of time.
+$• Causal - output at any instant of time depends on either input at same instant of time or input at past instant of time.$
 (OR)
-- 
-Output depends on past or present values of input.
-- 
-Non causal - which is not causal.
-- 
-Anti causal - output depends on future value of input value
-Linear - Non liner:
-=
-+
-y
-mx c
-Linear equation :
-=
-2
-,sin ,cos
-y
-x
-x
-x
-Non linear
-:
-linear system
-:
-Additivity + Homogeneity
-⎯⎯\to
-S
-( )
-( )
-x t
-y t
-\to
-+
-S.1
-…(i)
-( )
-( )
-y t
-y t
-1
-2
-⎯⎯\to
-S
-( )
-( )
-x t
-y t
-1
-1
-⎯⎯\to
-
-+
-⎯⎯\to
-S
-( )
-( )
-( )
-( )
-( )
-x t
-y t
-x t
-x t
-y t
-S.2
-…(ii)
-2
-2
-1
-2
-3
+$• $ Output depends on past or present values of input.
+$• Non causal - which is not causal.$
+$• Anti causal - output depends on future value of input value$
+$Linear - Non liner:$
+Linear equation : y $= $ mx $+ $ c
+Non linear : y $^2= $ x,sin x,cos x
+linear system : Additivity + Homogeneity
+S.1 xx $_1 $((tt )) $⎯⎯\to⎯⎯\to^S_S $ yy$_1 $((t t )) $\oplus \to $ y$_1 $(t ) $+ $ y $_2 $(t ) …(i)
+S.2 x $_2 $(t ) $⎯⎯\to^S $ y$_2 $(t ) $\Rightarrow $ x$_1 $(t ) $+ $ x $_2 $(t ) $⎯⎯\to $ y$_3 $(t ) …(ii)
 Equation (i) = equation (ii)
-⎯⎯\to
-S
-( )
-( )
-A x t
-y t
-S.3
-…(iii)
-4
-A y t =
-( )
-?
-…(iv)
-equation (iii) = equation (iv) \to Homogeneity is satisfied
+S.3 A x (t ) $⎯⎯\to^S $ y$_4 $(t ) …(iii)
+A y (t ) $= $? …(iv)
+equation (iii) = equation (iv) $\to$ Homogeneity is satisfied
 Time variant and Invariant :
--
-⎯⎯\to
-⎯⎯\to
--
-(
-)
-/
-(
-)
-x t
-t
-S S
-y t
-t
-0
-0
+x (t $- $ t $_0$) $⎯⎯\to $ S /S $⎯⎯\to $ y (t $- $ t $_0$)
 Identity definition of system.
-⎯⎯\to
-S
-( )
-( )
-x t
-y t
-⎯⎯\to
-( )
-( )
-x t
-y t
-1
-1
-=
--
-( )
-(
-)
-x t
-x t
-t
-1
-0
-y t =
-1( )
-? ______(i)
--
-----
-[
-]
-(iii)
-y t
-t
-S-3 Mathematical exp.
-0
+x (t ) $⎯⎯\to^S$ y (t )
+x $_1 $(t ) $⎯⎯\to $ y$_1 $(t )
+x $_1 $(t ) $= $ x (t $- $ t $_0$)
+y $_1 $(t ) $= $? ______(i)
+S-3 Mathematical exp. y t[$- $ t $_0$] $---- $(iii)
 equation (i) = equation (ii) Time Invariant
 Invertible and Non Invertible:
-Invertible - There must be a one to one mapping between the input and output .
+$Invertible - There must be a one to one mapping between the input and output .$
 S-1 Replace x and y .
 S-2 Obtain y completely in terms of x
 S-3
-➢
-Inverse System may or may not be Invertible .
+➢ Inverse System may or may not be Invertible .
 Stable and Unstable :
-Stable S/S - Bounded input - Bounded output.
-( ) / ( )
-x t
-x n
-is Bounded -
-
--
-( )
-;
-x t
-M
-t
-\to
-finite
-
--
-( )
-;
-x n
-M
-t
-( )
-( )
-x t
-x n
-\to
-dc
-dc
-Ex-
-
-\to
-( )
-( )
-( )
-u t
-u n
-n
-\to
-sinusoidal
-sinusoidal
+Stable S/S $- Bounded input - Bounded output.$
+x (t ) / x ( n) $is Bounded -$
+x( t ) $\le $ M $\infty -\infty \infty$ ; t
+$\to$ finite
+x( n ) $\le $ M $\infty -\infty \infty$ ; t
+x (t ) x ( n)
+Ex- $\to\to $ udc (t ) udc ( n) $\delta$ ( n)
+$\to$ sinusoidal sinusoidal
 Then y(t) must be bounded
-
-
-( )
-y t
-N
-
-finite
-
-( )
-y n
-N
-Finite \to time duration
-➢
-Bounded \to Amplitude / Magnitude
+y (t ) $\le $ N $\infty$
+y ( n) $\le $ N $\infty$ finite
+➢ Finite $\to$ time duration
+Bounded $\to$ Amplitude / Magnitude
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p005_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p006_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p006_fig_2.png}\end{center}
@@ -3128,3039 +429,385 @@ Bounded \to Amplitude / Magnitude
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p010_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p011_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p011_fig_2.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p011_fig_3.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p015_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p016_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p017_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p019_fig_1.png}\end{center}
 
 \subsection*{1.2. Continuous Time LTI System}
-
-
-=
--
-
-
-
-( ) (
-)
-x
-h t
-d
--
-=
-( )
-( )* ( )
-y t
-x t
-h t
-\to
-Convolution operator
+$\infty$
+$^{=}\int^{x(\tau)h(t-\tau)d\tau}$
+$-\infty$
+y (t ) $= $ x( t )* h t( )
+$\to$ Convolution operator
 Convolution Integral :
-
-
-
-
-
-
-
-
-
-
-=
--
-=
--
-( )* ( )
-( ) (
-)
-( ) (
-)
-x t
-h t
-x
-h t
-d
-x
-h t
-d
--
--
+$^{x t( )*h t( )=}\int_{-\infty}^{\inftyx(\tau)h t(-\tau)d\tau=}\int_{-\infty}^{\inftyx(\lambda)h t(-\lambda)d\lambda}$
 Properties Convolution :
-=
-*
-*
-A B
-B A
-(1)
-=
-(2) Cumulative: ( )* ( )
-( )* ( )
-x t
-h t
-h t
-x t
-
-
-
-+
-=
-+
-( )*
-( )
-( )
-( )* ( )
-( )*
-( )
-x t
-h t
-h t
-x t
-h t
-x t
-h t
-(3) Distributive:
-1
-2
-1
-2
-
-
-
-=
-( )*
-( )*
-( )
-( )* ( )*
-( )
-x t
-h t
-h t
-x t
-h t
-h t
-(4) Associative:
-1
-2
-1
-2
-=
-
-=
-
-( )
-( )* ( )
-y t
-x t
-h t
-A
-A
-A
-(5)
-1
-2
--
--
-=
--
--
-(
-)* (
-)
-[
-]
-x t
+(1) A *B $= $ B *A
+(2) Cumulative: x( t )* h( t ) $= $ h( t )* x (t )
+(3) Distributive: x t( )* h $_1 $( )t $+ $ h $_2 $( )t $= $ x t( )* h $_1 $( )t $+ $ x t( )*h $_2 $( )t
+(4) Associative: x t( )* h $_1 $( )*t h $_2 $( )t $= $ x t( )* h $_1 $( )*t h $_2 $( )t
+(5) y (t ) $= $ x (t )* h( t ) $\Rightarrow $ A $= $ A $_1\times$ A $_2$
+(6) x( t $- $ a)* h( t $- $ b) $= $ y t[$- $ a $- $ b]
+(7) x($-$ t)* h($-$ t) $= $ y($-$ t)
+(8) x( at)* h( at) $= $ 1 y ( at)
 a
-h t
-b
-y t
-a
-b
-(6)
--
--
-=
--
-(
-)* (
-)
-(
-)
-x
-t
-h
-t
-y
-t
-(7)
-1
-=
-( )* ( )
-( )
-x at
-h at
-y at
-(8)
-a
-=
-( )*
-( )
-( )
-Ax t
-Bh t
-ABy t
-(9)
-
-
-
-+
-n
-m
-m n
-( )
-( )
-( )
-d x t
-d h t
-d
-y t
-
-
-(10)
-
-
-
-+
-n
-m
-m n
-dt
-dt
-dt
-
-
-
+(9) Ax( t )*Bh( t ) $= $ ABy (t )
+(10) d dt $^n$ x $_n $(t ) $\times $ d dt$^m $ h$_m $( t ) $\Rightarrow $ d$^m $ dt$^{+n}_m $ y$_{+n} $(t )
 Standard Result :
-
-=
-( )* ( )
-( )
-x t
-t
-x t
-(1)
-
--
--
-=
--
--
-(
-)* (
-)
-(
-)
-x t
-a
-t
-b
-x t
-a
-b
-(2)
-
-
-
-=
-( )* ( )
-( )
-t
-t
-t
-(3)
-------=
-
-
-
-( )* ( )
-( )
-t
-t
-t
-(4)
-
-
-
--
--
-=
--
--
-(
-)* (
-)
-(
-)
-t
-a
-t
-b
-t
-a
-b
-(5)
-t
-=
-
-
-( )* ( )
-( )
-x t
-u t
-x
-d
-(6)
--
-
-=
-( )* ( )
-( )
-t
-u t
-u t
-(7)
-=
-( )* ( )
-( )
-u t
-u t
-r t
-(8)
--
--
-=
--
--
-(
-)* (
-)
-(
-)
-u t
-a
-u t
-b
-r t
-a
-b
-(9)
-
-=
-(10) ( )
-( )
-( )
-u t
-r t
-p t
-2
--
--
-(
-)
-t
-a
-b
--
--
-=
--
--
-=
--
--
-(11)
-b
-(
-)* (
-)
-(
-)
-(
-)
-u t
-a
-r t
-b
-p t
-a
-b
-u t
-a
+(1) x( t )*$\delta $ (t ) $= $ x( t )
+(2) x( t $- $ a)*$\delta $ (t $- $ b) $= $ x( t $- $ a $- $ b)
+(3) $\delta $ (t )*$\delta $ (t ) $=\delta$ (t )
+(4) $\delta $ (t )*$\delta $ (t ) $------=\delta$ (t )
+(5) $\delta $ (t $- $ a)*$\delta $ (t $- $ b) $=\delta $ (t $- $ a $- $ b)
+$^{(6)x t( )*u( )t=}\int_{-\infty}^{tx(\tau)d\tau}$
+(7) $\delta $ (t )* u (t ) $= $ u (t )
+(8) u (t )* u (t ) $= $ r (t )
+(9) u (t $- $ a)* u (t $- $ b) $= $ r (t $- $ a $- $ b)
+(10) u (t ) $\times $ r (t ) $= $ p (t )
+(11) u (t $- $ a)* r (t $- $ b) $= $ p( t $- $ a $- $ b) $= $(t $- $ a $- $ b)$^2 $ u (t $- $ a $- $ b)
 2
 (12)
 (13)
 Differential of a Signal :
-x(t)
-Slope
-Dx(t)dt \to Slope
-S =
-⎯⎯\to
-0
-Part of time axis
-= +
-⎯⎯\to
-S
-m
-
-=
-S = +
-⎯⎯\to
-1A
-Upward Impulse
-1A
-
-
-= -
-S = -⎯⎯\to
-2A
-Downward Impulse
-A
-2
-
-( ), ( )
-x t
-y t
-Integration:
-RunningIntegratio
-t
-
-=
-=
-( )
-( )
-y t
-x t dt
--
-Area of ( )from
-upto t
-x t
--
+x(t) Slope Dx(t)dt $\to Slope$
+S $= $ 0 $⎯⎯\to$ Part of time axis
+S $= +$ m $⎯⎯\to$
+A $_1$ S $= +\infty⎯⎯\to $ Upward Impulse $= $ A $_1$
+A $_2$ S $= -\infty ⎯⎯\to $ Downward Impulse $= -$ A $_2$
+Integration: x (t ), y (t )
+$^{y(t)=}\int_{-\infty}^{t=x(t)dt}_{Area of (}^{RunningIntegratio}_{xt)from-\inftyupto t}$
 Convolution Method :
-t
-
-=
-
-
-( )* ( )
-( )
-x t
-u t
-x
-d
-Method (1)
--
-Same duaration (Triangle)
-\to
-Method (2) Rectangular pulse
+$^{Method (1)x t( )*u( )t=}\int_{-\infty}^{tx(\lambda)d\lambda}$
+Method (2) Rectangular pulse $\to$ Same duaration (Triangle)
 Different duration (Trapezoidal)
-
-
-t
-
-=
-+
-+
--
-( )
-(
-1)
-(
-1)
-y t
-x t
-x t
-dt
-Method (3)
--
+$^{Method (3)y( )t=}\int_{-\infty}^{tx t(+1)+x t(-1)dt}$
 Method (4) Timeline Method
-
-
-=
-=
-
--
-
-( )
-( )* ( )
-( ) (
-)
-y t
-x t
-h t
-x
-h t
-d
--
-Given : ( ) and
-( )
-x t
-h t
-S -1
-
--
-( ) and (
-)
-x
-h t
-S - 2
-
-
--
-
-Make time line of ( )
-and (
-)
-x
-vs
-h t
-vs
-S - 3
-Vary t and determine the integration
-S - 4
+$^{y( )t=x t( )*h t( )=}\int_{-\infty}^{\inftyx(\tau)h t(-\tau)d\tau}$
+S -1 Given : x (t ) and h( t )
+$S - 2 $ x( $\tau $ ) and h( t $-\tau$ )
+$S - 3 $ Make time line of x( $\tau $ ) vs $\tau $ and h( t $-\tau $ ) vs $\tau$
+$S - 4$ Vary t and determine the integration
 Method (5) Graphical Method
-
-
-=
-=
-
--
-
-( )
-( )* ( )
-( ) (
-)
-y t
-x t
-h t
-x
-h t
-d
--
-Given : ( ) and
-and
-( )
-x t
-vs t
-h t vs t
-S -1
-
-
-
-( )
-and ( )
-x
-vs t
-h
-vs
-S - 2
--
-
-(
-)
-h t
-vs
-S - 3
-
-⎯⎯\to
-
-⎯⎯⎯⎯\to
--
-
-fold
-Right Shift
-( )
-( )
-(
-)
-h
-vs
-h
-vs
-h t
-vs
-by t
-Vary t and calculate integration
-S - 4
+$^{y( )t=x t( )*h t( )=}\int_{-\infty}^{\inftyx(\tau)h t(-\tau)d\tau}$
+S -1 Given : x( t ) and vs t and h( t ) vs t
+$S - 2 $ x( $\tau $ ) vs t and h( $\tau $ ) vs $\tau$
+$S - 3 $ h( t $-\tau $ ) vs $\tau$
+h($\tau $ )vs $\tau ⎯⎯\to^{fold}$ h($\tau $ ) vs $\tau ⎯⎯⎯⎯\to^{Right Shift}_{by t}$ h t($-\tau $ )vs $\tau$
+$S - 4$ Vary t and calculate integration
 Note: Before solving the problem of convolution decide the range of convolution
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p019_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p020_fig_1.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p020_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p021_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p021_fig_2.png}\end{center}
 
 \subsection*{1.2.1. Discrete Time L.T.I. System}
-⎯⎯\to
-⎯⎯\to
-=
-( )
-( )
-( )
-( )* ( )
-x n
-h n
-y n
-x n
-h n
-
-
-=
-=
--
-( )
-( )* ( )
-( ) (
-)
-y n
-x n
-h n
-x K h n
-K
-=-
-K
-( ):
-h n
-unit impulse response of D. T LTI system
+x( n ) $⎯⎯\to $ h( n ) $⎯⎯\to $ y (n ) $= $ x( n )* h( n )
+$\infty$
+$^{y(n)=x(n)*h(n)=}\sum^{x(K)h(n-K)}$
+K $=-\infty$
+h ( n): unit impulse response of D. T LTI system
 Or
 Mathematical representation of D. T LTI system
 Or
 D.T LTI system parameter
-
-
-
-=
-
--
-=
-( )* ( )
-( ) (
-)
-( )
-x n
-n
-x K
-n
-K
-x n
-=-
-K
-
-n
-
-
-=
--
-=
-( )* ( )
-( ) (
-)
-( )
-x n
-u n
-x K u n
-K
-x K
-=-
-=-
-K
-K
+$\infty$
+$^{x(n)*\delta(n)=}\sum^{x(K)\delta(n-K)=x(n)}$
+K $=-\infty$
+$\infty$ n
+$^{x(n)*u(n)=}\sum^{x(K)u(n-K)=}\sum^{x(K)}$
+K $=-\infty$ K $=-\infty$
 Standard Result :
-(
-)
-(
-)
-(
-)
-
--
-
--
-=
--
--
-*
-n n
-n n
-n n
-n
-(1)
-1
-2
-1
-2
-(
-)
-(
-)
-(
-)
--
-
--
-=
--
--
-*
-x n n
-n n
-x n n
-n
-(2)
-1
-2
-1
-2
-( )
-( ) (
-)
-=
-+
-*
-1 ( )
-u n
-u n
-n
-u n
-(3)
-(
-)
-(
-) (
-) (
-)
-+
-+=
-+++
-=
-+++
-+++
-(
-)*
-1
-1
-1
-u n
-u n
-r n
-n
-u n
-(4)
+(1) $\delta($ n $- $ n $_1)$*$\delta($ n $- $ n $_2) =\delta($ n $- $ n $_1- $ n $_2)$
+(2) x $($ n $- $ n $_1)$*$\delta($ n $- $ n $_2) = $ x $($ n $- $ n $_1- $ n $_2)$
+(3) u $( $ n $)$*u $( $ n $) =($ n $+$ 1 $) $ u( n )
+(4) u( n $+\alpha $ )*u $($ n $+\beta =) $ r $($ n $+\alpha +\beta +$ 1 $) =($ n $+\alpha +\beta +$ 1 $) $ u $($ n $+\alpha +\beta +$ 1 $)$
 Method Of Discrete Time Convolution:
 Basic Methods :
-(1)
-By using standard Method
-
-
--
-Time line Method : ( )
-( ) (
-)
-y n
-x K h n
-K
-(2)
-=-
-K
--
-S.1
-( ), (
-)
-x K h n
-K
-S. 2
-vary n and calculate summation .
-
-
-=
--
-( )
-( ) (
-)
-y n
-x K h n
-K
-(3)
-Graphical Method:
-=-
-K
-S.1
-x (1) VS K
-⎯⎯\to
--
-⎯⎯⎯⎯
-\to
--
-fold
-Right
-( )
-(
-)
-(
-)
-h K VS K
-h
-K VS K
-h n
-K VS K
-S.2
-shiftby n
-S.3
-very n and calculation summation .
-=
-=
-= +
--
-( )
-,
-( )
-, ( )
-1
-x n
-l
-h n
-m y n
-l
-m
+(1) By using standard Method
+$\infty$
+$^{(2)Time line Method :y(n)}\sum^{x(K)h(n-K)}$
+K $=-\infty$
+S.1 x ( K ), h( n $- $ K)
+S. 2 vary n and calculate summation .
+$\infty$
+$^{(3)Graphical Method:y(n)=}\sum^{x(K)h(n-K)}$
+K $=-\infty$
+S.1 x (1) VS K
+S.2 h( K ) VS K $⎯⎯\to^{fold}$ h($-$ K ) VS K $⎯⎯⎯⎯_{shiftby n}^{Right}\to $ h( n $- $ K ) VS K
+S.3 very n and calculation summation .
+x( n) $= $ l, h( n) $= $ m, y ( n) $= $ l $+ $ m $-$ 1
 Tabulation
-
-(above system behaves as non causal system)
-t
-
-
-=
-
--
-
-( )
-( ) (
-)
-y t
-x
-h t
-d
-
-(above system behaves as casual system).
-t
--
+$^{y(t)=}_{-\infty}^{\infty}\int^{x(\tau)h(t-\tau)d\taut}_t^{\tau}_{\ge \tau}^{(above system behaves as non causal system)}_{(above system behaves as casual system).}$
 For an LTI system to be causal system:
--=
-
-(
-)
-0
-h t
-t
--=
--
--=
-=
-
-(
-)
-0
-0
-( )
-0,for
-0
-h t
-t
-t
-p
-h t
-t
-=
-
-( )
-0
-0
-h p
-p
-=
-
-( )
-0
-0
-h t
-t
--
-=
-
-
--
-(
-)
-0
-;
-;
-1
-h n
-K
-n
-K
-n
-K
--
-=
--
-
--
--
-=
-
-(
-)
-0
-;
-0
-;
-1
-( )
-0 for
-0
-h n
-K
-n
-K
-n
-K
-h n
-n
-=
-
--
-n  - 1
-( )
-0
-;
-0
-;
-1
-h p
-p
-p
-=
-
--
-( )
-0 ;
-0 ;
-1
-h n
-n
-n
+h( t $-\tau =$) 0 t $\tau$
+h t($-\tau =$) 0 t $-\tau $ 0t $-\tau = $ p h t( ) $= $ 0,for t 0
+h( p) $= $ 0 p 0
+h( t ) $= $ 0 t 0
+h( n $- $ K) $= $ 0; n K; n $\le $ K $-$ 1
+h( n $- $ K) $= $ 0; n $- $ K 0; n $- $ K $\le -$ 1 h( n) $= $ 0 for n 0
+h( p) $= $ 0; p 0; p $\le -$ 1 n $\le- 1$
+h( n) $= $ 0 ; n 0 ; n $\le -$ 1
 Stability of LTI System :
-⎯⎯\to
-⎯⎯\to
-( )
-( )
-( )
-x t
-h t
-y t
-
-
-Let ( )
-x t
-M
--
-
-(
-)
-x t
-M
-
-
-
-
-
-( )
-( )
-y t
-M h
-d
-N
--
-:finite
-N
-
-
-=
-
-
-( )
-N
-M h
-d
-
-
-
-\to
-( )
-finite
-h
-d
-
--
-finite
--
+x( ) t $⎯⎯\to $ h t( ) $⎯⎯\to$ y ( )t
+Let x t( ) $\le $ M $\infty$
+x t($-\tau \le $ ) M $\infty$
+$\infty$
+$^{y(t)\le}\int^{Mh(\tau)d\tauN}$
+$-\infty$
+$_{\infty}$ N:finite
+$^{N=}_{-\infty}\int_{finite}^{Mh(\tau)d\tau\infty}\int $ h( $\tau $ )d$\tau \to$ finite
+$-\infty$
 For discrete :
-
-\to
--
-
-( )
-( )
-y n
-M h K
-N
-(
-)
-x n
-K
-M
-
-
-
-
-=
-\to
-\to
-( )
-finite,
-( )
-finite
-N
-M
-h K
-h K
--
--
--
--
-=
-+
--
-
-at
-at
-at
-( ):
-( )
-( ):stablesystemwhen
-0
-h t
-e
-e u t
-e u
-t
-a
-Note :
--
-=
-+
---
-n
-n
-n
-( ):
-( )
-[
-1]
-h n a
-a u n
-a u n
-stable system when |a| < 1
+y ( n) $\le \sum $ M h ( K) $\to $ N x n($- $ K) $\le$ M
+$\infty\infty$
+$^{N=M}\sum^{h(K)\tofinite,}\sum^{h(K)\tofinite}$
+$-\infty-\infty$
+Note : h t( ):e $^{-at}= $ e $^{-} ^{at}$ u t( ) $+ $ e $^{at} $ u($- $ t):stablesystemwhen a 0
+h n( ): a $^n= $ a u $^n$( n ) $+ $ a $^{-n}$ u[ $--$ n 1] stable system when |a| < 1
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p023_fig_1.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p023_fig_2.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p023_fig_4.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p023_fig_3.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p023_fig_5.png}\end{center}
 
 \subsection*{1.3. Static and Dynamic System}
-For an L.T.I system to be static the unit impulse response ( ) / ( )
-h t
-h n must be an impulse signal.
-Invertible and Non Invertible system-
-⎯⎯\to
-⎯⎯⎯
-\to
-⎯⎯\to
-=
-( )
-( )
-( )
-( )
-( )
-x t
-h t
-h t
-y t
-x t
-I
-1( )
-y t
-=
-1( )
-[ ( )* ( )]
-y t
-x t
-h t
-=
-=
-( )
-( )*
-( )
-( )*[ ( )*
-( )]
-y t
-y t
-h t
-x t
-h t
-h t
-1
-I
-I
-( )
-S t
+For an L.T.I system to be static the unit impulse response h (t ) / h ( n ) must be an impulse signal.
+$Invertible and Non Invertible system-$
+x( t ) $⎯⎯\to $ h t( ) $⎯⎯⎯_{y1(t)}\to $ h$_I $(t ) $⎯⎯\to $ y (t ) $= $ x( t )
+y $_1 $(t ) $= $[ x (t )* h( t )]
+y (t ) $= $ y $_1 $(t )*h $_I $(t ) $= $ x( t )*[ h (t )*h $_I $(t )]
+S ( t)
 y(t) = x(t)
-1
-=
-
-=
-( )*
-( )
-( )
-( )
-h t
-h t
-S t
-H S
-I
-I
-( )
-H S
-1
-=
-( )
-H z
-➢
-For discrete
-I
-( )
-H z
-( )
-ds t
-
-=
-( )
-( )
-s t
-h t
-➢
-Unit step Response :
-unit impulse Response
-dt
+h( t )*h $_I $(t ) $= $ S (t ) $\Rightarrow $ H $_I $( S) $= $ H 1( S)
+➢ For discrete H I ( z) $= $ H1 ( z)
+➢ Unit step Response : s (t ) $\Rightarrow $ dsdt (t ) $= $ h( t ) unit impulse Response
 For discrete :
--
--
-=
-Unit step - ( ), ( )
-(
-1)
-( ):
-s n
-s n
-s n
-h n
-unit impulse response
+Unit step - s ( n), s ( n) $- $ s (n $-$ 1) $= $ h( n): unit impulse response
 n
-
-=
-Unit Impulse - ( ),
-( )
-[ ]
-h n
-h K
-s n
-unit step response
-=-
-K
+$^{Unit Impulse -h(n),}\sum^{h(K)=s n[]unit step response}$
+K $=-\infty$
 LTI System in Cascaded :
-⎯⎯\to
-⎯⎯\to
-( )
-x t
-ht
-yt
-=
-( )*
-( )*
-( )
-ht
-h t
-h t
-h t
-1
-2
-3
+x t( ) $⎯⎯\to $ ht $⎯⎯\to$ yt
+ht $= $ h $_1 $(t )*h $_2 $(t )*h $_3 $(t )
 LTI System in Cascaded:
-⎯⎯\to
-⎯⎯\to
-⎯⎯\to
-( )
-( )
-( )
-( )
-x t
-h t
-h t
-y t
-1
-2
-⎯⎯\to
-⎯⎯\to
-( )
-( )*
-( )
-( )
-x t
-h t
-h t
-y t
-1
-2
-
+x( t ) $⎯⎯\to $ h$_1 $(t ) $⎯⎯\to $ h$_2 $(t ) $⎯⎯\to$ y (t )
+x( ) t $⎯⎯\to $ h$_1 $( )*t h $_2 $( )t $⎯⎯\to$ y ( )t
+$\rho \rho \rho$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p025_fig_1.png}\end{center}
 
 \subsection*{2.1. Introduction1}
-Sinusoidal
-=
-
-( )
-sin
-x t
-A
-t
-0
-Periodic C \to 
-0
+x (t ) $= $ Asin $\omega $ 0t SinusoidalPeriodic C $\to \omega_0$
 Fourier series is the representation of time domain non sinusoidal periodic signal as the weighted sum of harmonically related
 , mutually orthogonal sinusoids .
 
 \subsection*{2.1.1. Trigonometric Fourier Series:}
-
-
-=
-+
-
-+
-
-( )
-[(
-cos
-)
-(
-sin
-)]
-x
-t
-a
-a
-n
-t
-b
-n
-t
-0
-0
-0
-FS
-n
-n
-=
-1
-n
-
-2
-= 
-T
-0
-0
-a a b \to Trigonometric Fourier series coefficient
-0,
-,
-n
-n
-
-( )
-x t dt
-area
-( ) in
-of x t
-T
-1
-
-T
-=
-
-=
-0
-( )
-a
-a
-x t dt
-0
-0
-0
-T
-T
-T
-T
-0
-0
-0
-0
+$\infty$
+$^x $ FS$^{( )t=a}$ 0 $^{+}\sum^{[(a}$ n $^{cosn\omega}$ 0 $^{t)+(b}$ n $^{sinn\omega}$ 0 $^{t)]}$
+n $=$ 1
+T $_0= \omega$ 2 $\pi_0 $
+a $_0 $,a $_n $,b $_n \to$ Trigonometric Fourier series coefficient
+$_{a0=}$ T $\int$ 0 $^x_T^{(t}_0^{)dtareaof}_T^x_0^{(t) inT}$ 0 $_{\Rightarrowa0=T}^1_0\int_{T0x(t)dt}$
 a0 D.C value or avg value or mean value of x(t)
-2
-
-=
-
-=
-
-
-( )cos
-(
-):
-1
-a
-x t
-n
-tdt
-f n
-n
-0
-0
-n
-T
-T
-0
-0
-2
-
-=
-
-=
-
-
-( )sin
-(
-):
-1
-b
-x t
-n
-tdt
-g n
-n
-0
-0
-n
-T
-T
-0
-0
-x(t)
-a0
-an
-b0
-Real
-Real
-Real
-Real
-Purely Imaginary
-P.I
-P.I
-P.I
-Complex
-Complex
-Complex
-Complex
-=
-a
-a
--
-n
-n
-n 
-1
-= -
-b
-b
--
-n
-n
-
-
-=
-+
--
-( )
-cos[
-]
-x t
-r
-r
-n
-t
-0
-0
-n
-n
-=
-1
-n
+$^a $ n $^{=}_T^2_0\int_{T0}^{x( )costn\omega}$ 0 $^{tdt=f(n\omega}$ 0 $^{):n\ge1}$
+$^b $ n $^{=}_T^2_0\int_{T0}^{x( )sintn\omega}$ 0 $^{tdt=g(n\omega}$ 0 $^{):n\ge1}$
+x(t) a0 an b0
+Real Real Real Real
+Purely Imaginary P.I P.I P.I
+Complex Complex Complex Complex
+a $^n= $ a $^{-n}$ n $\ge$ 1
+b $_{-n}= -$ b $_n$
+$\infty$
+$^{x(t)=r}$ 0 $^{+}\sum^r $ n $^{cos[n\omega -\phi}$ 0 $^t$ n $^{]}$
+n $=$ 1
 Polar from of T.F.S.
-0r \to dc component of time domain nonsinusoidal periodic signal x(t).
-- 
-frequency of dc component = 0Hz
-- 
-- 
-Amplitude = r0
-2
-- 
-0r
-Power =
-- 
-rms value = r0
--
-\to
-th
-cos(
-)
-r
-K
-t
-K
-Harmonic of time domain nonsinusoidal periodic signal .
-0
-K
-K
-Frequency of Kth harmonic = K0 rad/sec , Kf0 Hz
-➢
-=
-=
-+
-2
-2
-Amplitude of Kth harmonic
-r
-a
-b
-➢
-K
-K
-K
-/
-2
-kr
-rms value of Kth harmonic =
-➢
-2
-Kr
-MSV value of or power of Kth harmonic =
-➢
-2
-=
-+
--+
--
-+
--
-+
-( )
-cos(
-)
-cos(2
-)
-cos(3
-)
-_____
-X
-t
-r
-r
-t
-r
-t
-r
-t
-0
-1
-0
-1
-2
-0
-2
-3
-0
-3
-FS
-2
-2
-2
-2
-r
-r
-r
-A
-=
-+
-+
-+
-+
-=
-2
-2
-3
-( )
-___
-x
-t
-r
-1
-2
-Parseval Theorem
-0
-FS
-2
-2
-2
-3
+$• $ r $_0 \to$ dc component of time domain nonsinusoidal periodic signal x(t).
+$• $ frequency of dc component = 0Hz
+$• $ Amplitude = r0
+$• $ Power = r $_0 ^2 $
+$• $ rms value = r0
+r $_K$ cos(K $\omega -\phi_0$ t $_K $) $\to $ K$^{th}$ Harmonic of time domain nonsinusoidal periodic signal .
+➢ Frequency of K $^{th}$ harmonic = K $\omega$ 0 rad/sec , Kf0 Hz
+➢ Amplitude of K $^{th}$ harmonic $= $ r $_K= $ a $_K^2+ $ b $_K^2$
+➢ rms value of K $^{th}$ harmonic = r $_k$/2
+➢ MSV value of or power of K $^{th}$ harmonic = r2 $^K ^2 $
+X $_{FS}$(t ) $= $ r $_0+ $ r $_1$ cos($\omega -\phi +_0 $ t $_1 $) r$_2 $ cos(2$\omega -\phi_0 $ t $_2 $) $+ $ r $_3$ cos(3 $\omega -\phi_0$ t $_3 $) $+ $_____
+x $_{FS}^2$(t ) $= $ r $_0^2+ $ r2 $^{12}+ $ r2 $^{22}+ $ r2 $^{32}+ $___ $= $ A3 $^2$ Parseval Theorem
 How to calculate absent harmonic in Time domain nonsinusoidal periodic signal:
--
-
-1
-,
-S
-T
-0
-0
--
-2
-,
-,
-S
-a a b
-0
-n
-n
--
-=
-=
-+
-
-2
-2
-3
-,
-1
-S
-r
-a
-r
-a
-b n
-0
-0
-n
-n
-n
-nr =
-0
-S - 4
-find value of n for which
-=
-th
-0
-Kr
-K
-harmonic is absent .
-Complex or Exponential Fourier series - x(t) is real .
-
-= 
-
-jn
-t
-( )
-x t
-C e
-0
-n
-=-
-n
-1
-
-=
-=
-=
-( )
-C
-x t dt
-a
-r a
-0
-0
-0
-T
-T
-0
-0
-1
--
-
-nj
-t
-
-=
--
-
-0
-( )
-C
-x t e
-n
-n
-T
-T
-0
-0
-a
-b
-=
--
-
-n
-n
-:
-1
-C
-j
-n
-(1)
-n
-2
-2
-a
-b
--=
-+
-
-n
-n
-:
-1
-C
-j
-n
-(2)
-n
-2
-2
-=
-C
-a
-(3)
-0
-0
-=
-*
-C
-C-
-(4)
-n
-n
-r
-=
-
-n
-:
-1
-C
-n
-(5)
-n
-2
--
-
-b
-
-= -
-
-1
-n
-tan
-:
-1
-C
-n
-
-
-n
-a
-
-
-n
-r
-=
-
-n
-:
-1
-C
-n
-(6)
--
-n
-2
-
-
-b
--
-
-=
-
-1
-n
-tan
-:
-1
-C
-n
-
-
--
-n
-a
-
-
-n
-=
-\to Magnitude spectrum : Even
-C
-C-
-(7)
-n
-n
-
-= -
-\to Phase spectrum : Odd
-C
-C-
-(8)
-n
-n
-= -
-C
-C
-1
-1
+S $-$ 1 $\omega_0 $,T$_0$
+S $- $ 2 a $_0 $,a $_n $,b $_n$
+S $- $ 3 r $_0= $ a $_0$, r $_n= $ a $_n^2+ $ b $_n ^2$ n $\ge$ 1
+$S - 4 $ find value of n for which r$_n = $ 0
+r $_K= $ 0 K $^{th}$ harmonic is absent .
+$Complex or Exponential Fourier series -$ x(t) is real .
+$\infty$
+x t( ) $=\sum $ C e$_n^{jn\omega0t}$
+n $=-\infty$
+$^C $ 0 $^{=}_T^1_0\int_{T0}^{x t( )dt=a}$ 0 $^{=r a}$ 0
+$^C $ n $^{=}_T^1_0\int_{T0}^{x( )te-jn\omega0t-\inftyn\infty}$
+(1) C $_n= $ a2 $^n- $ j b2 $^n$:n $\ge$ 1
+(2) C $_{-n}= $ a2 $^n+ $ j b2 $^n$:n $\ge$ 1
+(3) C $_0= $ a $_0$
+(4) C $_n= $ C $_{-}^{*}_n$
+(5) C $_n= $ r2 $^n$:n $\ge$ 1
+$\angle $ C$_n= - $ tan $^{-1}$ ab $^n_n$:n $\ge$ 1
+(6) C $_{-n}= $ r2 $^n$: n $\ge$ 1
+$\angle $ C$_{-n}= $ tan $^{-1}$ ab $^n_n$:n $\ge$ 1
+(7) C $_n= $ C $_{-n}\to$ Magnitude spectrum : Even
+(8) $\angle $ C$_n= -\angle $ C$_{-n}\to$ Phase spectrum : Odd
+C $_1= - $ C $_1$
 Note: As Long as x(t) is real .
-\to
-\to
-Even
-C vs n
-0
-n
-
-\to
-\to It may looklike even when
-
-is multiple of .
-Odd
-C vs n
-C
-0
-n
-n
-=
-=
-0,
-0
-C
-C
-(6) absent frequency - If
-n
-n
-\to nth harmonic will be absent.
-=
-+
-=
-2
-2
-(7) Amplitude of Kth harmonic :
-2
-r
-a
-b
-C
-K
-K
-K
-K
-r
-=
-rms value of Kth harmonic :
-2
-C
-K
-K
-2
-2
-r
-2
-=
-Power of Kth harmonic :
-2
-C
-K
-K
-2
+$\to $ C$_n $ vs n $\omega \to_0$ Even
+$\angle $ C$_n $ vs n $\omega \to_0$ Odd $\to $ It may looklike even when $\angle $ C$_n $ is multiple of $\pi$ .
+$(6) absent frequency - If $ C$_n= $ 0, C $_n= $ 0
+$\to $ n$^{th}$ harmonic will be absent.
+(7) Amplitude of K $^{th}$ harmonic : r $_K= $ a $_K^2+ $ b $_K^2= $ 2 C $_K$
+rms value of K $^{th}$ harmonic : r $^K$ 2 $= $ 2 C $_K$
+Power of K $^{th}$ harmonic : r2 $^{K2}= $ 2 C $_K^2$
 Numerical :
-Type 1 - validity of Trigonometric Fourier series and calculation of harmonies -
-- 
-Procedure Check the periodicity of given signal
-- 
-Given exp is valid F.S
-- 
-Given exp is not valid F.S
-- 
-Calculate harmonics
-Type 2 - Calculation of complex F.S.C of sinusoid or combination of sinusoidal :
-
-2 /
-T
-
-0
-S.1
-Calculate
-0
-=
-
-(
-,
-,______)
-HCF
-0
-1
-2
-S.2
-Write x(t) in exponential from .
-
-= 
-jn
-t
-replace 0
-( )
-x t
-C e
-S.3
-0
-n
-S.4
-Compare S.2 and S.3
+$Type 1 - validity of Trigonometric Fourier series and calculation of harmonies -$
+$• $ Procedure Check the periodicity of given signal
+$• $ Given exp is valid F.S
+$• $ Given exp is not valid F.S
+$• $ Calculate harmonics
+$Type 2 - Calculation of complex F.S.C of sinusoid or combination of sinusoidal :$
+S.1 Calculate $\omega_{0\omega =}^{2\pi}_0^{/T}_{HCF}^0_{(\omega \omega1,2,______)}$
+S.2 Write x(t) in exponential from .
+S.3 x (t ) $= \sum $ C$_n $ e $^{jn\omega0t}$ replace $\omega$ 0
+S.4 Compare S.2 and S.3
 ➢ Calculation of T.F.S coefficient when sinusoids are mentioned-
-
-S-1
-Calculate
-o
-
-
-=
-K
-1
-1
-o
-S-2 Calculate the harmonics
-
-
-=
-K
-2
-2
-o
-,
-a
-b
-S-3
-Final values of
-n
-n
-Type 3 - Questions based on properties of Fourier series w.r.t complex F.S.C
-=
-+
-⎯\to
-=
-+
-1.
-Linearity-
-( )
-( )
-( )
-g t
-Ax t
-Bx t
-g
-AC
-Bd
-1
-2
-n
-n
-n
-
-
-C
-d
-n
-n
-
-=
-+
-⎯⎯\to
-=
-jn
-t
-FSC
-( )
-(
-)
-g t
-x t
-t
-d
-e
-C
-2.
-Time shifting property -
+S-1 Calculate $\omega_o $
+S-2 Calculate the harmonics $\omega\omega^1_2== $ KK $^1\omega_2\omega^o_o$
+S-3 Final values of a $_n$,b $_n $
+$Type 3 - Questions based on properties of Fourier series w.r.t complex F.S.C$
+1. Linearity- g ( )t $= $ Ax $_1 $( )t $+ $ Bx $_2 $( )t $\leftarrow ⎯\to $ g$_n= $ AC $_n+ $ Bd $_n$
+C $_n$ d $_n$
+2. Time shifting property - g (t ) $= $ x (t $+ $ t $_0$)$\leftarrow ⎯⎯\to^{FSC}$ d $_n= $ e $^{jn\omega0t0}$ C $_n$
+C $_n⎯⎯\to$ x (t )
+g $_n= $ C $_n$, $\angle $ g$_n= \angle $ C$_n- $ n $\omega_0$ t $_0$
+x ( t)
+3. Time Reversal - x (t )$\leftarrow ⎯⎯\to^{FSC}$ C $_n\Rightarrow$ C $_n $ vs n $\omega_0$
+g (t ) $= $ x($-⎯⎯\to $ t) g$_n= $ C $_{-n}\Rightarrow$ g $_n $ vs n$\omega_0 $
+g (n $\omega_0$)$= $ f($-$ n $\omega_0$)
+x (t ) C $_n $
+E E
 0 0
-0
-n
-n
-⎯⎯\to
-( )
-C
-x t
-n
-
-=
-
-= 
--
-,
-g
-C
-g
-C
-n
-t
-0 0
-n
-n
-n
-n
-
-( )
-x t
-C vs n
-⎯⎯\to
-
-FSC
-( )
-x t
-C
-3.
-Time Reversal -
-0
-n
-n
-=
--⎯⎯\to
-=
-
-
-( )
-(
-)
-g t
-x
-t
-g
-C
-g vs n
--
-0
-n
-n
-n
-
-=
--
-
-
-(
-)
-(
-)
-g n
-f
-n
-0
-0
-( )
-x t
-C
-n
-E
-E
-0
-0
-NENO
-NENO
-⎯⎯\to
-
-
-
-FSC
-0,
-( )
-T
-x t
-C
-C
-vs n
-4.
-Time Scaling -
-o
-n
-n
-o
-
-
-T
-
-
-=
-⎯⎯\to
-
-FSC
-0
-,(
-)
-( )
-(
-)
-(
-)
-a
-g t
-x at
-C
-C vs n a
-
-
-0
-0
-n
-n
-a
-
-
-Time domain
-Frequency Domain
-⎯\to
-Compression
-Expansion
-⎯\to
-Expansion
-Compression
-5.
-Complex conjugate -
-
-
-⎯⎯\to
-FSC
-,
-( )
-T
-x t
-C
-vs
-n
-o
-o
-n
-o
-=
-⎯⎯\to
-=
-
-
-
-FSC
-*
-,
-:
-( )
-*( )
-T
-g t
-x
-t
-g
-C
-g vs n
--
-o
-o
-n
-n
-n
-o
-( )
-x t
-C
-n
-Real ⎯⎯\to
-
-=
-
-=
-
-=-
-*
-,
-C
-C
-C
-C
-C
-C
-Conjugate symmetry
--
--
--
-n
-n
-n
-n
-n
-n
-Imaginary ⎯⎯\to
-
-=-
-
-=
-
-=-
-
-*
-0
-,
-180
-C
-C
-C
-C
-C
-C
-Conjugate Summitry
--
--
--
-n
-n
-n
-n
-n
-n
-Conjugate ⎯⎯\to
-Real
+NENO NENO
+4. $Time Scaling -$ T $_0$,$\omega_o $ x (t )$\leftarrow ⎯⎯\to^{FSC}$ C $_n\Rightarrow$ C $_n$ vs n $\omega_o $
+Ta $^0$,(a $\omega_0$) g ( )t $= $ x( at)$\leftarrow ⎯⎯\to^{FSC}$ C $_n\Rightarrow$ C $_n $ vs n( a $\omega_0$)
+Time domain Frequency Domain
+Compression $\leftarrow ⎯\to$ Expansion
+Expansion $\leftarrow ⎯\to$ Compression
+5. $Complex conjugate -$
+$\omega_o $,T$_o $ x (t )$\leftarrow ⎯⎯\to^{FSC}$ C $_n$ vs n $\omega_o$
+$\omega_o $, T$_o $: g (t ) $= $ x*(t ) $\leftarrow ⎯⎯\to^{FSC}$ g $_n= $ C $_{-}^{*}_n\Rightarrow$ g $_n $ vs n$\omega_o $
+x (t ) C $_n $
+Real $⎯⎯\to $ Conjugate symmetry $\Rightarrow $ C$_n= $ C $_{-}^{*}_n\Rightarrow$ C $_n= $ C $_{-n}$,$\angle $ C$_n=-\angle $ C$_{-n}$
+Imaginary $⎯⎯\to $ Conjugate Summitry $\Rightarrow $ C$_n=-$ C $_{-}^{*}_n\Rightarrow$ C $_n= $ C $_{-n}$,$\angle $ C$_n=-\angle $ C$_{-n}\pm $ 180$^0$
+Conjugate $⎯⎯\to$ Real
 Symmetry
-Conjugate anti ⎯⎯\to
-Imaginary
-Symmetry
-x(t)
-Cn
-R E
-R E
-R O
-I O
-I E
-I E
-I O
-R O
-(6)
-Multiplication by complex exponential function.
-
-
-⎯⎯\to
-⎯⎯\to
-FSC
-,
-( )
-T
-x t
-C
-C vs n
-o
-o
-n
-n
-o
-
-=
-⎯\to
-=
-
-
-jm
-t
-( )
-( )
-g t
-e
-x t
-g
-C
-g vs n
-o
--
-n
-n m
-n
-o
--
-
-=
-⎯\to
-=
-
-
-jm
-t
-( )
-( )
-g t
-e
-x t
-g
-C
-g vs n
-o
-+
-n
-n m
-n
-o
-
-
-⎯⎯\to
-
-FSC
-,
-: ( )
-T
-x t
-C
-C
-vs n
-(7)
-Differentiation :
-0
-o
-n
-n
-o
-3
-( )
-d x t
-⎯\to
-
-
-3
-,
-:
-(
-)
-T
-jn
-C
-o
-o
-o
-n
-3
-dt
-
-
-⎯⎯\to
-
-FSC
-,
-: ( )
-T
-x t
-C
-C vs n
-(8)
-Integration Property :
-o
-o
-n
-n
-o
-t
-C
-
-
-
-
-
-=
-⎯⎯\to
-=
-=
-FSC
-n
-,
-: ( )
-( )
-T
-g t
-x
-d
-g
-g vs n
-0
-0
-0
-n
-n
-
-jn
--
-0
-( ) and
-( )
-x t
-x t are both periodic with some time period To.
-(9)
-Periodic convolution -
-1
-2
-
-
-
-
-=
--
-( )*
-( )
-( )
-(
-)
-x t
-x t
-x
-x t
-d
-1
-2
-1
-2
-T
-o
+Conjugate anti Symmetry $⎯⎯\to$ Imaginary
+x(t) Cn
+R E R E
+R O I O
+I E I E
+I O R O
+(6) Multiplication by complex exponential function.
+T $_o$,$\omega_o $ x (t )$\leftarrow ⎯⎯\to^{FSC}$ C $_n⎯⎯\to$ C $_n $ vs n $\omega_o$
+g (t ) $= $ e $^{jm\omegaot}$ x (t )$\leftarrow ⎯\to $ g$_n= $ C $_{n-m}\Rightarrow$ g $_n $ vs n$\omega_o $
+g (t ) $= $ e $^{-jm\omegaot}$ x (t )$\leftarrow ⎯\to $ g$_n= $ C $_{n+m}\Rightarrow$ g $_n $ vs n$\omega_o $
+(7) Differentiation : T $_o$,$\omega_0 $: x (t )$\leftarrow ⎯⎯\to^{FSC}$ C $_n\Rightarrow$ C $_n$ vs n $\omega_o$
+T $_o$,$\omega_o $:d $^3 $ dtx ($_3 $ t ) $\leftarrow ⎯\to $ (jn$\omega_o $)$^3 $ C$_n$
+(8) Integration Property : T $_o$,$\omega_o $: x (t )$\leftarrow ⎯⎯\to^{FSC}$ C $_n\Rightarrow$ C $_n $ vs n $\omega_o$
+$^T $ 0$^{,\omega}$ 0 $^{:g(t)=}_{-\infty}\int^{tx(\tau)d\tau\leftarrow ⎯⎯\toFSC}_{jn}^C_{\omega}^n_0^{=g}$ n $^{=g}$ n $^{vs n\omega}$ 0
+(9) Periodic convolution - x $_1 $(t ) and x $_2 $(t ) are both periodic with some time period To.
+$^x $ 1$^{(t)*x}$ 2 $^{(t)=}\int^x$ 1 $^{(\tau)x}$ 2 $^{(t-\tau)d\tau}$
+T $_o$
 Multiplication in time domain :
-
-\to
-,
-( )
-T
-x t
-C
-0
-0
-1
-n
-
-\to
-,
-( )
-T
-x t
-d
-0
-0
+T $_0$,$\omega_0 $ x$_1 $(t ) $\to $ C$_n$
+T $_0$,$\omega_0 $ x$_2 $(t ) $\to $ d$_n$
+g (t ) $= $ x $_1 $(t ) $\cdot $ x$_2 $(t )$\leftarrow ⎯\to $ g$_n= $ C $_n$* d $_n$
+$⎯⎯\to$ Tabular Method
+$Type 4 - Symmetry :$
+(a) Even :- Even in $- $ T $^0$,T $^0$ or $- $ T $^{0+}$,T $^{0+}$ or $- $ T $^{0-}$,T $^{0-}$
+2 2 2 2 2 2
+(b) Odd :- odd in $-$ T0,T0
+2 2
+(c) Half wave symmetry .
+(a) Odd HWS - x t $\pm $ T$^0= -$ x (t )
 2
-n
-=
-
-⎯\to
-=
-( )
-( )
-( )
-*
-g t
-x t
-x t
-g
-C
-d
-1
+(b) Even HWS - x t $\pm $ T$^0= $ x( t )
 2
-n
-n
-n
-⎯⎯\to
-Tabular Method
-Type 4 - Symmetry :
-
-
-
-
-+
-+
--
--
-
-
-T
-T
-T
-T
-T
-T
--
--
--
-0
-0
-0
-0
-0
-0
-,
-,
-,
-or
-or
-(a)
-Even :- Even in
-
-
-
-
-
-
-2
-2
-2
-2
-2
-2
-
-
-
-
-
-
--
-
-
-T
-T
-(b)
-Odd :- odd in
-0
-0
-,
-
-
-2
-2
-
-
-(c)
-Half wave symmetry .
-
-
-T
-
-= -
-(a)
-Odd HWS -
-0
-( )
-x t
-x t
-
-
-2
-
-
-
-
-T
-
-=
-(b)
-Even HWS -
-0
-( )
-x t
-x t
-
-
-2
-
-
 Effect of symmetry on T.F.S Coefficients .
-Case 1:
-x(t) is even
-=
-0
-nb =
-0
-:
-na
-0a
-but
-always ,
-will not be zero for all value of n.
-
-0
-➢
-dc value may or may not be present.
-na
-➢
-Harmonic of cosine decided by
-➢
-All sine harmonics are absent.
-Frequency - 0HZ \to decide by
-na
-➢
-➢ Other frequency \to decide by
-na
-Case 2:
-x(t) is odd
-=
-=
-\to will not be zero always.
-0 ,
-0,
-a
-a
-b
-0
-n
-n
-na
-➢
-dc is absent, all cosine harmonics absent, sine harmonic decided by
-\to
-0HZ
-absent
-➢
-Other frequency \to decided by
-na
-Case 3:
-x(t) is HWS-
-=
-0
-:even
-b
-n
-=
-0
-a
-n
-0
-=
-/2
-T
-0
-for
-even
-a
-n
-4
-0
-
-=
-+
-
-n
-( )sin
-b
-x t
-t dt
-0
-n
-T
-/2
-T
-4
-o
--
-
-0
-/2
-T
-=
-
-( )cos
-:odd
-x t
-n
-t dt n
-0
-o
-T
--
-0
-/2
-T
-o
-➢
-dc is absent
-➢
-all even harmonic of sine / cosine are absent.
-➢
-all odd harmonic of sine /cosine are present .
-,3
-,5
-f
-f
-f -------- will be present .
-➢
-0HZ: absent and
-0
-0
-0
-Case 4:
-x(t) is Even + HWS (odd)
-=
-=
-0,
-0
-:even
-a
-a
-n
-b =
-
-0
-n
-0
-n
-n
-
-0
-: odd
-a
-n
-n
-➢
-dc absent
-➢
-all harmonic of sine and even harmonic of cosine are absent.
-➢
-all odd harmonic of cosine are present.
-OHZ \to absent ,
-f ---
-,3
-,5
-prestent
-f
-f
-➢
-0
-0
-0
-Case 5:
-x(t) is odd +HWS
-=
-=
-0
-0 :even
-a
-b
-n
-0
-n
-=
-
-
-0
-0
-:odd
-a
-b
-n
-n
-n
-n
-➢
-dc absent
-all harmonic of cosine and even harmonic of sine \to absent .
-➢
-➢
-odd harmonic of sine will be present.
-0HZ \to absent ,
-f \to
-,3
-,5
-presens
-f
-f
-➢
-0
-0
-0
+Case 1: x(t) is even
+a $_0=\neq$ 00 but b $_n = $ 0 always , a $_n$: will not be zero for all value of n.
+➢ dc value may or may not be present.
+➢ Harmonic of cosine decided by a $_n $
+➢ All sine harmonics are absent.
+➢ $Frequency - 0HZ\to $ decide by a$_n $
+➢ Other frequency $\to $ decide by a$_n $
+Case 2: x(t) is odd
+a $_n= $ 0 , a $_0= $ 0, b $_n\to$ will not be zero always.
+➢ dc is absent, all cosine harmonics absent, sine harmonic decided by a $_n $
+➢ 0HZ $\to$ absent
+Other frequency $\to $ decided by a$_n $
+Case 3: x(t) is HWS-
+a $_0= $ 0 b $_n= $ 0 n:even
+$^{an=}_{=}^0_T^4_{0-}^{Tfor}_T^o\int_o^{/2}_{/2x}^n_{(t}^{even}_{)cosn\omegaotdtn:odd}^{bn=T40}-^T $ T$^0\int $ 0$^{/2}$/2 $^{x(t)sin+\omega0t dt}$
+➢ dc is absent
+➢ all even harmonic of sine / cosine are absent.
+➢ all odd harmonic of sine /cosine are present .
+➢ 0HZ: absent and f $_0$,3f $_0$,5 f $_{0--------}$ will be present .
+Case 4: x(t) is Even + HWS (odd)
+a $^0= $ 0, aa $_n^n\neq=$ 00 nn: odd:even b $_n = $ 0 $\lor_n $
+➢ dc absent
+➢ all harmonic of sine and even harmonic of cosine are absent.
+➢ all odd harmonic of cosine are present.
+➢ OHZ $\to $ absent , f$_0 $,3f$_0 $,5f $_0--- $ prestent
+Case 5: x(t) is odd +HWS
+a $_0= $ 0 b $_n=$ 0 n:even
+a $_n= $ 0 $\lor_n $ b$_n\neq$ 0 n:odd
+➢ dc absent
+➢ all harmonic of cosine and even harmonic of sine $\to$ absent .
+➢ odd harmonic of sine will be present.
+➢ 0HZ $\to $ absent , f$_0 $,3f$_0 $,5 f $_0\to$ presens
 Fourier Transform:
-X 
-⎯⎯\to
-.
-F T
-( )
-( )
-x t
-
-/2
-To
-
-
-
-
--
--
-
-
-=
-=
-j t
-j t
-( )
-( )
-,
-( )
-( )
-X
-x t e
-dt X
-x t e
-dt
-To
--
--
-/2
-To
-/2
-T
-= 
-o
--
-
-
-jn
-t
-(
-)
-( )
-X
-n
-x t e
-dt
-o
-0
-To
--
-2
-T l
-0
-=
-
-⎯⎯\to
-⎯⎯⎯\to
-
-BLT
-S
-j
-( )
-( )
-( )
-( ) .
-x t
-X S
-X S
-x
-F T
-.
-L T
-
-
-=
-⎯⎯\to
-=
-
-st
-( )
-( )
-ROC
-is part of ROC.
-X S
-x t e dt
-s
-j
--
-x 
-=
-⎯⎯\to
-( )
-( ) then
-x t
-Property
-⎯\to
-( )
-( )
-x t
-X s
--
-
--
-=
-
-j to
-(1)
-(
-)
-( )
-x t
-t
-e
-X
-o
--
--
-⎯\to
-St
-(
-)
-( )
-x t
-t
-e
-X s
-o
-o
-
-+
-=
-
-j to
-(2)
-(
-)
-( )
-x t
-to
-e
-X
-+
-⎯\to
-St
-(
-)
-( )
-x t
-to
-e
-X s
-o
-
-⎯⎯\to
-.
-F T
-( )
-1
-t
-(1)
+x (t )$\leftarrow ⎯⎯\to^{F.T}$ X ($\omega$ )
+$\infty$ To/2
+$^{X(\omega)=}\int^{x(t)e-j\omegatdt,X}$ To $^{(\omega)=}\int^{x(t)e-j\omegatdt}$
+$-\infty-$ To/2
+T $_o$/2
+$^X $ To$^{(n\omega}$ 0 $^{)=} \int^{x(t)e-jn\omegaotdt}$
+$-$ T $_0 $ l2
+x (t )$\leftarrow ⎯⎯\to^{BLT}$ X ( S) X ( S) $⎯⎯⎯\to^{S=j\omega}$ x($\omega$ ) F T.
+L T.
+$\infty$
+$^{X(S)=}\int^{x(t)estdt⎯⎯\toROCs=j\omegais part ofROC.}$
+$-\infty$
+Property $= $ x (t ) $⎯⎯\to $ x ($\omega$ ) then
+(1)(2) xx ((tt $-+ $ tto $^o$)) $==$ ee $^{-}_{j\omega}^{j\omega}_{to}^{to}$ XX($\omega $ ( $\omega $ )) xxx (((ttt )$-+\leftarrow ⎯\to $ tto$_o $))$\leftarrow ⎯\to\leftarrow ⎯\to $ X ( se)e$^{-}_{St}^{St}_o^o$ XX ( ( s s))
+(1) $\delta $ (t )$\leftarrow ⎯⎯\to^{F.T}$ 1
 (2)
 (3)
-1
-⎯⎯\to
-.
-L I
-( )
-u t
-(4)
-s
-!
-n
-⎯\to
-n
-( )
-t u t
-(6)
-s +
-1
-n
-
-
-⎯\to
-0
-sin
-( )
-t u t
-(7)
-+
-0
-2
-2
-s
-0
-s
-
-⎯\to
-cos
-( )
-t u t
-(8)
-+
-0
-2
-2
-s
-0
+(4) u (t )$\leftarrow ⎯⎯\to^{L.I}$ 1s
+(6) t $^n $ u (t )$\leftarrow ⎯\to $ sn$_{n+}$!$_1$
+(7) sin $\omega_0 $ t u ( )t $\leftarrow ⎯\to $ s$_2\omega+\omega^0_{02} $
+(8) cos $\omega_0$ t u ( )t $\leftarrow ⎯\to $ s$_2+\omega $ s $_{02} $
 Important Observation :
 (1)
 (2)
 (3)
-Type 6:
-Parseval Theorem
-0T absolute or Exact power ( ):
-( ):
-x t
-x t
-Power signal, which is periodic with F.T.P
-1
-
-=
-2
-(If ( )
-x t is real)
-( )
-P
-x t dt
-x
-T
+Type 6: Parseval Theorem
+x (t ): Power signal, which is periodic with F.T.P T $_0 $ absolute or Exact power x (t ):
+$^P $ x $^{=}_T^1_{0T}\int^{x2(t)dt(Ifx(t)is real)}$
 0
-T
+$^{=}_T^1_{0T}\int^{x(t)2dt}$
 0
-1
-
-2
-=
-( )
-x t
-dt
-T
-0
-T
-0
-
-
-2
-2
-
-a
-b
-
-=
-+
-+
-2
-n
-n
-P
-a
-
-
-0
-x
-2
-2
-
-
-=
-1
-n
-⎯⎯\to
-FSC
-( )
-x t
-C
-Note:
-n
-
-= 
-2
-P
-C
-(1)
-x
-n
-=-
-n
-
-
-
-
-
-
-=
-
-jn
-t
-j C
-( )
-(0)
-x t
-C e
-x
-C e
-(2)
-0
-n
-n
-n
-=-
-=-
-n
-n
-Drichlet's condition -
-Only sufficient condition not necessary
+$^P $ x $^{=a}$ 0 $^{2+}\sum_n^{\infty}_{=1}^a_2^{n2+b}_2^{n2}$
+Note: x (t )$\leftarrow ⎯⎯\to^{FSC}$ C $_n$
+$\infty$
+(1) P $_x=\sum$ C $_n^2$
+n $=-\infty$
+$\infty\infty$
+$^{(2)x t( )=}\sum^{C e}$ n $^{jn\omega0t\Rightarrowx(0)}\sum^C $ n$^{ej\angleCn}$
+n $=-\infty$ n $=-\infty$
+$Drichlet's condition -$ Only sufficient condition not necessary
 Statement :
 (1) Any nonsinusoidal time domain periodic signal can always be Exactly written as weighted sum of Harmonically related
 naturally orthogonal sinusoids is not completely true.
@@ -6168,7949 +815,1006 @@ naturally orthogonal sinusoids is not completely true.
 periodic signal is not Exactly True.
 (3) The Fourier series representation of T.D. non sinusoidal periodic signal converge at ALMOST all the points on time
 domain non sinusoids periodic signal, except at the point of discontinuity
-x(t) : N.S. + P
-Fourier Series
-Continuous in Amplitude ⎯⎯\to
-Fourier Series converges at all points
-Discontinuous in Amplitude ⎯⎯\to
-Fourier Series converges at almost all the point except the point of discontinue
-
+x(t) : N.S. + P Fourier Series
+Continuous in Amplitude $⎯⎯\to$ Fourier Series converges at all points
+Discontinuous in Amplitude $⎯⎯\to$ Fourier Series converges at almost all the point except the point of discontinue
+$\rho \rho \rho$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p026_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p027_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p029_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p033_fig_1.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p033_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p034_fig_1.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p034_fig_2.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p034_fig_3.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p034_fig_4.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p034_fig_5.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p035_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p035_fig_2.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p035_fig_3.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p036_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p036_fig_2.png}\end{center}
 
 \subsection*{3.1. Continuous Time Fourier Transform}
-- 
-( )
-x t is non periodic signal
-⎯⎯\to
-
-.
-F T
-- 
-( )
-( )
-x t
-X
-
-
-
-
--
--
-
-=
-=
-- 
-2
-j t
-j
-ft
-( )
-( )
-or
-( )
-( )
-X
-x t e
-dt
-X f
-x t e
-dt
--
--
-X = 
-- 
-( )
-( )
-1
-(
-)
-= 
-
-=
-
-- 
-( )
-2
-( )
-X f
-f
-f
-
-2
-Note : For applying F.T formula ( )
-x t should be N.P and absolutely integrable.
-x(t)
-Formula of F.T
-F.T Exist
-Energy
-Applicable
-Yes (always)
-Power
-Not Applicable
-Always Exist
-⎯⎯\to
-Limited sense
-
-NENP except ( )t
-Not applicable
-No
-
-( )t
-Applicable
-Always Exist
-
-
-
-
--
--
-
-=
-=
-2
-j t
-j
-ft
-( )
-( )
-,
-( )
-( )
-X
-x t e
-dt X f
-x t e
-dt
--
--
-⎯⎯\to
-
-.
-F T
-( )
-( )
-x t
-X
-1
-
-
-
-=
-
-\to
-j t
-( )
-( )
-rad/sec
-x t
-X
-e
-d
-2
--
-volt/(rad/sec)
-
-=
-
-2
-j
-ft
-( )
-( )
-x t
-X f e
-df
--
+$• $ x (t ) is non periodic signal
+$• $ x (t )$\leftarrow ⎯⎯\to^{F.T}$ X( $\omega$ )
+$^{•X(\omega =)}\int_{-\infty}^{\inftyx t( )e-\omegajtdtorX(f)=}\int_{-\infty}^{\inftyx t( )e-j2\piftdt}$
+$• $ X ($\omega = \delta \omega$ ) ( )
+$• $ X ( f) $= \delta($ 2 $\pi$ f $) = $ 21 $\pi\delta$ ( f)
+Note : For applying F.T formula x (t ) should be N.P and absolutely integrable.
+x(t) Formula of F.T F.T Exist
+Energy Applicable Yes (always)
+Power Not Applicable Always Exist $⎯⎯\to$ Limited sense
+NENP except $\delta$ (t ) Not applicable No
+$^{\delta(t)ApplicableAlways ExistX(\omega =)}\int_{-\infty}^{\inftyx t( )e-\omegajtdt,X(f)=}\int_{-\infty}^{\inftyx t( )e-j2\piftdt}$
+x (t )$\leftarrow ⎯⎯\to^{F.T}$ X( $\omega$ )
+$^{x(t)=}_2^1_{\pi}\int_{-\infty}^{\infty}_{volt/(rad/sec)}^{X(\omega)ej\omegatd\omega \torad/sec}$
+$^{x t( )=}\int_{-\infty}^{\inftyX(f)ej2\piftdf}$
 volt/Hz
 volt
-=
-
-
-j
-( )
-( )
-( )
-X
-X
-e
-x
-=
-
-j
-( )
-( )
-( )
-X f
-X f e
-x f
+X($\omega = $) X($\omega $ ) e$^j\angle \omega$ x( )
+X ( f) $= $ X ( f ) e $^j\angle$ x( f)
 Properties
 (1) Linearity
-⎯\to
-
-( )
-( )
-x t
-X
-1
-1
-⎯\to
-
-( )
-( )
-x
-f
-X
-2
-2
-=
-+
-⎯\to
-=
-+
-
-( )
-( )
-( )
-( )
-( )
-( )
-g t
-Ax t
-Bx
-f
-G
-AX
-BX
-1
-2
-1
-2
-X 
-⎯\to
-Time shift - ( )
-( )
-x t
--
--
-
-
--
-⎯\to
-=
-
-2
-j t
-j
-f t
-(
-)
-( )
-( )
-x t
-t
-e
-X
-e
-X f
-o
-o
-0
-
-
-
-+
-⎯\to
-=
-2
-j t
-j
-ft
-(
-)
-( )
-( )
-x t
-t
-e
-X
-e
-X f
-o
-o
-0
-➢
-Does not affect the magnitude .
--
-+
-+
-+
--
--
-(
-)
-(
-)
-(
-)
-(
-)
-x t
-a
-x t
-a
-x t
-a
-x t
-a
-
-
-
-
-⎯\to
-⎯\to
-( )cos
-,
-( )sin
-X
-a
-X
-a
-➢
-2
-2
-j
--
-+
--
-+
--
--
-(
-)
-(
-)
-(
-)
-(
-)
-x t
-a
-x t
-a
-x t
-a
-x t
-a
-
-
-⎯\to
-⎯\to
-( )cos(2
-) ,
-( )sin(2
-)
-X f
-a f
-X f
-a f
-2
-2
-j
-X 
-⎯\to
-( )
-( )
-x t
-Frequency Shifting
-(
-)
-
-⎯\to
--
-
-j
-t
-( )
-e
-x t
-X
-0
-0
-
--
-
-
-⎯\to
-+
-j
-t
-( )
-(
-)
-e
-x t
-X
-0
-0
-
-
-
-
--
-+
-+
-(
-)
-(
-)
-X
-X
-
-⎯\to
-0
-0
-cos
-( )
-t x t
-0
-2
--
--
-+
-
-
-
-
-(
-)
-(
-)
-X
-X
-⎯\to
-
-0
-0
-sin
-( )
-t x t
-0
-2
-j
--
-+
-+
-(
-)
-(
-)
-X f
-f
-x f
-f
-⎯\to
-
-0
-0
-cos2
-( )
-f tx t
-0
-2
--
--
-+
-(
-)
-(
-)
-X f
-f
-X f
-f
-
-⎯\to
-0
-0
-sin2
-( )
-f tx t
-0
-2
-j
-⎯⎯\to
-Modulation Property ( )
-( )
-x t
-X f
--
-+
-+
-(
-)
-(
-)
-X f
-f
-X f
-f
-
-⎯\to
-0
-0
-cos2
-( )
-f t x t
-0
-2
--
--
-+
-(
-)
-(
-)
-X f
-f
-x f
-f
-⎯\to
-
-0
-0
-sin2
-( )
-f t x t
-0
-2
-j
-
-⎯\to
-⎯\to
-( )
-( )
-x t
-X
-( )
-( )
-x t
-X f
+x $_1 $(t )$\leftarrow ⎯\to $ X$_1 $($\omega$ )
+x $_2$( f)$\leftarrow ⎯\to $ X$_2 $($\omega$ )
+g (t ) $= $ Ax $_1 $(t ) $+ $ Bx $_2$( f)$\leftarrow ⎯\to $ G( $\omega =$) AX $_1$( $\omega +$) BX $_2$( $\omega$ )
+Time shift - x (t )$\leftarrow ⎯\to $ X ($\omega$ )
+x (t $- $ t $_0$)$\leftarrow ⎯\to $ e$^{-j\omegato}$ X($\omega $ ) $= $ e $^{-j2\pifto}$ X ( f)
+x (t $+ $ t $_0$)$\leftarrow ⎯\to $ e$^{j\omegato}$ X($\omega $ ) $= $ e $^{j2\pifto}$ X ( f)
+➢ Does not affect the magnitude .
+➢ x t($- $ a) $+$ 2 x t($+ $ a) $\leftarrow ⎯\to $ X($\omega $ )cosa$\omega $ , x t($+ $ a)2 $-$ jx t($- $ a) $\leftarrow ⎯\to $ X($\omega $ )sina$\omega$
+x t($- $ a) $+$ 2 x t($- $ a) $\leftarrow ⎯\to $ X ( f)cos(2$\pi $ a) f, x t($+ $ a)2 $-$ jx t($- $ a) $\leftarrow ⎯\to $ X ( f)sin(2$\pi$ a) f
+Frequency Shifting x (t )$\leftarrow ⎯\to $ X ($\omega$ )
+e $^{j\omega0t}$ x t( )$\leftarrow ⎯\to $ X $(\omega \omega- _0)$
+e $^{-j\omega0t}$ x (t )$\leftarrow ⎯\to $ X($\omega+\omega_0$)
+cos $\omega_0$ t x (t )$\leftarrow ⎯\to $ X($\omega-\omega $ 0) $+$ 2 X($\omega+\omega$ 0)
+sin $\omega_0$ t x t( )$\leftarrow ⎯\to $ X($\omega-\omega $ 0)2$-$ jX($\omega+\omega$ 0)
+cos2 $\pi$ f $_0 $ tx (t )$\leftarrow ⎯\to $ X (f $- $ f0)2 $+ $ x (f $+ $ f0)
+sin2 $\pi$ f $_0 $ tx( ) t $\leftarrow ⎯\to $ X (f $- $ f0)2 $-$ jX (f $+ $ f0)
+Modulation Property x (t ) $⎯⎯\to$ X ( f)
+cos2 $\pi$ f $_0 $ t x (t )$\leftarrow ⎯\to $ X (f $- $ f0) $+$ 2 X (f $+ $ f0)
+sin2 $\pi$ f $_0 $ t x( ) t $\leftarrow ⎯\to $ X (f $- $ f0)2 $-$ j x( f $+ $ f0)
+x (t )$\leftarrow ⎯\to $ X($\omega $ ) x( t )$\leftarrow ⎯\to$ X ( f)
 Time Reversal
-
--⎯\to
--
--⎯\to
--
-(
-)
-(
-)
-x
-t
-X
-(
-)
-(
-)
-x
-t
-X
-f
-⎯\to
-
-⎯\to
-( )
-( )
-x t
-X
-( )
-( )
-x t
-X f
+x($-\leftarrow ⎯\to $ t) X($-\omega $ ) x($-\leftarrow ⎯\to $ t) X($- $ f)
+x (t )$\leftarrow ⎯\to $ X($\omega $ ) x (t )$\leftarrow ⎯\to$ X ( f)
 Time Scaling
-
-
-
-
-
-1
-f
-1
-⎯\to
-⎯\to
-(
-)
-x at
-X
-(
-)
-x at
-X
-
-
-
-
-a
-a
-
-
-
-
-a
-a
+x (at)$\leftarrow ⎯\to $ 1a X $\omega $ a x (at)$\leftarrow ⎯\to$ 1a X af
 Differentiation Property:
-X 
-⎯\to
-( )
-( )
-x t
-( )
-dx t
-dt ⎯\to
-⎯⎯\to
-=
-
-
-( )
-valid only when ( )
-0
-j X
-x t
-( )
-dx t
-dt ⎯\to
-
-(2
-)
-( )
-j
-f X f
-
-( )
-G
-
-
-=
-=
-+
-( )
-0, ( )
-then
-( )
-F.T of[ ]
-x t
-x t
-K
-X
-K
-If
-
-j
-
-⎯⎯\to
-.
-F T
-( )
-1
-t
-(1)
-
-
--
-+
-+
-(
-)
-(
-)
-t
-a
-t
-a
-
-=
-cos(
-)
-a
-(2)
+x (t )$\leftarrow ⎯\to $ X ($\omega$ )
+dxdt (t ) $\leftarrow ⎯\to $ j$\omega $ X($\omega $ ) $⎯⎯\to $ valid only when x (t ) $= $ 0
+dxdt (t ) $\leftarrow ⎯\to $ (2 j$\pi$ f )X ( f)
+If x ( )t $\neq $ 0, x ( )t $= $ K then X($\omega $ ) $= $ Gj($\omega\omega $ ) $+ $ F.T of[ K]
+(1) $\delta $ (t )$\leftarrow ⎯⎯\to^{F.T}$ 1
+(2) $\delta $ (t $- $ a) $+\delta $ (t $+ $ a) $= $ cos(a $\omega$ )
 2
-
-
-+
--
--
-(
-)
-(
-)
-t
-a
-t
-a
-
-=
-sin(
-)
-a
-(3)
-2
-j
--
-=
-
-at
-One sided exponential , ( )
-( ),
-0
-x t
-e
-u t
-a
-(3)
-1
-
-=
-( )
-X
-
-+
-(
-)
-a
-j
-1
-=
--⎯\to
-at
-( )
-(
-)
-x t
-e u
-t
-j
--
-(
-)
-a
-2
-a
--
-=
-⎯\to
-=
-
-a t
-( )
-( )
-x t
-e
-X
-(4)
-Two sided exponential =
-
-+
-2
-2
-a
--
-
-2
-j
--
-
-⎯\to
-=
-
-=
-at
-0,
-( )
-a
-X
-( )
-( )
-x t
-e
-sgn t
-(5)
-
-+
-2
-2
-a
-
-( )
-dx
-= +
-( )
-tx t
-j d
-(6)
-Multiplication -
-
-!
-n
--
-=
-n
-at
-[
-( )]
-t e
-u t
-+
-+ 
-1
-n
-(
-)
-a
-j
-(7)
-Even Triangular pulse:-
+(3) $\delta $ (t $+ $ a)2 $-$ j $\delta$ (t $- $ a) $= $ sin(a $\omega$ )
+(3) One sided exponential , x (t ) $= $ e $^{-at}$ u (t ),a 0
+X($\omega $ ) $= $(a $+$ 1j $\omega$ )
+x t( ) $= $ e $^{at} $ u($-\leftarrow ⎯\to $ t) (a $-$ 1j $\omega$ )
+(4) Two sided exponential = x (t ) $= $ e $^{-a t}\leftarrow ⎯\to$ X($\omega $ ) $= $ a $_2$ 2 $+$ a $\omega_2 $
+(5) x t( ) $= $ e $^{-at}$ sgn t( ) a 0,$\leftarrow ⎯\to $ X($\omega $ ) $= $ a $-_2$ 2 $+$ j $\omega\omega_2 $
+(6) Multiplication - tx (t ) $= + $ j dxd($\omega\omega$ )
+t $^n $[e$^{-at}$ u ( )]t $= $(a $+ $ nj $\omega$ !)n $+$ 1
+(7) $Even Triangular pulse:-$
 Fourier Transform of power signal (Type II)
 or
 Periodic + Non periodic
-➢
-Formula not applicable , properties applicable .
-➢
-Limitedly defined F.T so can . not be calculated by L.T.
-➢
-Obtained by limiting Type 1 signal.
-
-⎯⎯\to
-.
-F T
-1
-2
-( )
-(1)
-
-⎯⎯\to
-.
-F T
-1
-( )
-f
-( )
-dx t
-
-
-⎯\to
--
-[
-( )
-. ( ( ))]
-j
-X
-F T x t
-(2)
+➢ Formula not applicable , properties applicable .
+➢ Limitedly defined F.T so can . not be calculated by L.T.
+➢ Obtained by limiting Type 1 signal.
+(1) 1 $\leftarrow ⎯⎯\to^{F.T}$ 2 $\pi \delta \omega$ ( )
+1 $\leftarrow ⎯⎯\to^{F.T}\delta$ ( f)
+(2) dx (t ) $\leftarrow ⎯\to $ j$\omega $ [X($\omega $ ) $- $ F T. ( x (t ))]
 dt
-
-
-
-
-
-⎯\to
--
-+
--
-cos
-(
-)
-(
-)
-t
-(3)
-0
-0
-0
+(3) cos $\omega_0$ t $\leftarrow ⎯\to\pi \delta \omega $ ($-\omega_0 $) $+\pi \delta \omega $ ($-\omega_0$)
 or
-1
-1
-
-
--
-+
-+
-(
-)
-(
-)
-f
-f
-f
-f
-0
-0
-2
-2
-
-
-
-
-
-
-⎯\to
--
--
-+
-sin
-[ (
-)
-(
-)]
-t
-(4)
-0
-0
-0
-j
+12 $\delta$ (f $- $ f $_0$) $+ $ 12 $\delta$ (f $+ $ f $_0$)
+(4) sin $\omega_0$ t $\leftarrow ⎯\to\pi $ j [$\delta \omega $ ($-\omega_0 $) $-\delta \omega $ ($+\omega_0$)]
 or
-1 [ (
-j 
-
--
--
-+
-)
-(
-)]
-f
-f
-f
-f
-0
-0
-2
-⎯⎯\to
-
-⎯⎯\to
-.
-F T
-.
-F T
-( )
-( )
-x t
-X
-( )
-( )
-x t
-X f
-Duality
-⎯⎯\to
--
-
-
-⎯⎯\to
--
-.
-F T
-.
-F T
-( )
-2
-(
-)
-X t
-x
-( )
-(
-)
-X t
-x
-f
+21j [$\delta $ (f $- $ f $_0$) $-\delta $ (f $+ $ f $_0$)]
+Duality x (t )$\leftarrow ⎯⎯\to^{F.T}$ X($\omega $ ) x (t )$\leftarrow ⎯⎯\to^{F.T}$ X ( f)
+X (t )$\leftarrow ⎯⎯\to^{F.T}$ 2 $\pi$ x($-\omega $ ) X (t )$\leftarrow ⎯⎯\to^{F.T}$ x($- $ f)
 Steps :
-X  from ( )
-( )
-Identify the ( )
-x t and try to obtain
-x t
-(1)
-(2)
-If step 1 fails then
-
-=
-
-⎯⎯⎯\to
-t
-( )
-( )
-x t
-G
+(1) Identify the x (t ) and try to obtain X ($\omega$ ) from x (t )
+(2) If step 1 fails then
+x (t ) $⎯⎯⎯\to^{t=\omega}$ G($\omega$ )
 or
-
-= =
-( )
-( )
-x t
-G
-
-t
-⎯⎯\to
-
-.
-F T
-( )
-( )
-g t
-G
-(3)
-⎯⎯\to
--
-
-
-.
-F T
-( )
-2
-(
-)
-G t
-g
+x( ) t $_{t=\omega} = $ G($\omega$ )
+(3) g (t )$\leftarrow ⎯⎯\to^{F.T}$ G($\omega$ )
+G (t )$\leftarrow ⎯⎯\to^{F.T}$ 2 $\pi$ g($-\omega$ )
 Important Result:
-
-⎯⎯
-sin
-at
-\to
-.
-F T
-
-
-
-
-
-t
-2
-
-
-sin
-at
-⎯⎯⎯
-\to
-.
-F T
-
-
-
-
-
-t
+sin $\pi$ tat $\leftarrow ⎯⎯^{F T.}\to$
+sin $\pi$ tat $^2⎯⎯⎯^{F.T}\to$
 (1)
-sin
-at
-⎯\to
-or
-( ) or sin ( )
-sa t
-c t
-(2)
-
-t
+(2) sin $\pi$ tat or sa (t ) or sin c (t ) $\leftarrow ⎯\to$
 (3)
 (4)
 Area Property:
-
-= 
-
--
-
-j t
-( )
-( )
-X
-x t e
-dt
-(1)
--
-
-= 
-
-( )
-( )
-X
-x t dt
-
-=
-0
--
-
-
-
-
-⎯⎯\to
-( )
-( )
-.
-( )
-x t
-x t
-F T X
-Area of
-
-=
-0
--
-
-
-
-
-
-
-=
-=
-( )
-( )
-2
-(0)
-X
-X
-d
-x
-(2)
-(i)
-Area of
--
-
-= 
-( )
-( )
-x t
-X f df
-(ii)
-=
-0
-t
--
-X 
-⎯\to
-( )
-( )
-x t
-Convolution
-1
-1
-X 
-⎯\to
-( )
-( )
-x t
-2
-2
-⎯⎯\to
-
-
-.
-F T
-( )*
-( )
-( )
-( )
-x t
-x t
-X
-X
-1
-2
-1
-2
-
-
-1
-=
-
-
-
-=
-(
-)* sin (
-)
-sin ( )
-t
-B
-c
-t
-AB
-c kt
-max ( , )
-m
-Note: A sin c
-
-
-
-
-m
-
-=
-min ( , )
-K
+$\infty$
+(1) X($\omega $ ) $=\int $ x (t )e$^{-j\omegat}$ dt
+$-\infty$
+$^{X(\omega)}\omega=$ 0 $^{=} ^{\infty}\int^{x(t)dt}$
+$-\infty$
+$\infty$
+$^{Area ofx(t)\Rightarrow}\int^{x(t)⎯⎯\toF T.X(\omega)}\omega=$ 0
+$-\infty$
+$\infty$
+$^{(2)(i)Area ofX(\omega)=}\int^{X(\omega)d\omega=2\pix(0)}$
+$-\infty$
+(ii) x (t ) $_{t=0}=\int^{\infty}$ X ( f )df
+$-\infty$
+Convolution x $_1 $(t )$\leftarrow ⎯\to $ X $_1 $($\omega$ )
+x $_2 $(t )$\leftarrow ⎯\to $ X $_2 $($\omega$ )
+x $_1 $(t )* x $_2 $(t )$\leftarrow ⎯⎯\to^{F.T}$ X $_1$($\omega $ )X$_2 $($\omega$ )
+Note: A sin c ($\alpha $ t)* Bsin c($\beta $ t) $= $ AB m1 sin c ( kt) m $= $ max ($\alpha \beta$ , )
+K $= $ min ($\alpha \beta$ , )
 Multiplication in time domain
-
-1
-1
-
-
-
-⎯\to
-=
--
-
-
-
-
-
-
-( ).
-( )
-( )*
-( )
-( )
-(
-)
-x t x t
-X
-X
-X
-X
-d
-1
-2
-1
-2
-1
-2
-
-
-2
-2
--
-
-
-⎯\to
-=
--
-
-
-
-( ) .
-( )
-( )*
-( )
-( )
-(
-)
-x t
-x t
-X
-f
-X
-f
-X
-X
-f
-d
-1
-2
-1
-2
-1
-2
--
-Integration Property -
-
-
-t
-
-1
-( )
-X
-
-=
-⎯\to
-+
-=
-+
-
-
-
-
-
-
-( )
-( )* ( )
-( )
-( )
-(0) ( )
-x
-d
-x t
-u t
-X
-X
-
-
-
-
-j
-j
-
-
--
-⎯\to
--
-
-*
-*
-*( )
-( ) or
-(
-)
-x
-t
-X
-X
-f
-Complex conjugate -
+$^x $ 1$^{(t).x}$ 2 $^{(t)\leftarrow ⎯\to}_2^1_{\pi}^X$ 1 $^{(\omega)*X}$ 2 $^{(\omega)=}_2^1_{\pi-\infty}^{\infty}\int^X$ 1 $^{(\lambda)X}$ 2 $^{(\omega-\lambda)d\lambda}$
+$\infty$
+$^x $ 1$^{(t) .x}$ 2 $^{(t)\leftarrow ⎯\toX}$ 1 $^{(f)*X}$ 2 $^{(f)=}\int^X$ 1 $^{(\lambda)X}$ 2 $^{(f-\alpha)d\lambda}$
+$-\infty$
+$Integration Property -$
+$_{-\infty}\int^{tx(\tau)d\tau=x(t)*u(t)\leftarrow ⎯\toX(\omega)}_j^1_{\omega}^{+\pi \delta \omega()=X}_j^{(}_{\omega}^{\omega)+\piX(0)\delta \omega()}$
+Complex conjugate - x*(t )$\leftarrow ⎯\to $ X$^{*}$($\omega $ ) or X$^{*}$($- $ f)
 Important table:
-X()
-x(t)
-Even
-Even
-Odd
-Odd
-NENO
-NENO
-X()
-x(t)
-Real
-Conjugate symmetry
-Imaginary
-Conjugate anti symmetry
-Conjugate Symmetry
-Real
-Conjugate anti symmetry
-Imaginary
-X()
-x(t)
-RE
-RE
-RO
-IO
-IE
-IE
-IO
-RO
-Parseval's Energy Theorem -
-
-
-
-1
-
-
-
-=
--
-=
--
-
-
-
-( ) ( )
-( )
-(
-)
-( )
-(
-)
-x t h t dt
-X
-H
-d
-X f H
-f df
-(1)
-
-2
--
--
--
-
-
-
-1
-
-
-
-=
--
-=
--
-
-
-
-2
-( )
-( )
-(
-)
-( )
-(
-)
-x t dt
-X
-X
-d
-X f X
-f df
-(2)
-
-2
--
--
--
-
-
-
-1
-
-
-
-=
-=
-
-
-
-*
-*
-*
-( )
-( )
-( )
-( )
-( )
-( )
-x t h t dt
-X
-H
-d
-X f H
-f df
-(3)
-
-2
--
--
--
-
-
-
-1
-
-
-
-
-
-
-=
-=
-*
-*
-*
-( )
-( )
-( )
-( )
-( )
-( )
-x t x t dt
-X
-X
-d
-X f X
-f df
-(4)
-
-2
--
--
--
+x(t) X($\omega$ )
+Even Even
+Odd Odd
+NENO NENO
+x(t) X($\omega$ )
+Real Conjugate symmetry
+Imaginary Conjugate anti symmetry
+Conjugate Symmetry Real
+Conjugate anti symmetry Imaginary
+x(t) X($\omega$ )
+RE RE
+RO IO
+IE IE
+IO RO
+$Parseval's Energy Theorem -$
+$^{(1)}_{-\infty}^{\infty}\int^{x(t)h(t)dt=}_2^1_{\pi-\infty}^{\infty}\int^{X(\omega)H(-\omega)d\omega=}_{-\infty}^{\infty}\int^{X(f)H(-f)df}$
+$^{(2)}_{-\infty}^{\infty}\int^{x2(t)dt=}_2^1_{\pi-\infty}^{\infty}\int^{X(\omega)X(-\omega)d\omega=}_{-\infty}^{\infty}\int^{X(f)X(-f)df}$
+$^{(3)}_{-\infty}^{\infty}\int^{x(t)h*(t)dt=}_2^1_{\pi-\infty}^{\infty}\int^{X(\omega)H*(\omega)d\omega=}_{-\infty}^{\infty}\int^{X(f)H*(f)df}$
+$^{(4)}_{-\infty}^{\infty}\int^{x(t)x*(t)dt=}_2^1_{\pi-\infty}^{\infty}\int^{X(\omega)X*(\omega)d\omega=}_{-\infty}^{\infty}\int^{X(f)X*(f)df}$
 F.T of Gaussian Pulse
-2
-
-
-
--
-
-2
-2t
--
-⎯\to
--
-
-=
-at
-e
-e
-e
-dt
-4
-a
-a
--
-2
-2
-
-
--
--
-⎯\to
-t
-f
-e
-e
+$_{-\infty}^{\infty}\int^{e-t2dt=\pie-at2\leftarrow ⎯\to\pi}_a^{e-\omega4a2}$
+e $^{-\pit2}\leftarrow ⎯\to$ e $^{-\pif2}$
 LTI System
-⎯⎯\to
-⎯⎯\to
-=
-( )
-( )
-( )
-( )* ( )
-x t
-h t
-y t
-x t
-h t
-
-
-
-( )
-( )
-( )
-X
-H
-Y
-=
-
-
-
-( )
-( )
-( )
-Y
-H
-X
-
-
-
-
-= 
-+
-( )
-( )
-( )
-Y
-X
-H
-
-
-1
-1
-
-
-2
-2
-2
-=
-=
-
-
-
-
-
-( )
-( )
-( )
-E
-y
-d
-H
-X
-d
-➢
-y
-
-
-2
-2
--
--
-
-
-
-
-2
-2
-2
-=
-( )
-( )
-( )
-Y f
-df
-H f
-X f
-df
-=
--
--
-Eigen values and eigen function -
+x (t ) $⎯⎯\to $ h (t ) $⎯⎯\to $ y (t ) $= $ x (t )* h (t )
+X($\omega $ ) H($\omega $ ) Y($\omega$ )
+Y($\omega $ ) $= $ H($\omega $ ) X($\omega$ )
+$\angle $ Y($\omega $ ) $= \angle $ X($\omega $ ) $+\angle $ H($\omega$ )
+$^{➢E}$ y $^{=}_2^1_{\pi-\infty}^{\infty}\int^{y(\omega)2d\omega=}_2^1_{\pi-\infty}^{\infty}\int^{H(\omega)2X(\omega)2d\omega}$
+$\infty\infty$
+$^{=}\int^{Y(f)2df=}\int^{H(f)2X(f)2df}$
+$-\infty-\infty$
+$Eigen values and eigen function -$
 eigen value of LTI System
-⎯⎯⎯
-\to
-⎯⎯\to
-=
-( )
-x t
-( )
-LTIht
-y t
-( )
-Kx t
-Eigen function of LTI S/S
-Real or complex or 1
-(
-)
-=
-⎯⎯\to
-⎯⎯\to
-=
-S t
-S t
-( )
-( )
-( )
-x t
-e
-H S
-y t
-e H S
-0
-o
-0
-(
-)
-
-
-=
-⎯⎯\to
-⎯⎯\to
-=
-
-
-j
-t
-j
-t
-( )
-( )
-( )
-x t
-e
-H
-y t
-e
-H
-0
-0
-0
-(
-)
-⎯⎯\to
-\to
-⎯⎯\to
-=
-
-
-
-
-cos
-( )
-( )
-( )
-cos
-A
-t
-h t
-H
-y t
-A
-t H
-0
-0
-0
-even
-eigen value
-(
-)
-⎯⎯\to
-
-⎯⎯\to
-=
-
-
-
-
-sin
-( )
-( )
-( )
-sin
-A
-t
-h t
-H
-y t
-A
-t H
-0
-0
-0
-H 
-( )
-( )
-h t
-R E
-R E
-R O
-I O
-I E
-I E
-I O
-R O
-(
-)
-( )
-(
-)
-(
-)
-+
-⎯⎯\to
-
-⎯⎯\to
-+
-
-
-
-
-
-
-cos
-( )
-cos
-A
-t
-h t
-H
-A
-t
-H
-0
-0
-0
-(
-)
-( )
-(
-)
-(
-)
-+
-⎯⎯\to
-
-⎯⎯\to
-+
-
-
-
-
-
-
-sin
-( )
-sin
-A
-t
-h t
-H
-A
-t
-H
-0
-0
-0
-(
-)
-(
-)
-(
-)
-(
-)
-+
-+
-
-
-
-
-+
-
-
-cos
-A H
-t
-H
-Real
-cos
-A
-t
-( )
-0
-0
-0
-⎯⎯\to
-
-⎯⎯\to
-
-0
-( )
-h t
-H
-(
-)
-(
-)
-(
-)
-(
-)
-+
-
-
-+
-+
-
-
-
-
-sin
-A
-t
-sin
-A H
-t
-H
-0
-0
-0
-0
-
+Eigen function of LTI S/S $⎯⎯⎯^{x(t)}\to_{LTI}$ ht $⎯⎯\to $ y t( ) $= ^{Kx(t)}_{Real or complex or 1}$
+x( ) t $= $ e $^{S0t}⎯⎯\to$ H ( S) $⎯⎯\to $ y ( )t $=$ e $^{Sot}$ H $($ S $_0)$
+x( ) t $= $ e $^{j\omega0t}⎯⎯\to$ H($\omega $ ) $⎯⎯\to $ y ( )t $=$ e $^{j\omega0t}$ H $(\omega_0)$
+Acos $\omega_0$ t $⎯⎯\to $ h( t ) $\to $ H($\omega $ ) $⎯⎯\to $ y (t ) $= $ Acos $\omega_0$ t H $(\omega_0)$
+even eigen value
+Asin $\omega_0$ t $⎯⎯\to $ h( t ) $\leftrightarrow $ H($\omega $ ) $⎯⎯\to $ y (t ) $= $ Asin $\omega_0$ t H $(\omega_0)$
+h( t ) H ($\omega$ )
+R E R E
+R O I O
+I E I E
+I O R O
+Acos $(\omega_0$ t $+\theta)⎯⎯\to $ h( t ) $\leftrightarrow $ H $(\omega) ⎯⎯\to $ Acos$(\omega_0 $ t $+\theta) $ H $(\omega_0)$
+Asin $(\omega_0 $ t $+\theta)⎯⎯\to $ h( t ) $\leftrightarrow $ H $(\omega) ⎯⎯\to $ Asin $(\omega_0 $ t $+\theta) $ H $(\omega_0)$
+AAcossin $((\omega\omega_0^0$ tt $++\theta\theta))⎯⎯\to $ h t( ) $\leftrightarrow^{Real}$ H $(\omega) ⎯⎯\to $ A HA H$((\omega\omega^0_0)) $ cossin $((\omega\omega_0^0$ tt $++\theta\theta+\angle+\angle $ HH$((\omega\omega_0^0))))$
 not an eigen function
-H  is even
-( )
-( )
-h t is even /
-Case 1
-Both A sin (
-)
-, A cos (
-)
-
-
-+
-
-
-+
-ot
-ot
-➢
-will be eigen function with same eigen value
-H 
-(
-)
-not necessarily real .
-o
-( )
-h t is real and even
-Case 2
-
-
-+
-
-
-+
-H 
-sin(
-)
-t
-cos(
-)
-t
-(
-)
-➢
-A
-and A
-are eigen function with same real eigen value
-0
-0
-0
-( )
-h t is real .
-Case 3
-
-
-+
-
-
-+
-cos(
-)
-t
-sin(
-)
-t
-➢
-A
-and A
-is not an eigen function.
-0
-0
-
+Case 1 h( t ) is even / H ($\omega$ ) is even
+➢ Both A sin $(\omega_o $ t $+\theta)$, A cos $(\omega_o $ t $+\theta) $ will be eigen function with same eigen value
+H ($\omega_o$) not necessarily real .
+Case 2 h( t ) is real and even
+➢ A sin($\omega_0 $ t $+\theta $ ) and A cos($\omega_0 $ t $+\theta $ ) are eigen function with same real eigen value H ($\omega_0$)
+Case 3 h( t ) is real .
+➢ A cos($\omega_0 $ t $+\theta $ ) and A sin($\omega_0 $ t $+\theta$ ) is not an eigen function.
+$\rho \rho \rho$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p040_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p041_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p041_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p041_fig_3.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p041_fig_4.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p041_fig_5.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p041_fig_6.png}\end{center}
 
 \subsection*{4.1. Introduction}
-
-
-F T x t e 
--
--
-=
-=
-st
-t
-( )
-( )
-. [ ( )
-]
-X S
-x t e
-dt
-Bilateral T.F
--
-
-= 
--
-st
-Unilateral T.F
-( )
-( )
-X S
-x t e
-dt
--
-0
-( )
-X S to be finite or for
-( )
-X S to converge
-Note:
-for
-x t e 
--
--
-t
-1
-( )
-S
-must be absolutely integrable .
-
-
-
--
-\to
-t
-( )
-finite
-x t e
-dt
--
-
-= 
--
-st
-( )
-( )
-X S
-x t e
-dt
-S - 2
--
-
-1
-
-=
--
-
-( )
-When Re
-X s
-S
-
-0
-+
--
-=
-⎯⎯\to 
-S
-S
-os t
-. .
-B L T
-( )
-( )
-x t
-e
-u t
-0
-
-
-= 
--
-
-( )
-When Re
-X s
-S
-
-0
-1
-
-
--
-⎯\to
-=
-= -
-St
-( )
-( )
-ROC: Re
-Re
-e
-u t
-X S
-S
-S
-➢
-o
-0
-+
-S
-S
-0
-
-
--
-= -
-Re
-Re
-RHP
-S
-S
-S
-S
-Pole :
-0
-0
-1
-⎯\to
-=
-St
-( )
-( )
-e u t
-X S
-0
--
-S
-S
-0
-
-
-=
-=
-Re
-Re
-S
-S
-S
-S
-Pole :
-0
-0
-
-
-
-Re
-Re
-S
-S
-RHP
-0
-1
-
-
--
--⎯\to
-
-
-Sto
-(
-)
-:
-Re
-Re
-e u
-t
-ROC
-S
-S
-0
--
-S
-S
-0
+$\infty$
+$^{Bilateral T.FX(S)=}\int^{x(t)e-stdt=F T.[x(t)e-\sigmat]}$
+$-\infty$
+$\infty$
+Unilateral T.F X ( S) $=\int $ x (t )e$^{-st}$ dt
+0 $^{-}$
+Note: for X ( S ) to be finite or for X ( S ) to converge
+S $-$ 1 x (t )e $^{-\sigmat}$ must be absolutely integrable .
+$\infty$
+$\int^{x(t)e-\sigmatdt\tofinite}$
+$-\infty$
+$\infty$
+$S - 2 $ X ( S) $=\int $ x (t )e$^{-st}$ dt
+$-\infty$
+x( t ) $= $ e $-$ so tu (t )$\leftarrow ⎯⎯\to $ B L T. . X ( s) $= $ S $+$ 1S $_0$ When Re S $-\sigma^0$
+X ( s) $= \infty $ When Re S $\le -\sigma_0$
+➢ e $^{-Sto}$ u ( )t $\leftarrow ⎯\to $ X ( S) $= $ S $+$ 1S $_0$ ROC: Re S $= -$ Re S $_0$
+Pole : S $= -$ S $_0$ Re S $-$ Re S $_0$ RHP
+e $^{St0}$ u ( )t $\leftarrow ⎯\to $ X ( S) $= $ S $-$ 1S $_0$
+Pole : S $= $ S $_0$ Re S $= $ Re S $_0$
+RHP Re S Re S $_0$
+$-$ e $^{Sto}$ u($-\leftarrow ⎯\to $ t) S $-$ 1S $_0\Rightarrow$ ROC: Re S Re S $_0$
 Properties
-⎯\to
-( )
-( )
-:
-x t
-X S
-ROC R
-(1)
-Linearity -
-1
-1
-1
-⎯\to
-( )
-( )
-:
-x t
-X
-S
-ROC R
-2
-2
-2
-=
-+
-⎯\to
-=
-+
-( )
-( )
-( )
-( )
-( )
-( ):
-:
-g t
-Ax t
-Bx t
-G S
-AX S
-BX
-S
-ROC R
-R
-Case 1
-1
-2
-1
-2
-1
-2
-\to
-. .
-R S R
-\to
-. .
-L S S
-\to
-Double sided
-=
-+
-⎯\to
-=
-+
-( )
-( )
-( )
-( )
-( )
-( )
-g t
-Ax t
-Bx t
-G S
-AX S
-BX
-S
-Case 2:
-1
-2
-1
-2
-Finite duration + absolutely
-ROC - entire S plane
+(1) Linearity - x $_1 $(t )$\leftarrow ⎯\to $ X $_1 $( S) ROC : R$_1$
+x $_2 $(t )$\leftarrow ⎯\to $ X$_2 $( S) ROC : R$_2$
+Case 1 g (t ) $= $ Ax $_1 $(t ) $+ $ Bx $_2 $(t )$\leftarrow ⎯\to $ G ( S) $= $ AX $_1 $( S) $+ $ BX $_2$( S):ROC :R $_1$ R $_2$
+$\to$ R S R. .
+$\to$ L S S. .
+$\to$ Double sided
+Case 2: g (t ) $= $ Ax $_1 $(t ) $+ $ Bx $_2 $(t )$\leftarrow ⎯\to $ G ( S) $= $ AX $_1 $( S) $+ $ BX $_2$( S)
+Finite duration + absolutely $ROC - entire S plane$
 Inferable too
-⎯⎯\to
-BLT
-( )
-( )
-:
-x t
-X S
-ROC R
-(2)
-Time Shifting -
-1
--
--
-⎯\to
-st
-(
-)
-( )
-:
-x t
-t
-e
-X S
-ROC R
-o
-1
-o
--
-⎯\to
-st
-(
-)
-( )
-:
-x t
-t
-e
-X S
-ROC R
-o
-1
-o
-(3)
-Multiplication with complex exponential
-⎯\to
-( )
-( )
-:Re[ ]
-x t
-X S
-ROC
-S
-
-
-⎯\to
--
--
-S t
-( )
-(
-)
-:Re
-e x t
-X S
-S
-ROC
-S
-S
-o
-0
-0
-
-
--
-⎯\to
-+
-+
-S t
-( )
-(
-)
-:Re
-e
-x t
-X S
-S
-ROC
-S
-S
-o
-0
-0
-➢
-B.L.T always have associated ROC with them .
+(2) Time Shifting - x (t )$\leftarrow ⎯⎯\to^{BLT}$ X ( S) ROC : R $_1$
+x (t $- $ t $_o$)$\leftarrow ⎯\to $ e$^{-sto}$ X ( S) ROC : R $_1$
+x (t $- $ t $_o$)$\leftarrow ⎯\to $ e$^{sto}$ X ( S) ROC : R $_1$
+(3) Multiplication with complex exponential
+x (t )$\leftarrow ⎯\to$ X ( S) ROC:Re[ S]
+e $^S ^{ot}$ x t( )$\leftarrow ⎯\to $ X (S $- $ S $_0$) ROC:Re S $- $ S $_0$
+e $^{-Sot}$ x t( )$\leftarrow ⎯\to $ X (S $+ $ S $_0$)ROC:Re S $+ $ S $_0$
+➢ B.L.T always have associated ROC with them .
 Properties of R.O.C
-(1)
-R.O.C may or may not include zeros of x(s).
-(2)
-R.O.C can not includes poles of x(s)
-=
-⎯⎯\to  ROC is either
-(
-)
-X S
-S
-be cause
-(1) Right ward of pole
-p
+(1) R.O.C may or may not include zeros of x(s).
+(2) R.O.C can not includes poles of x(s)
+be cause X (S $= $ S $_p$) $⎯⎯\to \infty$ ROC is either (1) Right ward of pole
 (2) Left ward of pole
 (3) Bounded between poles
-x t is absolutely integrable then ROC of X(s) must include j axis.
-If ( )
-(3)
-x t \to finite duration + absolutely integrable . ROC of X(s) will be entire s plane
-( )
-(4)
-(
-)
-
--
-+
-(i)
-Impulse signal
-(ii)
-finite duration + finite amplitude
-
-( ) does not exist even for single value of
-X S
-( )
-. .
-x t is R S S
-(5)
-( ) exist then ROC will be right of right most pole
-If X S
-
-( ) doesnotexist even forsingle value of
-X S
-( ) is L.S.S
-x t
-(6)
-( ) exist then ROC is left of the left most pole.
-If X S
-
-( ) doesnotexistevenforsingle value of
-X S
-( ) isB.S.S
-x t
-(7)
-If
-( ) existthen ROC will be in strip formboundedbetweenpoles.
-X S
+(3) If x (t ) is absolutely integrable then ROC of X(s) must include j $\omega$ axis.
+(4) x (t ) $\to$ finite duration + absolutely integrable . ROC of X(s) will be entire s plane
+$(-\infty\sigma+\infty) $
+(i) Impulse signal
+(ii) finite duration + finite amplitude
+X ( S) does not exist even for single value of $\sigma$
+(5) x( t ) is R S S. .
+If X ( S) exist then ROC will be right of right most pole
+X ( S) doesnotexist even forsingle value of $\sigma$
+(6) x( t ) is L.S.S
+If X ( S) exist then ROC is left of the left most pole.
+X ( S) doesnotexistevenforsingle value of $\sigma$
+(7) x( t ) isB.S.S
+If X ( S) existthen ROC will be in strip formboundedbetweenpoles.
 Some Important Results:
-
-⎯⎯\to
-( )
-1
-ROC:entire S plane
-t
-(1)
-1
-
-S 
-⎯⎯\to
-Re
-0
-( )
-u t
-(2)
-S
-1
-
-S 
--
--
-⎯⎯\to
-Re
-0
-(
-)
-u
-t
-(3)
-S
-1
-
--
--
-⎯⎯\to
-Re S
-a
-at
-( )
-e
-u t
-(4)
-+
-S
-a
-1
-
-
-⎯⎯\to
-Re S
-a
-at
-( )
-e u t
-(5)
--
-S
-a
-1
-
--
--
--
--
-⎯⎯\to
-Re S
-a
-at
-(
-)
-e
-u
-t
-(6)
-+
-S
-a
-2
-a
-
--
-
--
-⎯⎯\to
-a t
-Re
-a
-S
-a
-e
-(7)
--
-2
-2
-a
-S
-1
-
-S 
--
-
-⎯⎯\to
-j
-t
-:Re
-0
-( )
-e
-u t
-(8)
-
-o
-+
-S
-j
-0
-S
-
-S 
-⎯⎯\to
-
-ROC:Re
-0
-cos
-( )
-tu t
-(9)
-o
-+
-
-2
-2
-S
-0
-
-
-S 
-⎯⎯\to
-
-ROC:Re
-0
-0
-sin
-( )
-t u t
-(10)
-0
-+
-
-2
-2
-S
-0
-+
-(
-)
-S
-a
--
-⎯⎯\to
-
-+
-
-. .
-B L T
-at
-cos
-( )
-e
-tu t
-Re{
-}
-0
-S
-a
-0
-+
-+
-
-2
-2
-(
-)
-S
-a
-0
-
--
-⎯⎯\to
-
-+
-
-. .
-B L T
-at
-0
-sin
-( )
-e
-tu t
-Re{
-}
-0
-S
-a
-0
-+
-+
-
-2
-2
-(
-)
-S
-a
-0
-
-⎯\to
-:Re
-ROC
-S
-Time Reversal - ( )
-( )
-x t
-X S
-
-
--
--⎯\to
--
-:Re
-ROC
-S
-(
-)
-(
-)
-x
-t
-X
-S
-⎯\to
-Multiplication by t ( )
-( )
-x t
-X S
-!
-n
-
-S 
-⎯\to
-:Re
-0
-ROC
-n
-( )
-t u t
-S +
-1
-n
-d
-⎯⎯\to -
-( )
-( )
-tx t
-X S
+(1) $\delta $ (t ) $⎯⎯\to$ 1 ROC:entire S plane
+(2) u (t ) $⎯⎯\to$ S1 Re S 0
+(3) $-$ u($-$ t) $⎯⎯\to$ S1 Re S 0
+(4) e $^{-at}$ u (t ) $⎯⎯\to $ S 1$+ $ a Re S $-$ a
+(5) e $^{at}$ u (t ) $⎯⎯\to $ S 1$- $ a Re S a
+(6) $-$ e $^{-at}$ u($-$ t) $⎯⎯\to $ S 1$+ $ a Re S $-$ a
+(7) e $^{-a t}⎯⎯\to$ a $_2$ 2 $-$ aS $_2-$ a Re S a
+(8) e $^{-j\omegaot}$ u (t ) $⎯⎯\to $ S $+$ 1j $\omega_0 $:Re S 0
+(9) cos $\omega$ otu ( )t $⎯⎯\to $ S$_2+$ S $\omega_{02}$ ROC:Re S 0
+(10) sin $\omega_0$ t u ( )t $⎯⎯\to $ S$_2\omega+^0\omega_{02}$ ROC:Re S 0
+e $^{-at}$ cos $\omega_0$ tu ( )t $\leftarrow ⎯⎯\to^{B L T..}$(S $+$(Sa $+$)$_2 $ a$+$)$\omega_{02}$ Re{S $+ $ a} 0
+e $^{-at}$ sin $\omega$ 0tu ( )t $\leftarrow ⎯⎯\to^{B L T..}$(S $+ $ a $\omega$ )$^0 $ 2 $+\omega_0 $ 2 Re{S $+ $ a} 0
+Time Reversal - x (t )$\leftarrow ⎯\to$ X ( S) ROC:Re S
+x($-\leftarrow ⎯\to $ t) X($-$ S) ROC:Re $-$ S
+Multiplication by t x (t )$\leftarrow ⎯\to$ X ( S)
+t $^n $ u (t )$\leftarrow ⎯\to $ Sn$_{n+}$!$_1$ ROC:Re S 0
+tx (t ) $⎯⎯\to - $ d X ( S)
 ds
-
-=
--
--
-( )
-sin [ ( )
-(
-)]
-x t
-A
-t u t
-u t
-
--
-+
-S
-(1
-)
-A
-e
-=
-( )
-X S
-ROC : entire S plane .
-+
-2
-1
-S
+x( t ) $= $ A sin t[ u (t ) $- $ u (t $-\pi$ )]
+X ( S) $= $ A(11 $++ $ eS $^{-}_2^{\piS}$) ROC : entire S plane .
 Laplace Transform of Causal Periodic Signal :
-=
-+
--
-+
--
----
-( )
-( )
-(
-)
-(
-2 )
-x t
-p t
-p t
-T
-p t
-T
-( )
-P S
-= -
-
-( )
-X S
-only when
-0
-e-
-ST
-1
-⎯⎯\to
-BLT
-( )
-( )
-x t
-X S
-:Re[ ]
-ROC
-S
-Time Scaling
-
-:Re S
-
-
-1
-S
-⎯⎯\to
-BLT
-ROC
-(
-)
-x at
-X
-
-
-
-
-a
-
-
-a
-a
-⎯\to
-( )
-( )
-x t
-X S
-ROC:Re( )
-S
-Divide by T property
-
-( )
-x t
-⎯\to 
-ROC:Re[ ]
-S
-( )
-X S ds
-t
--
+x( t ) $= $ p (t ) $+ $ p (t $-$ T) $+ $ p (t $- $ 2T ) $--- $
+X ( S) $= $ 1P $- $(e S $_{-ST}$) only when $\sigma$ 0
+Time Scaling x (t )$\leftarrow ⎯⎯\to^{BLT}$ X ( S) ROC:Re[ S ]
+x( at)$\leftarrow ⎯⎯\to^{BLT}$ 1 X S ROC:Re S
+a a a
+Divide by T property x (t )$\leftarrow ⎯\to$ X ( S) ROC:Re( S )
+$^{x(}_t^{t)\leftarrow ⎯\to}_{-\infty}^{\infty}\int^{X(S)dsROC:Re[S]}$
 Inverse Laplace Transform:
--
--
-When
-Re{ }
-S
-a
-at
-(. )
-e
-u t
-1
-(1)
--
-+
--
--
-When
-Re{ }
-S
-a
-at
-(
-)
-S
-a
-( )
-e
-u t
--
--
-Re{ }
-S
-a
-at
-( )
-te
-u t
-1
-(2)
--
-+
--
--
--
-2
-Re{ }
-S
-a
-at
-(
-)
-S
-a
-(
-)
-te
-u
-t
-
-Re{ }
-0
-S
-( )
-u t
-1
-(3)
-
--
--
-Re{ }
-0
-S
-S
-(
-)
-u
-t
-
-
-Re{ }
-0
-S
-
-sin
-( )
-tu t
-0
-0
-(4)
-
-+ 
--
-
--
-2
-2
-Re{ }
-0
-S
-S
-sin
-(
-)
-tu
-t
-0
-0
-
-
-Re{ }
-0
-S
-cos
-( )
-tu t
-S
-0
-(5)
-
-+ 
--
-
--
-2
-2
-Re{ }
-0
-S
-S
-cos
-(
-)
-tu
-t
-0
-0
+(1) (S 1 $+ $ a) $-$ ee $^{-at}_{-at}$ uu (. ) (tt ) WhenWhen Re{Re{SS }} $--$ aa
+(2) (S $+$ 1a)2 $-$ tete $^{-}_{-}^{at}_{at}$ uu ((t $-$)t) Re{Re{SS }} $--$ aa
+(3) S1 $-$ uu ((t $-$)t) Re{Re{SS }} 00
+(4) S $_2\omega+ \omega^0_{02}-$ sinsin $\omega\omega^0_0$ tutu ((t $-$)t) Re{Re{SS }} 00
+(5) S $_2+ \omega$ S $_{02}-$ coscos $\omega\omega^0_0$ tutu ((t $-$)t) Re{Re{SS }} 00
 Important Tables:
-(1)
-Table 1 : X(S) : Rational/ Irrational
+(1) Table 1 : X(S) : Rational/ Irrational
 ROC is known and x(t) to be calculated
-ROC
-x(t)
-R. S. S
-R. H. P ⎯⎯\to
-L. S.S
-L. H. P ⎯⎯\to
-B.S.S
-STRIP ⎯⎯\to
-(2)
-Table 2 : X(S): Rational/ Irrational
+ROC x(t)
+R. H. P $⎯⎯\to$ R. S. S
+L. H. P $⎯⎯\to$ L. S.S
+STRIP $⎯⎯\to$ B.S.S
+(2) Table 2 : X(S): Rational/ Irrational
 Nature of x(t) is known and ROC to be decided.
-x(t)
-ROC
-R. S. S
-R. H. P
-L. S.S
-L. H. P
-B.S.S
-STRIP
-(3)
-Table 3 : X(S): Rational
+x(t) ROC
+R. S. S R. H. P
+L. S.S L. H. P
+B.S.S STRIP
+(3) Table 3 : X(S): Rational
 ROC is known and x(t) to be calculated
-ROC
-x(t)
-Causal
-R. H. P ⎯⎯\to
-Anti causal
-L. H. P ⎯⎯\to
-Non causal
-STRIP ⎯⎯\to
+ROC x(t)
+R. H. P $⎯⎯\to$ Causal
+L. H. P $⎯⎯\to$ Anti causal
+STRIP $⎯⎯\to$ Non causal
 (causal + Anti causal)
-(4)
-Table 4
-X(S): Rational
+(4) Table 4 X(S): Rational
 Nature of x(t)is known and ROC is to be decided
-x(t)
-ROC
-Causal
-R. H. P
-Anti causal
-L. H. P
-Non causal
-STRIP
-Note :
-(1)
-If ROC is entire s plane then x(t) will be finite duration finite amplitude
-(2)
-If X(S) is irritation then always calculate x(t) to check causal, anti-causal non causal nature.
-
-
+x(t) ROC
+Causal R. H. P
+Anti causal L. H. P
+Non causal STRIP
+Note : (1) If ROC is entire s plane then x(t) will be finite duration finite amplitude
+(2) If X(S) is irritation then always calculate x(t) to check causal, anti-causal non causal nature.
 no.of non repeated
-
-
 complexconjugate
-
-
-
-
-poles
-
-
-(
-)
-=
-=
-+
-+
-No. of R.O.C
-No of I.L.T
-no of nonRepeated Realpoles
-1
-2
+No. of R.O.C $= $ No of I.L.T $= $ poles 2 $+ ($ no of nonRepeated Realpoles $) + $ 1
 LTI System
-
-\to
-= 
-. .
-ROC
-D N E
-R
-R
-1
-2
-⎯⎯\to
-⎯⎯\to
-( ):
-( ):
-( )
-X S
-R
-H S
-R
-Y S
-1
-2
-Exist
-=
-( )
-( )
-( )
-ROC:
-Y S
-X S H S
-R
-R
-1
-2
+D N E. . ROC $\to $ R$_1 $ R$_2= \phi$
+X ( S):R $_1⎯⎯\to$ H ( S):R $_2⎯⎯\to$ Y ( S) Exist
+Y ( S) $= $ X ( S )H ( S) ROC: R $_1$ R $_2$
 Differentiation in time domain .
-⎯⎯⎯\to
-. .
-B L T
-( )
-( )
-:
-x t
-X S
-ROC R
-1
-( )
-dx t
-⎯⎯⎯\to
-. .
-B L T
-( )
-:at leas
-SX S
-ROC
-t R
-1
-dt
+x (t ) $⎯⎯⎯\to^{B.L T.}$ X ( S) ROC : R $_1$
+dxdt (t ) $⎯⎯⎯\to^{B.L T.}$ SX ( S) ROC:at least R $_1$
 Integration in time domain .
 t
-
-
-⎯⎯\to
-( )
-x
-d
--
-. .
-D N E
-⎯⎯\to
-( )* ( )
-x t
-u t
-
-
-Re
-0
-R
-S
-1
-( )
-X S ROC R
-
-
-
-:
-Re
-0
-S
-
-
-1
-S
-Stability of an LTI system - for an LTI system to be stable
-( )
-h t must be absolutely integrable
-(1)
-H S must include j axis.
-For ( )
-h t must be absolutely integrable,
-( )
-(2)
+$\int^{x(\tau)d\tau ⎯⎯\to}$
+$-\infty$
+x (t )* u (t ) $⎯⎯\to$ D N E. .
+R $^1$ Re S 0 X S( S ) ROC : R $_1$ Re S 0
+Stability of an LTI system $- for an LTI system to be stable$
+(1) h( t ) must be absolutely integrable
+(2) For h( t ) must be absolutely integrable, H ( S ) must include j $\omega$ axis.
 Causality of an LTI system-
-( )
-h t must be causal signal .
-(1)
-(2)
-For an LTI system having rational H(S) : ROC of H(S) must be right of right most pole.
-⎯⎯\to anti causal
-Anti causal of an LTI system - ( )
-h t
-H S ⎯⎯\to Left of left most pole
-( )
-ROC of rational
-h t ⎯⎯\to Non casual
-Non causality of an LIT system - ( )
-( ):ROCmustbeinstripform.
-H S
-For rational
-H S rational \to All the poles of
-( )
-( )
-H S must be in left hand side S plane
-Causal and stable -
-H S Irrational \to (ROC include j axis)
-( )
-h t
-( )
-is causal .
-( )
-H S rational : All poles of
-( )
-H S must be strictly on right half side of S - plane.
-Anti causal and Stable
-(
-) (
-)
-
-( )Irrational
-ROC include j\omega axis
-( )is anti causal
-H S
-h t
-H S must be located on either side of j axis
-( )
-H S rational : Poles of
-( )
-Non casual and stable -
-H S Irrational : (ROC includes j axis)
-( )
-( ( )
-h t is non causal)
+(1) h( t ) must be causal signal .
+(2) For an LTI system having rational H(S) : ROC of H(S) must be right of right most pole.
+Anti causal of an LTI system - h( t ) $⎯⎯\to$ anti causal
+ROC of rational H ( S ) $⎯⎯\to$ Left of left most pole
+Non causality of an LIT system - h (t ) $⎯⎯\to$ Non casual
+For rational H ( S):ROCmustbeinstripform.
+Causal and stable - H ( S ) rational $\to$ All the poles of H ( S ) must be in left hand side S plane
+H ( S ) Irrational $\to $ (ROC include j$\omega$ axis) h( t ) is causal .
+Anti causal and Stable H ( S ) rational : All poles of H ( S ) $must be strictly on right half side of S - plane.$
+H ( S)Irrational $\Rightarrow(ROC include j\omega axis) ($ h t( )is anti causal $)$
+Non casual and stable - H ( S ) rational : Poles of H ( S ) must be located on either side of j $\omega$ axis
+H ( S ) Irrational : (ROC includes j $\omega$ axis) ( h( t ) is non causal)
 Important Table
-(1)
-H(S) : Rational
-ROC
-LTI System
-R.H.P
-Causal
-L.H.P
-Anti causal
-STRIP
-Non causal
+(1) H(S) : Rational
+ROC LTI System
+R.H.P Causal
+L.H.P Anti causal
+STRIP Non causal
 (2)
-LTI System
-ROC
-Causal
-RHP
-Anti causal
-LHP
-Non causal
-STRIP
-
-= 
--
-St
-Unilateral L.T
-( )
-( )
-No ROC exist
-X S
-x t e
-dt
--
-0
-
-
-
-
-=
-( )
-( ) ( )
-ULT x t
-BLT x t u t
+LTI System ROC
+Causal RHP
+Anti causal LHP
+Non causal STRIP
+$\infty$
+Unilateral L.T X ( S) $=\int $ x (t )e$^{-St}$ dt No ROC exist
+0 $^{-}$
+ULT x (t ) $= $ BLT x (t ) u (t )
 Properties of ULT
 (1) Differentiation property
-( )
-dx t
--
-⎯⎯\to
--
-ULT
-( )
-(0 )
-SX S
-x
-dt
--
-2
-( )
-(0 )
-d x t
-dx
--
-⎯⎯\to
--
--
-ULT
-2
-( )
-(0 )
-S X S
-Sx
-2
-dt
-dt
-(2) Integration Property -
-
-+ 
-
-
-( )
-x
-d
-t
-( )
-X S
-
--
-⎯\to
-
-
-0
-( )
-x
-d
-S
-S
--
-(3) Time Shift -
--
--
-⎯⎯\to
-st
-ULT
-(
-)
-( )
-x t
-t
-e
-X s
-0
-0
-
+dxdt (t ) $\leftarrow ⎯⎯\to^{ULT}$ SX ( S) $- $ x(0 $^{-}$)
+d dt $^2$ x $_2 $(t ) $\leftarrow ⎯⎯\to^{ULT}$ S $^2 $ X ( S) $- $ Sx(0 $^{-}$) $- $ dxdt(0 $^{-}$)
+$(2) Integration Property -$
+$\infty$
+$_{-\infty}\int^t_{x(\tau)d\tau\leftarrow ⎯\to}^X_S^{(S)}_{+} $ 0 $\int^{-x(\tau}_S^{)d\tau}$
+$(3) Time Shift -$
+x (t $- $ t $_0$)$\leftarrow ⎯⎯\to^{ULT}$ e $^{-st0}$ X ( s)
 Causal
-=
-+
-=
-+
-( )
-( )* (
-1)
-(
-1)
-x t
-u t
-u t
-r t
-(4) Convolution:
-1
-1
-1
-=
-
-=
-( )
-X S
-2
-S
-S
-S
-Linear constant coefficient differential equation -
+(4) Convolution: x( t ) $= $ u (t )* u (t $+$ 1) $= $ r (t $+$ 1)
+X ( S) $= $ S1 $\times $ S1 $= $ S1 $_2$
+$Linear constant coefficient differential equation -$
 A D.E will represent a liner system if and only if
-(i)
-No higher power of x(t) and its derivative and y(t) and its derivative are allowed.
-(ii)
-No product term of x(t) and y(t) and their derivatives are allowed.
-(iii)
-No addition of constant term
+(i) No higher power of x(t) and its derivative and y(t) and its derivative are allowed.
+(ii) No product term of x(t) and y(t) and their derivatives are allowed.
+(iii) No addition of constant term
 Transfer function by ULT
-⎯⎯\to
-⎯⎯\to
-( )
-( )
-( )
-X S
-H S
-Y S
-( )
-Y S
-=
-( )
-H S
-( )
-X S
+X ( S) $⎯⎯\to $ H ( S) $⎯⎯\to$ Y ( S)
+H ( S) $= $ Y ( S)
+X ( S)
 If initial conditions are zero:
 (1) T.F can be calculated
-( )
-y t can be calculated from T.F
-(2)
-(3) If initial condition not zero - T.F can be calculated but ( )
-y t can not be calculated from T.F.
+(2) y ( )t can be calculated from T.F
+$(3) If initial condition not zero - T.F can be calculated but $ y $( $ t $) $ can not be calculated from T.F.
 Types of Responses :
 Transient Response
-
-=
-⎯⎯\to
-\to
-⎯⎯\to
-=
-( )
-0
-( )
-( )
-( )
-( )
-x t
-h t
-H s
-y t
-y
-s
-Case 1.
-ZIR
-
+Case 1. x (t ) $= $ 0 $⎯⎯\to $ h( t ) $\to $ H ( s) $⎯⎯\to $ y (t ) $= $ y $_{ZIR}$( s)
 Zero input Response
-
-I.C
-0
+I.C $\neq$ 0
 Steady state Response
-
-
-⎯⎯\to
-
-⎯⎯\to
-=
-( )
-0
-( )
-( )
-( )
-( )
-x t
-h t
-H S
-y t
-Y
-S
-ZSR
-
+x (t ) $\neq $ 0 $⎯⎯\to $ h( t ) $\leftrightarrow $ H ( S) $⎯⎯\to $ y (t ) $= $ Y $_{ZSR}$( S)
 Zero State Response
 I.C = 0
-⎯⎯\to
-
-⎯⎯\to
-( )
-( )
-( )
-( ) :
-x t
-h t
-H S
-y t
-Poles of input forced Response,
-1
-⎯⎯\to
-
-⎯⎯\to
-( )
-( )
-( )
-( ):
-x t
-h t
-H S
-y t
-Poles of system Natural Response,
-Initial value Theorem on ULT -
+x( ) t $⎯⎯\to $ h t( ) $\leftrightarrow $ H ( S) $⎯⎯\to $ y$_1 $( ) :t Poles of input forced Response,
+x( t ) $⎯⎯\to $ h t( ) $\leftrightarrow $ H ( S) $⎯⎯\to$ y (t ): Poles of system Natural Response,
+$Initial value Theorem on ULT -$
 (1) Applicable only when x(t) is causal.
-+ not initial condition (0 )
--
-(2) Helps in calculation of initial value (0 )
-x
-x
-( )
-N s
-=
-( )
-X s
-( )
-D s
+(2) Helps in calculation of initial value x(0 $^{+} $) not initial condition x(0 $^{-}$)
+X ( s) $= $ N ( s)
+D( s)
 Note: while applying I.V.T common factors in N(S) and D(S) must be cancelled out .
-( )
-is casual
-x t
-=
-lim ( )
-lim
-( )
-o x t
-SX S
-\to
-
-r
-r
-( )
-x s
-D
-N
-+
-\to 
-\to
-S
-t
+$_t $ lim$_{\too+} $ x t( ) $= _S $ lim$_{\to \infty}$ SX ( S) xx ((t s)) $\to $ Dis casual$_r $ N$_r$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p048_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p048_fig_2.png}\end{center}
 
 \subsection*{4.2. Final value Theorem}
 (1) Applicable only when x(t) is casual .
 (2) While applying F.V.T common factor must cancelled out.
-=
-lim ( )
-lim
-( )
-x t
-SX S
-\to 
-\to
-0
-t
-S
-( )
-SX S lies strictly in LHP .
-Case : 1. If all poles of
-(i)
-Final value is finite
-(ii)
-FVT applicable
-( )
-SX S as shown below .
-Case : 2. If poles location of is
-(i)
-Final value is indeterminate.
-(ii)
-FVT is not applicable.
+lim x t( ) $= $ limSX ( S)
+t $\to \infty$ S $\to$ 0
+Case : 1. If all poles of SX ( S ) lies strictly in LHP .
+(i) Final value is finite
+(ii) FVT applicable
+Case : 2. If poles location of is SX ( S )as shown below .
+(i) Final value is indeterminate.
+(ii) FVT is not applicable.
 Case : 3. In all other cases
-Final value is 
-(i)
-(ii)
-F.V.T is not applicable
-
+(i) Final value is $\infty$
+(ii) F.V.T is not applicable
+$\rho \rho \rho$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p053_fig_1.png}\end{center}
 
 \subsection*{5.1. Introduction}
-- 
-Z domain signal
-( )
-N Z
-=
-- 
-( )
-X Z
-( )
-X Z
-Laplace Tx
-Z.T
-
-
-=
-+
-S
-j
-re 
-=
-j
-Z
-=
-+
-:Point
-S
-a
-jb
-r e 
-=
-j
-: Point
-Z
-o
-o
-=
-Line parallel to jaxis
-Re[ ]
-:
-s
-a
-=
-Z =
-Circle concentric to unity circle
-:
-Z
-r
-1
-o
-
-Region parallel to jaxis
-
-
-Region concentric to unity circle.
-Z
-r
-Re
-:
-S
-a
-o
+$• $ Z domain signal
+$• $ X ( Z) $= $ NX (( ZZ))
+Laplace Tx Z.T
+S $=\sigma+ $ j $\omega$ Z $= $ re $^{j\omega}$
+S $= $ a $+ $ jb:Point Z $= $ r e $_o ^{j\omegao}$: Point
+Re[ s] $= $ a: Line parallel to j $\omega$ axis Z $= $ r $_o$:Circle concentric to unity circle Z $= $ 1
+Re S a:Region parallel to j $\omega$ axis Z r $_o$ Region concentric to unity circle.
 Relation between Z.T and L.T
-
-= 
--
-=
-st
-n
-( )
-( )
-Y z
-x n z
-Z
-e
-s
-=-
-n
-e
-=
-sT
-Z
-
-
-=
-Z
-T
-s
+$\infty$
+Y ( z) $=\sum $ x( n) z$^{-n}$ Z $= $ e $^{sts}$
+n $=-\infty$
+Z $= $ e $^{\sigmaTs}$
+$\angle $ Z $=\omega $ T$_s$
 Mapping
-
-0
-Left Half of s plane
-Family of circles having radius less then 1.
-
-
-0
-1
-Z
-
-0
-Right half of s plane
-Family of circles having radius greater then 1.
-
-
-1
-Z
-=
-j axis
-0
-Unity circle
-Z =
-1
-Vertical line in s plane \to A circle in A.C.W in Z-plane
-(1)
-Left half side of s plane \to Inside unity circle in Z-plane
-(2)
-Left side nature \to ln ward nature in Z - plane
-(3)
-(4)
-Right hand side of s plane - outside of unity circle in z - plane
-Right side nature \to outside nature in z- plane.
-(5)
-j axis mapped onto unity circle.
-(6)
-=
-=
-ST
-1
-z
-e
-(7)
-origin in s plane is mapped
+$\sigma $ 0 Left Half of s plane 0 $\le$ Z 1 Family of circles having radius less then 1.
+$\sigma $ 0 Right half of s plane 1 Z $\le \infty$ Family of circles having radius greater then 1.
+$\sigma = $ 0 j $\omega$ axis Z $= $ 1 Unity circle
+(1) Vertical line in s plane $\to$ A circle in A.C.W in Z-plane
+(2) Left half side of s plane $\to$ Inside unity circle in Z-plane
+(3) Left side nature $\toln ward nature in Z - plane$
+(4) $Right hand side of s plane - outside of unity circle in z - plane$
+(5) Right side nature $\to$ outside nature in z- plane.
+(6) j $\omega$ axis mapped onto unity circle.
+(7) origin in s plane is mapped z $= $ e $^{ST}= $ 1
 Important Analogy
 C.T signal D.T Signal
-u(t)
-u(n)
--
-at
-n
-( )
-e
-u t
-( )
-a u n
-u(-t)
-u(-n-1)
--
--
--
---
-at
-n
-( )
-e
-u t
-(
-1)
-a u
-n
+u(t) u(n)
+u(-t) u(-n-1) e $^{-at}$ u (t ) a $^n$ u ( n )
+$-$ e $^{-at}$ u (t ) $-$ a $^n $ u($--$ n 1)
 B.Z.T
-Z
-
-⎯⎯\to
-:
-ROC Z
-Z
-n
-(
-)
-( )
-z
-u n
-0
-0
--
-Z
-Z
-0
-Z
-
--
---
-⎯\to
-:
-ROC Z
-Z
-n
-(
-)
-(
-1)
-z
-u
-n
-0
-0
--
-Z
-Z
-0
-Z
-⎯\to
-
-n
-( )
-:
-a u n
-ROC Z
-a
-(1)
--
-Z
-a
-1
-Z
--
-⎯\to
-
-n
-( )
-:
-a u n
-ROC Z
-(2)
-
-
-1
-a
--
-Z
-
-
-
-a
-Z
--
-⎯\to
--
-n
-(3)
-(
-)
-( )
-:
-a u n
-ROC Z
-a
---
-(
-)
-Z
-a
-1
-Z
--
--
-⎯\to
-
-n
-(
-)
-( )
-:
-a
-u n
-ROC Z
-(4)
--
--
-
-
-1
-a
--
-Z
-
-
-
-a
-Z
--
---
-⎯\to
-
-n
-(5)
-(
-1)
-:
-a u
-n
-ROC Z
-a
--
-(
-)
-Z
-a
-1
-Z
--
--
---
-⎯\to
-
-n
-( )
-(
-1)
-:
-a
-u
-n
-ROC Z
-(6)
-
-
-1
-a
--
-Z
-
-
-
-a
-Z
---
---
-⎯\to
--
-n
-(7)
-(
-)
-(
-1)
-:
-a u
-n
-ROC Z
-a
---
-(
-)
-Z
-a
-1
-Z
---
---
-⎯\to
-
-n
-(
-)
-(
-1)
-:
-a u
-n
-ROC Z
-(8)
--
--
-
-
-1
-a
--
-Z
-
-
-
-a
-Z
-⎯\to
-
-(9)
-( )
-:
-1
-u n
-ROC Z
--
-(
-1)
-Z
-Z
--
---
-⎯\to
-
-(10)
-(
-1)
-:
-1
-u
-n
-ROC Z
--
-(
-1)
-Z
+(z $_0$)$^n $ u ( n) $⎯⎯\to $ Z $-$ ZZ $_0$ ROC : Z Z0
+$-$(z $_0$)$^n $ u($--$ n 1)$\leftarrow ⎯\to $ Z $-$ ZZ $_0$ ROC : Z Z $_0$
+(1) a $^n $ u ( n)$\leftarrow ⎯\to $ ZZ$- $ a ROC : Z a
+(2) a $^{-n}$ u ( n)$\leftarrow ⎯\to $ Z $-$ Z 1a ROC : Z 1a
+(3) ($-$ a) $^n $ u ( n)$\leftarrow ⎯\to $ Z $--$ Z(a) ROC : Z $-$ a
+(4) ($-$ a)$^{-n}$ u ( n)$\leftarrow ⎯\to $ Z $-$ Z $-$ a1 ROC : Z $-$ 1a
+(5) $-$ a $^n $ u($--$ n 1)$\leftarrow ⎯\to $ (ZZ$- $ a) ROC : Z a
+(6) $-$( a)$^{-n}$ u($--$ n 1)$\leftarrow ⎯\to $ Z $-$ Z 1a ROC : Z 1a
+(7) $--$(a) $^n $ u($--$ n 1)$\leftarrow ⎯\to $ Z $--$ Z(a) ROC : Z $-$ a
+(8) $--$(a )$^n $ u($--$ n 1)$\leftarrow ⎯\to $ Z $-$ Z $-$ a1 ROC : Z $-$ 1a
+(9) u ( n)$\leftarrow ⎯\to $ (ZZ$-$ 1) ROC : Z 1
+(10) $-$ u($--$ n 1)$\leftarrow ⎯\to $ (ZZ$-$ 1) ROC : Z 1
 Properties
-⎯\to
-( )
-( )
-x n
-X z
-:
-ROC R
-(1)
-Linearity:
-1
-1
-1
-⎯\to
-( )
-( )
-x n
-X
-z
-:
-ROC R
-2
-2
-2
-
-=
-+
-=
-
-Case :1
-( )
-( )
-( ) (
-)
-.
-. .
-g n
-Ax n
-Bx n
-R
-R
-Z T
-D N E
-1
-2
-1
-2
-
-
-
-L.S.S
-
-+
-( )exist
-( )
-( )
-X Z
-AX z
-BX
-z
-R.S.S
-1
-2
+(1) Linearity: x $_1 $( n)$\leftarrow ⎯\to $ X $_1 $( z) ROC : R$_1 $
+x $_2 $( n)$\leftarrow ⎯\to $ X$_2 $( z) ROC : R$_2 $
+Case :1 g (n ) $= $ Ax $_1 $(n ) $+ $ Bx $_2 $(n ) (R $_1$ R $_2$) $= \theta$ Z T. D N E. .
+L.S.S $\neq\theta$
+R.S.S X ( Z)exist $\Rightarrow $ AX $_1 $( z) $+ $ BX $_2$( z)
 B.S.S
-=
-+
-⎯⎯\to
-=
-+
-( )
-( )
-( )
-( )
-( )
-( )
-g n
-Ax n
-Bx n
-G z
-AX z
-BX
-z
-1
-2
-1
-2
-Case:2
-+
-
-.
-F D Abs
+g ( n) $= $ Ax $_1 $( n) $+ $ Bx $_2 $( n) $⎯⎯\to $ G( z) $= $ AX $_1 $( z) $+ $ BX $_2$( z)
+Case:2 F .D $+$ Abs $\sum$
 ROC:entirezplane except
-⎯\to
-( )
-( )
-:
-x n
-X Z
-ROC R
-(2)
-Time Shifting:
-1
-+
-⎯\to
-(
-1)
-( )
-:
-,exceptpossibly
-x n
-ZX Z
-ROC R
-1
-=
-= 
-0 or
-Z
-Z
+(2) Time Shifting: x ( n)$\leftarrow ⎯\to $ X ( Z) ROC : R$_1$
+x( n $+$ 1)$\leftarrow ⎯\to $ ZX ( Z) ROC :R$_1$,exceptpossibly
+Z $= $ 0 or Z $= \infty$
 inclusion/declusion.
-(3)
-Multiplication by complex exponential:
-⎯\to
-( )
-( )
-:
-x n
-X Z
-ROC Z
-
-
-Z
-Z
-⎯\to
-n
-( )
-:
-Z x n
-X
-ROC
-
-
-0
-Z
-Z
-
-
-0
-0
-Z
-=
-
-( )
-,
-1
-u n
-Z
--
-1
-Z
-Z
-(
-)
-n
-
-⎯\to
-
-j
-( )
-1
-e
-u n
-Z
-o
-
--
-j
-Z
-e
-0
-
--
-2
-cos
-Z
-Z
-
-⎯\to
-
-0
-cos
-( )
-:
-1
-n u n
-ROC Z
-o
-
--
-+
-2
-2 cos
-1
-Z
-Z
-0
-
-sin
-Z
-
-⎯\to
-
-0
-sin
-( )
-1
-n u n
-Z
-0
-
--
-+
-2
-2 cos
-1
-Z
-Z
-0
-
--
-2
-cos
-Z
-az
-
-⎯\to
-
-n
-0
-cos
-( )
-a
-n u n
-Z
-a
-0
-
--
-+
-2
-2
-2
-cos
-Z
-az
-a
-0
-
-sin
-az
-
-⎯\to
-
-n
-o
-sin
-( )
-a
-n u n
-Z
-a
-0
-
--
-+
-2
-2
-2
-Z
-azcas
-a
-0
+(3) Multiplication by complex exponential:
+x( n )$\leftarrow ⎯\to$ X ( Z) ROC : Z
+Z $_0^n $ x ( n)$\leftarrow ⎯\to $ X ZZ$_0 $ ROC: ZZ$_0$
+u ( n) $= $ ZZ $-$ 1, Z 1
+$(^{ej\omegao})^{nu(n)\leftarrow ⎯\to}_{Z-}^Z_{ej\omega0}^{Z1}$
+cos $\omega $ on u ( n)$\leftarrow ⎯\to $ Z$_2 $ Z$-^2 $ 2$-$ Z Zcoscos $\omega\omega_0^0+$ 1 ROC : Z 1
+sin $\omega$ 0n u ( n)$\leftarrow ⎯\to $ Z2 $-$ Z2Z sincos $\omega\omega^0_0+$ 1 Z 1
+a $^n$ cos $\omega $ 0n u ( n)$\leftarrow ⎯\to $ Z$_2 $ Z$-^2 $ 2$-$ azazcoscos $\omega\omega_0+^0$ a $_2$ Z a
+a $^n$ sin $\omega$ 0n u ( n)$\leftarrow ⎯\to $ Z$_2- $ 2azazcassin $\omega\omega^o_0+ $ a $_2$ Z a
 Properties of ROC
-(1)
-ROC may or may not include zeros of x(z).
-(2)
-Will not include poles of x(z).
-If x(n) absolutely summable \to ROC of x(z) includes unity circle.
-(3)
-( )
-⎯⎯\to
-( )
-ROC of X Z , will be entire Z plane
-x n
-(4)
-+
-
-= 
-F.D
-Abs
-except possibly
-= 0 AND / OR
-Z
-Z
+(1) ROC may or may not include zeros of x(z).
+(2) Will not include poles of x(z).
+(3) If x(n) absolutely summable $\to$ ROC of x(z) includes unity circle.
+(4) F.D x ( n) $+$ Abs $\Sigma⎯⎯\to $ ROC of Xexcept possibly $( $ Z $)$, will be entire Z plane Z = 0 AND / OR Z $= \infty$
 X(z) maynotexist,evenforsignal Value of Z
-( )is
-. .
-x n
-L S S
-(5)
+(5) x ( n)is L S S. .
 If X(z):exist, ROCwill insidethe innermost circle
 havingradiusformed by magnitude of innermost non-zeropole
-( )may not exist, even for signal value of
-X Z
-Z
-( ) is L.S.S
-x n
-(6)
-If ( ):exist, ROC will inside the innermost circle having
-X Z
+X ( Z)may not exist, even for signal value of Z
+(6) x ( n) is L.S.S
+If (X Z):exist, ROC will inside the innermost circle having
 radius formed by magnitude of innermost non - zero pole
-( )may not exist, even for signal value of
-/
-X Z
-Z
-r
-( ) is B.S.S
-x n
-(7)
-If ( ):exist, ROC will be in form of ring
-X Z
+X ( Z)may not exist, even for signal value of Z /r
+(7) x ( n) is B.S.S
+If (X Z):exist, ROC will be in form of ring
 bounded by magnitude of finite/non zero poles
 Time Scaling
-⎯\to
-( )
-( )
-:
-x n
-X Z
-ROC Z
-
-⎯\to
-n
-K
-K
-(
-)
-:
-x
-X Z
-ROC Z
-
-
-
-
+x( n )$\leftarrow ⎯\to$ X ( Z) ROC : Z
+x n $\leftarrow ⎯\to $ X (Z$^K $) ROC : Z$^K$
 K
 Area or Summation property-
-
-= 
--
-st
-( )
-( )
-X S
-x t e
-dt
--
-
-
-=
-( )
-when
-0is part of ROC
-x t dt
-S
--
-X S =
-(
-0)
-
-, when S = 0 is notpartof ROC
-Z
-\to
-
-n
-( )
-a u n
-Z
-a
-➢
--
-Z
-a
-Z
--
-\to
-
-1
-n
-( )
-na
-u n
-Z
-a
--
-2
-(
-)
-Z
-a
+$\infty$
+X ( S) $=\int $ x (t )e$^{-st}$ dt
+$-\infty$
+$\infty$
+$\int^{x(t)dtwhenS=0is part ofROC}$
+$-\infty$
+X (S $= $ 0)
+$\infty$ , when S = 0 is notpartof ROC
+➢ a $^n $ u ( n) $\to $ ZZ$- $ a Z a
+na $^{n-1}$ u ( n) $\to $ (Z $-$ Za)2 Z a
 Multiplication by n
-( )
-dx z
-⎯\to -
-( )
-: ROC-Remains Same
-nx n
-z dz
-az
-=
-
-➢
-n
-( )
-na u n
-z
-a
--
-2
-(
-)
-z
-a
+nx ( n)$\leftarrow ⎯\to -$ z dxdz ( z): ROC-Remains Same
+➢ na $^n $ u ( n) $= $(z $-$ aza)2 z a
 Or
-na u n -
-n
-(
-1)
-2
-az
-+
-+
-+
-⎯\to
-
-1
-n
-➢
-(
-1)
-(
-1)
-n
-a
-u n
-z
-a
--
-2
-(
-)
-z
-a
+na $^n $ u (n $-$ 1)
+➢ (n $+$ 1)a $^{n+1}$ u (n $+$ 1)$\leftarrow ⎯\to $ (zaz$- $ a $^2$)$_2$ z a
 Or
-+
-+
-1
-n
-(
-1)
-( )
-n
-a
-u n
-z
-⎯\to
-
-➢
-n
-( )
-a u n
-z
-a
--
-(
-)
-z
-a
--
-1
-n
-( )
-na
-u n
-z
-⎯\to
-
-:
-z
-a
--
-2
-1!
-(
-)
-z
-a
--
--
--
-3
-n
-(
-1)(
-2)
-( )
-n n
-n
-a
-u n
-z
-⎯\to
-
-:
-z
-a
--
-4
-3!
-(
-)
-z
-a
+(n $+$ 1)a $^{n+1}$ u ( n)
+➢ a $^n $ u ( n)$\leftarrow ⎯\to $ (z $-$ z a) z a
+na $^{n-}$ 1!$^1 $ u ( n) $\leftarrow ⎯\to $ (z $-$ za)$_2$: z a
+n( n $-$ 1)(n $-$ 3!2)a $^{n-3}$ u ( n) $\leftarrow ⎯\to $ (z $-$ za)$_4$: z a
 Analogy between L.T and Z. T
-z-
-
--
-1
-(1
-) analogy
-S
-=
-ST
-equivalent
-z
-e
+S $\leftrightarrow $ (1$- $ z $^{-1}$) analogy
+z $= $ e $^{ST}$ equivalent
 Inverse Z.T
 Table 1 X(Z) : Rational , ROC Known and x(n) to be Calculated
-( )
-x n
-ROC
-Outside outmost finite pole
-R.S.S
-Inside Innermost nonzero pole
-L.S.S
-Ring from, bounded by non zero and finite poles
-B.S.S
+ROC x ( n )
+Outside outmost finite pole R.S.S
+Inside Innermost nonzero pole L.S.S
+Ring from, bounded by non zero and finite poles B.S.S
 Table 2 X(Z) : Rational x(n) is given and ROC is to be decided .
-x(n)
-R.O.C
-R.S.S
-Outside outermost finite pole
-L.S.S
-Inside Innermost nonzero pole
-B.S.S
-Ring from bounded by finite non zero pole
+x(n) R.O.C
+R.S.S Outside outermost finite pole
+L.S.S Inside Innermost nonzero pole
+B.S.S Ring from bounded by finite non zero pole
 Table 3 : X(Z) : Rational nature of ROC known and x(n) to be calculated .
-ROC
-x(n)
-Causal
-Outside outermost finite pole, including Z = 
-Anti casual
-Z =
-Inside Innermost non zero pole, including
-0
-Ring form bounded by non zero and finite pole
-Non causality
+ROC x(n)
+Outside outermost finite pole, including Z $= \infty$ Causal
+Inside Innermost non zero pole, including Z $= $ 0 Anti casual
+Ring form bounded by non zero and finite pole Non causality
 Table 4 : X(Z) : Rational
-x(n)
-R.O.C
-Casual
-Outside outermost finite pole including Z = 
-Anti causal
-Z =
-Inside innermost non - zero pole including
-0
-Non causal
-Ring from bounded by finite and non zero pole .
+x(n) R.O.C
+Casual Outside outermost finite pole including Z $= \infty$
+Anti causal $Inside innermost non - zero pole including $ Z $= $ 0
+Non causal Ring from bounded by finite and non zero pole .
 Methods to calculate I.Z.T
-=
-( )
-( ) /
-( )
-X Z
-D
-D Z
-(1)
-By Long division
-
-( )
-( )
-D Z
-N Z
-(i)
-\to
-casual:
-( ),
-( )
-decreasing power of
-.
-N Z
-D Z
-Z
-( )
-x n
-(ii)
-\to
-Anticausal:
-( ),
-( )
-Increasing power of
-.
-N Z
-D Z
-Z
-(2)
-Partial fraction
-( ):
-X Z
-(i)
-pole - zero cancellation .
-(ii)
-Plot Pole diagram and obtain all possible ROC.
-
-
-( )
-X Z
-(iii)
-Perform partial fraction of
-if needed and calculate I.Z.T for each ROC.
-
-
-
-
+X ( Z) $= $( D) /D( Z)
+(1) By Long division
+(i) D( Z) $\ge$ N ( Z)
+casual: N ( Z), D( Z) $\to$ decreasing power of Z.
+(ii) x ( n)
+Anticausal:N ( Z), D( Z)$\to$ Increasing power of Z.
+(2) Partial fraction
+(i) X ( Z):$pole - zero cancellation .$
+(ii) Plot Pole diagram and obtain all possible ROC.
+(iii) Perform partial fraction of X ( Z) if needed and calculate I.Z.T for each ROC.
 Z
 Convolution Property:
-
-( )
-( )
-x n
-X Z R
-1
-
-( )
-( )
-h n
-H Z R
-2
-
-⎯⎯\to
-=
-
-y(n)=x(n)*h(n)
-( ) . .
-R
-R
-Y Z D N E
-1
-2
-
-
-=
-
-( )
-( )
-( )
-R
-R
-y z
-X z H Z
-1
-2
-R
-R
-ROC :
-1
-2
+x ( n) $\leftrightarrow $ X ( Z ) R$_1$
+h( n) $\leftrightarrow $ H ( Z ) R$_2$
+y(n)=x(n)*h(n) $⎯⎯\to $ R$_1 $ R$_2= \phi$ Y ( Z ) D N E. .
+R $_1$ R $_2\neq\phi$ y( z) $= $ X ( z )H ( Z)
+ROC : R $_1$ R $_2$
 Accumulation
-⎯\to
--
-( )
-( ):
-x n
-X Z
-ROC
-R
-( )* ( )
-x n
-u n
-Case 1.
-( )
-x z
-n
-(
-)
-
-⎯\to
-
-[ ]
-:
-1
-x K
-ROC R
-z
-Z -
--
-1
-(1
-)
-=-
-K
-( )* ( )
-x n
-u n
-
-0
-n
-( )
-X z
-n
-n
-
-
-x n =
-=
-⎯\to
-( )
-0,
-[ ]
-[ ]
-x K
-x K
-or
-Case 2.
--
--
-1
-(1
-)
-Z
-=-
-=
-0
-K
-K
--
-1
-n
--
-1
-n
+x ( n)$\leftarrow ⎯\to $ X ( Z): ROC $- $ R
+Case 1. x( n)* u ( n)
+$_K\sum_{=-\infty}^{nx[K]\leftarrow ⎯\to}_{(1-}^{x(}_Z^{z)}_{}-$ 1 $_{)}^{ROC:R}(^{z1})$
+n 0 x ( n)* u ( n)
+$^{Case 2.x(n)=0,or}_{n\le -1nK}\sum_{=-\infty}^n_{\le -}^x_1^{[K]=}_K\sum^n_{=0}^{x[K]\leftarrow ⎯\to}_{(1}^X_{-}^{(}_Z^z-^{)}$ 1 $_{)}$
 Generalized eigen function for D.T LTI s/s-
-D.T LTI system : exponential (
-)
-n
-Z
-0
+D.T LTI system : exponential $($ Z0 $^n)$
 Real
-=
-⎯⎯\to
-⎯⎯\to
-=
-n
-n
-( )
-( )
-( )
-(
-)
-x n
-Z
-h n
-y n
-z
-H z
-0
-0
-o
-
-
-Complex
-eigen function
-scalareigenvalue
-
-
--
-=
-n
-K
-( )
-[
-]
-y n
-z
-h K Z
-0
-0
-
-=-
-K
-(
-)
-H z
-o
+x( n) $= $ Z $_0^n⎯⎯\to$ h( n) $⎯⎯\to $ y ( n) $= $ z $_0^n$ H (z $_o$)
+eigen function scalareigenvalue Complex
+$\infty$
+$^{y(n)=z}$ 0 $^n\sum^{h[K]Z}$ 0 $^{-K}$
+K $=-\infty$
+H (z $_o$)
 Important Table:
-x(n)
-ROC
-R.S.S + causal
-Outside outermost finite pole including Z = 
-Finite duration + causal
-Entire Z plane including Z = and possibly including
-Z =
-0
-L.S.S + Anti causal
-Z =
-Inside Innermost +Non zero pole including
-0
-Finite duration + Anti causal
-Z =
-Entire Z plane including
-0
-R.S.S + Non causal
-Outside outmost finite pole , including Z = 
-L.S.S + Non Causal
-Z =
-Inside innermost non zero pole not including
-0
-B.S.S + Non causal
-Ring from bounded by finite & Non zero pole.
-Finite duration + Non causal
-Z =
-& Z = 
-Entire Z plane not including
-0
+x(n) ROC
+R.S.S + causal Outside outermost finite pole including Z $= \infty$
+Finite duration + causal Entire Z plane including Z $= \infty $ and possibly including Z $= $ 0
+L.S.S + Anti causal Inside Innermost +Non zero pole including Z $= $ 0
+Finite duration + Anti causal Entire Z plane including Z $= $ 0
+R.S.S + Non causal Outside outmost finite pole , including Z $= \infty$
+L.S.S + Non Causal Inside innermost non zero pole not including Z $= $ 0
+B.S.S + Non causal Ring from bounded by finite & Non zero pole.
+Finite duration + Non causal Entire Z plane not including Z $= $ 0& Z $= \infty$
 Stability of an LTI S/S.
-h n \to must be absolutely summable
-( )
-ROC \to will include unity circle.
+h( n) $\to$ must be absolutely summable
+ROC $\to$ will include unity circle.
 Causality:
-h n \to Must be causal signal
-( )
-ROC \to Either outside of outmost pole including Z = or entire Z plane including Z = 
+h ( n )$\to$ Must be causal signal
+ROC $\to $ Either outside of outmost pole including Z $= \infty $ or entire Z plane including Z $= \infty$
 Anti Causality :
-h n \to Anti causal
-( )
-ROC \to Either inside the innermost pole or entire z plane including
-Z =
-0
+h ( n )$\to$ Anti causal
+ROC $\to $ Either inside the innermost pole or entire z plane including Z $= $ 0
 Non Causality:
-h n \to non causal
-( )
-+
-RSS
-NC
-H Z \to Has finite and non zero poles
-\to
-+
-( )
-LSS
-NC
-+
-BSS
-NC
-H Z \to Does not have any finite - non zero pole. ROC entire Z plane not including
-=
-=
-( )
-0 &
-Z
-Z
-Causal + Stable - All poles must be strictly inside unity circle H(Z) has finite and non zero pole, if not then decide based
-on common portion of ROC [causal
-stable]
+h( n) $\to$ non causal
+RSS $+ $ NC
+H ( Z ) $\to $ Has finite and non zero poles $\to $ LSS $+ $ NC
+BSS $+ $ NC
+H ( Z ) $\toDoes not have any finite - non zero pole. ROC entire Z plane not including $ Z $= $ 0 & Z $=\infty$
+$Causal + Stable - All poles must be strictly inside unity circle H(Z) has finite and non zero pole, if not then decide based$
+on common portion of ROC [causal stable]
 Anti causal + Stable
-H(Z) finite and non zero pole ⎯⎯\to All the poles must be strictly outside unity circle.
-H(Z) does not have finite and non zero pole ⎯⎯\to (ROC of Stable)
-(ROC of anti causal)
+H(Z) finite and non zero pole $⎯⎯\to$ All the poles must be strictly outside unity circle.
+H(Z) does not have finite and non zero pole $⎯⎯\to$ (ROC of Stable) (ROC of anti causal)
 Unilateral Z. T
-⎯\to
-( )
-( )
-x n
-X Z
-
-=
--
-n
-[ ]
-( )
-X Z
-x n Z
-=
-0
-n
-
-
-
-
-=
-( )
-( ) ( )
-UZT x n
-BZT x n u n
-Z
-⎯⎯\to
-1
-(1)
--
-1
-Z
-Z
-⎯⎯\to
-n
-2
-(2)
--
-2
-Z
--
-
-2
-cos
-Z
-Z
-n
-
-⎯⎯⎯
-\to
-UZT
-0
-cos
-n
-(3)
-+
-0
-+
-
-2
-2 cos
-1
-Z
-Z
-n
-0
+x ( n)$\leftarrow ⎯\to$ X ( Z)
+$\infty$
+$^{X[Z]=}\sum^{x(n)Z-n}$
+n $=$ 0
+UZT x( n ) $= $ BZT x( n u ) ( n )
+(1) 1 $⎯⎯\to$ ZZ $-$ 1
+(2) 2 $^n⎯⎯\to$ ZZ $- $ 2
+(3) cos $\omega$ 0n $⎯⎯⎯^{UZT}\to $ Z$_2 $ Z$+^2 $ 2$-$ Z Zcoscos $\omega\omega_0$ n $^0$ n $+ $ 1
 Properties of UZT
-(1)
-Time Shifting
--
--
-⎯\to
-+
--
-1
-(
-1)
-( )
-( 1)
-x n
-Z X Z
-x
--
--
--
-⎯\to
-+
--
-+
--
-2
-1
-(
-2)
-( )
-( 1)
-( 2)
-x n
-Z
-X Z
-Z x
-x
+(1) Time Shifting
+x (n $-$ 1)$\leftarrow ⎯\to $ Z $^{-1}$ X ( Z) $+ $ x( $-$ 1)
+x (n $- $ 2)$\leftarrow ⎯\to $ Z $^{-2}$ X ( Z) $+ $ Z $^{-1}$ x( $-$ 1) $+ $ x( $-$ 2)
 Types of Response
-⎯⎯\to
-⎯⎯\to
-( )
-( )
-( ) ZIR
-x n
-h n
-y n
-
-.
-0
-I C
-( )
-x n
-⎯⎯\to
-⎯⎯\to
-( )
-( ) ZSR
-h n
-y n
-
-0
+x ( n) $⎯⎯\to $ h( n) $⎯⎯\to$ y ( n) ZIR
+I C. $\neq$ 0
+x $\neq$ ( n0) $⎯⎯\to $ h ( n) $⎯⎯\to$ y ( n) ZSR
 I.C = 0
-If y(n) is only due to input  Forced Response y(n) is only due to system pole  Natural response
+If y(n) is only due to input $\Rightarrow $ Forced Response y(n) is only due to system pole $\Rightarrow$ Natural response
 Transfer function
 If I.C = 0
-( )
-Y Z
-=
-( )
-H z
-( )
-X Z
+H ( z) $= $ Y ( Z)
+X ( Z)
 Note :
 (1) I.C = 0
-(a)
-H(z) can be calculated.
-(b)
-Y(n) can be calculated from T.F
-I C 
-(2)
-.
-0
-(a)
-H(z) can be calculated
-(b)
-Y(n) can not be calculated from T.F
-Initial Value Theorem
-Final Value Theorem
-=
--
-=
--
-lim ( )
-lim
-( )
-x n
-X z
-1
-lim ( )
-lim(1
-)
-( )
-x n
-Z
-X Z
-\to
-\to 
-0
-n
-Z
-\to 
-\to
-1
-n
-Z
-Valid only when
-=
--
-lim ( )
-lim(
-1)
-( )
-x n
-Z
-X Z
-\to 
-\to
-1
-n
-Z
-
-x n is casual Dr
-r
-N
-(1) ( )
+(a) H(z) can be calculated.
+(b) Y(n) can be calculated from T.F
+(2) I C. $\neq$ 0
+(a) H(z) can be calculated
+(b) Y(n) can not be calculated from T.F
+Initial Value Theorem Final Value Theorem
+lim x( n) $= $ lim X ( z) lim x( n) $= $ lim(1 $- $ Z $^{-1}$)X ( Z)
+n $\to$ 0 Z $\to \infty$ n $\to \infty$ Z $\to$ 1
+Valid only when lim x( n ) $= $ lim(Z $-$ 1)X ( Z)
+n $\to \infty$ Z $\to$ 1
+(1) x ( n ) is casual D $^r\ge$ N $^r$
 Valid it (a) x(n) is causal
-=
-( )
-( ) /
-( )
-X z
-N Z
-D Z
-(2)
-(b) all the poles of
--
--
--
-1
-(1
-)
-( )or(
-1)
-( )
-z
-X z
-z
-X z
+(2) X ( z) $= $ N ( Z) /D( Z) (b) all the poles of
+(1 $- $ z $^{-1}$)X ( z)or(z $-$ 1)X ( z)
 Should strictly be inside unity circle
-( )
-X Z .
-Note:
-Before using this theorem , common factors must be cancelled out in
+Note: Before using this theorem , common factors must be cancelled out in X ( Z ).
 Multiplication by n
-( )
-dX z
-⎯\to -
-( )
-nx n
-z
+nx ( n)$\leftarrow ⎯\to -$ z dX ( z)
 dz
-
+$\rho \rho \rho$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p054_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p055_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p058_fig_1.png}\end{center}
 
 \subsection*{6.1. Introduction}
 Important Table:
-Time domain
-Frequency domain
-Continuous
-Non Periodic
-Discrete
-Periodic
-Periodic
-Discrete
-Non Periodic
-Continuous
-Transform
-Time domain
-Frequency domain
-C.T.F.S
-C + P
-Discrete + Np
-C.T.F.T
-C + Np
-C + Np
-DTFS
-D + p
-D + p
-DTFT
-D + Np
-C + p
-
-=
--
-
- well defined DTFT, calculates from B.Z.T at unity circle
-j
-j n
-(
-)
-( )
-X e
-x n e
--
-n
-- 
-For well defined DTFT to converge ( )
-x n must be absolutely summable.
+Time domain Frequency domain
+Continuous Non Periodic
+Discrete Periodic
+Periodic Discrete
+Non Periodic Continuous
+Transform Time domain Frequency domain
+C.T.F.S C + P Discrete + Np
+C.T.F.T C + Np C + Np
+DTFS D + p D + p
+DTFT D + Np C + p
+$\infty$
+$^{X(ej\omega)=}\sum^{x(n)e-j\omeganwell defined DTFT, calculates from B.Z.T at unity circle}$
+n $-\infty$
+$• $ For well defined DTFT to converge x ( n ) must be absolutely summable.
 For well defined DTFT
-(a)
-Includes all energy signal .
-(b)
-Formula of DTFT applicable
-(c)
-Properties of DTFT applicable .
-X e will be defined for each and every value of .
-j
-
-(
-)
-(d)
+(a) Includes all energy signal .
+(b) Formula of DTFT applicable
+(c) Properties of DTFT applicable .
+(d) X (e $^{j\omega}$) will be defined for each and every value of $\omega$ .
 Limitedly defined DTFT
-(a)
-Includes all power signal
-(b)
-Formula not applicable .
-(c)
-properties applicable.
-X e  will be ⎯⎯\to  for any one value of .
-j
-(
-)
-(d)
-X e is periodic with
-j
-(
-)
-
-
-
--
-
-,
-Note:
-
-1
-
-
-
-=
-
-j
-j n
-( )
-(
-)
-x n
-X e
-e
-d
-
-2
--
-
-1
-a 
-⎯\to -
-1
-n
-( )
-a u n
-When
-
--
-j
-1
-ae
-1
-
-⎯\to -
-periodic with 2
-j
-(
-)
-X e
-
--
-j
-1
-ae
+(a) Includes all power signal
+(b) Formula not applicable .
+(c) properties applicable.
+(d) X (e $^{j\omega}$) will be $⎯⎯\to \infty $ for any one value of $\omega$ .
+Note: X (e $^{j\omega}$) is periodic with $-\le\pi\omega\le\pi$ ,
+$^{x(n)=}_2^1_{\pi-}^{\pi}\int_{\pi}^{X(ej\omega)ej\omegand\omega}$
+a $^n $ u ( n)$\leftarrow ⎯\to -$ 1 ae1 $_{-j\omega}$ When a 1
+X (e $^{j\omega}$)$\leftarrow ⎯\to -$ 1 ae1 $_{-j\omega}$ periodic with 2 $\pi$
 DTFT of signals
-
-sin
-cn
-=
-⎯⎯\to
-DTFT
-( )
-x n
-➢
-
-n
-
-
-
-Only valid when
-c
-2
-
-
-
-sin
-cn
-= 
-( )
-x n
-➢
-
-
-n
-
-
-
-
-c
-2
+➢ x ( n) $= $ sin $\pi\omega$ n $^c$ n $\leftarrow ⎯⎯\to^{DTFT} $
+Only valid when $\omega_c\pi$
+➢ x ( n) $=$ sin $\pi\omega$ n $^c$ n $^2$
+$\omega_c\pi$ 2
 Properties of DTFT :
-
-
-+
-⎯\to
-+
-j
-j
-( )
-( )
-(
-)
-(
-)
-Ax n
-Bx n
-Ax e
-BX e
-(1)
-Linearity -
-1
-2
-1
-2
-
--
-
--
-⎯\to
-j n
-j
-(
-)
-(
-)
-x n
-n
-e
-X e
-(2)
-Time shifting
-o
-0
-
-
-+
-⎯\to
-j n
-j
-(
-)
-(
-)
-x n
-n
-e
-X e
-o
-0
-(3)
-Frequency shifting
-
-
--
-⎯\to
-(
-)
-j
-n
-j
-( )
-(
-)
-e
-x n
-X e
-o
-o
-
-
--
-+
-⎯\to
-(
-)
-j
-n
-j
-( )
-(
-)
-e
-x n
-X e
-o
-o
-
-
-
-
-
-
-
-
-⎯\to
--
-+
-+
--
-
-
-cos
-[ (
-)
-(
-)]
-n
-o
-o
-o
-
-
-
-
-
-
-
-
-
-
-
-⎯\to
--
--
-+
--
-
-
-sin
-(
-)
-(
-)
-n
-o
-o
-o
-j
--
-
-
-
--
-=
-⎯\to
-⎯\to
--
-(
-)
-n
-j n
-j
-j
-( 1)
-( )
-( )
-(
-)
-(
-)
-x n
-e
-x n
-x e
-X
-e
-(
-)
--
-
-
--
-⎯\to
-=
-j
-j
-(
-)
-(
-)
-(
-)*
-x
-n
-x e
-X
-e
-(4)
-Time Reversal -
-(
-)
-e-
-
-
-⎯\to
-=
-*
-*
-j
-j
-*( )
-(
-)*
-(
-)
-x
-n
-X
-e
-X
-(5)
-Complex conjugate -
-X(ej)
-x(n)
-E
-E
-O
-O
-NENO
-NENO
-X(ej)
-x(n)
-R+E
-R+E
-R+O
-I+O
-I+E
-I+E
-I+O
-R+O
-X(ej)
-x(n)
-Real
-C.S
-I
-C.A.S
-C.S
-Real
-C.A.S
-I
-
-⎯\to
-n
-
-j K
-(1) Time Expansion -
-(
-)
-x
-X e
-
-
-
-
+(1) Linearity - Ax $_1 $( n) $+ $ Bx $_2 $( n)$\leftarrow ⎯\to $ Ax$_1 $(e $^{j\omega}$) $+ $ BX $_2 $(e$^{j\omega}$)
+(2) Time shifting x (n $- $ n $_0$)$\leftarrow ⎯\to $ e$^{-j\omegano}$ X (e $^{j\omega}$)
+x (n $+ $ n $_0$)$\leftarrow ⎯\to $ e$^{j\omegano}$ X (e $^{j\omega}$)
+(3) Frequency shifting
+e $^{j\omegaon}$ x ( n)$\leftarrow ⎯\to $ X (e$^{j(\omega \omega-o)}$)
+e $^{-j\omegaon}$ x ( n)$\leftarrow ⎯\to $ X (e$^{j(\omega \omega+o)}$)
+cos $\omega_o$ n $\leftarrow ⎯\to\pi \delta \omega$ [ ($-\omega_o $) $+\pi \delta \omega $ ($+\omega_o $)] $-\pi\le\omega\le\pi$
+sin $\omega_o$ n $\leftarrow ⎯\to\pi$ j $\delta \omega $ ($-\omega_o $) $-\delta \omega $ ($+\omega_o $) $-\pi\le\omega\le\pi$
+( $-$ 1)$^n $ x ( n) $= $ e $^{j\pin}$ x ( n)$\leftarrow ⎯\to $ x (e$^{j(\omega \pi-)}$)$\leftarrow ⎯\to $ X($-$ e $^{j\omega}$)
+(4) Time Reversal - x($-$ n)$\leftarrow ⎯\to $ x( e$^{-j\omega}$) $= $ X $($(e $^{j\omega}$)*$)$
+(5) Complex conjugate - x*( n)$\leftarrow ⎯\to $ X$^{*}($(e $^{j\omega}$)*$) = $ X $^{*}$(e $^{-j\omega}$)
+x(n) X(e $^{j\omega}$)
+E E
+O O
+NENO NENO
+x(n) X(e $^{j\omega}$)
+R+E R+E
+R+O I+O
+I+E I+E
+I+O R+O
+x(n) X(e $^{j\omega}$)
+Real C.S
+I C.A.S
+C.S Real
+C.A.S I
+(1) Time Expansion - x n $\leftarrow ⎯\to $ X (e$^{j\omegaK}$)
 K
-1st difference or successive difference -
--
-
-
--
--
-⎯\to -
-j
-j
-( )
-(
-1)
-(1
-)
-(
-)
-x n
-x n
-e
-X e
-1
-
-
-
-
-⎯⎯\to
-+
--
-
-
-DTFT
-( )
-( )
-u n
-
--
--
-j
-(1
-)
-e
+1 $^{st}difference or successive difference -$
+x ( n) $- $ x (n $-$ 1)$\leftarrow ⎯\to -$(1 e $^{-j\omega}$)X (e $^{j\omega}$)
+u ( n)$\leftarrow ⎯⎯\to^{DTFT}\pi \delta \omega $ ( ) $+ $(1 $-$ 1e $_{-j\omega}$) $-\pi\le\omega\le\pi$
 or
-
-1
-
-
-
--
-+
-(
-2
-)
-K
-
--
--
-j
-(1
-)
-e
-=-
-K
-d
-
-⎯\to +
-j
-( )
-(
-)
-nx n
-j
-X e
-Multiplication with n -
-
-d
-
-
-
-=
-
-⎯\to
-=
-j
-j
-j
-Convolution - ( )
-( )
-( )
-(
-)
-(
-)
-(
-)
-y n
-x n
-h n
-y e
-X e
-H e
+$_K\sum_{=-\infty}^{\infty\pi \delta \omega(-2\piK)+}_{(1-}^1_e- $ j $\omega_{)}$
+Multiplication with n - nx ( n)$\leftarrow ⎯\to + $ j dd $\omega$ X (e $^{j\omega}$)
+Convolution - y ( n) $= $ x ( n) $\times $ h ( n)$\leftarrow ⎯\to $ y (e$^{j\omega}$) $= $ X (e $^{j\omega}$)H (e $^{j\omega}$)
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p065_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p065_fig_2.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p065_fig_3.png}\end{center}
 
 \subsection*{6.1.1. Parseval Energy Theorem}
-
-
-1
-
-
-
-
--
-
-=
-j
-j
-( ) ( )
-(
-)
-(
-)
-x n h n
-X e
-H e
-d
-(1)
-
-2
-=-
-n
-
--
-
-
-1
-
-
-
-
-
-=
-*
-*
-j
-j
-( )
-( )
-(
-)
-(
-)
-x n h n
-X e
-H e
-d
-(2)
-
-2
-=-
-n
-
--
-
-
-1
-
-
--
-
-
-=
-
-j
-j
-( ) ( )
-(
-)
-(
-)
-x n x n
-X e
-X e
-d
-(3)
-
-2
-=-
-n
--
-
-
-
-1
-
-2
-
-
-
-=
-*
-j
-( )
-( )
-(
-)
-x n x n
-X e
-d
-(4)
-
-2
-=-
-n
-
--
-
+$^{(1)}_n\sum_{=-\infty}^{\inftyx(n)h(n)=}_2^1_{\pi-}^{\pi}\int_{\pi}^{X(ej\omega)H(e-j\omega)d\omega}$
+$^{(2)}_n\sum_{=-\infty}^{\inftyx(n)h*(n)=}_2^1_{\pi-}^{\pi}\int_{\pi}^{X(ej\omega)H*(ej\omega)d\omega}$
+$^{(3)}_n\sum_{=-\infty}^{\inftyx(n)x(n)=}_2^1_{\pi-}^{\pi}\int_{\pi}^{X(ej\omega)X(e-j\omega)d\omega}$
+$^{(4)}_n\sum_{=-\infty}^{\inftyx(n)x*(n)=}_2^1_{\pi-}^{\pi}\int_{\pi}^{X(ej\omega)2d\omega}$
+$\rho \rho \rho$
 
 \subsection*{7.1. Introduction}
 Instantaneous sampling in time domain:
-=
-( )
-( ) ( )
-m t
-m t c t
-s
-
-1
-
-=
-
--
-=
-( )
-( )
-(
-)
-m t
-m t
-t
-nT
-T
-s
-s
-S
-f
-=-
-n
-s
-:
-sT
-sampling interval
-:
-sf
-Sampling frequency
+m $_s $(t ) $= $ m( t )c (t )
+$^m $ s$^{( )t=m t( )\cdot}_n\sum_{=-\infty}^{\infty\delta(t-nT}$ s $^{)T}$ S $^{=1}_{fs}$
+T $_s$: sampling interval
+f $_s$:Sampling frequency
 Instantaneous sampling in frequency domain
-M 
-⎯\to
-( )
-( )
-m t
-
-
-
-
--
-⎯\to
--
-
-
-
-( )
-(
-)
-(
-)
-m t
-t
-nT
-f
-M
-n
-S
-s
-s
-=-
-=-
-n
-n
-⎯\to
-( )
-( )
-m t
-M f
-
-
-
-
-
--
-⎯\to
--
-( )
-(
-)
-(
-)
-m t
-t
-nT
-f
-M f
-nf
-S
-S
-S
-=-
-=-
-n
-n
+m (t )$\leftarrow ⎯\to $ M ($\omega$ )
+$\infty\infty$
+$^{m t( )}\sum^{\delta(t-nT}$ S $^{)\leftarrow ⎯\tof}$ s $\sum^{M(\omega-n\omega}$ s $^{)}$
+n $=-\infty$ n $=-\infty$
+m (t )$\leftarrow ⎯\to$ M ( f)
+$\infty\infty$
+$^{m t( )}\sum^{\delta(t-nT}$ S $^{)\leftarrow ⎯\tof}$ S $\sum^{M(f-nf}$ S $^{)}$
+n $=-\infty$ n $=-\infty$
 Spectral analysis of Instantaneous Frequency
-
-2
-
-
--
-⎯\to
--
-
-
-
-(
-)
-(
-)
-t
-nT
-n
-S
-S
-T
-S
-
-
-
-
-
-
--
-⎯\to
--
-(
-)
-(
-)
-t
-nT
-f
-f
-nf
-S
-S
-S
-=-
-=-
-n
-n
-
--oversampling
-2
-:
-f
-f
-If
-S
-m
+$\sum^{\delta(t-nT}$ S $^{)\leftarrow ⎯\to2}_T^{\pi}_S\sum^{\delta \omega(-n\omega}$ S $^{)}$
+$\infty\infty$
+$\sum^{\delta(t-nT}$ S $^{)\leftarrow ⎯\tof}$ S $\sum^{\delta(f-nf}$ S $^{)}$
+n $=-\infty$ n $=-\infty$
+If f $_S$ 2 f $_m$: $- $ oversampling
 Tx : No aliasing PBG = TS
-
-
--
-f
-f
-f
-f
-Rx: practical LPF , Ideal LPF with
-m
-c
-s
-m
-
-
-
--
-Recovery - (
-2
-)
-(
-)
-f
-f
-f
-f
-f
-f
-S
-m
-m
-C
-S
-m
-=
-2
-:
-f
-f
-If
-critical sampling
-S
-m
+Rx: practical LPF , Ideal LPF with f $_m\le$ f $_c\le$ f $_s- $ f $_m$
+Recovery - (f $_S$ 2 f $_m$) (f $_m\le$ f $_C\le$ f $_S- $ f $_m$)
+If f $_S= $ 2 f $_m$: critical sampling
 Tx : Aliasing on verge (No aliasing)
-=
-Rx : Ideal LPF with (
-)
-f
-f
-ST
-& PBG =
-s
-m
-Recovery - (
-) (
-)
-=
-=
-2
-f
-f
-f
-f
-S
-m
-C
-m
-
-2
-f
-f
-Case 3:
-under sampling
-S
-m
+Rx : Ideal LPF with (f $_s= $ f $_m$) & PBG =T $_S $
+Recovery - $($ f $_S= $ 2f $_m) ($ f $_C= $ f $_m)$
+Case 3: f $_S$ 2 f $_m$ under sampling
 Tx : Aliasing
 Rx : Recovery not possible.
-Low Pass Sampling Theorem-
-mf
-Hz can be sampled and reconstructed form its samples if and only
-A lowpass signal bandlimited to
-
-
-
--
-2
-(
-)
-f
-f
-f
-f
-f
-f
-If
-S
-m
-m
-c
-S
-m
-
-2
-f
-f
-Sampling rate.
-s
-m
+$Low Pass Sampling Theorem-$
+A lowpass signal bandlimited to f $_m$ Hz can be sampled and reconstructed form its samples if and only
+If f $_S\ge$ 2 f $_m$ f $_m\le$ f $_c\le$ (f $_S- $ f $_m$)
+Sampling rate. f $_s\ge$ 2 f $_m$
 Nyquist rate = minimum sampling rate
-=
-(
-)
-2
-f
-f
-min
-S
-m
-1
-1
-=
-=
-Nyquist interval
-T
-s
-(
-)
-2
-f
-f
-min
-s
-m
-( )
-m t
-f
-NY
-sin
-( )
-c t
-1Hz
-sin (
-)
-c at
-a Hz
-Ka Hz
-K
-sin
-( )
-c
-at
-+
-(
-,
-)
-Max aHz bHz
-sin (
-)
-sin ( )
-c at
-c bt
-
-+
-sin (
-) sin ( )
-c at
-c bt
-(
-)
-a
-b Hz
-sin (
-)*sin ( )
-c at
-c bt
-min(
-,
-)
-aHz bHz
-1Hz
-d
-sin ( )
-c t
+(f $_S$)$_{min}= $ 2 f $_m$
+Nyquist interval Ts $= $(f $_s$ 1)$_{min}= $ 21f $_m$
+m (t ) f $_{NY}$
+sinc (t ) 1Hz
+sin c( at ) a Hz
+sinc $^K$( at ) Ka Hz
+sin c( at) $+ $ sin c( bt ) Max (aHz ,bHz )
+sin c( at) $\times $ sin c( bt ) (a $+ $ b) Hz
+sin c( at)*sin c( bt ) min(aHz ,bHz )
+d sin c (t ) 1Hz
 dt
-1Hz
-t
--
-
-
-sin ( )
-c
-d
-Sampling using general carrier pulse train-
-⎯\to
-( )
-( )
-m t
-M f
-
-
-⎯\to
-=
--
-
-( )
-( )
-(
-)
-c t
-C f
-C
-f
-nf
-n
-s
-=-
-n
-
-
-=
--
-( )
-(
-)
-M
-f
-C M f
-nf
-s
-n
-s
--
-n
-
-
-
--
-If (
-2
-)
-(
-)
-f
-f
-f
-f
-f
-f
-s
-m
-m
-c
-s
-m
-L.P.F(P.B.G)
-y(t)
-0 ( )
-c m t
-1
-( )
-m t
-1/
-C
-o
-0 ( )
-L C m t
-L
-When c(t) is rectangular pulse train -
-
-
-
-
-2
-2
-A
-=
-sin
-C
-c n
-
-
-
-
-n
-
-
-a
-a
-
-
-
-
-
-
-
-2
-2
-A
-n
-
-=
--
-
-( )
-sin
-(
-)
-M
-f
-c
-f
-nf
-
-
-
-
-S
-s
-
-
-
-
-a
-a
-=-
-n
+$_{-\infty}\int^{tsinc(\tau)d\tau1Hz}$
+$Sampling using general carrier pulse train-$
+m (t )$\leftarrow ⎯\to$ M ( f)
+$\infty$
+$^{c t( )\leftarrow ⎯\toC(f)=}\sum^C $ n$^{\delta(f-nf}$ s $^{)}$
+n $=-\infty$
+$\infty$
+$^M $ s$^{(f)=}\sum^{C M}$ n $^{(f-nf}$ s $^{)}$
+n $-\infty$
+If (f $_s$ 2 f $_m$) (f $_m\le$ f $_c\le$ f $_s- $ f $_m$)
+L.P.F(P.B.G) y(t)
+1 c $_0 $ m( t )
+1/C $_o $ m (t )
+L L C $_0 $ m( t )
+$When c(t) is rectangular pulse train -$
+C $_n= $ 2aAsinc n a2
+$^M $ S$^{(f)=}_n\sum_{=-\infty}^{\infty2}_a^{Asinc2}_a^{n\delta(f-nf}$ s $^{)}$
 Sampling of Sinusoidal Signal:
-
-2
-f
-f
-Note:
-Recovery is possible through BPF
-s
-m
-
-2
-f
-f
-Recovery not possible through BPF
-s
-m
+Note: f $_s$ 2 f $_m$ Recovery is possible through BPF
+f $_s$ 2 f $_m$ Recovery not possible through BPF
 Calculation of Frequency:
-=
-
-( )
-cos2
-m t
-A
-f t
-(i)
-m
-m
-\to
----
-0,
-,2
-,3
-,
-T
-f
-f
-f
-( ):
-C t
-Impulse train with period
-S
-s
-s
-s
-+
-0
-f
-=
-⎯⎯\to
-
-m
-( )
-( ) ( )
-0
-m t
-m t c t
-fm
-same
-s
--
-0
-f
-m
-+
-f
-f
-s
-m
-
-f
-f
-s
-m
--
-f
-f
-s
-m
-+
-2
-f
-f
-s
-m
-
-2
-f
-f
-s
-m
--
-2
-f
-f
-s
-m
-=
-+
-⎯⎯\to
-
-
-( )
-cos2
-cos2
-,
-m t
-A
-f t
-A
-f t
-f
-f
-(ii)
-1
-1
-2
-2
-1
-2
-C t = Impulse train , 0,
-2
-,3
-f
-f
-f
-( )
-s
-s
-s
-
-
-0
-0
-f
-f
-1
-2
-
-
-f
-f
-f
-f
-1
-2
-s
-s
-
-
-2
-2
-fs
-f
-fs
-f
-1
-2
-=
-⎯⎯\to
-
-( )
-cos2
-m t
-A
-f t
-f
-(iii)
-m
-m
-m
-=
-
-
-
-
-( )
-0
-,
-,2
-,3
-m t
-f
-f
-f
-f
-f
-f
-f
-S
-m
-s
-m
-s
-m
-s
-m
-=
-
-( )
-cos 2
-m t
-Am
-f t
-(iv)
-m
-
-f
-f
-s
-m
-
-2
-f
-f
-s
-m
-
-3
-f
-f
-s
-m
+(i) m( t ) $= $ A $_m$ cos2 $\pi$ f $_m$ t
+C (t ): Impulse train with period T $_S\to$ 0, f $_s$,2 f $_s$,3f $_s$, $--- $
+m $_s $(t ) $= $ m( t ) c (t ) $⎯⎯\to $ 0 $\pm $ fm 00$+- $ ff $^m_m$ same
+f $_s\pm$ f $_m$ ff $^s_s+- $ ff $^m_m$
+2 f $_s\pm$ f $_m$ 22ff $^s_s+- $ ff $^m_m$
+(ii) m( t ) $= $ A $_1$ cos2 $\pi$ f t $_1+ $ A $_2$ cos2 $\pi$ f $_2 $ t $⎯⎯\to $ f$_1 $, f$_2$
+C (t ) $=$ Impulse train , 0, f $_s$ 2 f $_s$,3f $_s $
+0 $\pm $ f$_1 $ 0 $\pm $ f$_2$
+f $_s\pm$ f $_1$ f $_s\pm$ f $_2$
+2 fs $\pm $ f$_1 $ 2 fs $\pm $ f$_2$
+(iii) m( t ) $= $ A $_m$ cos2 $\pi$ f $_m $ t $⎯⎯\to $ f$_m$
+m $_S $(t ) $= $ 0 $\pm $ f$_m $, f$_s\pm $ f$_m $,2 f$_s\pm $ f$_m $,3f$_s\pm $ f$_m$
+(iv) m( t ) $= $ Am cos 2 $\pi$ f $_m$ t
+f $_s\pm$ f $_m$
+2 f $_s\pm$ f $_m$
+3f $_s\pm$ f $_m$
 Band pass sampling
-
-
-2
-f
-f
-
-\to
-
-= 
-GIF
-H
-f
-K
-H
-
-S
--
-f
-f
-K
-
-
-H
-L
-=
-Nyauist rate
-2
-Hf
-
+f $_S\ge$ 2Kf $^H$ K $=$ f $_H$ f $-^H$ f $_L\cdot \to$ GIF
+Nyauist rate $=$ 2 f $_H$
+$\rho \rho \rho$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p071_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p071_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p071_fig_3.png}\end{center}
 
 \subsection*{8.1. DFT (Disrete Fourier Transform)}
-X e 
-⎯⎯\to
-DTFT
-j
-( )
-(
-)
-x n
-
-
-discrete in time
-Continuous in frequency
+x( n ) $\leftarrow ⎯⎯\to^{DTFT}$ X (e $^{j\omega}$)
+discrete in time Continuous in frequency
 DFT:
 Discrete in time + discrete in frequency .
-⎯⎯\to
-DFT
-( )
-( )
-x n
-X K
-(i)
-x(n) periodic with length n .
-(ii)
-x(K) periodic with length K
-Information of one period of either ( ) or
-( )
-x n
-X K will be given .
-(iii)
-N point ( )
-x n is given calculate n point X(K)
-
--
-
-
-2
-1
-N
-
-=
----
--
--
-=
-j
-0,1,2,
-1
-K
-N
-( )
-( )
-X K
-x n e
-Kn
-
-
-
-
-N
-=
-0
-n
-⎯⎯\to
-DFT
-( )
-( )
-x n
-X K
-
-
-
-2
--
-1
-1
-N
-j
-Kn
-
-
-
-=
-=
----
--
-
-
-N
-( )
-( )
-0,1,2,
-1
-x n
-X K e
-n
-N
-N
-=
-0
-K
-⎯⎯\to
-IDFT
-( )
-( )
-x K
-x n
-
-2
--
-j N
-=
-W
-e
-Twiddle factor:
-N
-+ =
-2A
-+
-=
-=
-1
-N
-(
-)
-n lN
-n
-0
-W
-W
-W
-W
--
-1
-W
-j N
-=
-W
-e
-N
-n
-N
-N
-N
-N
-N
--=
-=
-=
-=
-lN
-N
-1
-*
-N
-1
-W
-W
-W
-W
-+
-1
-W
-n
-= -
-n
-W
-W
-2
-N
-N
-N
-N
-N
-N
-N
-N
-+
-= -
-=
-/2
-N
-n N
-n
-1
-W
-W
-W
-+
-(2
-1) 2
-l
-= -
-1
-W
-N
-N
-N
-N
+x ( n) $\leftarrow ⎯⎯\to^{DFT}$ X ( K)
+(i) x(n) periodic with length n .
+(ii) x(K) periodic with length K
+(iii) Information of one period of either x( n) or X ( K ) will be given .
+N point x ( n ) is given calculate n point X(K)
+$^{X(K)=}\sum^N_{n=}^{-}_0^{1x(n)e-j2}_N^{\piKnK=0,1,2,---N-1}$
+x ( n) $\leftarrow ⎯⎯\to^{DFT}$ X ( K)
+$^{x(n)=}_N^1_K\sum^N_{=}^{-1}_0^{X(K)ej2N\piKnn=0,1,2,---N-1}$
+x ( K)$\leftarrow ⎯⎯\to^{IDFT}$ x ( n)
+Twiddle factor: W $_N= $ e $^{-j2N\pi}$
+W $_N^0= $ 1 W $_n^{N+1} = $ W $_N$ W $_N^{(n+lN)}= $ W $_N^n$ W $_N= $ e $^{-j2}$ N $^A$
+W $_N^N= $ 1 W $_N^{n+N}$ 2 $= -$ W $_N^n$ W $_N^{lN}= $ W $_N^N= $ 1 W $_N^{-1}= $ W $_N^{*}$
+W $_N^{N/2}= -$ 1 W $_N^{n+N}= $ W $_N^n$ W $_N^{(2l+1) 2N}= -$ 1
 Matrix Method :
-=
-n
-[
-( )]
-[
-][ ( )]
-X K
-W
-x n
-- 
-DFT:
-N
-1
-1
--
-=
-=
-- 
-1
-*
-n
-n
-[ ( )]
-[
-] [
-( )]
-[
-] [
-( )]
-x n
-W
-X K
-W
-X K
-IDFT:
-N
-N
-N
-N
+$• $ DFT: [X ( K)] $= $[W $_N^n$][ x ( n)]
+$• $ IDFT: [ x ( n)] $= $ N1 [W $_N^n$]$^{-} ^1 $[X ( K)] $= $ N1 [W $_N^n$] [$^{*}$ X ( K)]
 2 point DFT / IDFT (N=2)
-
-
-
-
-
-
-
-
-
-0
-0
-(0)
-(0)
-1
-1
-(0)
-X
-x
-x
-W
-W
-=
-=
-2
-2
-
-
-
-
-
-
-
-
-
--
-0
-1
-(1)
-(1)
-1
-1
-(1)
-X
-x
-x
-W
-W
-
-
-
-
-
-
-
-
-
-2
-2
-
-
--
--
-
-
-
-
-0
-0
-(0)
-(0)
-x
-X
-W
-W
-1
-=
-N
-N
-
-
-
-
-
-
--
--
-0
-1
-(1)
-(1)
-x
-X
-2
-W
-W
-
-
-
-
-
-
-N
-N
+XX(0)(1) $= $ WW $^2_2^0_0$ WW $^2_{21}^0$ xx(0)(1) $= $ 11 $-$ 11 xx(0)(1)
+xx(0)(1) $= $ 12 WW $^N_N^{-}_{-}^0_0$ WW $^N_N^{-}_{-}^0_1$ XX(0)(1)
 3 point DFT / IDFT N=3
-
-
-
-
-
-(0)
-1
-1
-1
-(0)
-X
-x
-
-
-
-
-
-=
-1
-2
-(1)
-1
-(1)
-X
-W
-W
-x
-
-
-
-
-
-3
-3
-
-
-
-
-
-2
-1
-(2)
-1
-(2)
-X
-W
-W
-x
-
-
-
-
-
-3
-3
-
-
-
-
-
-(0)
-1
-1
-1
-(0)
-x
-x
-1
-
-
-
-
-
--
--
-=
-1
-2
-(1)
-1
-(1)
-x
-W
-W
-x
-
-
-
-
-
-3
-3
-3
-
-
-
-
-
--
--
-2
-4
-(2)
-1
-(2)
-x
-W
-W
-x
-
-
-
-
-
-3
-3
-4 point DFT / IDFT
-N=4
-
-
-
-
-
-(0)
-1
-1
-1
-1
-(0)
-x
-x
-
-
-
-
-
--
--
-+
-(1)
-1
-1
-(1)
-x
-j
-j
-x
-
-
-
-
-
-=
-
-
-
-
-
--
--
-(2)
-1
-1
-1
-1
-(2)
-x
-x
-
-
-
-
-
-+
--
--
-(3)
-1
-1
-(3)
-x
-j
-j
-x
-
-
-
-
-
-
-
-
-
-
-(0)
-1
-1
-1
-1
-(0)
-x
-X
-
-
-
-
-
-+
--
--
-(1)
-1
-1
-(1)
-x
-j
-j
-X
-1
-
-
-
-
-
-=
-
-
-
-
-
--
--
-(2)
-1
-1
-1
-1
-(2)
-x
-X
-4
-
-
-
-
-
--
--
-(3)
-1
-1
-(3)
-x
-j
-j
-X
-
-
-
-
-
-=
--
-\to
-If ( )
-(
-)
-circle
-x n
-x
-n
-➢
-(
-) (
-) 
-
-
-
-
-⎯⎯\to
-( )
-( )
-DFT DFT x n
-N
-N
-x n
-
-
-
-
-
-
-(
-)
-4
-
-
-
-
-=
-
-
-( )
-( )
-DFT
-DFT DFT DFT x n
-N
-x n
-
-
-
-
-
-
-
-
-
-
-
-
--
-=
-(
-)
-( )
-X
-K
-X K
-➢
-If
-4
-
-
-1
-= 
-[
-[
-[
-[ ( )]]]]
-[
-( )]
-IDFT IDFT IDFT IDFT x K
-X K
-
-
-
-N
--
-1
-1
-N
-
--
-=
-Kn
-( )
-( )
-X K
-x n W
-➢
-N
-2
-N
-=
-0
-K
-=
--
-If ( )
-(
-)
-x n
-x
-n
-(
-)
-
-
-( )
-( )
-x n
-x n
-2
-=
-=
-[
-( ( ))]
-DFT DFT x n
-N
-
-
-4
-3
-
-
-N
-N
+X(0) 1 1 1 x(0)
+X(1) $= $ 1 W $_3^1$ W $_3^2$ x(1)
+X(2) 1 W $_3^2$ W $_3^1$ x(2)
+x(0) 1 1 1 x(0)
+xx(2)(1) $= $ 13 11 WW $_3^3_{-}^{-}_2^1$ WW $_3^3_{-}^{-}_4^2$ xx(2)(1)
+4 point DFT / IDFT N=4
+x(0) 1 1 1 1 x(0)
+xx(2)(1) $= $ 11 $--$ 1j $-$ 11 $+-$ 1j xx(2)(1)
+x(3) 1 $+ $ j $-$ 1 $- $ j x(3)
+x(0) 1 1 1 1 X(0)
+xx(2)(1) $= $ 14 11 $+-$ 1j $-$ 11 $--$ 1j XX(2)(1)
+x(3) 1 $- $ j $-$ 1 j X(3)
+➢ If x( n) $= $ x($-$ n) $\to$ circle
+$^{DFTDFTx(n)⎯⎯\to}(^N) (^N) ^{x(n)}$
+$^{DFTDFTDFTDFTx(n)=}(^N)^{4x(n)}$
+➢ If X($-$ K) $= $ X ( K)
+IDFT [IDFT [IDFT [IDFT [ x ( K)]]]] $=$ 1N $^4$[X ( K)]
+$^{➢X(K)=}_N^1 $ 2 $_K\sum^N_{=}^{-1}_0^{x(n W)}$ N $^{-Kn}$
+If x( n) $= $ x($-$ n)
+$^{DFT[DFT(x(n))]=}(^N)^{2x}_N^{(n}_4^{)=x}_N^{(n}_3^{)}$
 Properties of DFT:
-+
-⎯\to
-+
-( )
-( )
-( )
-( )
-Ax n
-Bx n
-AX K
-BX
-K
-(1)
-Linearity:
-1
-2
-1
-2
-+
-=
-(
-)
-( )
-x n
-N
-x n
-(2)
-Periodicity:
-+
-=
-(
-)
-( )
-X K
-N
-X K
-⎯\to
-[ ( )]
-[
-( )]
-x n
-X K
-(3)
-Time Reversal:
-N
-N
--
-⎯\to
--
-( (
-))
-(
-(
-))
-x
-n
-X
-K
-N
-N
--
-⎯\to
--
-(
-)
-(
-)
-x N
-n
-X N
-K
-⎯\to
-( )
-( )
-x n
-X K
-(4)
-Circular frequency shift
-
-
-
-2
-( )
-j
-l n
-
-
-⎯\to
--
-
-
-N
-( )
-( (
-))
-e
-x n
-x K
-l
-MODN
-⎯\to
-( )
-( )
-x n
-X K
-Complex conjugate property
-⎯\to
--
-*( )
-*(
-)
-x
-n
-X
-K
-(
-)
-⎯\to
--
-=
--
-2
-*( )
-(
-(
-))
-*(
-)
-x
-n
-X
-K
-X
-N
-K
-MODN
-MODN
-x(n)
-X(K)
-R+E
-R+E
-R+O
-I+O
-I+E
-I+E
-I+O
-R+O
-x(n)
-X(K)
-Real
-C.S
-Image
-CAS
-C.S
-Real
-C.A.S
-Img.
+(1) Linearity: Ax $_1 $( n) $+ $ Bx $_2 $( n)$\leftarrow ⎯\to $ AX $_1 $( K) $+ $ BX $_2$( K)
+(2) Periodicity: x( n $+ $ N) $= $ x( n)
+X (K $+ $ N) $= $ X ( K)
+(3) Time Reversal: [ x ( n)]$_N\leftarrow ⎯\to $ [X ( K)]$_N$
+( x($-$ n))$_N\leftarrow ⎯\to $ (X($-$ K))$_N$
+x (N $- $ n)$\leftarrow ⎯\to $ X (N $- $ K)
+(4) Circular frequency shift x ( n)$\leftarrow ⎯\to$ X ( K)
+j 2 $\pi$ ( l )n
+e $^N $ x( n)$\leftarrow ⎯\to $ ( x( K $- $ l))$_{MODN}$
+Complex conjugate property x ( n)$\leftarrow ⎯\to$ X ( K)
+x*( n)$\leftarrow ⎯\to $ X *($-$ K)
+$($ x*(n )$)_{MODN}\leftarrow ⎯\to $ (X$^2 $($-$ K))$_{MODN}= $ X *(N $- $ K)
+x(n) X(K)
+R+E R+E
+R+O I+O
+I+E I+E
+I+O R+O
+x(n) X(K)
+Real C.S
+Image CAS
+C.S Real
+C.A.S Img.
 Circular convolution
-
-
-=
-1( )
-, , ,
-x n
-a b c d
-Case 1: Column Method
-
-
-=
-2( )
-, , ,
-x n
-p q r s
-
-
-
-=
-=
-( )
-( )*
-( )
-, , ,
-x n
-x n
-x n
-1
-2
-
-
-
-
-a
-d
-c
-b
-p
-
-
-
-
-b
-a
-d
-c
-q
-
-
-
-=
-
-
-
-
-c
-b
-a
-d
-r
-
-
-
-
-d
-c
-b
-a
-s
-
-
-
+Case 1: Column Method x $_1 $(n ) $= $ a b c d, , ,
+x $_2 $(n ) $= $ p q r, , ,s
+x( n ) $= $ x $_1 $(n )*x $_2 $(n ) $= \alpha \beta \gamma \delta$ , , ,
+$\alpha$ a d c b p
+$\beta\gamma= $ bc ba da dc qr
+$\delta$ d c b a s
 Case 2: Row Method
-
-
-a
-b
-c
-d
-
-
-d
-a
-b
-c
-
-
-
-=
-[ , , , ]
-[
-&]
-p q r
-
-
-c
-d
-a
-b
-
-
-b
-c
-d
-a
-
-
-
-⎯⎯\to
-DFT
-( )
-( )
-( )
-( )
-x n
-x n
-X K X
-K
-➢
-1
-2
-1
-2
-
-⎯⎯\to
-DFT
-2
-( )
-( )
-( )
-x n
-x n
-X
-K
+a b c d
+[$\alpha \beta \gamma \delta $ , , , ] $= $[p q r &] dc da ba bc
+b c d a
+➢ x $_1 $( n) $\otimes $ x$_2 $( n)$\leftarrow ⎯⎯\to^{DFT}$ X $_1 $( K )X$_2$( K)
+x ( n) $\otimes $ x ( n)$\leftarrow ⎯⎯\to^{DFT}$ X $^2$( K)
 Multiplication in time domain:
-1
-
-
-⎯⎯\to
-
-DFT
-( ).
-( )
-(
-)
-(
-)
-x n x n
-X K
-X
-K
-1
-2
-1
-2
+x $_1 $( n). x $_2 $( n)$\leftarrow ⎯⎯\to^{DFT}$ N1 X $_1 $(K) $\otimes $ X$_2$(K)
+x $^2 $( n)$\leftarrow ⎯⎯\to^{DFT}$ 1 X ( K) $\otimes$ X ( K)
 N
-1
-
-
-⎯⎯\to
-
-DFT
-2
-( )
-( )
-( )
-x n
-X K
-X K
-N
-Parseval's Theorem
--
--
-1
-1
-1
-N
-N
-
-
-=
-( )
-( )
-( )
-( )
-x n x n
-X K X K
-(1)
-1
-2
-1
-2
-N
-=
-=
-0
-0
-n
-K
--
--
-1
-1
-1
-N
-N
-
-
-=
-*
-*
-( )
-( )
-( )
-( )
-x n x n
-X K X
-K
-(2)
-1
-2
-1
-2
-N
-=
-=
-0
-0
-n
-K
--
--
--
--
-1
-1
-1
-1
-N
-N
-1
-1
-N
-N
-
-
-
-
-2
-=
-=
--
-2
-( )
-(
-)
-x n
-X K
-( )
-( )
-(
-)
-x n
-X K X
-K
-(3)
-N
-N
-=
-=
-=
-=
-0
-0
-n
-K
-0
-0
-n
-K
--
--
-1
-1
-1
-N
-N
-
-
-=
-*
-*
-( )
-( )
-( )
-( )
-x n x n
-X K X
-K
-(4)
-N
-=
-=
-0
-0
-n
-K
+$Parseval's Theorem$
+$^{(1)}\sum^N_{n=}^{-}_0^{1x}$ 1 $^{(n)x}$ 2 $^{(n)=}_N^1_K\sum^N_{=}^{-1}_0^X$ 1 $^{(K)X}$ 2 $^{(K)}$
+$^{(2)}\sum^N_{n=}^{-}_0^{1x}$ 1 $^{(n)x}$ 2 $^{*(n)=}_N^1_K\sum^N_{=}^{-1}_0^X$ 1 $^{(K)X}$ 2 $^{*(K)}$
+$^{(3)}\sum^N_{n=}^{-}_0^{1x2(n)=}_N^1_K\sum^N_{=}^{-1}_0^{X(K)X(-K)}\sum^N_{n=}^{-}_0^{1x(n)2=}_N^1_K\sum^N_{=}^{-1}_0^{X(K)}$
+$^{(4)}\sum^N_{n=}^{-}_0^{1x(n)x*(n)=}_N^1_K\sum^N_{=}^{-1}_0^{X(K)X*(K)}$
 Time Expansion
-
-
-int
-N po
-⎯⎯\to
-. .
-D F T
-( )
-( )
-x n
-X K
-➢
-N point
-
-⎯⎯\to
-n
-
-
+➢ N point x( n )$\leftarrow ⎯⎯\to^{D F T..}$ X ( K) $^{N point}$
+2N point x n $\leftarrow ⎯⎯\to^{D F T..}$ X ( K ), X ( K) $^{2N point}$
 2
-int
-N po
-. .
-D F T
-2N point
-( ),
-( )
-x
-X K X K
-
-
-
-
-2
-
-
-⎯⎯\to
-IDFT
-( )
-( )
-X K
-x n
-➢
-N point:
-
-⎯⎯\to
-1
-K
-
-
-IDFT
-2N point:
-( ), ( )
-X
-x n x n
-
-
-
-
-2
-2
-Discrete Time Fourier Series
-
--
-
-
-2
-1
-N
-
-=
-jn
-( )
-x n
-C e
-K
-
-
-K
-
-
-N
-
-=
-0
-K
-PeriodicN
-
--
-
-
-1
-2
-1
-N
-
--
-=
-jn
-( )
-C
-x n e
-K
-
-
-K
-
-
-N
-N
-=
-0
-n
-(
-)
-X K
-+ =
-=
-C
-C
-C
-K N
-K
-K
-N
-(
-)
-⎯⎯\to
-=
-DFT
-( )
-( )
-N x n
-X K
-N C
-K
-
-
-
-
-C
-K
-
-
-⎯\to
-=
-2
-( ), ( )
-2
+➢ N point: X ( K)$\leftarrow ⎯⎯\to^{IDFT}$ x( n )
+2N point: X K $\leftarrow ⎯⎯\to^{IDFT}$ 1 x( n), x( n)
 2 2
-N
-x n x n
-X
-N
-K
-
-
-
-
-
-
-2
-2
-
-
+Discrete Time Fourier Series
+$^{x(n)=}_K\sum^N_{=}^{-1}_0^C $ K$^{ejn2}_N^{\piK}$
+PeriodicN
+$^C $ K $^{=}_N^1\sum^N_{n=}^{-}_0^{1x(n)e-jn2}_N^{\piK}$
+C $_K= $ X N(K) C $_{K+} _N= $ C $_K$
+N x( n ) $\leftarrow ⎯⎯\to^{DFT}$ X ( K) $= $ N $($ C $_K)$
+2N x( n), x( n) $\leftarrow ⎯\to $ 2X K $= $ 2 2N C $^K$
+2 2
 Drawback of DFT Calculation :
--
-1
-N
-=
-Kn
-(
-)
-( )
-X K
-x n W
-n
-=
-0
-n
-⎯⎯\to
-2
-2
-Complexmultiplication
-4
-Real Multiplication
-N
-N
-N Point DFT
--
-\to
--
-(
-1)Complex
-(4
-2)Real
-N N
-N
-N
-addition
-additions
+N $-$ 1
+$^{X(K)=}\sum^{x(n W)}$ n $^{Kn}$
+n $=$ 0
+N Point DFT N $^2$ Complexmultiplication $⎯⎯\to $ 4N$^2$ Real Multiplication
+N (N $-$ 1)Complex $\to $ N(4N $- $ 2)Real
+addition additions
 DIT algorithm in FFT :
-
-
-=
-( )
-( ), (1), (2), (3)
-x n
-x o x
-x
-x
-4 point DFT :
+4 point DFT : x( n ) $= $ x o( ), x(1), x(2), x(3)
 3
-=
-Kn
-( )
-( )
-X K
-x n W
-➢
-N
-=
-0
-n
+$^{➢X(K)=}\sum^{x(n W)}$ N $^{Kn}$
+n $=$ 0
 3
-
-=
-=
--
-+
--
-1
-n
-(1)
-( )
-[ (0)
-(2)]
-[ (1)
-(3)]
-X
-x n W
-x
-x
-W x
-x
-4
-4
-=
-0
-n
-
-
-x n =
-( )
-0,1,2,3
-
-
-=
-( )
-(0), (1), (2), (3), (4), (5)
-x n
-x
-x
-x
-x
-x
-x
-6 point DFT :
+$^{X(1)=}\sum^{x(n W)}$ 4 $^{n=[x(0)-x(2)]+W}$ 4 $^{1[x(1)-x(3)]}$
+n $=$ 0
+x( n ) $= $ 0,1,2,3
+6 point DFT : x( n ) $= $ x(0), x(1), x(2), x(3), x(4), x(5)
 5
-=
-Kn
-( )
-( )
-X K
-x n W
-6
-=
-0
-n
+$^{X(K)=}\sum^{x(n W)}$ 6 $^{Kn}$
+n $=$ 0
 5
-
-=
-=
--
-+
--
-+
--
-1
-2
-n
-(1)
-( )
-[ (0)
-(3)] ( (1)
-(4))
-( (2)
-(5))
-X
-x n W
-x
-x
-x
-x
-W
-x
-x
-W
-6
-6
-6
-=
-0
-n
+$^{X(1)=}\sum^{x(n W)}$ 6 $^{n=[x(0)-x(3)]+(x(1)-x(4))W}$ 6 $^{1+(x(2)-x(5))W}$ 6 $^2$
+n $=$ 0
 Summary:
--
-Radix 2
-Radix Non
-2
-
-
-Symm
-use formula
-Butlerfly
-togenerateButterfly
+Radix 2 Radix Non $- $ 2
+Symm use formula
+Butlerfly togenerateButterfly
 DIF algorithm
 6 point DIF :
 For Radix N Butterfly for calculation of N point DFT
-N
-log
-- 
-No of stages =
-2
-=
-- 
-/ 2
-N
-No of Butterfly in each stage
-N
-- 
-=
-N
-Total no. of Butterflies
-log
-2
-2
-N
-- 
-=
-N
-Total no of complex multiplication
-log
-2
-2
-=
-- 
-log
-N
-N
-Total number of complex addition
-2
-
+$• $ No of stages = log $_2^N $
+$• $ No of Butterfly in each stage $= $ N / 2
+$• $ Total no. of Butterflies $= $ N2 log $_2^N$
+$• $ Total no of complex multiplication $= $ N2 log $_2^N$
+$• $ Total number of complex addition $= $ N log $_2$ N
+$\rho \rho \rho$
 For more questions, kindly visit the library section: Link for web: https://smart.link/sdfez8ejd80if
 PW Mobile APP: https://smart.link/7wwosivoicgd4
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p074_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p076_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p077_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p077_fig_2.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p077_fig_3.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p078_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p078_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p079_fig_1.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p079_fig_4.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p079_fig_2.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/signals-systems/p079_fig_3.png}\end{center}
 \end{document}

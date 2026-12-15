@@ -9,37 +9,9 @@
 \subsection*{1.1. Introduction}
 1.
 2.
-=
-=
-( )
-( )
-then
-( )
-step Response
-x t
-Au t
-y t
-Similarly if
-=
-=
-( )
-( )
-then
-( )
-unitramp Response
-x t
-r t
-y t
-=
-=
-( )
-( )
-then
-( )
-Ramp Response
-x t
-Ar t
-y t
+Similarly if x( t ) $= $ Au (t ) then y (t ) $= $ step Response
+x( t ) $= $ r (t ) then y (t ) $= $ unitramp Response
+x( t ) $= $ Ar (t ) then y (t ) $=$ Ramp Response
 Linear System:
 Time Invariant:
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p004_fig_1.png}\end{center}
@@ -50,167 +22,36 @@ Time Invariant:
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p004_fig_6.png}\end{center}
 
 \subsection*{1.1.1. Linear Time Invariant System}
-⎯⎯\to
-( )
-unit
-h t
-Impulse Response of L.T.I
-⎯⎯⎯
-\to
--
-
-.
-F T
-( )
-( )
-frequency System
-h t
-H
-⎯⎯⎯\to
--
-.
-F T
-( )
-( )
-Transferfunction of LTI Convolution
-h t
-H S
-=
-( )
-( )* ( )
-Y t
-X t
-h t
+h t( ) $⎯⎯\to$ unit Impulse Response of L.T.I
+h (t ) $⎯⎯⎯^{F.T}\to $ H($\omega $ ) $- $ frequency System
+h (t ) $⎯⎯⎯\to^{F.T}$ H ( S) $-$ Transferfunction of LTI Convolution
+Y (t ) $= $ X (t )* h( t )
 Y (S) = X(S) H (S)
 Standard LTI system
-1/
-.
-( )
-( )
-RC
-LT of y t
-Y S
-=
-=
-=
-( )
-H S
-+
-1/
-.
-( )
-( )
-S
-RC
-LT of x t
-X S
+H ( S) $= $ S1/$+$ 1/RCRC $= $ LTLT.. ofof yx t ( )( )t $= $ YX (( S S))
 Case 1: T.F to differential equation
-( )
-1/
-Y S
-RC
-=
-=
-( )
-H S
-+
-( )
-1/
-X S
-S
-RC
-( )
-1
-1
-dy t
-+
-=
-( )
-( )
-y t
-x t
-dt
-RC
-RC
+H ( S) $= $ YX (( S S)) $= $ S1/$+$ 1/RCRC
+dy (t ) $+ $ 1 y (t ) $= $ 1 x (t )
+dt RC RC
 Case 2: Differential eq. to T.F
-( )
-1
-1
-dy t
-+
-=
-( )
-( )
-y t
-x t
-dt
-RC
-RC
-
-(0)
-(1/
-) ( )
-y
-RC
-S
-=
-+
-( )
-y s
-1
-+
-1/
-S
-RC
-+
-s
-RC
-Case A Initial condition = 0
-(a)
-T.F can be calculated
-=
-( )
-( ).
-( )
-Y S
-X S H S
-(b)
-output can be calculated by using T.F
-
-0
-Case B Initial condition to
-
-( )
-( )
-( )
-Y S
-X S H S
+dy (t ) $+ $ 1 y (t ) $= $ 1 x (t )
+dt RC RC
+y ( s) $= $ s $+$ y(0)RC1 $+ $(1/S RC $+$ 1/) $\times$ RC( S)
+Case A Initial condition = 0 (a) T.F can be calculated
+Y ( S) $= $ X ( S ).H ( S) (b) output can be calculated by using T.F
+Case B Initial condition to $\neq$ 0
+Y ( S) $\neq$ X ( S )H ( S)
 (a) T.F can be calculated by putting initial condition = 0
 (b) Output can not be calculated .
-➢
-Regenerate initial condition to calculate output
+➢ Regenerate initial condition to calculate output
 Block Diagram Representation
-➢
-Used to represent a system .
-➢
-T.F can be calculated by forcing I.C = 0
-⎯⎯\to
-( )
-( ) input
-r t
-R S
-⎯⎯\to
-( )
-( ) output
-c t
-c S
-⎯⎯\to
-( )
-( )Transfetfunction
-g t
-C S
+➢ Used to represent a system .
+➢ T.F can be calculated by forcing I.C = 0
+r (t ) $⎯⎯\to$ R ( S) input
+c (t ) $⎯⎯\to$ c ( S) output
+g (t ) $⎯⎯\to$ C ( S)Transfetfunction
 Important Concepts
-(1) Summer - It should have 2 or more then 2 inputs.
+$(1) Summer -$ It should have 2 or more then 2 inputs.
 Symbol
 (2) Take of points - single input and Multi output
 Used for input distributions
@@ -228,12 +69,8 @@ Gain Connected in Parallel
 (2) Summing block should be common.
 (3) Input should be common.
 Gain Connected in Cascade
-C
-R =
-G G
-1
-2
-Feedback -
+CR $= $ G G $_{12}$
+$Feedback -$
 Negative Feedback
 Problem solving Techniques -
 (1) Try to eliminate common node by using parallel paths .
@@ -247,269 +84,75 @@ Problem solving Techniques -
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p006_fig_5.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p006_fig_6.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p007_fig_3.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p007_fig_4.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p007_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p007_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p008_fig_1.png}\end{center}
 
 \subsection*{1.2. MIMO}
 (1) T.F can not be calculated
-( )
-C S
-1
-(2)
-Ratio parameter
-( ) R
-R S
-=
-( ) 0
-S
-1
-=
-2
-( ) 0
-R
-S
-3
-( )
-C S
-2
-(3)
-Ratio parameter
-( ) R S
-R S
-=
-( ) 0
-3
-=
-1
-( ) 0
-R
-S
-2
+(2) C1 ( S) Ratio parameter
+R $_1 $( S) R $_2$( S) $=$ 0
+R $_3$( S) $= $ 0
+(3) C2 ( S) Ratio parameter
+R $_3 $( S) R $_1 $( S) $=$ 0
+R $_2$( S) $= $ 0
 (iii) Output can be calculated by super position .
-( )
-( )
-( )
-C S
-C S
-C S
-=
-=
-( )
-?
-( )
-C S
-H S
-1
-1
-1
-1
-3
-( )
-( )
-( )
-R S
-R S
-R S
-=
-=
-=
-0
-0
-R
-R
-0
-R
-1
-2
-3
-2
-1
-1
-=
-=
-=
-0
-0
-R
-R
-0
-R
-3
-3
-2
-
-
-=
-=
-( )
-( )
-H S
-H
-S
-1
-2
-=
-+
-+
-( )
-( )
-( )
-( )
-( )
-( )
-( )
-C S
-R S H S
-R S H S
-R S H S
-1
-1
-1
-2
-2
-3
-3
+C $_1 $( S) $= $? CR $_1^1 $(( SS)) $_{R2=0}$ CR $_2^1 $(( S S)) $_{R1=0}$ CR $_3^1 $(( SS)) $_{R1=0}= $ H $_3$( S)
+R $_3=$ 0 R $_3=$ 0 R $_2=$ 0
+$= $ H $_1 $( S) $= $ H $_2$( S)
+C $_1 $( S) $= $ R $_1 $( S )H $_1 $( S) $+ $ R $_2 $( S )H $_2 $( S) $+ $ R $_3 $( S )H $_3$( S)
 Signal flow Graph - Alternative Representation of a system .
 (1) Gain Block Representation
 (2) Summer Block - Represented by node , after Making it neutral.
-= -
--
-=
-=
-N
-X
-X
-1Y
-N
-2Y
-N
-1
-2
-(3) Take off - Represented by a node.
+N $= -$ X $_1- $ X $_2$ Y $_1= $ N Y $_2= $ N
+$(3) Take off -$ Represented by a node.
 Note : If take off point comes other summer both of them represented by same node, but if it comes before summer then two
 nodes .
 Input Node - Only outgoing branches
 Initial Node - may have incoming and outgoing branches
 1.
-=
-R
-X
-R: input node
-C
-R =
-(
-. )
-G M G
-R: Initial Node
+R: input node R $= $ X
+CR $= $ G (M G. ) R: Initial Node
 X: Input Node
 2.
-C
-R \to MG not allowed R=HR+X
+CR $\to$ MG not allowed R=HR+X
 R: initial node
-C
-\to
-MG allowed
-X: input node
-X
-R
-\to
-MG allowed
-X
-Output node - Having only incoming branches, when this condition not present then forward drugging Fill above condition.
+CX $\to$ MG allowed X: input node
+XR $\to$ MG allowed
+Output node $-$ Having only incoming branches, when this condition not present then forward drugging Fill above condition.
 Forward Path - Path connecting input to output.
 Direction from input to output.
 Any node should not traversed twice.
 Not in loop from.
-Loop - A path which originate and terminate at same node
-Macon Gain formula - used to calculate for
+Loop $- A path which originate and terminate at same node$
+Macon Gain formula $- used to calculate for$
 Limitations
-(1) Output Node
-(2) Intermidiate Node
-Input Node
-Input Node
+(1) Output Node (2) Intermidiate Node
+Input Node Input Node
 n
-
-
-p
-k
-k
-Y
-=
-=
-1
-k
-
-X
+$_{YX=}\sum_{k=1}^p_{\Delta}$ k $^{\Delta}$ k
 n = no of forward path from X to Y
- = 1-(sum of all loop gains ) + (sum of product of two non touching loop gain) (sum of product of 3 non touching loop
+$\Delta$ = 1-(sum of all loop gains ) + (sum of product of two non touching loop gain) (sum of product of 3 non touching loop
 gains)
-
-= It is dependent on forward path
-K
-
-= 1- [sum of all loop gains not touching
-th
-K forward path ] + (sum of product of 2 non touching loop gains not
-K
-th
-touching
-K Forword path) + --------------
+$\Delta_K=$ It is dependent on forward path
+$\Delta_K=$ 1- [sum of all loop gains not touching K $^{th}$ forward path ] + (sum of product of 2 non touching loop gains not
+touching K $^{th}$ Forword path) + --------------
 Steps :
-C
-R ⎯⎯\to
-.
-M G
-(1)
-Applicable
-(2)
-Calculate total no of forward paths
-Calculate  and k
-(3) Calculate all types of loops .
-(4)
+(1) CR $⎯⎯\to$ M G. Applicable (2) Calculate total no of forward paths
+(3) Calculate all types of loops . (4) Calculate $\Delta $ and $\Delta$ k
 Note :
 (1) Self loop at initial (first ) node of unity /non unity can always be ignored .
-(2) Self loop at intermediate nodes having unity gain -
-(i) Result in inconsistent nodal equation C
-R \to ,
-(ii) To obtain finite C
-R such loops can be ignored .
+$(2) Self loop at intermediate nodes having unity gain -$
+(i) Result in inconsistent nodal equation CR $\to \infty$ ,
+(ii) To obtain finite CR such loops can be ignored .
 (3) MGF can not be applied between two intermediate node.
-
-
-y
-5
-
-
-y
-R
-5
-=
-=
-⎯⎯\to
-?
-
-
-calculate by MGF
-/
-y
-y
-R
-
-
-2
-2
-
-
-
-
+y $_5$
+yy $^5_2= $? $= $ y $_2$ R/R $⎯⎯\to$ calculate by MGF
 Mapping of Block diagram to SFG
-Summer ⎯⎯\to Node
-Take off ⎯⎯\to Node
-⎯⎯\to Line
-Gain
-
+Summer $⎯⎯\to$ Node
+Take off $⎯⎯\to$ Node
+Gain $⎯⎯\to$ Line
+$\rho \rho \rho$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p008_fig_4.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p008_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p008_fig_3.png}\end{center}
@@ -520,2403 +163,281 @@ Gain
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p010_fig_1.png}\end{center}
 
 \subsection*{2.1. Introduction}
-+
-S
-( )
-N S
-e
-( )
-1
-N S
-S
-=
-=
-=
-=
-( )
-T S
-( )
-T S
-+
-+
-( )
-(
-1)
-D S
-S
-( )
-2
-D S
-S
--
-+
-(
-)(
-)
-k S
-z
-S
-z
-=
-\to
-Pole - Zero format
-Root locus Nyquist
-1
-2
--
-+
-N
-(
-)(
-)
-S
-S
-p
-S
-p
-1
-2
-+
-+
-(1
-)(1
-)
-K
-ST
-ST
-=
-\to
-Time constant from
-Bode , Nyquist
-( )
-T S
-1
-2
-+
-+
-N
-(1
-)(1
-)
-S
-ST
-ST
-a
-b
-( )
-C S
-=
-Open loop Transfer function
-( )
-T S
-( )
-R S
-( )
-C S
-G
-=
-= +
-C.L.T.F =
-( )
-T S
-( )
-1
-R S
-GH
+T ( S) $= $ ND ( ( S S)) $= $ SS $++$ 12 T ( S) $= $ ND ( ( S S)) $= $(Se $+^S$ 1)
+$Pole - Zero format= $ Sk $_N $((SS $--$ zp $^1_1$)()(SS $++$ z $^2$ p)$_2 $) $\to$ Root locus Nyquist
+Time constant from T ( S) $= $ SK $_N$(1(1 $++$ STST $^1_a$)(1)(1 $++$ STST $^2_b$)) $\to$ Bode , Nyquist
+Open loop Transfer function T ( S) $= $ C ( S)
+R ( S)
+C.L.T.F = T ( S) $= $ CR ( ( S S)) $= $ 1 $+$ GGH
 C.L.S May hare C.L.T.F or O.L.T.F
-Y
-=
-=
-O.L.T.F of C.L.S
-GH
+O.L.T.F of C.L.S $= $ Y $= $ GH
 X
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p011_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p011_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p011_fig_3.png}\end{center}
 
 \subsection*{2.1. Degree of T.F}
- Highest order of D(S) after pole zero cancellation.
-+
-(
-1)
-S
-=
-, degree = 8
-( )
-T S
-+
-+
-+
-4
-3
-(
-2)(
-1)(
-3)
-S
-S
-S
-S
+$\Rightarrow$ Highest order of D(S) after pole zero cancellation.
+T ( S) $= $ S4(S $+ $ 2)((SS $++$ 1)1)(S $+ $ 3)3 , degree = 8
 Type of a system
 (1) Defined for C.L.S only .
 (2) To calculate Type of C.L.S , O.L.T.F or G(S) H(S) of C.L.S is used.
-(3) Pole at origin in O.LT.F of C.L.S - Type
+$(3) Pole at origin in O.LT.F of C.L.S - Type$
 First order system (O.L.S)
-( )
-1
-C S
-=
-( )
-R S
-ST
-A
-A
-
-=
-=
-=
-( )
-( ),
-( )
-,
-( )
-( )
-r t
-A
-t
-C S
-c t
-u t
-If
-TS
-T
--
-St
-Ae
-A
-0
-=
--
-=
-=
-=
--
-
-( )
-(
-)
-( )
-( )
-(
-)
-r t
-A
-t
-t
-C S
-c t
-u t
-t
-o
-o
-TS
-T
--
-St
-e
-o
--
-=
-=
-If system delayed by to (
-)
-( )
-h t
-t
-H S
-o
-TS
-A
--
-st
-Ae
-o
-=
--
-=
-( )
-(
-)
-C t
-u t
-t
-( )
-,
-C S
-o
-T
-TS
+C ( S) $= $ 1
+R( S) ST
+If r (t ) $= $ A $\delta$ (t ), C ( S) $= $ TSA, c (t ) $= $ TAu (t )
+r (t ) $= $ A $\delta$ (t $- $ t $_o$) C ( S) $= $ AeTS $^{-St0}=$ c (t ) $= $ TAu (t $- $ t $_o$)
+If system delayed by to h (t $- $ t $_o$) $= $ H ( S) $= $ eTS $^{-Sto}$
+C ( S) $= $ AeTS $^{-sto}$, C (t ) $= $ TAu (t $- $ t $_o$)
 First order Close Loop System
-( )
-/
-C S
-K T
-=
-=
-( )
-T S
-+
-( )
-1/
-R S
-S
-T
-=
-0
-s
-⎯⎯⎯\to
-(d.c gain)
-K
-I/P
-C(S)
-C(t)
-/
-AK T
-AK
-
-=
--
-=
-=
-/
-t T
-( )
-( )
-r t
-A
-t
-( )
-C S
-( )
-( )
-C t
-e
-u t
-+
-1/
-S
-T
-T
-
-
-t
-
-
-1
-1
--
-=
-=
--
-=
--
-( )
-( )
-r t
-AU t
-( )
-1
-( )
-C t
-A
-e
-u t
-( )
-C S
-AK S
-
-
-T
-
-
-+
-
-
-1
-s
-
-
-= AK
-( )
-dc t
-1.
-Initial slope at t = 0 can be calculate from graph and can be equated to
-T
-dt
-=
-0
-t
-2.
-Net input at summer = output approaches or settled .
-Transient and Steady state Response -
--
--
-=
--
-= -
-/
-/
-t T
-t T
-( )
-(1
-) ( )
-1
-C t
-e
-u t
-e
-C t = \to
-1( )
-1
-Steady state Response (constant)
-e-
-= -
-\to
-/
-t T
-2( )
-Transient Response [exponential]
-C t
-=
-=
-( )
-1,
-( )
-0
-Lim c t
-Lim c t
-1
-2
-\to 
-\to 
-t
-t
+T ( S) $= $ CR ( ( S S)) $= $ SK $+ $ 1//TT $_{⎯⎯⎯\tos=0K(d.c gain)}$
+I/P C(S) C(t)
+r (t ) $= $ A $\delta$ (t ) C ( S) $= $ SAK $+$ 1/ /TT C (t ) $= $ AKT e $^{-t/T}$ u (t )
+r (t ) $= $ AU (t ) C ( S) $= $ AK S1 $- $ s1 $+$ 1 C (t ) $= $ A 1 $- $ e $^{-Tt}$ u (t )
+1. Initial slope at t = 0 can be calculate from graph and can be equated to dcdt( t ) $_{t=0}$= AKT
+2. Net input at summer = output approaches or settled .
+$Transient and Steady state Response -$
+C (t ) $= $(1 $- $ e $^{-t/T}$)u (t ) $= $ 1 $- $ e $^{-t/T}$
+C $_1 $(t ) $= $ 1 $\to$ Steady state Response (constant)
+C $_2 $(t ) $= -$ e $^{-t/T}\to$ Transient Response [exponential]
+Lim c $_1 $(t ) $=$ 1, Lim c $_2 $(t ) $= $ 0
+t $\to \infty $ t $\to \infty$
 Transient Response
 It is part of total step Response which tend to 0, When large time frame is Considered 0.
-Tends to 0 as t \to 
-- 
-
-=
-- 
-0,
-/
-0
-IC
-i
-p
-To calculate transient response from D.E
-- 
-Zero input response
+$• $ Tends to 0 as t $\to\infty$
+$• $ To calculate transient response from D.E IC $\neq $ 0, i /p $= $ 0
+$• $ Zero input response
 Steady State Response
 Part of total step response which remains after transient dies out .
-
-- 
-0
-To calculate the steady state response from D.E = I.C = 0 and input
-- 
-zero state response
-=
-+
-( )
-( )
-( )
-c t
-c t
-c
-t
-tr
-ss
-=
-( )
-( )
-Lim c t
-c
-t
-ss
-\to 
-t
+$• $ To calculate the steady state response from D.E = I.C = 0 and input $\neq$ 0
+$• $ zero state response
+c (t ) $= $ c $_{tr} $(t ) $+ $ c $_{ss}$(t )
+Lim c (t ) $= $ c $_{ss}$(t )
+t $\to \infty$
 Setting Time
-st = Time required to settle in a predefined "Error Band".
-(1)
-(2) Error Band =m% of input + d.c gain
-st = f (error band)
-(3)
-st  as error band 
-(4)
-st \to  for 0% error band.
-(5)
+(1) t $_s= Time required to settle in a predefined "Error Band".$
+(2) Error Band $=\pm$ m% of input + d.c gain
+(3) t $_s$ = f (error band)
+(4) t $_s $ as error band
+(5) t $_s\to \infty$ for 0% error band.
 Error Signal
-=
--
-( )
-( )
-( )
-e t
-Kr t
-c t
-=
--
-( )
-( )
-( )
-e t
-r t
-c t
-1
-e t =Error signal (unity f/b)
-( )
--
-=
-/
-t T
-( )
-( )
-e t
-Ake
-u t
-=
-( )
-0
-Lime t
-- 
-Steady state error = final value of error signal =
-\to 
-t
-1
-- 
-Time constant =
+e( t ) $= $ Kr (t ) $- $ c (t )
+e( t ) $= $ r $_1 $(t ) $- $ c (t )
+e( t ) $= $ Error signal (unity f/b)
+e (t ) $= $ Ake $^{-t/T}$ u (t )
+$• $ Steady state error = final value of error signal = tLime $\to \infty$ ( t ) $= $ 0
+$• $ Time constant = 1
 Real part of dominant pole
-1 sec
-T =
-2
-1
-1
-- 
-=
-=
-3 dB band width of RC circuit
-rad/sec
-Time constant
-RC
-/
-K T
-=
-⎯⎯\to
-( )
-T s
-1
-+
-S
-T
+T $= $ 1 sec2
+$• $ 3 dB band width of RC circuit $= $ 1 rad/sec $= $ 1
+RC Time constant
+T ( s) $= $ SK $+ $/TT1 $⎯⎯\to$
 Time constant =T
-=
-3dB BW 1/
-rad/sec
-T
+3dB BW $= $ 1/T rad/sec
 Rise Time
 Time taken by step response of first order CLS to reach from 10% to 90% of its final value.
-=
-4
-2%
-st
-T
-error band
-=
-2.2
-rt
-T
-=
-0.693
-dt
-T
+t $_s= $ 4T 2% error band
+t $_r= $ 2.2T
+t $_d= $ 0.693T
 Second order system :
-- 
-For first order system = one parameter = Time constant
-For 2nd order \to
-
-- 
-:damping ratio
- : undamp natural frequency
-n
-n =
-
--
-=
-
-
-2
-damping tactor
-Damped Natural frequency.
-1
-n
-
-d
+$• $ For first order system = one parameter = Time constant
+$• $ For 2 $^{nd}$ order $\to\xi$ :damping ratio
+$\omega_n$ : undamp natural frequency
+$\xi \omega_n =$ damping tactor $\omega_n $ 1$-\xi^2=$ Damped Natural frequency.
+$\omega_d $
 2nd order O.L.S :
-
-2
-( )
-C S
-
-
-
--
-
-
-0
-=
-n
-n
-+
-
-( )
-(
-2
-)
-R S
-S S
-n
+CR ( ( SS)) $= $ S (S $+\omega $ 2$^{n2}\xi \omega_n $) 0 $\omega $ n $\infty-\infty\xi\infty$
 2nd Order C.L.S
-
-2
-( )
-C S
-=
-=
-\to
-n
-0
-1
-d.c gain
-S
-(1)
-+
-+
-
-
-2
-2
-( )
-2
-R S
-S
-s
-n
-n
-
-2
-K
-( )
-C S
-=
-n
-+
-+
-
-
-2
-2
-( )
-2
-R S
-S
-s
-(2)
-n
-n
+(1) CR ( ( SS)) $= $ S2 $+ $ 2 $\xi \omega\omega^{n2}_n$ s $+\omega_n $ 2 S $= $ 0 $\to$ 1 d.c gain
+(2) CR (( SS)) $= $ S2 $+ $ 2K $\xi \omega\omega_n^{n2}$ s $+\omega_n$ 2
 d.c gain=0
-
-2
-K
-( )
-C S
-=
-n
-+
-+
-
-
-2
-2
-( )
-2
-R S
-S
-S
-K
-(3)
-n
-n
+(3) CR (( SS)) $= $ S2 $+ $ 2 $\xi \omega$ K $\omega_n$ S $^{n2}+ $ K $\omega_n$ 2
 d.c gain = 1
-
-2
-'
-=
-
-
-=
-'n
-k
-n
-( )
-T S
-n
-+
-+
-
-
-2
-2
-2 '
-'
-'
-S
-S
-n
-n
-= 
-
-'
+T ( S) $= $ S2 $+ $ 2 $\xi \omega\omega$ ' '$^{2n}$'$_n $ S $+\omega $ '2$_n\omega $ 'n $= $ k $\omega$ n
+$\xi $ ' $= \xi$
 K
 Non Standard second order s/s
-+
-
-2
-(
-2)
-S
-( )
-C S
-=
-=
-Non Standard T.F
-n
-( )
-T S
-+
-+
-
-
-2
-2
-( )
-2
-R S
-S
-S
-n
-n
-OLTF
-= +
-For std. 2nd order C.L.T.F 
-. . .
-C LT F
-1
-OLTF
+T ( S) $= $ CR ( ( SS)) $= $ S $_2+$(S2 $\xi \omega+ $ 2)$_n $ S$\omega+^{n2}\omega_{n2}$ Non Standard T.F
+For std. 2 $^{nd}$ order C.L.T.F $\Rightarrow $ C LT F. . . $= $ 1 $+$ OLTFOLTF
 Important Points :
-, dimensionless, represent decay of oscillation in output response .
-(1) Damping ratio ( )
-n \to
-
-(2) Undamped natural frequency (
-)
-rad/sec,
-frequency of oscillation of output response, in absence of damping force,
-n 
-
-0
-.
-=
--
-
-
-
-2
-1
-rad/sec
-(3) Damped natural frequency
-frequency of output response oscillation, when Damping force is
-d
-n
-d 
-
-0
-present,
-.
-
-
-
-Case 1: 0
-1 (under damp) ( )
-c t
+(1) Damping ratio ($\xi$ ), dimensionless, represent decay of oscillation in output response .
+(2) Undamped natural frequency ($\omega_n $) $\to$ rad/sec, frequency of oscillation of output response, in absence of damping force,
+$\omega_n $ 0.
+(3) Damped natural frequency $\omega_d=\omega_n $ 1$-\xi^2$ rad/sec frequency of output response oscillation, when Damping force is
+present, $\omega_d $ 0.
+Case 1: 0 $\xi$ 1 (under damp) c( t )
 (1)
 (2)
 (3)
-=
-0 (undamp)
-Case 2 :
+Case 2 : $\xi = $ 0 (undamp)
 (1)
 (2)
 (3)
-= critical damp system
-1
-Case 3 :
-
-
-
-Case 4 : 1
-0
-overdamp
-- 
-Output response does not oscillate and approaches constant parameter of input not in shortest possible time.
-
--
-
-1
-0
-Case 5 :
-= -
-1
-Case 6 :
-
-
--
--
--
-1,
-1
-Case 7 :
+Case 3 : $\xi = $ 1 critical damp system
+Case 4 : 1 $\xi$ 0 overdamp
+$• $ Output response does not oscillate and approaches constant parameter of input not in shortest possible time.
+Case 5 : $-$ 1 $\xi$ 0
+Case 6 : $\xi = -$ 1
+Case 7 : $\xi-$ 1, $-\infty\xi-$ 1
 Under Damped System
-
-2
-( )
-( )
-G s
-N s
-
-
-=
-=
-=
-
-➢
-n
-0
-1
-( )
-T S
-+
-+
-+
-
-
-2
-2
-2
-2
-1
-( )
-( )
-( )
-S
-S
-G s H s
-D s
-n
-n
-=
-+
-=
-1
-( )
-( )
-0
-G S H S
-➢ Characteristic equation
-+
-+
-=
-
-
-2
-2
-2
-0
-S
-S
-n
-n
-= -
-
--= -
-
--
-
-
-
-
-
-
-2
-2
-1
-1
-S
-j
-➢ Poles
-n
-n
-n
-n
+➢ 0 $\xi $ 1 T ( S) $= $ S2 $+ $ 2 $\xi \omega\omega^{n2}_n$ 2S $+\omega_n $ 2 $= $ 1 $+ $ GG( s( s )H) ( s) $= $ ND ( ( s s))
+➢ Characteristic equation $= $ 1 $+ $ G( S )H ( S) $= $ 0
+S $^2+ $ 2 $\xi \omega_n$ S $+\omega_n^2= $ 0
+➢ Poles S $= -\xi \omega_n\pm\omega_n\xi^2-= -$ 1 $\xi \omega_n\pm $ j$\omega_n $ 1$-\xi^2$
 ➢ Complex poles, left half of S-plane.
-1
-=
-= 
-➢ Time constant
-T
-n
-=
-4
-2%
-st
-T
-➢
-Error Band
-=
-3
-5%
-T
-Error Band
-➢ cos
-
-=
-
-➢ Locus of poles = semi circle of radius
-n
+➢ Time constant $= $ T $= \xi \omega $ 1$_n$
+➢ t $_s= $ 4T 2% Error Band
+$= $ 3T 5% Error Band
+➢ cos $\phi=\xi$
+➢ Locus of poles = semi circle of radius $\omega_n $
 ➢ Always stable.
 Undamp System :
-=
-0
-➢
-= +
-=
-+
-=
-
-2
-2
-( )
-1
-( )
-( )
-0
-D s
-G S H S
-S
-➢
-n
-= 
-(purely imaginary)
-S
-j
-➢
-Poles ,
-n
-➢
-T =
-st = 
-➢
-➢
-marginally stable (Non repeated poles on imaginary axis)
-
-Locus \to circle of radius
-➢
-n
+➢ $\xi = $ 0
+➢ D ( s) $= $ 1 $+ $ G ( S )H ( S) $= $ S $^2+\omega_n^2= $ 0
+➢ Poles , S $= \pm \omega $ j $_n$(purely imaginary)
+➢ T $=\infty$
+➢ t $_s= \infty$
+➢ marginally stable (Non repeated poles on imaginary axis)
+➢ Locus $\to $ circle of radius $\omega_n $
 Critical Damp System :
-=
-1
-➢
-=
-+
-+
-=
-+
-=
-
-
-
-2
-2
-2
-( )
-2
-0
-(
-)
-0
-D S
-S
-S
-S
-➢
-n
-n
-n
-S = -
--
-
-
-,
-➢
-Poles
-n
-n
-1
-T = 
-➢
-n
-=
-6
-for 2%
-st
-T
-➢
-➢
-Always Stable
-
-➢
-Poles lies on circle of radius
-n
+➢ $\xi = $ 1
+➢ D ( S) $= $ S $^2+ $ 2 $\omega_n$ S $+\omega_n^2= $ 0 (S $+\omega_n $)$^2= $ 0
+➢ Poles S $= -\omega_n $, $-\omega_n $
+➢ T $= \omega $ 1$_n$
+➢ t $_s= $ 6T for 2%
+➢ Always Stable
+➢ Poles lies on circle of radius $\omega_n $
 Over damp System :
-1 
-
-
-➢
-=
-+
-+
-=
-=
-+
-+
-
-
-
-
-2
-2
-( )
-2
-0
-(
-)(
-)
-D S
-S
-S
-S
-S
-➢
-n
-n
--
-
--
-
-
-
-2
-1
-➢
-Poles =
-real poles
-n
-n
-1
-=
-T
-➢
-
-=
-4
-2%
-st
-T
+➢ 1 $\xi\infty$
+➢ D ( S) $= $ S $^2+ $ 2 $\xi \omega_n$ S $+\omega_n^2= $ 0 $= $(S $+\alpha $ )(S $+\beta$ )
+➢ Poles = $-\xi \omega_n\pm\omega_n\xi^2-$ 1 real poles
+➢ T $=\alpha$ 1
+t $_s= $ 4T 2%
 Step Response of under damp system
-=
-( )
-( )
-r t
-Au t
-➢
-Error signal E(S) = R(S) - C(S)
-
-
--
-
-nt
-
-
-
-e
-2
-A
-=
--
-+
-\to
-
-
-=
-( )
-1
-sin(
-( )
-C t
-A
-t
-u t
-➢
-
-
-n
-( )
-C S
-d
-+
-+
-
-
-2
-2
-(
-2
-)
-S S
-S
--
-
-2
-1
-
-
-
-
-n
-n
-=
--
-
-
-
-2
-1
-d
-n
--
-
-2
-1
-=
-=
-
-
-
-cos
-,
-tan
-
-
-
--
-
-nt
-e
-=
-+
-
-
-
-
-( )
-sin(
-)
-( )
-e t
-A
-t
-u t
-➢
-d
-
-
--
-
-2
-1
-
-
--
-= 
-
-n
-=
-kt [Time Constant When
-t
-( )
-C t
-A
-(1)
-]
-
-d
--
-= 
-
-= 
-=
-1,
-n
-t
-t
-(2)
-Rise time
-1
-
-
-d
-d
--
-= 
-
-2
-=
-2
-n
-t
-Time instant of A
-2
-
-d
- 2nd order rise time  Time taken to reach from 0 to 100% of final value.
-
-=
-3.14
--
--
-
-
-1
-cos
-=
-t
-
-=
-r
-radians
--
-
-
-2
-1
-n
+r (t ) $= $ Au (t )
+➢ Error signal E(S) = R(S) - C(S)
+➢ C ( S) $= $ S (S $_2+ $ 2A $\xi \omega\omega^{n2}_n$ S $+\omega_{n2}$) C (t ) $= $ A 1 $- $ e1 $^{-}-^{\xi \omega}\xi^{nt}_2$ sin($\omega $ dt $+\theta\to$ u (t )
+$\omega_d=\omega_n $ 1$-\xi^2 $
+cos $\theta=\xi$ , tan $\phi= $ 1 $\xi-\xi^2$
+➢ e t( ) $= $ A e1 $^{-}-^{\xi \omega}\xi^{nt}_2$ sin($\omega_d $ t $+\theta$ ) u (t )
+(1) t $_k $[Time Constant When C (t ) $= $ A] t $= $ n $\pi\omega-_d\phi$
+(2) n $=$ 1, t $_1=\pi\omega-_d\phi$ Rise time $\Delta =$ t $\omega\pi_d$
+n $= $ 2 t $_2= $ 2 $\pi\epsilon_d-\phi$ Time instant of A
+$\Rightarrow $ 2$^{nd}$ order rise time $\Rightarrow$ Time taken to reach from 0 to 100% of final value.
+t $_r=\pi\omega_n- $ cos1 $-^{-}\xi^1\xi_2\phi\pi==$ radians3.14
 (ii) Peak Overshoot and Peak undershot time :
-
-n
-=
-=
-1,2,3
-t
-n
-Peak Time
-
-d
-
-=
-=
-\to
-(1)
-First peak overshoot time
-t
-t
-1
-(1)
-po
-
-d
-
-2
-=
-=
-\to
-(2)
-first peak undershoot time
-t
-t
-2
-(1)
-pu
-
-d
-
-3
-=
-=
-\to
-2nd peak overshoot time
-(3)
-t
-t
-3
-(2)
-po
-
-d
-(
-)
--
-
-2
-1
-K
-=
-t
-(4)
-, K = 1,2
-(
-)
-po K
-
-d
-Kth peak overshoot time
-
-2
-K
-= 
-t
-(5)
-K = 1, 2
-(
-)
-pu K
-d
-Kth peak undershoot time
-( )
-dc t
-=
-0,
-(6) At peak overshoot time
-same for peak undershoot also
-dt
-(7) At 1st peak overshoot time value, output is maximum (
-)
-=
-=
-[ ( )]
-c t
-t
-c t
-(1)
-max
-po
-\to
-
-.
-.
-is 2 /
-po pu
-d
-(8) Time gap b/w two successive
-
-2
-=
-= 
-(9) First peak undershoot time = time period of damped oscillation
-t
-T
-(1)
-pu
-D
-d
-=
-=
-( )
-( )
-C t
-C t
-A
-(10)
-=
-SS
-t
-
-
--
--
-(2
-1)
-K
-(
-)
-
-
-2
--
-
-=
-+
-=
-1
-1
-1,2
-C t
-A
-e
-K
-(11) Output maxima
-(
-)
-po K
-
-
-
-
-
-
--
-(2 )
-K
-(
-)
-
-
-
-=
--
-=
-1
-1,2
-C t
-A
-e
-K
-(12) Output Minima
-
-
-(
-)
-pu K
--
-2
-1
-
-
-
-
-2
--
--
-1
-
-=
-=
-+
-( )
-( )
-( )
-1
-C t
-C t
-C t
-A
-e
-(1) Maxima of
-
-
-max
-max
-
-
-
--
-(2
-1)
-K
--
-(
-)
-2
--
-
--
-=
-1
-( )
-C t
-C t
-Ae
-(2) Peak overshoot = height of overshoot
-(
-)
-po K
-SS
-2
--
--
-1
-=
--
-=
-(3) Max. peak overshoot
-( )
-( ) SS
-C t
-C t
-Ae
-max
--
-( )
-( )
-C t
-C t
-2
--
--
-1
-=
-
-=
-
-max
-ss
-%
-100%
-100%
-M
-e
-(4) Max. peak percentage overshoot -
-po
-( )
-C t
-ss
+Peak Time t $= \omega $ n$\pi_d $ n $=$ 1,2,3
+(1) t $_1= \omega\pi_d= $ t $_{po(1)}\to$ First peak overshoot time
+(2) t $_2= \omega$ 2 $\pi_d= $ t $_{pu(1)}\to$ first peak undershoot time
+(3) t $_3= \omega$ 3 $\pi_d= $ t $_{po(2)}\to$ 2 $^{nd}$ peak overshoot time
+(4) t $_{po(K)}= ($ 2K $\omega-_d$ 1 $)\pi$ , K = 1,2
+K $^{th}$ peak overshoot time
+(5) t $_{pu(K)}= $ 2 $\omega$ K $_d\pi$ K = 1, 2
+K $^{th}$ peak undershoot time
+(6) At peak overshoot time dcdt (t ) $= $ 0, same for peak undershoot also
+(7) At 1 $^{st}$ peak overshoot time value, output is maximum c $($ t $= $ t $_{po(1)}) = $[c (t )]$_{max}$
+(8) Time gap b/w two successive $\to $ po. pu. is 2$\pi \omega$ /d
+(9) First peak undershoot time = time period of damped oscillation t $_{pu(1)}= $ T $_D= \omega$ 2 $\pi_d$
+(10) C (t ) $_{SS}= $ C (t ) $_{t=\infty}= $ A
+$-\pi \xi $ (2K$-$ 1)
+(11) Output maxima $\Rightarrow $ C $($ t $_{po(K)}) = $ A 1 $+ $ e $^{1-\xi2}$ K $=$ 1,2
+(12) Output Minima $\Rightarrow $ C $($ t $_{pu(K)}) = $ A 1 $- $ e $^{-\pi \xi}_{1-\xi}^{(2K}_2^{)}$ K $=$ 1,2
+(1) Maxima of C ( )t $\Rightarrow $ C ( )t $_{max}= $ C ( )t $_{max}= $ A 1 $+ $ e $^{-\pi \xi1-\xi2}$
+$-\pi \xi $ (2K$-$ 1)
+$^{(2) Peak overshoot = height of overshoot}\Rightarrow $ C $($ t $_{po(K)})- $ C ( )t $_{SS}= $ Ae $^{1-\xi2}$
+(3) Max. peak overshoot $= $ C (t ) $_{max}-$ C (t ) $_{SS}= $ Ae $^{-\pi \xi1-\xi2}$
+(4) Max. peak percentage overshoot - %M $_{po}= $ C (t ) C $^{max} $(t $-$) C $_{ss} $(t ) $^{ss}\times $ 100% $= $ e $^{-\pi \xi1-\xi2}\times$ 100%
 (5) Graphical Relation
-2
--
--
-1
-=
-(i)
-x
-Ae
-2
--
--
-3
-1
-=
-z
-Ae
-x
-2
--
--
-1
-
-=
-
-100%
-100%
-e
-(ii)
-A
-z
-2
--
--
-3
-1
-
-=
-
-100%
-100%
-e
-(iii)
-A
-
-
-(
-)
-2
--
--
-2
-1
-\to
-=
-=
--
-( )
-( )
-1
-C t
-C t
-C t
-A
-e
-(6) Minima of
-
-
-min
-pu
-
-
-1
-(
-)
-2
--
--
-(2
-) 1
-K
--
-=
-( )
-C t
-C t
-Ae
-(7) Peak undershoot = height of undershoot
-(
-)
-ss
-pu K
-(
-)
-2
--
--
-2
-1
--
-=
--
-=
-( )
-( )
-( )
-C t
-C t
-C t
-C t
-Ae
-(8) Maxima peak overshoot
-1
-min
-ss
-pu
-ss
+(i) x $= $ Ae $^{-\pi \xi1-\xi2}$
+z $= $ Ae $^{-\pi \xi31-\xi2}$
+(ii) Ax $\times $ 100% $= $ e $^{-\pi \xi1-\xi2}\times$ 100%
+(iii) Az $\times $ 100% $= $ e $^{-\pi \xi31-\xi2}\times$ 100%
+$^{(6) Minima ofC(t)\toC(t)}$ min $^{=C}(^t $ pu$_1) ^{=A1-e-\pi \xi21-\xi2}$
+(7) Peak undershoot = height of undershoot C (t ) $_{ss}-$ C $($ t $_{pu(K)}) = $ Ae $^{-\pi \xi(2K)1-\xi2}$
+(8) Maxima peak overshoot C (t ) $_{ss}-$ C $($ t $_{pu1}) = $ C (t ) $_{ss}-$ C (t ) $_{min}= $ Ae $^{-\pi \xi21-\xi2}$
 (9) Maximum peak percentage undershoot
--
-( )
-( )
-C t
-C t
-2
--
--
-2
-1
-min
-ss
-=
-
-=
-
-%
-100%
-100%
-M
-e
-pu
-( )
-C t
-ss
-M
-M
-2
--
--
-2
-1
-(2)
-(2)
-po
-Pu
-=
-=
-=
-e
-(10) Decay ratio
-M
-M
-(1)
-(1)
-po
-pu
-=
-=
-%
-%
-%
-M
-m
-M
-(11)
-0
-(1)
-p
-po
-m
-p =
-.1
-s
-100
-2
-(ln )
-p
-=
-.2
-s
-+
-2
-2
-(ln )
-p
-=
-=
-(12) ( )
-( ), effective input
-A
-r t
-Au t
+%M $_{pu}= $ C (t )C $^{ss} $($-$ t )C ($_{ss}$ t ) $^{min}\times $ 100% $= $ e $^{-\pi \xi21-\xi2}\times$ 100%
+(10) Decay ratio $= $ M $^{po(2)}= $ M $^{Pu(2)}= $ e $^{-\pi \xi21-\xi2}$
+M $_{po(1)}$ M $_{pu(1)}$
+(11) %M $_{p0}= $ m% $= $%M $_{po(1)}$
+s.1 p $= $ 100m
+s.2 $\xi = \pi +_2 $(ln(ln p) $^2 $ p)$_2$
+(12) r (t ) $= $ Au (t ), effective input $= $ A
 (13) System dependent parameters
--
--
--
-
-(2
-1)
-2
-K
-K
-K
-=
-=
-=
-=
-,
-,
-,
-t
-t
-t
-t
-(
-)
-( )
-K
-r
-po K
-pu k
-
-
-
-
-d
-d
-d
-d
-
-4
-1
-2
-=
-=
-=
-= 
--
-=
-2
-4
-,
-,
-1
-,
-t
-T
-T
-T
-s
-d
-n
-D
-
-
-
-n
-n
-d
-t
-=
-s
-Total no. of cycle before oscillation dies out
-A
-T
-D
-%
-, %
-M
-M
-0(
-)
-(
-)
-p
-K
-pu K
+t $_K= $ K $\omega\pi -\phi_d$,t $_r= \pi -\phi\omega_d$,t $_{po(K)}= $(2K $\omega-\pi_d$ 1),t $_{pu(k)}= $ 2 $\omega$ K $_d\pi$
+t $_s= $ 4T $= \xi \omega $ 4$_n $,T $= \xi \omega $ 1$_n $,$\omega = \omega_{dn}$ 1 $-\xi^2$,T $_D= $ 2 $\xi\pi_d$
+Total no. of cycle before oscillation dies out A $= $ t $^s$
+T $_D$
+%M $_{p0(K)}$, %M $_{pu(K)}$
 (14) Input Independent Parameters
-( )
-C t
-(i)
-(
-)
-C t
-(ii)
-poK
-( )
-C t
-(iii)
-max
+(i) C (t )
+(ii) C $($ t $_{poK})$
+(iii) C t( ) $_{max}$
 (iv) Peak overshoot
-(
-)
-C t
-(v)
-puK
-( )min
-(vi)
-C t
+(v) C $($ t $_{puK})$
+(vi) C $( $ t $)_{min}$
 (vii) Peak undershoot
-
-2
-k
-( )
-C s
-=
-n
-+
-+ 
-2
-2
-( )
-2
-R s
-S
-S
-n
-n
-=
-( ) ss
-C t
-AK
-System dependent parameters \to No charge
-➢
-\to
-
-A
-AK
-➢
-Input dependent parameters
-then all time formulas will be replaced by (
-)
-\to
--
--
-( )
-(
-)
-r t
-Au t
-t
-t
-t
-Note :
-If
-0
-0
+CR ( ( ss)) $= $ S2 $+ $ 2 $\xi \omega$ k $\omega_n^{2n}$ S $+\omega $ 2$_n $
+C t( ) $_{ss}= $ AK
+➢ System dependent parameters $\to$ No charge
+➢ Input dependent parameters $\to $ A $\Rightarrow$ AK
+Note : If r (t ) $\to $ Au (t $- $ t0) then all time formulas will be replaced by $($ t $- $ t $_0)$
 Step Response of undamped System
-
-
-
-2
-AK
-1
-
-
-=
-
-=
--
-
-n
-( )
-( )
-1 cos
-( )
-C s
-c t
-Ak
-u t
-(1)
-
-
-n
-+ 
-2
-2
-s
-s
-
-
-n
-- 
-From c(t) of underdamp
-4
-=
-=
-= 
-
-
-cos
-0 ,
-t
-s
-
-n
-=
-=
-
-
-
-, %
-100%
-M
-d
-n
-p
-
-=
-
-,
-t
-r
-
-2
-n
-
-=
--
-
-(2
-1)
-t
-K
-(
-)
-po K
-
-n
-
-2
-k
-( ) =
-t
-k
-pu
-
-- 
-n
+(1) C ( s) $= $ sAK $_2+ \omega\omega^{2n}_{2n}$ 1s $\Rightarrow $ c (t ) $= $ Ak 1 $- $ cos $\omega_n$ u (t )
+$• $ From c(t) of underdamp
+$• $ cos $\phi= $ 0 , t $_s=\xi \omega$ 4 $_n= \infty$
+$• \omega_d=\omega_n $, %M$_p=$ 100%
+$• $ tr $= $ 2 $\pi\omega_n$,
+$• $ t $_{po(K)}=\omega\pi_n$(2K $-$ 1)
+$• $ t $_{pu}$( k) $= $ 2 $\omega$ k $\pi_n$
 Step Response of critically damped s/s
-
-2
-AK
--
-
-=
-=
--
-+
-
-nt
-n
-( )
-,
-( )
-[1
-(1
-)] ( )
-C S
-C t
-AK
-e
-t u t
-n
-+
-
-2
-(
-)
-S S
-n
-➢
-Output reaches to steady state without oscillation in short time.
+C ( S) $= $ S (AKS $+\omega\omega^{n2}_n $)$_2 $, C (t ) $= $ AK[1 $- $ e $^{-\omegant}$(1 $+\omega_n$ t )]u (t )
+➢ Output reaches to steady state without oscillation in short time.
 Step response of overdamp s/s-
-
-
-2
-2
-AK
-AK
-
-
-=
-⎯⎯\to
-⎯⎯\to
-=
-➢
-1
-n
-n
-( )
-( )
-C S
-C
-AK
-+
-+
-+
-+
-
-
-2
-2
-(
-2
-)
-(
-)(
-)
-S S
-S
-S S
-p
-S
-p
-1
-2
-n
-n
--
--
-=
-+
-+
-p t
-p t
-( )
-[
-] ( )
-c t
-a
-a e
-a e
-u t
-1
-2
-0
-1
-2
+➢ C ( S) $= $ S (S2 $+$ AK2 $\xi \omega\omega_n^{n2}$ S $+\omega_n $ 2) $⎯⎯\to^{\xi1}$ S (S $+$ AKp $_1$)($\omega $ S$^{n2}+ $ p $_2$) $⎯⎯\to $ C($\infty = $) AK
+c (t ) $= $[a $_0+ $ a e $_1^{-p t1}+ $ a e $_2^{-p2t}$]u (t )
 Rise time:
-(1) 0 to 100% of s. s value \to underdamp and undamp system
-(2) 10 to 90% of s .s value \to critical and overdamp system
+(1) 0 to 100% of s. s value $\to$ underdamp and undamp system
+(2) 10 to 90% of s .s value $\to$ critical and overdamp system
 Locus
-(1) Constant 
-
-(2) Constant
-d
-
-(3) Constant
-n
-1
-T = 
-(4) Constant time constant (setting time)
-n
-Impulse Response of 2nd order s/s
-
-
-
-(1) Under damped system 0
-1
-
-AK
-(
-)
--
-
-=
-
-nt
-n
-( )
-sin
-( )
-C t
-e
-t u t
-d
--
-
-2
-1
--
-
--
-
-
-
-4
-n
-2
--
-
-
-=
-=
-=
-1
-100
-,
-(peak time)
-,
-,%
-t
-t
-t
-M e
-r
-p
-s
-p
-
-
-
-d
-d
-n
-=
-
-0
-(2) Undamp system
-=
-
-
-( )
-sin
-C t
-AK
-t
-n
-n
-=
-
-1
-(3) Critically damped System
--
-
-=
-
-nt
-2
-( )
-( )
-C t
-AK
-te
-u t
-n
-(4) Overdamped System 1
-
-
--
--
-=
-+
-p t
-p t
-( )
-C t
-a e
-a e
-1
-2
-0
-1
+(1) Constant $\xi$
+(2) Constant $\omega_d $
+(3) Constant $\omega_n $
+(4) Constant time constant (setting time) T $= \xi \omega $ 1$_n$
+Impulse Response of 2 $^{nd}$ order s/s
+(1) Under damped system 0 $\xi$ 1
+C (t ) $= $ AK1 $-\omega\xi^n_2$ e $^{-\xi \omegant}$ sin $(\omega_d$ t $)$ u (t )
+$-\pi \xi$
+t $_r=\pi\omega-_d\phi$ ,t $_p$(peak time) $= \omega $ n$\pi_d $,t$_s=\xi \omega $ 4$_n $,%M $_p $ e $^{1-\xi2\times100}$
+(2) Undamp system $\xi= $ 0
+C (t ) $= $ AK $\omega_n$ sin $\omega_n$ t
+(3) Critically damped System $\xi= $ 1
+C (t ) $= $ AK $\omega_n^2$ te $^{-\omegant}$ u (t )
+(4) Overdamped System 1 $\xi\infty$
+C (t ) $= $ a e $_0^{-p t1}+ $ a e $_1^{-p2t}$
 Dominant Pole Concept
-( )
-C S
-M
-=
-(
-)(
-)(
-)(
-)
-+
-+
-+
-+
-( )
-R S
-S
-p
-S
-p
-S
-p
-S
-p
-1
-2
-3
-4
-p p \to Magnitude of real part of pole
-,
-,
-p p
-➢
-1
-2
-3
-4
-=
-,
-,
-p p
-p p
-p
-Smallest of
-➢
-1,
-2
-3
-4
-1
-p
-=
-
-+
-⎯⎯⎯
-\to
-0
-S
-(i)
-5
-S
-p
-p
-2
-➢
-2
-2
-p
-1
-p
-(
-)
-=
-
-+
-⎯⎯⎯
-\to
-0
-S
-(ii)
-3
-5,
-S
-p
-p
-3
-3
-p
-1
-p
-(
-)
-=
-
-+
-⎯⎯⎯
-\to
-0
-S
-(iii)
-5
-S
-p
-p
-4
-4
-4
-p
-1
-Cascading of 2nd order under damped System
-
-2
-( )
-C s
-1/
-( )
-T
-C s
-=
-=
-n
-1
-+
-+
-+
-
-
-2
-2
-( )
-1/
-( )
-2
-R s
-s
-T
-C s
-s
-s
-1
-n
-n
-IInd order
-S - I Ist order
-S - II
-1
-
-2
-( )
-C s
-n
-T
-= 
-3rd order
-
-1
-(
-)
-( )
-R s
-+
-+
-+
-
-
-2
-2
-2
-s
-s
-s
-
-
-n
-n
-
-
-T
+CR ( ( SS)) $= ($ S $+ $ p $_1)($ S $+ $ p $_2$ M $)($ S $+ $ p $_3)($ S $+ $ p $_4)$
+➢ p $_1 $, p $_2$, p $_3 $ p $_4 \to$ Magnitude of real part of pole
+➢ Smallest of p $_{1,} $ p $_2$, p $_3 $, p $_4= $ p $_1$
+➢ (i) pp $_1^2\ge$ 5 S $+ $ p $_2⎯⎯⎯^{S=0}\to$ p $_2$
+(ii) pp $_1^3\ge$ 5, $($ S $+ $ p $_3)⎯⎯⎯^{S=0}\to$ p $_3$
+(iii) pp $_1^4\ge$ 5 $($ S $+ $ p $_4)⎯⎯⎯^{S=0}\to$ p $_4$
+Cascading of 2 $^{nd}$ order under damped System
+CR $^1 $( ( s s)) $= $ s1/$+$ 1/TT CC $_1 $(( s s)) $= $ s2 $+ $ 2 $\xi \omega\omega^{n2}_n$ s $+\omega_n $ 2 $_{IIndorder}$
+$S - I Ist orderS - II$
+$^{CR((ss))=}$ s $+ _T^1($ s $^{2T1}+^{\omega}$ 2 $^{n2}\xi \omega$ ns $+\omega $ n$^2) ^{3rd order}$
 Case 1:
-( )
-( )
-C s
-N s
-=
-+
-+
-
-
-2
-2
-( )
-2
-R s
-s
-s
-n
-n
+CR ( ( ss)) $= $ s $_2+ $ 2 $\xi \omega$ N ( s $_n$)s $+\omega_{n2} $
 Case 2 :
-=
-\to
-
-
-2
-( )
-comparision of ,
-allowed
-N s
-k
-n
-n
-( )
-( )
-C s
-N s
-=
-
-
-+
-+
-+
-3
-2
-( )
-R s
-s
-s
-s
-T
+N ( s) $= $ k $\omega_n^2\to$ comparision of ,$\xi \omega_n$ allowed
+CR ( ( ss)) $= $ s3 $+\alpha $ sN2 ($+ $ s)$\beta $ s $+ $ T
 Case 3:
-
+$\rho \rho \rho$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p012_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p012_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p012_fig_3.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p012_fig_4.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p012_fig_5.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p013_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p013_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p013_fig_3.png}\end{center}
@@ -2926,18 +447,14 @@ Case 3:
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p015_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p016_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p016_fig_2.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p016_fig_3.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p016_fig_5.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p016_fig_4.png}\end{center}
+\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p016_fig_3.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p017_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p017_fig_2.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p017_fig_3.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p017_fig_4.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p018_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p018_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p018_fig_3.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p018_fig_4.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p018_fig_5.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p019_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p019_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p020_fig_1.png}\end{center}
@@ -2957,958 +474,162 @@ Case 3:
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p028_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p028_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p028_fig_3.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p028_fig_4.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p029_fig_1.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p029_fig_2.png}\end{center}
 
 \subsection*{3.1. Error}
-=
--
-( )
-( )
-( )
-e t
-r t
-b t
-amplitude error
+e( t ) $= $ r (t ) $- $ b( t ) amplitude error
 System Error
-(1) Must tends to 0 as t \to 
-t = ( )
--
-=
-( )
-for
-( )
-( )
-r t
-c t
-r t
-Au t
-( )
-e
-(2)
-sys
-t
-t
-
-
-t =
--
-=
-
-( )
-e
-( )
-( )
-for ( )
-( )
-r t
-c t dt
-r t
-A
-t
-(3)
-sys
--
--
-( )
-( ) for
-dr t
-dc t
-=
--
-=
-( )
-e
-t
-( )
-( )
-r t
-At u t
-(4)
-sys
-dt
-dt
+(1) Must tends to 0 as t $\to \infty$
+(2) e $_{sys}$( )t $= $ r (t ) $- $ c( t ) for r (t ) $= $ Au (t )
+t t
+$^{(3)e}$ sys $^{( )t=}\int^{r(t)-}\int^{c(t)dtforr(t)=A\delta(t)}$
+$-\infty-\infty$
+(4) e $_{sys}$( )t $= $ drdt (t ) $- $ dcdt (t ) for r (t ) $= $ At u (t )
 Amplitude Error
-=
--
-\to
-( )
-( )
-( )
-output
-e t
-r t
-c t
+e( t ) $= $ r (t ) $- $ c( t ) $\to$ output
 Effective input at summer
-=
-=
--
-( )
-( )
-( )
-( )
-r t
-Au t
-e t
-Au
-c t
-r(t) = Atu(t)
-e(t)= Atu(t) - c(t)
-+
-2
-2
-( 2)
-At u
-At
-=
--
-r(t) =
-( )
-( )
-( )
-e t
-u t
-c t
-2
-2
+r (t ) $= $ Au (t ) e( t ) $= $ Au $- $ c (t )
+r(t) = Atu(t) $e(t)= Atu(t) - c(t)$
+r(t) = At $^2 $ u( $+$ 2) e( t ) $= $ At $^2$ u (t ) $- $ c (t )
+2 2
 Calculation of amplitude error
-( )
-( )
-e t
-or E s
-(1)
-at the output of summer.
-=
-\to will be finite only when all poles of
-( )
-( )
-Lim e t
-LimSE S
-(2) Steady state amplitude error
-\to 
-\to
-0
-t
-S
+(1) e( t ) or E ( s) at the output of summer.
+(2) Steady state amplitude error Lim e t( ) $= $ LimSE ( S) $\to$ will be finite only when all poles of
+t $\to \infty$ S $\to$ 0
 SE(S) will be strictly on LHP.
-( )
-SR S
-=
-e
-Lim
-SS
-+
-1
-( )
-G S
-\to
-0
-S
+eSS $= $ Lim $_{S\to0}$ 1SR $+ $ G( S( S))
 Steps :
 (1) Identify feedback (unity)
-( )
-SR S
-=
-(2)
-ess
-Lim
-+
-1
-( )
-G S
-\to
-0
-S
-( )
-SR S
-(3) Pole location of
-is strictly on L.H.P then perform calculation.
-+
-1
-( )
-G S
+(2) ess $= $ Lim SR( S)
+$^{S\to0}$ 1 $+ $ G( S)
+(3) Pole location of 1SR $+ $ G ( S ( S)) is strictly on L.H.P then perform calculation.
 Steady state Error for different inputs.
-Input
-Check
-ess
-A
-A
-= +
-e
-Poles of
-Au(t)
-SS
-+
-1
-K
-1
-( )
-G S
-p
-A
-A
-=
-Poles of
-e
-Atu(t)
-SS
-+
-(1
-( ))
-S
-G S
-K
-V
-Poles of
-A
-2
-At u t
-=
-A
-ess
-( )
-K
-2
-+
-2(1
-( ))
-S
-G s
-a
-=
-= Positional Error constant /coefficient
-( )
-Kp
-LimG s
-\to
-0
-S
-=
-= velocity Error constant / coefficient
-( )
-Kv
-LimSG S
-\to
-0
-S
-=
-2
-( )
-Ka
-LimS G S
-Acceleration Error constant / coefficient
-\to
-0
-S
+Input Check ess
+Au(t) Poles of 1 $+ $ GA ( S) e $^{SS}= $ 1 $+$ AK $_p$
+Atu(t) Poles of S(1 $+$ AG( S)) eSS $= $ KA $_V$
+At2 $^2 $ u (t ) S$_2 $ Poles of (1$+$ AG( s)) ess $= $ KA $_a$
+Kp $= $ LimG( s) $=$ Positional Error constant /coefficient
+S $\to$ 0
+Kv $= $ LimSG( S) $=$ velocity Error constant / coefficient
+S $\to$ 0
+Ka $= $ LimS $^2$ G ( S) Acceleration Error constant / coefficient
+S $\to$ 0
 Effect of Type
-e
-Input
-SS
-T-0
-T-1
-T-2
-Au(t)
-Finite
-0
-0
-
-Atu(t)
-Finite
-0
-2
-At u t
-
-
-( )
-Finite
-2
+Input e $_{SS}$
+T-0 T-1 T-2
+Au(t) Finite 0 0
+Atu(t) $\infty$ Finite 0
+At2 $^2 $ u (t ) $\infty\infty$ Finite
 (1) Finite steady error is independent of shift in input signal.
-(2) Steady state error can be undefined or even if CLS is stable.
-Error Analysis for Non unity f/b -
-=
--
-\to Can be shown in diagram
-1( )
-( )
-( )
-e t
-r t
-b t
-(1)
-=
--
-\to Can not be shown in diagram
-2( )
-( )
-( )
-e t
-r t
-c t
-(2)
-e t = ref signal - ( )
-3( )
-c t
-(3)
+(2) Steady state error can be undefined or $\infty$ even if CLS is stable.
+$Error Analysis for Non unity f/b -$
+(1) e $_1 $(t ) $= $ r (t ) $- $ b (t ) $\to$ Can be shown in diagram
+(2) e $_2 $(t ) $= $ r (t ) $- $ c (t ) $\to$ Can not be shown in diagram
+(3) e $_3 $( )t $=$ ref signal - c (t )
 Ref signal = Value of c(t) due to which output of summer is 0.
 Case : 1
-=
--
-Error Signal = ( )
-( )
-( )
-e t
-r t
-b t
-( )
-SR S
-=
-=
-( )
-e
-LimSE S
-Lim
-ss
-+
-1
-( )
-( )
-G S H S
-\to
-\to
-0
-0
-s
-s
-(1) feedback - Non unity \to error was shown in frequency .
-Steps:
-
-
-( )
-SR S
-=
-e
-Lim
-(2)
-all poles must be in L.H.P
-
-
-ss
-+
-1
-( )
-( )
-G S H S
-
-
-\to
-0
-S
-=
--
-( )
-( )
-( )
-e t
-r t
-c t
-Case: 2
-+
--
-( )[1
-( )
-( )
-( )]
-SR S
-G S H S
-G S
-=
-e
-Lim
-ss
-+
-1
-( )
-( )
-G S H S
-\to
-0
-S
+Error Signal = e( t ) $= $ r (t ) $- $ b( t )
+ess $= $ LimSE $_{s\to0} $( S) $= $ Lim $_{s\to0}$ 1 $+ $ GSR ( S ( ) SH) ( S)
+Steps: $(1) feedback - Non unity\to$ error was shown in frequency .
+(2) ess $= $ Lim $_{S\to0}$ 1 $+ $ GSR ( S ( ) SH) ( S) all poles must be in L.H.P
+Case: 2 e( t ) $= $ r (t ) $- $ c (t )
+e $_{ss}= $ Lim $_{S\to0}$ SR( S)[11 $++$ GG( ( S S ) )HH ( ( S S))$- $ G( S)]
 Steps :
-=
--
-(1) f/b \to Non unity ( )
-( )
-( )
-e t
-r t
-c t
-=
-=
--
-( )
-[ ( )
-( )]
-ess
-LimSE S
-LimS R S
-C S
-(2)
-\to
-\to
-0
-0
-S
-S
+(1) f/b $\to $ Non unity e( t ) $= $ r (t ) $- $ c (t )
+(2) ess $= $ LimSE ( S) $= $ LimS[ R( S) $- $ C ( S)]
+S $\to$ 0 S $\to$ 0
 (3) All poles of SE(S) must be in L.H.P
 Case: 3
-=
-
-( )
-(0) ( )
-r
-H
-C
-=
-(0)
-H
-K
-H
-=
--
-
-( )
-( )
-e
-r
-c
-ss
-f
-q t =
-fr t = Value of C(t) due to which ( )
-0
-( )
-C  due to which ( )
-q =
-fr =Value of
-( )
-0
-( )
-( )[1
-SR S
-=
-=
--
-( )
-K
-H S
-( )]
-e
-Lim
-K
-T S
-H
-ss
-H
-=
-0
-S
-K
-\to
-0
-S
-H
-=
--
-(1) Non unity f/b, ( )
-ref signal
-( )
-e t
-c t
-Steps:
-
-
-
-
-
-( )
-( )
-SR S
-r
-=
--
-=
--
-
-(2)
-[1
-( )]
-( )
-e
-Lim
-K T S
-c
-
-
-ss
-H
-K
-K
-\to
-0
-s
-
-
-H
-H
-
-
+r($\infty = $) H(0)C ($\infty$ )
+H(0) $= $ K $_H$
+e $_{ss}= $ r $_f$($\infty - $) c($\infty$ )
+r $_f $( )t $=$ Value of C(t) due to which q (t ) $= $ 0
+r $_f $($\infty = $) Value of C ( $\infty $ ) due to which q $\phi =$( ) 0
+e $_{ss}= $ Lim $_{S\to0}$ SRK( $_H $ S)[1 $- $ K $_H$ T ( S)] K $_H= $ H ( S) $_{S=0}$
+Steps: (1) Non unity f/b, e t( ) $= $ ref signal $- $ c (t )
+(2) e $_{ss}= $ Lim $_{s\to0}$ SRK ($_H $ S)[1 $- $ K $_H $ T ( S)] $= $ rK( $\infty_H $) $- $ c($\infty$ )
 all poles must be in L.H.P
-=
-N
-( )
-( )
-H S
-S F S
-Note :
-=
-( )
-K
-LimF S
-H
-\to
-0
-S
-( ) (1
-SR S
-=
--
-N
-( )
-)
-e
-Lim
-K T S S
-ss
-H
-N
-K S
-\to
-0
-s
-H
+Note : H ( S) $= $ S $^N$ F ( S)
+K $_H= $ LimF $_{S\to0} $( S)
+e $_{ss}= $ Lim $_{s\to0}$ KSR $_H $( S S$_N $) (1$- $ K $_H $ T ( S )S$^N$)
 Concept of Disturbance or Noise signal :
-
-
-
-
-GG
-G
-=
-+
-C
-R
-D
-1
-2
-2
-
-
-
-
-+
-+
-1
-1
-GG H
-GG H
-
-
-
-
-1
-2
-1
-2
-
-
-
-
--
-R
-D
-=
--
-1,
-S
-E
-R
-CH
-=
--
-=
-+
-,
-S
-E
-R
-CH
-G H
-Error signal at output of
-
-
-
-
-1
-2
-+
-+
-1
-1
-G G H
-G G H
-
-
-
-
-1
-2
-1
-2
-=
-( )
-e
-LimSE S
-Stead state error,
-ss
-\to
-0
-s
-+
-( )
+C $= $ 1 $+$ GGGG $^1_1^2_2 $ H R $+ $ 1 $+ $ GGG $_1^2_2 $ H D
+Error signal at output of S1, E $= $ R $- $ CH S1, E $= $ R $- $ CH $= $ 1 $+ $ G GR $_{12} $ H $+ $ 1 $+ $ G G $-_1$ D $_2 $ H G2 H
+Stead state error,e $_{ss}= $ LimSE $_{s\to0} $( S)
+( $+$)
 for addition at s-2
-
-
-
-
-
--
-( )
-( )
-SR S
-SD S
-=
-+
-( )
-( )
-e
-Lim
-Lim
-G s H s
-
-
-
-
-2
-ss
-+
-+
-1
-( )
-( )
-( )
-1
-( )
-( )
-( )
-G S G S H S
-G S G S H S
-\to
-\to
-
-
-
-
-0
-0
-s
-s
-1
-2
-1
-2
-
-
-due to input r(t)[desired input]
-due to undesired input
-at s-1
-d(t) or Noise or diturbance
+ess $= $ Lim $_{s\to0}$ 1 $+ $ G $_1 $( SSR )G ($_2 $ S() S )H ( S) $+ $ Lim $_{s\to0}$ 1 $+ $ G $_1 $($- $ SSD )G $_2 $(( S S) )H ( S) G2 ( s )H ( s)
+due to input r(t)[desired input] due to undesired input
+at s-1 d(t) or Noise or diturbance
 at S-2
-G as low as possible
-e if
-G should be as high as passible and
-➢
-We can reduce
-2
-ss
-1
+➢ We can reduce e $_{ss}$ if G $_1 $ should be as high as passible and G $_2$ as low as possible
 Sensitivity of a parameter :
-= sensitivity of K w.r.t T
-K
-TS
-
-(
-/
-)
-K K
-= 
-K
-S
-T
-(
-/ )
-T T
+S $_T^K=$ sensitivity of K w.r.t T
+S $_T^K= $(($\partial\partial$ KT // TK))
 Stability of an LTI System :
 (1) For an LTI S/S to be stable must follow BIBO criteria .
-
-
-( )
-,
-:
-X t
-M
-M
-(2) Bounded (in amplitude) signal ;
-finite No. X(t) is bounded signal
-\to
-( )
-h t
-(3) LTI system
+(2) Bounded (in amplitude) signal ; X ( )t $\le $ M $\infty$ ,M:finite No. X(t) is bounded signal
+(3) LTI system $\to$ h (t )
 Unit impulse response must be absolutely integrable
-
-
-\to
-( )
-( )
-h t dt
-h t
--
-(4) For an LTI s/s to be stable ROC of H(s) must include j axis [ROC never include poles]
+$\int_{-\infty}^{\inftyh t( )dt\toh t( )}$
+(4) For an LTI s/s to be stable ROC of H(s) must include j $\omega$ axis [ROC never include poles]
 Conclusion :
 Causal LTI system can be stable, it all poles of H(s) must be strictly on L. H. P
-Location of poles in H(s)
-Stability
-(1) Repeated or Non - repeated poles on L.H.P
-Stable
-(2) Single pole at origin
-Marginal stable
-(3) Non repeated poles on j axis
-Marginal stable
-(4) Multiple Non repeated poles on j axis
-Marginal stable
-(5) Multiple poles on j axis
-Unstable
-(6) Repeated poles on j axis
-Unstable
-(7) Poles on R.H.P
-Unstable
-(8) No poles
-Stable
+Location of poles in H(s) Stability
+$(1) Repeated or Non - repeated poles on L.H.P$ Stable
+(2) Single pole at origin Marginal stable
+(3) Non repeated poles on j $\omega$ axis Marginal stable
+(4) Multiple Non repeated poles on j $\omega$ axis Marginal stable
+(5) Multiple poles on j $\omega$ axis Unstable
+(6) Repeated poles on j $\omega$ axis Unstable
+(7) Poles on R.H.P Unstable
+(8) No poles Stable
 Imaginary vs image Location :
 Imaginary location (a), (b) image location (c), (d)
-1st Order Polynomial
+1 $^{st}$ Order Polynomial
 If all coefficient are same then roots will be in L.H. P
-=--
-3
-S
-D(S) = S +2 , D(S)
-L. H. P
-L. H. P
-2nd Order
+D(S) = S +2 , D(S) $=--$ S 3
+L. H. P L. H. P
+2 $^{nd}$ Order
 All coefficient having same sign and No coefficient is zero, then all roots will be in LHP
-= -
--
--
-+
-+
-2
-2
-2
-2
-S
-S
-1
-S
-S
-D(S) =
-D(S)
-L.H.P
-L. H. P
-3rd Order
-No missing power and all coefficient has same sign then -
+D(S) = S $^2+ $ 2S $+ $ 2 D(S) $= -$ S $^2- $ S $-$ 1
+L.H.P L. H. P
+3 $^{rd}$ Order
+$No missing power and all coefficient has same sign then -$
 (A) All real roots in L. H. P
 (B) No comment on complex roots
-R - H Table
-( )
-N s
-=
-=
-Root of D(s) = Poles of T(s)
-( )
-( )
-T s
-H S
-( )
-D s
-=
-+
-+
-+
-+
-+
-+
-6
-5
-4
-3
-2
-( )
-D s
-a s
-a a
-a s
-a s
-a s
-a s
-a
-0
-1
-2
-3
-4
-5
-6
--
-b a
-b a
--
-a a
-a a
-2b
-4s
-=
-0 0
-1 3
-2 1
-c
-=
-b
-1 2
-0
-3
-1
-1
-a
-b
-1
-1
-+
-b a
-b a
-=
-1c
-2c 0
-3s
-1 3
-2 1
-c
-0
-1
-b
-1
-=
--
-1d
-6a 0 0
-2s
-c
-ba
-a a c
-2
-1 5
-6 1
-1
-=
--
-1c 0 0 0
-1s
-d
-cb
-bc c
-1
-1 2
-1 2
-1
--
-d c
-c a
-=
-6a
-0s
-1 2
-1
-6
-e
-0 0
-0
-1
-d
-1
+$R - H Table$
+T ( s) $= $ H ( S) $= $ N ( s) Root of D(s) = Poles of T(s)
+D( s)
+D ( s) $= $ a $_0 $ s $^6+ $ a a $_1^5+ $ a $_2 $ s $^4+ $ a $_3 $ s $^3+ $ a $_4 $ s $^2+ $ a $_5 $ s $+ $ a $_6$
+s $^4$ b $_1= ^{a a12-}_{a1}^{a a03}$ b $_2$ 0 0 c $_1= $ b a $^{13}$ b $-_1$ b a $^{21}$
+s $^3$ c $_1 $ c $_2 $ 0 0 c $_1= $ b a $^{13}$ b $+_1$ b a $^{21}$
+s $^2$ d $_1 $ a $_6 $ 0 0 c $_2= $ ba $_{15}- $ a a $_{61} $ c $_1$
+s $^1$ c $_1 $ 0 0 0 d $_1= $ cb $_{12}- $ bc $_{12} $ c $_1$
+s $^0$ a $_6 $ 0 0 0 e $_1= $ d c $^{12}$ d $-_1$ c a $^{16}$
 Key Point:
 (1) If any now of RH table multiply or divided by + constant result remains same
-(2) 1st column elements have same sign \to No roots in
+(2) 1 $^{st}$ column elements have same sign $\to$ No roots in
 (3) Any row becomes zero then roots will be at image location
-(4) If all elements in 1st column \to same sign + No row becomes zero
+(4) If all elements in 1 $^{st}$ column $\to$ same sign + No row becomes zero
 Then all roots in LHP
-(5) The no of sign changes in 1st column = No of roots lying in RHP
+(5) The no of sign changes in 1 $^{st}$ column = No of roots lying in RHP
 (6) If any power of s is missing then
 (i) 1 or more than 1 root may exist in RHP
-=
--
-2
-( )
-1
-D s
-s
-= = 
-Roots
-1
-s
-(ii) Non repeated roots on j axis may exist
-=
-+ 
-= 
-2
-( )
-1
-D s
-s
-s
-j
-(iii) Repeated roots may exist on j axis
+D( s) $= $ s $^2-$ 1
+Roots $= $ s $= \pm$ 1
+(ii) Non repeated roots on j $\omega$ axis may exist
+D ( s) $= $ s $^2+ $ 1 $\Rightarrow $ s $= \pm$ j
+(iii) Repeated roots may exist on j $\omega$ axis
 (iv) There may be complex roots
 (v) If only even power of s exist then root will be at image location.
 (vi) If only odd power of s exist then few roots will be at origin and remaining roots at image location
-(vii) In RH table \to odd ROZ \to some roots will be at image location
-
-Sign of elements in 1st \to Image location will be imaginary axis
+(vii) In RH table $\to $ odd ROZ $\to$ some roots will be at image location
+Sign of elements in 1 $^{st} \to$ Image location will be imaginary axis
 Column is same
-In RH table \to No odd ROZ \to No root at image location
-(viii)
-
+(viii) In RH table $\to $ No odd ROZ $\to$ No root at image location
 No root at imaginary location
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p030_fig_1.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p030_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p032_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p032_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p032_fig_3.png}\end{center}
@@ -3922,218 +643,70 @@ No root at imaginary location
 For nth order polynomial
 (1) Form RH Table
 (2) Observe the first column
-(3) 1st column elements
+(3) 1 $^{st}$ column elements
 Note :
-I.P - Inner product
-E. P - External Product
+$I.P - Inner product$
+$E. P - External Product$
 All coefficient should have same sign
-(1) IP > EP \to all roots in LHP
+(1) IP > EP $\to$ all roots in LHP
 (2)
-2 rootRHP
-=
-(3)
-IP
-EP
-1 root LHP
+(3) IP $= $ EP 21 root LHP rootRHP
 Special Cases
-(1) 1st element of row = 0 other elements non zero
-+
-+
-+ +
-4
-3
-2
-3
-3
-2
-s
-s
-s
-s
-Ex.
-4
-3
-3
-2
-s
-= +
-quantity
-d
-ve
-3
-1
-1
-0
-s
--
-\to
-2
-2
-2
-d
-2
-0
-2
-0
-s
-d
-= -
-= -
-1
-1
-0
-d
-d
--
-2
-d
-1
-0
-0
-s
-= -
-ve
-d
-0
-0
-s
+(1) 1 $^{st}$ element of row = 0 other elements non zero
+Ex. 3s $^4+ $ s $^3+ $ 3s $^2+ $ s $+ $ 2
+s $^4$ 3 3 2
+s $^3$ 1 1 0 d $= +$ ve quantity
+s $^2$ 0 $\to $ d 2 0 d $- $ 2 $= $ 1 $- $ 2 $= $ 1 $- $ 2
+s $^1$ d d $- $ 2 0 0 d d $= -$ ve0
+s $^0$ 0
 No odd row is zero, two sign changes
-\to
-2
-.
-.
-R H P
-\to
-2
-.
-.
-L H P
+2 $\to$ R H. .P
+2 $\to$ L H. .P
 (2) If all element of odd row are zero
 (i) Few roots at image location
 (ii) Form auxiliary characteristic equation has been formed from the row just above the odd row
-A s =
-( )
-0
+A( s ) $= $ 0
 (3) Then
-d A s
-=
-( )
-( )
-B s
+d A( s) $= $ B ( s)
 ds
 (4) Replace odd row of zeros with B(s) coefficients
 (5) Roots of A(s) = Roots of D(s), A(s) roots will be at image location A(s) is always a factor of D(s)
-( )
-D s
-A s =
-\to
-( )
-Remaining roots
-P s
-( )
+DA(( s s )) $= $ P( s) $\to$ Remaining roots
 (6) Both location and exact value of roots can be calculated
 If odd row becomes zero once:
 (1) Roots of A(s) will be to image location and non-repeated in nature
-(2) If A(s) is of 2nd order and roots of A(s) is on j axis then roots will represent, undamp natural frequency of 2nd order
+(2) If A(s) is of 2 $^{nd}$ order and roots of A(s) is on j $\omega$ axis then roots will represent, undamp natural frequency of 2 $^{nd}$ order
 system
-( )
-D s
-A s =
-=
-\to Remaining roots
-(3)
-( )
-0
-P s
-( )
+(3) DA( ( s s )) $= $ P( s) $= $ 0 $\to$ Remaining roots
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p037_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p037_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p037_fig_3.png}\end{center}
 
 \subsection*{3.2.1. Odd Row becomes Zero Twice}
 (1)
-1( )
-A s
-2( )
-A s will automatically be covered by
-(2) Roots of
-1( )
-A s will be image location
-(3) Roots of
-( )
-D s
-A s =
-\to Remaining roots
-(4)
-( )
-P s
-( )
-1
-( )
-
-
-
-
-Highest
-No. of sign changes
-No. of roots of D s on
-=
--
--
-2
-C
-
-
-
-
-orderAE
-below highest order AE
-Imaginary axis
-
-
-
-
-No. of roots of D(s) is RHP = No of sign charge in 1st column
-..... (2)
-No. of roots of D(s) in LHP = order of D(s) - (i) - (ii)
+(2) Roots of A $_2 $( s ) will automatically be covered by A $_1 $( s )
+(3) Roots of A $_1 $( s ) will be image location
+(4) AD $_1 $( ( s s) ) $= $ P( s) $\to$ Remaining roots
+No. of roots of DImaginary axis $( $ s $)$ on $= $ orderAEHighest $-\times $ 2 below highest order AENo. of sign changes $- $ C
+No. of roots of D(s) is RHP = No of sign charge in 1 $^{st}$ column ..... (2)
+$No. of roots of D(s) in LHP = order of D(s) - (i) - (ii)$
 Conditionally Stable :
-\to
-\to
-variable,
-Constent
-K
-K
-1
-2
-K or conditionally stable
-➢ Stability depends on
-1
+K $_1\to$ variable,K $_2\to$ Constent
+➢ Stability depends on K $_1$ or conditionally stable
 ➢ Use wavy curve
 Marginally Stable :
-S - 2 All sign should be same
-S - 3 Odd row become zero once. Non repeated roots on imaginary axis and system becomes marginally stables
+$S - 2 All sign should be same$
+$S - 3 Odd row become zero once. Non repeated roots on imaginary axis and system becomes marginally stables$
 Oscillating system with undamp natural frequency
-S - 1 form RH table
+$S - 1 form RH table$
 S -2 All elements should be +ve
-S - 3 Odd row zero once Auxiliary C.E. is of 2nd order
+$S - 3 Odd row zero once Auxiliary C.E. is of 2^{nd}$ order
 Note :
-➢
-If polynomial has only even power the roots are symmetrical about origin or image location.
-➢
-Random power of s missing then at least 1 root in RHP
+➢ If polynomial has only even power the roots are symmetrical about origin or image location.
+➢ Random power of s missing then at least 1 root in RHP
 Limitation of Routh:
 (1) Applicable to finite order polynomial only
-=
-\to
-s
-( )
-,tan ,cos
-RH invalid
-D s
-e
-s
-s
-(2)
+(2) D ( s) $= $ e $^s$,tan s,cos s $\to$ RH invalid
 (3) Coefficient of polynomial showed be constant
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p038_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p038_fig_2.png}\end{center}
@@ -4141,412 +714,112 @@ s
 \subsection*{3.3. Transportation Lag System}
 T : delay time or log time
 Common Mistake
-e-
-=
-sT
-( )
-T s
--= -
-x
-1
-(When
-is very small)
-e
-x
-x
-Ke-
-= +
-=
-ST
-( )
-1
-0
-D s
+T ( s) $= $ e $^{-sT}$
+e $^{-x}= $ 1 $- $ x(When x is very small)
+D ( s) $= $ 1 $+ $ Ke $^{-ST}= $ 0
 Routh invalid, use basic root calculation approach
-➢
-Both polynomial and exponential present thin R.H. applicable
--
-+ +
-=
-2
-sT
-0
-s
-s
-Ke
-+ +
--
-=
-2
-(1
-)
-0
-s
-s
-K
-sT
+➢ Both polynomial and exponential present thin R.H. applicable
+s $^2+ $ s $+ $ Ke $^{-sT}= $ 0
+s $^2+ $ s $+ $ K(1 $- $ sT) $= $ 0
 Shifting Of origin
-➢
-System 2 is more stable
+➢ System 2 is more stable
 Note : D(s) = s + 2
 shifting the origin S = 0 to S = - 1
-+ ⎯⎯⎯
-\to =
-1
-1
-Z
-s
-=
-0
-Z
-S
--⎯⎯⎯
-\to = -
-1
-1
-Z
-s
-=
-0
-Z
-Put S = Z - 1
+S ZZ $-⎯⎯⎯+$ 1 1 $⎯⎯⎯_Z^Z_{=}^{=}_0^0\to = -\to =$ ss 11
+$Put S = Z - 1$
 D(s) = Z + 1
-=
-+ +
-2
-( )
-1
-D s
-s
-s
-Note :
-=  Roots in LHP R - H criteria in D(s)
-0
-(1) How many roots are more negative than
-=  Roots in RHP R - H criteria in D(s)
-0
-(2) How many roots are more +ve than
-=  Roots on j axis R - H criteria on D(s)
-0
-(3) How many roots have
-= -
-1
-(4) How many roots are more negative than
-Put S = Z - 1
-D(z) \to R. H criteria
-- in s - plane
-No of roots in RHP in z plane  No of roots having
-1
-- in s - plane
-No of roots in LHP in z plane No of roots having
-1
-
+Note : D ( s) $= $ s $^2+ $ s $+ $ 1
+(1) How many roots are more negative than $\sigma = $ 0 $\RightarrowRoots in LHP R - H criteria in D(s)$
+(2) How many roots are more +ve than $\sigma = $ 0 $\RightarrowRoots in RHP R - H criteria in D(s)$
+(3) How many roots have $\sigma = $ 0 $\Rightarrow $ Roots on j$\omegaaxis R - H criteria on D(s)$
+(4) How many roots are more negative than $\sigma = -$ 1
+$Put S = Z - 1$
+D(z) $\to$ R. H criteria
+No of roots in RHP in z plane $\Rightarrow $ No of roots having $\sigma -$ 1 $in s - plane$
+No of roots in LHP in z plane $\Rightarrow $ No of roots having $\sigma -$ 1 $in s - plane$
+$\rho \rho \rho$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p039_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p040_fig_1.png}\end{center}
 
 \subsection*{4.1. Root Locus}
 Locus of roots of characteristic equation or Locus of zeros of characteristic equation or Locus of poles of closed loop system .
-D.R.L  Direct root locus
-C.R.L  Complementary root Locus
+D.R.L $\Rightarrow$ Direct root locus
+C.R.L $\Rightarrow$ Complementary root Locus
 
 \subsection*{4.1.1. Angle and Magnitude Criteria}
 Case 1: For D.R.L , C.E , KF(S) = 1 , K= +ve constant
-KF S =
-( )
-1
-
-
-=
-+
-( )
-(2
-1)
-KF S
-n
+KF ( S ) $= $ 1
+KF ( S) $= $(2n $+$ 1)$\pi$
 Case 2: For C.R.L KF(S) =1
-KF S =
-( )
-1
-n
-
-=
-( )
-2
-KF S
-G(S)H(S)
-K
-Feedback
-Locus
-0<K< 
-KF(S)
--Ve
-D.R.L
-0<K< 
--KF(S)
--Ve
-C.R.L
-0<K< 
-KF(S)
-+Ve
-C.R.L
-0<K< 
--KF(S)
-+Ve
-D.R.L
+KF ( S ) $= $ 1
+$\angle $ KF ( S) $= $ 2n $\pi$
+G(S)H(S) K Feedback Locus
+KF(S) 0<K< $\infty$ -Ve D.R.L
+-KF(S) 0<K< $\infty$ -Ve C.R.L
+KF(S) 0<K< $\infty$ +Ve C.R.L
+-KF(S) 0<K< $\infty$ +Ve D.R.L
 Rules to plot D.R.L
 Rule 1 : To plot D.R.L all the coefficient of S should be + ve.
 Rule 2 : Origination of D.R.L
 (1) DRL originate from open loop poles
 (2)
-(3) Open loop pole : finite Real - DRL branch will originate from the open loop pole and move on the real axis in the
+$(3) Open loop pole : finite Real - DRL branch will originate from the open loop pole and move on the real axis in the$
 section D.R.L present .
-(4) Open loop pole : finite complex - D.R.L branch will originate form open loop pole in the directions of angle of
+$(4) Open loop pole : finite complex - D.R.L branch will originate form open loop pole in the directions of angle of$
 departure
-(5) open loop pole present at - D.R.L branch will originate from by gazing the asymptotic lines given by angle of
+(5) open loop pole present at $\infty $ - D.R.L branch will originate from $\infty$ by gazing the asymptotic lines given by angle of
 asymptotes.
 (6) at open loop pole value of K = 0
 Rule 3 : Termination of D.R.L
 (1) Terminate at open loop zeros .
 (2)
-(3) open loop zero : finite Real - Terminate at open loop zero by moving on the real axis in the section D.R.L exist .
-(4) open loop zero finite complex - DRL branch will terminate at open loop zero in the direction given by angle of
+$(3) open loop zero : finite Real - Terminate at open loop zero by moving on the real axis in the section D.R.L exist .$
+$(4) open loop zero finite complex - DRL branch will terminate at open loop zero in the direction given by angle of$
 arrival.
-(5) open loop zero at - DRL branch will terminate at open loop zero by gazing angle of asymptotes.
+(5) open loop zero at $\infty$ - DRL branch will terminate at open loop zero by gazing angle of asymptotes.
 (6) Value of K at open loop zero is
-
-\to
-=
-0
-K
-K
--
-\to
-=-
-0
-K
-K
+0 K $\infty \to $ K $=\infty$
+$-\infty $ K $\to $ 0 K $=-\infty$
 Rule 4 : Existence of D.R.L on Real axis.
-➢
-Segment of real axis where D.R.L exist
-➢
-Segment where DRL exist must hare " ODD no of open loop poles zeros towards its night.
-=
-S
-S
-Rule 5 : Identification of a point
-is
-o
+➢ Segment of real axis where D.R.L exist
+➢ $Segment where DRL exist must hare " ODD no of open loop poles zeros towards its night.$
+Rule 5 : Identification of a point S $= $ S $_o$ is
 (i) Part of root locus
 (ii) Poles of C.L.S
 (iii) Roots of C.E
 (iv) zeros of C.E
 Case 1: S = So is real
-=
-S
-S
-Method 1
-check if
-is part of D.R.L
-o
-Method 2
-Angle sub started by all open loop poles and zeros towards desired point must be odd
-Multiple of .
-=
-+
-
-=
-S
-S
-Ve
-S
-S
-Method 3
-(i) put
-in CE , calculate K then if K is real and
-is part of D.R.L
-0
-0
-
-=
-S
-S
-K is real and +ve
-is part of D.R.L
-0
-
-=
-S
-S
-K otherwise
-is not part of D.R.L.
-0
-=
-S
-S
-Method 4
-verify magnitude and angle criteria at
-0
-
-=
-+ 
-( ) (2
-1)
-KF S
-n
-D.R.L
-KF S =
-( )
-1
-=
-S
-S
-Case 2 :
-Complex.
-0
-Method 1
-fails
+Method 1 check if S $= $ S $_o$ is part of D.R.L
+Method 2 Angle sub started by all open loop poles and zeros towards desired point must be odd
+Multiple of $\pi$ .
+Method 3 (i) put S $= $ S $_0$ in CE , calculate K then if K is real and $+$ Ve $\Rightarrow $ S $= $ S $_0$ is part of D.R.L
+K is real and +ve $\Rightarrow $ S $= $ S $_0$ is part of D.R.L
+K otherwise $\Rightarrow $ S $= $ S $_0$ is not part of D.R.L.
+Method 4 verify magnitude and angle criteria at S $= $ S $_0$
+D.R.L $\angle $ KF ( S) $=$(2n $+ $ 1)$\pi$
+KF ( S ) $= $ 1
+Case 2 : S $= $ S $_0$ Complex.
+Method 1 fails
 Method 2,3,4 are applicable
-=
-=
-S
-S
-S
-S
-Rule 6 : Calculation of K at
-(if
-is part of RL)
-0
-0
-
-
-0
-K
-+
-+
-(
-)(
-)
-K S
-a S
-b
-=
-( )
-( )
-G S H S
--
-+
-+
-+
-/
-ve f
-b
-(
-)(
-)(
-)
-S
-c S
-d S
-e
-lp lp lp
-=
-1
-2
-3
-K
-,
-lz lz
-1
-2
+Rule 6 : Calculation of K at S $= $ S $_0$ (if S $= $ S $_0$ is part of RL)
+G( S )H ( S) $= $(SK $+ $(cS)( $+$ Sa $+$)( dS )($+$ Sb $+$)e) 0 $-$ ve Kf $\infty$ /b
+K $= $ lp lp1 2 lp3
+lz $_1 $,lz $_2$
 Rule 7: Angle of asymptotes
-Only for those branches which ether originate or terminate at .
+Only for those branches which ether originate or terminate at $\infty$ .
 Formula :
--
-
-=
---
--
-- P = finite open loop poles
-0,
-0,1,2,3,
-1
-P
-Z
-n
-P
-Z
-(1)
-
-
-If P
-Z
-Z
-P
-0
-0
-(2)
-Z = finite open loop zeros
-+
-+
-(2
-1)180
-n
-(2
-1)180
-n
-=
-=
-n
-n
--
--
-(
-)
-p
-z
-(
-)
-z
-p
+(1) P $- $ Z $\neq $ 0, n $= $ 0,1,2,3,$-- $ P $- $ Z $-$ 1 P = finite open loop poles
+If P Z Z P
+(2) $\theta =_n $(2n(p$+$ 1)180 $- $ z) $^0\theta =_n $(2n(z$+-$ 1)180p) $^0$ Z = finite open loop zeros
 Rules 8 : Centroid
-(i)
-Calculated When P
-
-Z
-(ii)
-Needed only when A.O.A are calculated.
-(iii)
-The A.O.A drown from a point on real axis known as centroid, (originating point of asymptotes)
-(iv)
-All the asymptotic lines meets at common point on real axis know as centroid.
-(v)
-Always present on real axis .
-(vi)
-May or may not be part of R.C
-\to
-=
-+
--
-
-0,
-,
-ve
-ve
-(vii)
-Value of centroid
-
--
-p
-z
-
-=
-Real numbers
-formula
-(viii)
-:
--
-p
-z
+(i) Calculated When P $\pm$ Z
+(ii) Needed only when A.O.A are calculated.
+(iii) The A.O.A drown from a point on real axis known as centroid, (originating point of asymptotes)
+(iv) All the asymptotic lines meets at common point on real axis know as centroid.
+(v) Always present on real axis .
+(vi) May or may not be part of R.C
+(vii) Value of centroid $\to\sigma= $ 0, $+ $ ve, $- $ ve
+(viii) formula $\sigma= \sum $ pp $-\sum- $ z z $\sigma$ :Real numbers
 Rule 9: Break point
 (1) Where 2 or more then 2 poles of C.L.S coincides simultaneously . If is part of R.L
 Types :
@@ -4555,2011 +828,285 @@ Types :
 (2) After B.A.P R.L Breaks into some parts and it can not remains on real axis. It moves into different parts in complex
 conjugate location
 (3) BAP means shifting of R.L from real axis into complex conjugate Location.
-(4) At BAP k achieves max value for which root remains on real axis if K  then R.L moves on complex conjugate
+(4) At BAP k achieves max value for which root remains on real axis if K then R.L moves on complex conjugate
 location
-
-
-0
-K
-K
-: Root locus is on real axis .
-BAP
-
-K
-K
-Root locus on complex conjugate location.
-BAP
+0 $\le $ K $\le $ K$_{BAP}$: Root locus is on real axis .
+K K $_{BAP}$ Root locus on complex conjugate location.
 (2) Break In point
 (1) 2 or more then 2 poles of C.L.S coincides .
 (2) After the BIP R.L Breaks into some parts and if can not remain on complex conjugate location . If move on into
 different parts on real axis .
 (3) BIP means shifting of root locus from complex conjugate location to real axis .
-
-
-\to
-(4) At BIP K achieves min value for which root locus is on real axis . If K  if remains on real axis 0
-K
-K
-BIP
+(4) At BIP K achieves min value for which root locus is on real axis . If K if remains on real axis 0 K $\le $ K$_{BIP}\to$
 complex conjugate location
-
-\to
-Real axis
-K
-K
-BIP
-
-=
-S.1 from the CE 1
-( )
-( )
-0
-G S H S
-
-=
-1
-( )
-0
-KF S
-1
-= 
-=
-( )
-K
-Q S
-( )
-F S
-dk
-ds =
-0, Possible Breakpoint
-dk
-ds =
-0,
-S.2 By
+K $\ge $ K$_{BIP}\to$ Real axis
+S.1 from the CE 1 $\pm$ G ( S )H ( S) $= $ 0
+1 $\pm$ KF ( S) $= $ 0
+K $= \pm $ 1 $= $ Q( S)
+F ( S)
+dkds $= $ 0, Possible Breakpoint
+S.2 By dkds $= $ 0,
 S.3 If so is valid Break point .
-
-
-2
-d K
-
-0 :Real
-S
+S $_0 $:Real dds $^2 $ K$_{2S=S0}$ 0
+K $= $ Q( S) $\to $ maxima at S $= $ S $_0\to$ B AP. .
+dds $^2 $ k$_{2S=S}$ 0
 0
-
-
-2
-ds
-
-
-=
-S S
-0
-=
-\to
-=
-\to
-( )
-maxima at
-. .
-K
-Q S
-S
-S
-B AP
-0
-
-
-2
-d k
-
-0
-
-
-2
-ds
-
-
-=
-S S
-0
-=
-\to
-. .
-S
-S
-B I N
-K = Q(S) \to Minima at
-0
+K = Q(S) $\to $ Minima at S $= $ S $_0\to$ B I. .N
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p042_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p042_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p043_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p045_fig_1.png}\end{center}
 
 \subsection*{4.2. Properties of Break points}
-0
-180
-
-(1) At Break point ,RL branches from an angle of
-with real axis where n is number of closed loop poles arriving or
-n
+(1) At Break point ,RL branches from an angle of $\pm $ 180n $^0$ with real axis where n is number of closed loop poles arriving or
 departing from signal breakpoint on the real axis .
 (2) If 2 adjacent open loop poles on real axis and segment between them is part of DRL then there will be at least one BAP
 between then .
-(3) For 2 adjacent open zeros of OLS \to At least 1 BIP exist
+(3) For 2 adjacent open zeros of OLS $\to$ At least 1 BIP exist
 (4) If 2 or more then 2 poles of OLS coincide at K = 0 this itself represent BAP .
 for K = 0 , OLP = CLP
-(5) If 2 or more then 2 zeros coincide at K = then this itself becomes Break point for
-= 
-=
-,
-K
-OLZ
-CLP
+(5) If 2 or more then 2 zeros coincide at K $=\infty$ then this itself becomes Break point for
+K $= \infty $ , OLZ $=$ CLP
 Rule 10 : Angle of departure
 ➢ For complex OLP , given originating direction to Branch of DRL
-
-
-
-=
--
--
-0
-180
-[
-]
-d
-p
-z
-= Angle sustained by remaining OLP towards desired pole
-p
-z= Angle sustained by remaining all OLZ towards desired pole
+$\theta_d=$ 180 $^0-$[$\phi_p-\phi_z$]
+$\phi =_p$ Angle sustained by remaining OLP towards desired pole
+$\phi =_z$ Angle sustained by remaining all OLZ towards desired pole
 Rule 11 : Angle of arrival
-➢
-For complex OLZ , gives terminating direction .
-
-
-
-=
--
--
-0
-180
-[
-]
-a
-z
-p
-z= Angle sustained by remaining OLZ toward desired OLZ
-d = Angle sustained by remaining all OLP toward desired OLZ .
-p
-Rule 12 : Intersection with j axis
-Identification of CLP on jaxis .
-➢
+➢ For complex OLZ , gives terminating direction .
+$\theta_a=$ 180 $^0-$[$\phi_z-\phi_p$]
+$\phi =_z$ Angle sustained by remaining OLZ toward desired OLZ
+d $_p=$ Angle sustained by remaining all OLP toward desired OLZ .
+Rule 12 : Intersection with j $\omega$ axis
+➢ Identification of CLP on j $\omega$ axis .
 S-1 From C.E and R.H table .
 S-2
-Odd Row \to Zero and K = +ve and Root of AE on j axis \to RL intersect j axis
+Odd Row $\to $ Zero and K = +ve and Root of AE on j$\omega $ axis $\to $ RL intersect j$\omega$ axis
 Rules to PLOT a C.R.L
-- 
-Rule 1 - Same as DRL
-- 
-Rule 2 - Same
-- 
-Rule 3 - Same
-- 
-Rule 4 - Replace odd with Even
-=
-S
-S
-- 
-Rule 5 - Identification of
-on CRL
-0
-=
-S
-S
-Case 1 :
-is real
-0
-- 
-Method-1
-So is part of CRL
-
-
-=
-- 
-2n
-Method -2
-Angle by all OLP and zero are even multiple of
-=
-
-= ⎯⎯⎯\to
-=
-+
-S S
-- 
-1
-( )
-( )
-0
-Real and
-G S H S
-K
-ve
-Method -3
-o
-=
-- 
-( )
-1
-KF S
-Method -4
-=
-S S
-0
-
-= 
-( )
-2
-KF S
-=
-S S
-0
-=
-S
-S
-Case 2 :
-Complex
-0
+$• Rule 1 - Same as DRL$
+$• Rule 2 - Same$
+$• Rule 3 - Same$
+$• Rule 4 - Replace odd with Even$
+$• Rule 5 - Identification of $ S $= $ S $_0$ on CRL
+Case 1 : S $= $ S $_0$ is real
+$• $ Method-1 So is part of CRL
+$• $ Method -2 Angle by all OLP and zero are even multiple of $\pi= $ 2n $\pi$
+$• $ Method -3 1 $\pm$ G( S )H ( S) $= $ 0 $⎯⎯⎯\to^{S=So}$ K $= $ Real and $+ $ ve
+$• $ Method -4 KF ( S) $_{S=S0}= $ 1
+$\angle $ KF ( S) $_{S=S0}= $ 2 $\pi$
+Case 2 : S $= $ S $_0$ Complex
 M-1 Fall
-M-2 Angle by all OLP and OLZ should be 2n
-=
-
-⎯⎯⎯\to
-+
-S S
-real and
-C E
-K
-ve
-M-3
-0
-=
-
-=
-
-( )
-1,
-( )
-2
-KF S
-KF S
-n
-M-4
-=
-S S
-0
+M-2 Angle by all OLP and OLZ should be 2n $\pi$
+M-3 C $\cdot $ E $⎯⎯⎯\to^{S=S0}$ K real and $+ $ ve
+M-4 KF ( S) $=$ 1, $\angle $ KF ( S) $_{S=S0}= $ 2n $\pi$
 Rule 6 : Angle of asymptotes
-
-
-P
-Z
-P
-Z
-
-
-2
-n
-2
-n
-=
-=
-n
-n
--
--
-P
-Z
-P
-Z
+P Z P Z
+$\theta =_n $ P2n$-\pi $ Z $\theta =_n $ P2n$-\pi$ Z
 Rule 7 : Same
-=
-=
-0,
-S
-S
-0,
-S
-S
-Rule 8 : Calculate K at
-if
-is part of C.R.L
+Rule 8 : Calculate K at S $= $ S $_0$,if S $= $ S $_0$,is part of C.R.L
 Rule 9 : Breakpoint
-S.1 - Same as DRL
-S.2 - Validate S = S0 by following C.R.L criteria
+$S.1 - Same as DRL$
+$S.2 - Validate S = S$ 0 by following C.R.L criteria
 Rule 10: Angle of departure
-D.R.L
-C.R.L
-
-
-
-=
--
--
-
-
-
-=
--
--
-0
-00
-180
-(
-)
-(
-)
-d
-p
-z
-d
-p
-z
+D.R.L C.R.L
+$\theta_d=$ 180 $^0- $($\phi_p-\phi_z $) $\theta_d= $ 0 $^0- $($\phi_p-\phi_z$)
 Rule 11: Angle of arrival.
-
-
-
-=
--
--
-00
-(
-)
-a
-z
-p
+$\theta_a= $ 0 $^0- $($\phi_z-\phi_p$)
 Rule 12: Same
-Note - RL always symmetrical about real axis
+$Note - RL always symmetrical about real axis$
 Few Important Result
--
--
-+
-(
-)
-K s
-b
-(
-)
-K s
-b
-=
-=
-( )
-( )
-G S H S
-( )
-( )
-G S H S
-(2)
-(1)
-+
-+
-(
-)
-S s
-a
-(
-)
-s
-a
-=
-
-+
-2
-Breakpoint
-s
-b
-b
-ab
--
--
-2
-Breakpoint =
-b
-b
-ab
+(1) G( S )H ( S) $= $ K( s(s $++$ ab)) (2) G( S )H ( S) $= -$ SK ( s(s $+-$ ab))
+Breakpoint = $-\pm $ b b$^2- $ ab Breakpoint $\Rightarrow =$ s b $\pm $ b$^2+ $ ab
 Centre = (b, 0)
--
-2
-Radius of circle =
-b
-ab
-=
-+
-2
-Radius
-b
-ab
+Radius of circle = b $^2- $ ab Radius $= $ b $^2+ $ ab
 Centre = (-b, 0)
--
-KS
-KS
-=
-=
-(4) (4)
-( )
-( )
-G S H S
-( )
-( )
-G S H S
-(3)
-+
-+
--
--
-(
-)(
-)
-S
-a S
-b
-(
-)(
-)
-S
-a S
-b
-
-= 
-s
-ab
-Breakpoint
-
-= 
-s
-ab
-Breakpoint
+(3) G ( S )H ( S) $= $(S $- $ aKS)( S $- $ b) (4) (4) G( S )H ( S) $= $(S $+-$ aKS)( S $+ $ b)
+Breakpoint $\Rightarrow $ s $= \pm $ ab Breakpoint $\Rightarrow $ s $= \pm$ ab
 Centre = (0, 0)
-Centre = (0 , 0)
-ab
-Radius =
-=
-ab
-Radius
-+
-2
-(
-)
-K S
-a
-=
-( )
-( )
-G S H S
-(5)
-+
-2
-(
-)
-S
-b
-
-
-+
-
-
-a
-b
-= -
-,0
-Centre
-
-
-
-
-
-2
-
-
-1
-=
--
-2 a
-b
-Radius
-= -
--
-Breakpoint ,
-,
-s
-a
-b
+Centre = (0 , 0) Radius = ab
+Radius $= $ ab
+(5) G ( S )H ( S) $= $ K( S(S $++$ ba)$_2^2$)
+Centre $= - $ a $+$ 2 b,0
+Radius $= $ 12 a $- $ b
+Breakpoint , s $= -$ a,$-$ b
 Note :
 (1)
 (2)
 Min phase System : All polls and zeros must be in L.H.P
 Non Minimum phase system : Which are not minimum phase
-
+$\rho \rho \rho$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p046_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p048_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p048_fig_2.png}\end{center}
 
 \subsection*{5.1. Introduction}
 Test inputs : Sinusoidal input
-
-=
-\to const frequency =
-
-
-=
-( )
-cos
-x t
-A
-t
-S
-j
-o
-o
-⎯⎯\to
-⎯⎯\to
-=
-+
-
-
-
-
-cos
-( )
-( )
-(
-) cos(
-(
-))
-A
-t
-H S
-y t
-A H j
-t
-H j
-0
-0
-o
-o
-⎯⎯\to
-⎯⎯\to
-=
-+
-
-
-
-
-sin
-( )
-( )
-(
-) sin(
-(
-)
-A
-t
-H S
-y t
-A H j
-t
-H j
-o
-o
-o
-o
-Only j axis of S domain needed .
-➢
-➢
-Steady state output when a sinusoidal signal is applied -
-
-
-
-
--
-=
-+
-j
-t
-j
-t
-( )
-[
-]
-y t
-Lim a e
-a e
-0
-o
-0
-1
-SS
-\to 
-t
+x (t ) $= $ Acos $\omega_o$ t $\to $ const frequency =$\omega_o $ S $= $ j $\omega$
+A cos $\omega_o$ t $⎯⎯\to $ H ( S) $⎯⎯\to $ y ( )t $= $ A H (j $\omega_0$) cos($\omega_0 $ t $+\angle $ H (j$\omega_o$))
+A sin $\omega_o $ t $⎯⎯\to $ H ( S) $⎯⎯\to $ y ( )t $= $ A H (j $\omega_o$) sin($\omega_o $ t $+\angle $ H (j$\omega_o$)
+➢ Only j $\omega$ axis of S domain needed .
+➢ $Steady state output when a sinusoidal signal is applied -$
+y (t ) $_{SS}= $ Lim a e $_{t\to \infty}$[$_0^{-j\omega0t}+ $ a e $_1^{j\omegaot}$]
 Few observations
-
-
-+
-⎯⎯\to
-⎯⎯\to
-cos(
-)
-( )
-( )
-A
-t
-H S
-y t
-o
-=
-+
-+ 
-\to
-
-
-
-
-( )
-(
-) cos(
-(
-))
-[ ( )]
-y t
-A H j
-t
-H j
-y t
-0
-o
-o
-SS
-
+Acos($\omega_o $ t $+\phi $ ) $⎯⎯\to $ H ( S) $⎯⎯\to$ y ( )t
+y (t ) $= $ A H (j $\omega_o$) cos($\omega_0 $ t $+\phi+ \angle $ H (j$\omega_o $)) $\to $ [ y (t )]$_{SS}$
 Replace With sin for sin i/p .
-H j\to Frequency response of an LTI S/S
-(
-)
-H j\to Magnitude
-(
-)
-H j
-
-\to Phase Response
-(
-)
+H (j $\omega \to$ ) Frequency response of an LTI S/S
+H (j $\omega \to$ ) Magnitude
+$\angle $ H (j$\omega $ ) $\to$ Phase Response
 
 \subsection*{5.1.1. Frequency domain analysis of 1st order}
-/
-K T
-=
-( )
-T S
-+
-1/
-S
-T
-/
-K T
-
-=
-(
-)
-T j
-
-+
-1/
-j
-T
-/
-K T
--
-=
-
-= -
-
-
-
-1
-(
-)
-,
-(
-)
-tan
-T j
-T j
-T
-+
-
-2
-2
-1/
-T
-(
-)
-T j
-dB BW-
-=
-
-0
-3.
-rad/sec
-c
-2
+T ( S) $= $ SK $+ $ 1//TT
+T (j $\omega$ ) $= $ j $\omega$ K $+ $/1/T T
+T (j $\omega$ ) $= $ K /T,$\angle $ T (j$\omega $ ) $= -$ tan $^{-1}\omega$ T
+$\omega^2+$ 1/T $^2$
+3.dB BW $-\omega_c= $ T (2j $^0$) rad/sec
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p049_fig_1.png}\end{center}
 
 \subsection*{5.1.2. Frequency domain analysis of 2nd Order System}
-
-2
-K
-=
-
-
-
-n
-( )
-0
-1
-T S
-stability can be decided.
-+
-+
-
-
-2
-2
-2
-s
-s
-n
-n
-
-
-
-
-
-
-
-2
-/
-K
--
-=
-
-= -
-
-
-1
-n
-(
-)
-,
-(
-)
-tan
-T j
-T j
-
-
-
-
-
-2
-
-
-
-
-2
-
-
-
-
-2
-2
--
-1
-
-
-
-
--
-+
-
-2
-
-
-4
-i
-
-
-
-2
-
-
-
-
-
-
-
-
-2
-2
-
-
-n
-
-
-n
-n
+T ( S) $= $ s2 $+ $ 2K $\xi \omega\omega_n^{n2}$ s $+\omega_n $ 2 0 $\le\xi\le$ 1 stability can be decided.
+T (j $\omega$ ) $= $ K,$\angle $ T (j$\omega $ ) $= - $ tan $^{-1}$ 2 $\xi \omega \omega$ /$^n$
+i $- \omega\omega_n^2_2^2+ $ 4 $\xi^2\omega\omega_n^2_2$ 1 $-\omega\omega_n^2$ 2
 Plot 1
 For Resonant frequency
-d T j
-
-=
-(
-)
-0
-
-d
-=
--
-
-
-
-2
-1 2
-r
-n
-n \to
-
-undamped Natural frequency
-r \to
-
-Resonant frequency
-d \to
-
-Damped frequency
+dd $\omega$ T (j $\omega$ ) $= $ 0
+$\omega_r=\omega_n $ 1 $- $ 2 $\epsilon^2$
+$\omega_n \to$ undamped Natural frequency
+$\omega_r \to$ Resonant frequency
+$\omega_d \to$ Damped frequency
 Resonant Peak
-K
-M =
-r
--
-
-
+M $^r= $ 2 $\xi$ K1 $-\xi$ 2
+$\omega $ r is real only when $\xi$ 1/2
+for $\xi\ge $ 1 ,2 $\omega_r$ does not exist
+$\omega_n $: $\xi = $ 0
+$\omega =_r \omega_n $ 1 $-\xi $ 2 $^2 $:0 $\xi$ 1/2
+0: $\xi \ge$ 1/2
+$\infty $ : $\xi= $ 0
+Mr $= $ 2 $\xi$ 1K $-\xi_2$: 0 $\xi$ 1/2
+K: $\xi\ge$ 1
 2
-2
-1
-
-
-r is real only when
-1/
-2
-1 ,
-
-
-does not exist
-for
-r
-2
-
-=
-
-:
-0
-n
-
-2
-= 
--
-
-1 2
-:0
-1/
-2
-
-r
-n
-
-0
-
-:
-1/
-2
-
-
-
-
-=
-
-:
-0
-
-
-K
-=
-
-
-
-:
-0
-1/
-2
-M
-
-r
--
-
-
-2
-2
-1
-
-
-1
-
-
-
-:
-K
-
-2
-\to 
-
-
-as
-if
-constant
-r
-n
-\to 
-
-if is constant
-r
-n
-\to
-
-
-
-(0
-1/
-2)
-M
-as
-r
-=
--
-+
--
-+
-
-
-
-
-2
-2 2
-(1 2
-)
-(1 2
-)
-1
-c
-n
-=
--
-+
--
-+
-
-
-
-
-
-2
-4
-2
-(1 2
-)
-4
-4
-2
-c
-n
-\to
-
-
-
-
-
-as
-,
-constant
-c
-n
-\to 
-
-When
-constant
-is
-c
-n
+$\to \omega_r $ as$\xi $ if $\omega_n$ constant
+$\to \omega \alpha \omega_{rn}$ if is constant $\xi$
+$\to $ M$_r $ as $\xi $ (0 $\xi$ 1/2)
+$\omega_c=\omega_n $(1 $- $ 2 $\xi^2$) $+ $(1 $- $ 2 $\xi^2$)$^2+$ 1
+$\omega_c=\omega_n $(1 $- $ 2 $\xi^2$) $+ $ 4 $\xi^4- $ 4 $\xi^2+ $ 2
+$\to\omega_c $ as $\xi $ , $\omega_n$ constant
+$\to \omega \alpha \omega_{cn}$ When $\xi$ is constant
 Bode Plot :
-Exact frequency Analysis of a system
-:
-( )
-T S
-+
-=
-
-+
-
-
-0
-S
-j
-S-1 Put
-
-
-
-
-=
-(
-)
-j T j
-(
-)
-(
-)
-T j
-T j
-e
-S-2
-
-\to Exact Magnitude plot
-(
-)
-T j
-VS
-S-3 Plot
-
-
-
-\to Exact phase plot
-(
-)
-T j
-VS
-➢
-Exact plots are non linear in shape ; drawn on normal graphs .
-Stability of T(S) \to can be defined by plotting Bode plot of OLTF G(S)H(S).
+Exact frequency Analysis of a system:
+T ( S)
+S-1 Put S $= $ j $\omega$ 0 $^{+}\omega+\infty$
+S-2 T (j $\omega$ ) $= $ T (j $\omega$ ) e $^{j\angleT(j\omega)}$
+S-3 Plot T (j $\omega$ ) VS $\omega \to$ Exact Magnitude plot
+$\angle $ T (j$\omega $ ) VS $\omega\to$ Exact phase plot
+➢ Exact plots are non linear in shape ; drawn on normal graphs .
+Stability of T(S) $\to$ can be defined by plotting Bode plot of OLTF G(S)H(S).
 Let OLTF is G(S)H(S)
-
-
-
-
-=
-=
-(
-)
-(
-)
-(
-)
-S
-j
-G j
-H j
-T j
-1.
-
-
-
-=
-(
-)
-(
-)
-(
-)
-G j
-H j
-T j
-2.
-=
-=
-
-
-
-
-
-20 log
-(
-)
-(
-)
-20 log
-(
-)
-(
-)
-(
-G j
-H j
-T j
-G j
-H j
-10
-10
-dB
-\to
-
-
-
-Plot
-(
-)
-(
-) vs log
-Should be linear
-G j
-H j
-10
-
-= 
-
-
-
-0
-(
-)
-(
-)
-(
-)
-G j
-H j
-T j
-3.
-
-\to
-
-
-
-(
-)
-(
-) vs log
-G j
-H j
-Plot :
-This need not to be linear .
-10
+1. S $= $ j $\omega$ G( j $\omega$ )H (j $\omega$ ) $= $ T (j $\omega$ )
+2. G( j $\omega$ )H (j $\omega$ ) $= $ T (j $\omega$ )
+20 log $_{10}$ G( j $\omega$ )H (j $\omega$ ) $= $ 20 log $_{10}$ T (j $\omega$ ) $= $ G( j $\omega$ )H (j $\omega_{dB}$
+Plot G( j $\omega$ )H (j $\omega$ ) vs log $_{10}\omega\to$ Should be linear
+3. $\angle $ G (j$\omega $ )H (j$\omega $ ) $= \angle $ T (j$\omega $ )$^0$
+Plot : $\angle $ G (j$\omega $ )H (j$\omega $ ) vs log$_{10}\omega\to$ This need not to be linear .
 4.
-
-
-(log
-,
-)
-(log
-,
-)
-A
-M dB
-B
-M dB
-10
-1
-1
-10
-2
-2
-
-\to Make sure it is linear.
-(
-)
-log
-T j
-dB VS
-10
--
-(
-)
-M
-M
-dB
-dB
-=
-=
-=
-Slope
-2
-1
-
-
-
-decade
-Octave
-log
-2
-
-
-10
-
-
-
-1
-linear
-
-
-(
-)
-T j
-Non linear
+A(log $_{10}\omega_1$,M dB $_1$) B(log $_{10}\omega_2$,M $_2$ dB)
+T (j $\omega$ ) dB VS log $_{10}\omega \to$ Make sure it is linear.
+Slope $= $(Mlog $^2_{10}-\omega\omega$ M $_{12}^1$) $= $ decadedB $= $ OctavedB
+$\angle $ T (j$\omega$ ) Non linearlinear
 (7)
-
-
--
-degree
-degree
-=
-2
-1
-S
-or
-
-
-
-decode
-octave
-log
-2
-
-
-10
-
-
-
-1
-+
-20
-6
-dB
-dB
-+
-=
-decode
-octave
+S $= \phi $ 2 $-\phi$ 1 degree or degree
+log $_{10}\omega\omega_1$ 2 decode octave
+$+ $ 20dB $= +$ 6dB
+decode octave
 Exact Plot -
-
-
-
-
-=
-(1) Low frequency Range
-:
-(
-)
-20log
-T j
-K
-10
-c
-dB
-=
-p
-Summary Table for ( )
-T S
-KS
-Slope at
-( )
-( )
-G S H S
-Initial slope
-0 dB axis Int.
-PHASE
-\to 
-
-00
-K
-0 dB / decode
-0 dB/decode
+(1) Low frequency Range $\omega\omega_c $: T (j$\omega $ ) $_{dB}= $ 20log $_{10}$ K
+Summary Table for T ( S) $= $ KS $^p$
+G ( S )H ( S ) Initial slope 0 dB axis Int. Slope at $\omega \to \infty$ PHASE
+K 0 dB / decode $\times $ 0 dB/decode 0$^0 $
+Ks +20 dB/dec $\omega = $ K1 +20 dB/dec $+$ 90 $^0$
 1
-=
-+
-0
-Ks
-+20 dB/dec
-+20 dB/dec
-90
-K
-1
-=
-+
-2
-0
-+40 dB/dec
-+40 dB/dec
-Ks
-180
-12
-( )
-K
-:
-;
-;
-;
-:
-1
-=
-+
-0
-90 p
-KS
-+20p dB/dec
-+20 dB/dec
-p
-1
-( ) P
-K
-K
-=
-( )
-( )
-G S H S
-Summary table for
-p
-S
-Final slope
-G(S)H(S)
-Initials lobe
-0dB axis Int .
-Phase
-\to 
-K
-=K
--
-S
-0
--20dB / dec
--20dB / dec
-90
-K
-1
--
-0
--40dB / dec
--40dB / dec
-180
-=
-( )
-K
-2
-2
-S
-K
-1
--
-0
--60dB/dec
--60dB/dec
-270
-=
-( )
-K
-3
-3
-S
-:
-;
-:
-:
-;
-K
-1
--
-0
-90p
--20pd B/dec
--20pdB/dec
-=
-
-) p
-(
-K
-p
-S
+Ks $^2 $+40 dB/dec $\omega = $( K)$^{12}$+40 dB/dec $+$ 180 $^0$
+: ; ; ; :
+KS $^p $+20p dB/dec $\omega = $( K1)$_{}$ 1 $_P$+20 dB/dec $+$ 90 $^0$ p
+Summary table for G( S )H ( S) $= $ K S $_p$
+G(S)H(S) Initials lobe 0dB axis Int . Final slope $\omega \to \infty$ Phase
+KS -20dB / dec $\omega $ =K -20dB / dec $-$ 90 $^0$
+SK2 -40dB / dec $\omega = $( K)$^1 $ 2 -40dB / dec $-$ 180 $^0$
+SK3 -60dB/dec $\omega = $( K)$^1 $ 3 -60dB/dec $-$ 270 $^0$
+: ; : : ;
+SKp -20pd B/dec $\omega= $(K)$_{}^{1p}$-20pdB/dec $-$ 90p $^0$
 Important Observation :
-Slop of Initial line
-Initial Phase
-Type
-+
-0
-+20 p dB /dec
-"0"
-90P
-00
-+0dB/decode
-"0"
--
-0
--20dB / decade
-"1"
-90
--
-0
--40dB/decade
-"2"
-180
--
-0
-90 p
--20p dB/decade
-"p"
-Steady state error from Bode plot -
-e
-Initial Line slope
-Information
-ss
-A
-=
-20log
-Amp
-K
-0dB / decade
-+
-10
-p
-1
-K
-p
-AK
-=
-K
-0dB axis Intersection
--20dB/decade
-v
-v
-AK
-=
-K
--40dB/decade
-0 dB axis Intersection
-a
-a
+Slop of Initial line Initial Phase Type
++20 p dB /dec $+$ 90P $^0"0"$
++0dB/decode 0 $^0 "0"$
+-20dB / decade $-$ 90 $^0"1"$
+-40dB/decade $-$ 180 $^0"2"$
+-20p dB/decade $-$ 90 $^0 $ p $"p"$
+$Steady state error from Bode plot -$
+Initial Line slope Information e $_{ss} $
+0dB / decade Amp $=$ 20log10 Kp 1 $+$ AK $_p$
+-20dB/decade 0dB axis Intersection $= $ K $_v$ AK $_v $
+-40dB/decade 0 dB axis Intersection $= $ K $_a$ AK $_a $
 Exact Plot
-
-
-
-
-=
-(1) Low frequency Range
-:
-(
-)
-20log
-T j
-K
-10
-c
-dB
-
-
-
-=
-=
-+
-(2) Mid frequency Range
-:
-(
-)
-20log
-3
-T j
-K
-dB
-10
-c
-dB
-
-
-
-
-
-=
-+
-:
-(
-)
-20log
-20log
-T j
-K
-(3) High frequency Range
-10
-10
-c
-
-dB
-c
-Change in slope at
-error in mag. at
-Slop at
-G(S)H(S)
-Initial Line with slope
-
-
-=
-
-
-=
-\to 
-c
-c
-
-
-S
-0dB /decade with mag
-K 
-+
-1
-
-
-+20 dB/dec
-+3dB
-+20dB / dec
-20Log K
-
-
-10
-c
+(1) Low frequency Range $\omega\omega_c $: T (j$\omega $ ) $_{dB}= $ 20log $_{10}$ K
+(2) Mid frequency Range $\omega=\omega_c $: T (j$\omega $ ) $_{dB}= $ 20log $_{10}$ K $+ $ 3dB
+(3) High frequency Range $\omega\omega_c $: T (j$\omega $ ) $_{dB}= $ 20log $_{10}\omega\omega_c+ $ 20log $_{10}$ K
+G(S)H(S) Initial Line with slope Change in slope at $\omega=\omega_c $ error in mag. at $\omega=\omega_c\omega \to \infty$ Slop at
+K $\omega $ S$_c+$ 1 0dB /decade with mag 20Log $_{10} $ K +20 dB/dec +3dB +20dB / dec
 2
-
-
-0dB /decade with mag
-S
-K 
-+
-1
-+40dB/dec
-+6dB
-+40dB/dec
-
-
-20Log K
-
-
-10
-c
+K $\omega $ S$_c+$ 1 0dB /decade with mag 20Log $_{10} $ K +40dB/dec +6dB +40dB/dec
 :
 :
 :
 :
 p
-
-
-0dB /decade with mag
-S
-K 
-+
-1
-+20pdB/dec
-+3pdB
-+20pdBdecade
-
-
+K $\omega $ S$_c+$ 1 0dB /decade with mag 20log $_{10}$ K +20pdB/dec +3pdB +20pdBdecade
+G(S)H(S) Initial Line Change in slope at Error in Mag at Slope at
+With slope $\omega $ = $\omega $ c $\omega $ = $\omega $ c $\omega $ = $\infty$
 K
-20log
-
-
-10
-c
-G(S)H(S)
-Initial Line
-Change in slope at
-Error in Mag at
-Slope at
- = c
- = c
- = 
-With slope
+$\omega $ S$_c+$ 1 0dB/decade with mag 20log $_{10}$ K $-20dB/dec-3dB-20dB/dec$
 K
-0dB/decade with
--20dB/dec
--3dB
--20dB/dec
-
-
-S
-log
-K
-mag 20
-+
-1
-
-
-10
-
-
-
-c
-K
-0dB/decade with
--40dB/dec
--6dB
--40dB/dec
-2
-
-
-S
-log
-K
-mag 20
-+
-1
-
-
-10
-
-
-
-c
-K
-0dB/decade with
--20pdB/dec
--3pdB
--20pdB/dec
-P
-
-
-S
-log
-K
-mag 20
-+
-1
-
-
-10
-
-
-
-c
+$\omega $ S$_c+$ 1 $^2 $ 0dB/decade with mag 20log$_{10}$ K $-40dB/dec-6dB-40dB/dec$
+$\omega $ S$_c $ K$+$ 1 $^P $ 0dB/decade with mag 20log$_{10}$ K $-20pdB/dec-3pdB-20pdB/dec$
 ➢ If magnitude plot given , then recovered T.F is not unique .
-➢
-If Bode magnitude and phase plot is given , then reordered T.F is unique
+➢ If Bode magnitude and phase plot is given , then reordered T.F is unique
 Time constant from
-1
-= 
-( )
-T S
-
-S
-+
-1
-
-
-
-
-T
-
+T ( S) $=$ 1 $+$ 1TS
 Corner frequency
 Approximation of T.F.
-
-
-
-5
-5
-+
-+
-5 1
-1
-
-
-
-+
-+
-5(
-20)(
-50)
-S
-S
-
-
-
-20
-50
-=
-=
-( )
-T S
-+
-+
-
-
-
-5
-5
-(
-10)(
-100)
-S
-S
-+
-+
-1
-1
-
-
-
-10
-100
-
-
-
-5(1)(1)
-
-
-
-=
-=
-(i)
-0
-10
-( )
-5
-T S
+T ( S) $= $ 5((SS $++$ 10)(20)(SS $++$ 100)50) $= $ 51 1 $++$ 105205 11 $++$ 1005505
+(i) 0 $\omega $ 10 T ( S) $= $ 5(1)(1) $= $ 5
 (1)(1)
-5(1)(1)
-=
-=
-=
-(ii)
-10
-( )
-5
-T S
+(ii) $\omega =$ 10 T ( S) $= $ 5(1)(1) $= $ 5
 (1)(1)
-5(1)(1)
-50
-
-
-
-=
-=
-10
-20
-( )
-T S
-(iii)
-
-
-5
-5
-(1)
-
-
-
-
-10
-5(1)(1)
-50
-=
-=
-=
-20
-( )
-T S
-(iv)
-S
-5
-.1
-10
-
-
-S
-5
-1
-
-
-5
-
-
-20
-
-
-
-=
-=
-20
-50
-( )
-T S
-(v)
-
-
-S
-2
-.1
-
-
-10
-
-
-5
-=
-=
-50
-( )
-T S
-(vi)
+(iii) 10 $\omega $ 20 T ( S) $= $ 5(1)(1)105 (1) $= $ 505
+(iv) $\omega = $ 20 T ( S) $= $ 5(1)(1)10S.1 $= $ 505
+(v) 20 $\omega $ 50 T ( S) $= $ 510S20S.11 $= $ 52
+(vi) $\omega = $ 50 T ( S) $= $ 5
 2
 Similany
- How to calculate T.F from Bode plot - 0 dB / decode \to K
-\to
+$How to calculate T.F from Bode plot - 0 dB / decode\to$ K
+Step - 1 Identify initial slope 20pdB/decode $\to $ KS $^p$
+$-$ 20pdB/decode $\to $ K /S $^p$
+Step - 2 $Identify corner frequency (where slope changes change in slop = (final - Initial) slope$
 p
-Step - 1 Identify initial slope 20pdB/decode
-KS
--
-\to
-p
-20pdB/decode
-/
-K S
-Step - 2 Identify corner frequency (where slope changes change in slop = (final - Initial) slope
-p
-
-
-1
-s
-= +
-+
-= -
-20
-1
-,
-20
-S
-p
-S
-p
-
-
-
-p
-
-
-
-
-S
-c
-+
-1
-
-
-
-
-
-c
+$\Delta = +$ S 20p 1 $+\omega$ s $_c$,$\Delta = -$ S 20p 1 $+\omega$ 1S $_c$ p
 Step -3 For calculation of K
 M-1 Approximation
-=
-20log K
-M
-M-2
-(i) If initial line is 0dB/de code =
-10
+M-2 (i) If initial line is 0dB/de code = 20log $_{10} $ K $= $ M
 (ii) If slope is there
-=
-= ⎯⎯\to
-20log K
-N
-1
-N
-Magnitude at
-(magnitude of initial line)
-10
-
-2
-K
-=
-=
-n
-( )
-( )
-?
-G S H S
-Bode plot of
-+
-+
-
-
-2
-2
-2
-S
-S
-n
-n
-Case - 1 Critical damping (
-)1
-=
-
-K
-=
-( )
-( )
-G S H S
-2
-
-
-S
-+
-1
-
-
-
-
-
-n
-
-
-Case - 2 Overdamped (
-1)
-K
-= 
-( )
-( )
-G S H S
-
-
-S
-S
-+
-+
-1
-1
-
-
-
-
-
-
-
-
-1
-2
-Case -3 Underdamp (
-)
-
-
-
-0
-1
-1
-1
-
-
-
-=
-
-0
-(1)
-(2)
-2
-2
-(3) 1
-2 
-
-
-1
-=
-
-0
-Case-4:
+Magnitude at $\omega = $ 1 $⎯⎯\to$ N (magnitude of initial line) 20log $_{10} $ K $= $ N
+Bode plot of G ( S )H ( S) $= $ S $_2+ $ 2 $\xi \omega$ K $\omega_n^{n2}$ S $+\omega_{n2}= $?
+Case - 1 Critical damping $(\xi=$ 1 $)$
+G ( S )H ( S) $= $ K $_2$
+$\omega $ S$_n+$ 1
+$Case - 2 $ Overdamped ($\xi$ 1)
+G ( S )H ( S) $=\omega $ S$_1+$ 1K $\omega $ S$_2+$ 1
+Case -3 Underdamp $($ 0 $\epsilon $ 1$)$
+(1) 0 $\xi $ 1 (2) $\xi= $ 1
+2 2
+(3) 12 $\xi$ 1
+Case-4: $\xi= $ 0
 Important Points :
 (1) Calculation of unknown frequency
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p050_fig_1.png}\end{center}
@@ -6575,595 +1122,172 @@ Important Points :
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p058_fig_2.png}\end{center}
 
 \subsection*{5.2. Nyquist Stability and Plot}
-➢ Contour (closed curve in S - plane) or (specified region in s plane) encircles
+➢ $Contour (closed curve in S - plane) or (specified region in s plane) encircles$
 encircles (contains) m poles of Q(S) strictly inside if .
-
 Q(S) plot in Q(S) plane encircles origin (0,0) m times.
-
-Contour in splane passes through one or more pole of ( )
-S
-➢
+➢ Contour in splane passes through one or more pole of $\theta$ ( S)
 Q(S) plot in Q(S) plane remain open curve. Hence poles do not contribute in encirclement of origin.
-➢
-Contour in s-plane encircle m zeros of Q(S) strictly inside it
-
+➢ Contour in s-plane encircle m zeros of Q(S) strictly inside it
 Same durection
 Q(S) plot in Q(S) plane encircles the origin m times.
-➢
-Contour in s plane has m zero on the boundary of the contour
- same sense
+➢ Contour in s plane has m zero on the boundary of the contour
+same sense
 (i) Q(S) plot in Q(S) plane is closed.
 (ii) Q(S) plot crosses origin m times.
 (iii) Such zeros do not contribute in encirclement of origin
 
 \subsection*{5.2.1. Rules of mapping from S plane to Q(S) Plane}
-( )
-N S
-=
-, C contour in S plane
-( )
-Q S
-( )
-D S
-P = No of poles of Q(S) present strictly inside C,
-C
-Z = No of Zeros.
-C
+Q( S) $= $ N ( S), C contour in S plane
+D( S)
+P $_C $= No of poles of Q(S) present strictly inside C,
+Z $_C$ = No of Zeros.
 N = No . of encirclement of origin by Q(S) plot.
 Limitation
 (a) If pole of Q(S) lies on boundary of C
 (b) If zero of Q(S) lies on boundary of C
 Important Points :
 (1) Principle of argument
-Z = zero inside contour , Q(S) plot in Q(S) plane
-P = Pole inside Contour,
-➢
-If
-C
-C
-
-\to
--
-( )
-P
-Z
-Q S
-plot in Q(S) plane encircles the origin (0,0) (
-)
-P
-P
-(i)
-time in direction opposite to the contour in
-C
-C
-C
-Z
+➢ If P $_C =$ Pole inside Contour, Z $_C=$ zero inside contour , Q(S) plot in Q(S) plane
+(i) P $_C$ Z $_C\to$ Q( S) plot in Q(S) plane encircles the origin (0,0) (P $_C- $ P $_Z$) time in direction opposite to the contour in
 S plane.
-
-\to Encircle origin (
--
-P
-Z
-)
-Z
-P
-(ii)
-time in same direction .
-c
-c
-C
-C
-=
-\to Does not encircle origin .
-P
-Z
-(iii)
-C
-C
+(ii) P $_c$ Z $_c\to$ Encircle origin (Z $_C- $ P $_C$)time in same direction .
+(iii) P $_C= $ Z $_C\to$ Does not encircle origin .
 (2) Rules of Mapping
-( )
-N S
-=
-valid for T.F
-( )
-Q S
-( )
-D S
-+
-( )
-( )
-( )
-N S
-AD S
-BH S
-+
-=
-+
-=
-( )
-A
-BQ S
-A
-B
-( )
-( )
-D S
-D S
-( )
-N S
-=
-(i) Let T.F =
-( )
-Q S
-( )
-D S
-P = No of poles of Q(S) inside contour .
-C
-Z = No of Zeros of Q(S) inside contour
-C
+valid for T.F Q( S) $= $ N ( S)
+D( S)
+A $+ $ BQ( S) $= $ A $+ $ N ( S) B $= $ AD( S) $+ $ BH ( S)
+D( S) D( S)
+(i) Let T.F =Q( S) $= $ N ( S)
+D( S)
+P $_C =$ No of poles of Q(S) inside contour .
+Z $_C=$ No of Zeros of Q(S) inside contour
 N = No of encirclement of (0,0) by Q(S) plot.
 N = +ve , if C and Q(S) has opposite direction
 N = - ve , if C and Q(S) has same direction
 (ii) Let T.F is A + BQ(S)
--
-P
-P
-N =
-C
-Z
-CP \to No . of poles of T(S) inside contour
-Z \to No. of zero .
-C
-N \to No. of encirclement of (0,0) by A+BQ(S) plot .
-
-
-A
--
-(iii) If A+BQ(S) plot encircle origin then Q(S) plot will encircle
-.
-,0
-
-
-
-
+N = P $_C- $ P $_Z$
+P $_C \to$ No . of poles of T(S) inside contour
+Z $_C\to$ No. of zero .
+N $\to$ No. of encirclement of (0,0) by A+BQ(S) plot .
+(iii) If A+BQ(S) plot encircle origin then Q(S) plot will encircle $- $ A,0.
 B
 Or
 If Q(S) plot encircles (-A/B,0) then A+BQ(S) plot will encircle (0,0)
 Nyquist
-( )
-N S
-=
-If
-( )
-( )
-G S H S
-( )
-D S
-+
-( )
-( )
-N S
-D S
-+
-=
-1
-( )
-( )
-G S H S
-( )
-D S
-+
-( )
-( )
-AD S
-BH S
-+
-=
-( )
-( )
-A
-BG S H S
-( )
-D S
-+
-( )
-( )
-A
-BG S H S
-➢
-Poles of T.F
-will be same as T.F G(S)H(S).
-= Root of 
-
-+
-+
-Zeros of 1
-( )
-( )
-G S H S
-➢
-= Poles of CLS
-1
-( )
-( )
-G S H S
-+
-= Poles of G(S)H(S)
-➢ Poles of 1
-( )
-( )
-G S H S
+If G ( S )H ( S) $= $ N ( S)
+D( S)
+1 $+ $ G( S )H ( S) $= $ N ( S) $+ $ D( S)
+D( S)
+A $+ $ BG( S )H ( S) $= $ AD( S) $+ $ BH ( S)
+D( S)
+➢ Poles of T.F A $+ $ BG ( S )H ( S) will be same as T.F G(S)H(S).
+➢ Zeros of 1 $+ $ G ( S )H ( S) $=$ Root of 1 $+ $ G( S )H ( S) = Poles of CLS
+➢ Poles of 1 $+ $ G ( S )H ( S) $=$ Poles of G(S)H(S)
 Case 1
 Fixed : Clockwise
-
-=
--
-( )
-( )
-G S H S
-N
-P
-Z
-Rule of Mapping : let TF is
-C
-C
-P =No of poles of G(S)H(S) lying inside contour in S plane .
-C
+Rule of Mapping : let TF is G ( S )H ( S) $\Rightarrow $ N $= $ P $_C- $ Z $_C$
+P $_C = $ No of poles of G(S)H(S) lying inside contour in S plane .
 OR
-=
-P
-P
-No of poles of G(S)H(S) lying in right side plane
-C
-t
-Z = No of zero of G(S)H(S) lying inside contour in S plane .
-C
+No of poles of G(S)H(S) lying in right side plane P $_C= $ P $_t$
+Z $_C=$ No of zero of G(S)H(S) lying inside contour in S plane .
 OR
-=
-Z
-Z
-No of zeros of G(S)H(S) lying in RHP
-C
-t
-=
--
-N
-P
-Z
-+
-+
-CP =
-0
-For OLS to be stable
+No of zeros of G(S)H(S) lying in RHP Z $_C= $ Z $_t$
+N $= $ P $_{+}- $ Z $_{+}$
+For OLS to be stable P $_C = $ 0
 Case 2
-+
-( )
-( )
-N S
-D S
-+
-=
-Rule of Mapping : Let T.F is
-1
-( )
-( )
-G S H S
-( )
-D S
-=
--
-N
-P
-Z
-C
-C
+Rule of Mapping : Let T.F is 1 $+ $ G( S )H ( S) $= $ N ( S) $+ $ D( S)
+D( S)
+N $= $ P $_C- $ Z $_C$
 N = No of encirclement of (0,0) by 1+GH plot in 1+GH plane .
 OR
 No of encirclement of (-1,0) by GH plot in GH plane .
-P =no of poles of [1
-+
-( )
-( )]
-G S H S
-lying in R.H.P
-C
+P $_C = $ no of poles of [1 $+ $ G ( S )H ( S)]lying in R.H.P
 OR
-=
-P
-P
-No of poles of G(S)H(S) lying in
-C
-t
-Z = no of zeros of [1+G(S)H(S)] lying in RHP.
-C
+No of poles of G(S)H(S) lying in P $_C= $ P $_t$
+Z $_C=$ no of zeros of [1+G(S)H(S)] lying in RHP.
 OR
-\to
-Z
-Z
-No of poles of closed loop system lying in R.H.P.
-C
-t
-Note:
-After Nyquist modified the mapping Rule .
+No of poles of closed loop system lying in R.H.P. Z $_C\to$ Z $_t$
+Note: After Nyquist modified the mapping Rule .
 (i) S plane contour : Entire R.H.P.
 (ii) Plot of G(S)H(S) is needed only
-➢
-Stability of all the T.F. of type A+BG(S)H(S) can be determined.
-
-Also stability of C.L.S can be determined by applying N.S.C. in 1
-( )
-( )
-G S H S
-➢
-.
-S plane contour \to Entire R.H.P. : "NYQUIST CONTOUR "
-Nyquist Contour : "Contour containing entire R.H.P."
-5.2.2. "Types Of Nyquist Contour"
-( )
-N S
-=
-( )
-( )
-G S H S
-( )
-D S
-
-Should not have any pole or zero on j axis
+➢ Stability of all the T.F. of type A+BG(S)H(S) can be determined.
+➢ Also stability of C.L.S can be determined by applying N.S.C. in 1 $\pm$ G ( S )H ( S).
+S plane contour $\toEntire R.H.P. : "NYQUIST CONTOUR "$
+Nyquist Contour : $"Contour containing entire R.H.P."$
+$5.2.2. "Types Of Nyquist Contour"$
+G ( S )H ( S) $= $ N ( S)
+D( S)
+Should not have any pole or zero on j $\omega$ axis
 Nyquist Contour
-=
-
-
-
-
-0
-S
-j
-[I]:
-=
-= 
-\theta
-j
-S
-re
-r
-[II]:
-
-
--
--
-
-
-
-2
-2
-( )
-N S
-=
-\to It has poles or zeros at origin
-2.
-( )
-( )
-G S H S
-( )
-D S
-0
-
-
-= 
-S
-j
-(I)
-=
-r = 
-10
-s
-re
-(II)
-= -
-o
-
-
-(III) S
-j
-
-
-
--
-
-+
-=
-10
-/ 2
-/ 2
-S
-re
-(IV)
-r \to 0
-( )
-N S
-⎯⎯\to It has poles and zeros on j axis.
-=
-3.
-( )
-( )
-G S H S
-( )
-D S
+[I]: S $= $ j $\omega$ 0 $\omega\infty$
+[II]: S $= $ re $^{j\theta}$ r $= \infty$
+$-\pi\theta-\pi$
+2 2
+2. G( S )H ( S) $= $ N ( S) $\to$ It has poles or zeros at origin
+D( S)
+(I) S $= $ j $\omega$ 0 $\omega\infty$
+(II) s $= $ re $^{10}$ r $= \infty$
+(III) S $= -\omega $ j o $\omega\infty$
+(IV) S $= $ re $^{10}r \to 0-\pi$ / 2 $\theta+\pi$ / 2
+3. G( S )H ( S) $= $ N ( S) $⎯⎯\to $ It has poles and zeros on j$\omega$ axis.
+D( S)
 Note:
 N.S.C. for various T.F. Let Nyquist contour is clockwise:
-Case 1 : N.S.C.
-for T.F. G(S)H(S)
-=
--
-N
-P
-Z
-+
-+
-N = number of encirclement of (0,0) by GH plot in GH plane
+Case 1 : N.S.C. for T.F. G(S)H(S)
+N $= $ P $_{+}- $ Z $_{+} $
+N $=$ number of encirclement of (0,0) by GH plot in GH plane
 P+ = Number of poles of GH lying in RHP
 Z+ = Number of zeros of GH lying in RHP
 For TF GH to be stable : P+ = 0
 Case 2 : N. S. C. for T.F. 1 + G(s)H(s)
-N = P+ - Z+
+N = P+ $- Z$+
 N = Number of encirclement of (0, 0) by 1 + GH plot in 1 + GH plane
 Or
-No. of encirclement of (-1, 0) by GH plot in GH plane
+$No. of encirclement of (-1, 0) by GH plot in GH plane$
 P+ = Number of poles of 1 + GH lying in R.H.P.
 Or
 Number of poles of GH lying in R.H.P
 Z+ = Number of zeros of 1 + GH lying in RHP
 Or
-G
-Number of poles of 1
-(C.L.S) lying in RHP
-+
-GH
-⎯⎯\to
-=
-0
-P
-(i) For TF 1 + GH to be stable
-+
-
-
-G
-⎯⎯\to
-=
-0
-Z
-(ii) For closed loop system 1
-to be stable
-
-
-+
-+
-
-
-GH
-Case 3: N.S.C. for T.F. 1 - G(s)H(s)
-N = P+ - Z+
+Number of poles of 1 $+$ GGH (C.L.S) lying in RHP
+(i) For TF 1 + GH to be stable $⎯⎯\to $ P$_{+}= $ 0
+(ii) For closed loop system 1 $+$ GGH to be stable $⎯⎯\to $ Z$+ = $ 0
+Case 3: $N.S.C. for T.F. 1 - G(s)H(s)$
+N = P+ $- Z$+
 N = Number of encirclement of (0,0) by 1 - GH plot in 1- GH plane
 Or
 Number of encirclement of (1,0) by GH plot in GH plane
 P+ = Number of poles of 1- GH lying in RHP
 Or
 Number of poles of GH lying in RHP
-Z+ = Number of zeros of 1 - GH lying in RHP
+Z+ $= Number of zeros of 1 - GH lying in RHP$
 Or
-G
-Number of poles of 1
-(C.L.S.) lying in R.H.P.
-+
-GH
-⎯⎯\to
-=
-0
-P
-(i) For TF 1 - GH to be stable
-+
-
-
-G
-⎯⎯\to
-=
-0
-Z
-(ii) For C.L.S. 1
-to be stable
-
-
-+
--
-
-
-GH
+Number of poles of 1 $+$ GGH (C.L.S.) lying in R.H.P.
+(i) For TF 1 - GH to be stable $⎯⎯\to $ P$_{+}= $ 0
+(ii) For C.L.S. 1 $-$ GGH to be stable $⎯⎯\to $ Z$+ = $ 0
 Case 4 : N.S.C. for T.F. 4 + 3 G(s)H(s)
-=
--
-N
-P
-Z
-+
-+
+N $= $ P $_{+}- $ Z $_{+} $
 N = Number of encirclement of (0,0) by 4 + 3GH plot in 4 + 3 GH plane
 Or
--
-
-
-4,0
-Number of encirclement of
-by GH plot in GH plane
-
-
-
-
+Number of encirclement of $-$ 4,0 by GH plot in GH plane
 3
-+
-P+ = Number of poles of 4 3GH
-lying in RHP
+P+ = Number of poles of 4 $+ $ 3GH lying in RHP
 Or
 No. of poles of GH lying in RHP
-+
-Z+ = Number of zeros of 4 3GH
-lying in RHP
+Z+ = Number of zeros of 4 $+ $ 3GH lying in RHP
 Or
-G
-Number of poles of 0 system 4
-lying in R.H.P.
-+
-3
-GH
-+
-( )
-( )
-A
-BG s H s
-Case 5 : N.S.C. for T.F.
-=
--
-Z
-N
-P
-+
-+
-+
-+
-N = Number of encirclement of (0,0) by A
-BGH
-plot in A
-BGH
-plane
+Number of poles of 0 system 4 $+$ G3GH lying in R.H.P.
+Case 5 : N.S.C. for T.F. A $+ $ BG ( s )H ( s)
+N $= $ P $_{+}- $ Z $_{+} $
+N = Number of encirclement of (0,0) by A $+ $ BGH plot in A $+ $ BGH plane
 Or
--
-
-
-A
-,0
-Number of encirclement of
-by GH plot in GH plane
-
-
-
-
-B
-+
-P+ = Number of poles of A
-BGH
-lying in RHP
+Number of encirclement of $-$ BA,0 by GH plot in GH plane
+P+ = Number of poles of A $+ $ BGH lying in RHP
 Or
 Number of poles of GH lying in RHP
-+
-Z+ = Number of zeros of A
-BGH
-lying in RHP
+Z+ = Number of zeros of A $+ $ BGH lying in RHP
 Or
-G
-Number of poles of 0 system
-lying in R.H.P.
-+
-A
-BGH
+Number of poles of 0 system A $+ $ GBGH lying in R.H.P.
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p059_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p059_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p060_fig_1.png}\end{center}
@@ -7177,1957 +1301,239 @@ BGH
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p064_fig_1.png}\end{center}
 
 \subsection*{5.3. Problem Solving Approach}
-1.
-Flow Chart
+1. Flow Chart
 Plotting Nyquist Plot
 Assumptions
 (1) Nyquist contour is clockwise.
-(2) Does not contain pole or zero on j axis.
+(2) Does not contain pole or zero on j $\omega$ axis.
 (3) Mapping on G(s) H(s) plane
 Prequisite
-(1) Rang of 
-
-\to -
-+
+(1) Rang of $\omega\to -\infty\omega+\infty$
 (2) Consider generalized Nyquist contour
 Closing of Nyquist Plot
-(
-)
-(
-)
-+
-+
-+
-+
-
-
-=
-\to
-
-⎯⎯\to
-
-0
-( ):
-0
-to
-s
-j
-T s
-T j
-T j
-(i)
-(
-)
-(
-)
-+
--
-+
--
-
-
-=
-\to 
-⎯⎯\to
-
-
-Re
-( ):
-to
-s
-j
-T s
-T j
-T j
-(ii)
-(
-)
-(
-)
--
--
--
--
-
-
-=
-\to 
-
-⎯⎯\to
-
-0
-( ):
-to
-0
-s
-j
-T s
-T j
-T j
-(iii)
-(
-)
-(
-)
--
-+
--
-+
-
-
-=
-\to
-
-
-⎯⎯\to
-Re
-0
-0
-( ):
-0
-to
-0
-s
-j
-T s
-T j
-T j
-(iv)
-Nyquist Contour
-Nyquist plat
+(i) s $= $ j $\omega\to$ 0 $^{+}\omega\infty ⎯⎯\to^{+}$ T ( s):T $($ j0 $^{+}) $ to T $($ j $\infty^{+})$
+(ii) s $= $ Re j $\theta\to \infty^{+}\omega\infty ⎯⎯\to^{-}$ T ( s):T $($ j $\infty^{+}) $ to T $($ j $\infty^{-})$
+(iii) s $= $ j $\omega\to \infty^{-}\omega$ 0 $^{-}⎯⎯\to$ T ( s):T $($ j $\infty^{-}) $ to T $($ j0 $^{-})$
+(iv) s $= $ Re j $\theta\to$ 0 $^{-}\omega$ 0 $^{+}⎯⎯\to$ T ( s):T $($ j0 $^{-}) $ to T $($ j0 $^{+})$
+Nyquist Contour Nyquist plat
 (3)
-+
-+
-j
-
-=
-
-
-0
-s
-(i)
-
-
--
-
-
-=
-\to 
-\to +
-j
-Re
-to
-(C W)
-s
-R
-(ii)
-2
-2
-+
--
-j
-
-=
-
-
-0
-s
-(iii)
-
-
-
-
-=
-\to
-\to -
-j
-Re
-0
-to
-A.C.W
-s
-R
-(iv)
-2
-2
-
-
-+
--
-
-\to
-to
-:CW
-2
-2
-(4)
-
-
--
-+
-
--\to
-to
-:ACW
-2
-2
-1
-= +
-( )
-T s
-1
-s
-
--
-=
-segment 1
-s
-j
-(5)
-1
-
-= +
-(
-)
-T j
-
-1
-j
-1
-= +
-
-Case 1:
-(
-)
-T j
-
-1
-j
-1
--
-=
-
-= -
-
-
-
-1
-(
-)
-,
-(
-)
-tan
-T j
-T j
-+
-
-2
-1
-(
-)
-(
-)
-+
-=
-=
-
-0+
-+
-=
-
-= 
-
-0
-1
-T j
-0
-T j
-(
-)
-(
-)
-+
-T j
-
-= -
-
-=
-0
-0
-0
-0
-T j
-90
-1
-(
-)
-
-= +
-Case 2:
-T j
-
-1
-j
-1
-(
-)
-+
-+
-
-=
-=
-= = 
-0
-0
-0
-1 1 0
-T j
-+
-+
-1
-0
-j
-(
-)
-(
-)
-+
-+
-=
-
-=
-0
-0
-1,
-0
-0
-T j
-T j
-1
-1
-(
-)
-+
-
-= 
-
-=
-=
-= -
-0
-0
-90
-T j
-+
-+
-+ 
-
-1
-j
-j
-( )
-( )
-G s H s plane is polar plot.
-➢
-Mapping of segment I on
-( )
-( )
-G s H s Inverse polar plot
-➢
-Mapping of segment III on
+(i) s $= $ j $\omega$ 0 $^{+}\omega\infty^{+} $
+(ii) s $= $ Re $^{j\theta}$ R $\to \infty\theta\to +\pi $ to $-\pi$ (C W)
+2 2
+(iii) s $= $ j $\omega\infty^{+}\omega$ 0 $^{-}$
+(iv) s $= $ Re $^{j\theta}$ R $\to $ 0$\theta\to -\pi $ to $\pi$ A.C.W
+2 2
+$\theta\to+\pi $ to $-\pi$ :CW
+(4) $-\to\theta $ 2$-\pi $ to 2$+\pi$ :ACW
+2 2
+T ( s) $= $ 1 $+$ 1s
+(5) segment $-$ 1s $= $ j $\omega$
+T (j $\omega$ ) $= $ 1 $+$ 1j $\omega$
+Case 1: T (j $\omega$ ) $= $ 1 $+$ 1j $\omega$
+T (j $\omega$ ) $= $ 1,$\angle $ T (j$\omega $ ) $= -$ tan $^{-1}\omega$
+1 $+\omega^2$
+$\omega= $ 0 $^{+}$ T $($ j0 $^{+}) = $ 1 $\omega= \infty^{+}$ T $($ j $\omega) = $ 0
+$\angle $ T $($ j0 $^{+}) = $ 0 $^0\angle$ T $($ j $\omega) = -$ 90 $^0$
+Case 2: T $($ j $\omega) = $ 1 $+$ 1j $\omega$
+$\omega= $ 0 $^{+}$ T $($ j0 $^{+}) = _{1+}^1_{j0+}= $ 1 $= $ 1 $\angle$ 0 $^0$
+T $($ j0 $^{+}) =$ 1, $\angle $ T $($ j0 $^{+}) = $ 0 $^0$
+$\omega= \infty $ T $($ j $\infty^{+}) = _{1+}^1_{j\infty+}= _{j\infty}^1_{+}= $ 0 $\angle - $ 90 $^0$
+➢ Mapping of segment I on G ( s )H ( s ) plane is polar plot.
+➢ Mapping of segment III on G ( s )H ( s ) Inverse polar plot
 Inverse polar plot = error image of polar plot w.r.t. horizontal axis keeping the same flow direction
 Step to Draw Polar Plot
-+
-=
-
-
-
-
-
-(
-) 0
-S
-j
-T j
-t
-(1) Put
-+ =
-
-( 0 )
-T j
-M
-(2)
-1
-1
-+
-
-=
-
-(
-)
-T j
-M
-2
-2
-
-
-=
-+
-(3) Rationalise
-(
-)
-Re
-Im
-T j
-T
-j
-T
+(1) Put S $= $ j $\omega$ T (j $\omega$ ) 0 $^{+}\omega\infty$ t
+(2) T ( j0 $^{+} $) $= $ M $_1\angle \theta_1 $
+T (j $\infty^{+}$) $= $ M $_2\angle \theta_2 $
+(3) Rationalise T (j $\omega =$) Re T $+ $ jIm T
 Nyquist Plot
-S-1 Draw pole - zero diagram on S plane and select proper contour.
+$S-1 Draw pole - zero diagram on S plane and select proper contour.$
 S-2 Map segment I of Contour and draw polar plot .
 S-3 Map segment II of contour and draw the respective mapping (generally circle).
 S-4 Map segment III of contour and draw inverse polar plot .
 S-5 Map segment IV of contour and draw respective mapping (generally circle) .
 All Pass System/filter
--
-(1
-)
-S
-=
-Poles and zeros are at mirror image w.r. to jaxis .
-( )
-T S
-K
-+
-1
-S
-➢
-Nyquist plot of all pass filter is always circle, with radius K and center (0,0).
+Poles and zeros are at mirror image w.r. to j $\omega$ axis . T ( S) $= $(11 $+- $ SS) K
+➢ Nyquist plot of all pass filter is always circle, with radius K and center (0,0).
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p065_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p066_fig_1.png}\end{center}
 
 \subsection*{5.3.1. Closing of Nyquist Plot from Polar Plot}
 Case 1 If OLTF contains n no. of poles at origin .
-- will be connected by O+ radius circle (short circle)
-+
-(
-)
-(
-)
-G
-and G
-➢
-+
--\to
-(
-) and
-(
-)
-.
-G O
-G O
-O C
-➢
-+
--
-➢ To close this n clockwise encirclement is performed from
-(
-) to
-(
-)
-G O
-G O
-Case 2
-If Type of OLS = 0, and order of zero is greater then of pole .
-+ 
--
-(0 ) and
-(0 ) shortcircuit
-G
-G
-➢
-+
--
-
-
-
-(
-) and
-(
-)
-.
-G
-G
-OC
-➢
-+
--
-
-
--
- clockwise encirclement from
-(
-)
-(
-)
-G
-to G
-(
-)
-m
-n
-➢
-.
-Type of OLS = 0, order of zero  order of pole
-Case 3
-+ 
--
-(0 ) and
-(0 )
-.
-G
-G
-S C
-➢
-+
--
-
-
-
-(
-)and
-(
-)
-.
-G
-G
-S C
-➢
-Gain Margin - Phase Margin
+➢ G($\infty +$) and G($\infty -$) will be connected by O $^{+} $ radius circle (short circle)
+➢ G (O $^{+}$) and G (O $^{-}$) $\to$ O C.
+➢ To close this n $\pi$ clockwise encirclement is performed from G (O $^{-}$) to G (O $^{+} $)
+Case 2 If Type of OLS = 0, and order of zero is greater then of pole .
+➢ G(0 $^{-}$) and G(0 $^{+} $) $\div$ shortcircuit
+➢ G($\infty^{+}$) and G($\infty^{-}$) $\div$ OC.
+➢ (m $- $ n)$\pi $ clockwise encirclement from G($\infty^{+}$) to G($\infty^{-}$).
+Case 3 Type of OLS = 0, order of zero $\le$ order of pole
+➢ G(0 $^{-}$) and G(0 $^{+} $) $\div$ S C.
+➢ G($\infty^{+}$)andG($\infty^{-}$) $\div$ S C.
+$Gain Margin - Phase Margin$
 Minimum Phase System : All poles and zero must be on L.H.P
-Poles and zeros at origin or j axis are allowed
-➢
+➢ Poles and zeros at origin or j $\omega$ axis are allowed
 Non Minimum Phase System : Which are not minimum .
-➢ All poles in L.H.P , few zeros in RHP \to Type A
-➢ All zero in LHP few poles are in RHP \to Type B
+➢ All poles in L.H.P , few zeros in RHP $\to$ Type A
+➢ All zero in LHP few poles are in RHP $\to$ Type B
 Gain Margin
 (1) Can determine stability
-K that is needed to multiplied in OLTF such that corresponding C.L.S becomes stable .
-(2) Amount of gain
-1
+(2) Amount of gain K $_1$ that is needed to multiplied in OLTF such that corresponding C.L.S becomes stable .
 (3) Amount of gain (in dB) that need to be added in OLTF such that corresponding C.L.S becomes marginally stable .
 Phase Margin
 (1) Can determine stability
 (2) Amount of phase angle that is needed to added in of G(S)H(S) such that C.L.S become Marginally stable
 
 \subsection*{5.3.2. Mathematical calculation of G.M}
-j
-=
-Put S
-and determine range of 
-S-2
-Contour 1: 0 
-
-
-
-=
-( )
-(
-)
-T S
-T j
-
-=
-S
-j
-Contour 2: 0 
-
-
-T j
-
-= -
-0
-(
-)
-180
-S-3
-Solve and calculate , possible phase crossover frequency .
-Validation of 
-S-4
-(i) is real and +ve
-
-
-=
-(i) n (ii)
-pc
-T j
-
-= -
-0
-(
-)
-180
-(ii)
-
-
-
-=
-=
-S-5
-At
-(
-)
-T j
-M
-PC
-PC
-Gain Margin = 1
-M
-
-+
--
-dB or
-dB
-Note:
-(1) If No valid
-then G.M will be either
-, depending on nature of OLS and absolute stability
-PC
+S-2 Put S $= $ j $\omega$ and determine range of $\omega$
+Contour 1: 0 $\omega\infty $ T ( S) $_{S=j\omega}= $ T (j $\omega$ )
+Contour 2: 0 $\le\omega\infty$
+S-3 $\angle $ T (j$\omega $ ) $= -$ 180 $^0$
+Solve and calculate $\omega$ , possible phase crossover frequency .
+S-4 Validation of $\omega$
+(i) $\omega $ is real and +ve (i) n (ii) $\omega=\omega_{pc}$
+(ii) $\angle $ T (j$\omega $ ) $= -$ 180 $^0$
+S-5 At $\omega=\omega_{PC}$ T (j $\omega$ )$_{PC}= $ M
+Gain Margin = M1
+Note: (1) If No valid $\omega_{PC}$ then G.M will be either $+\infty $ dB or $-\infty$ dB, depending on nature of OLS and absolute stability
 of CLS .
-GM = +
--
-dB or
-dB
-(2)
-represent absolute stable / unstable nature .
+(2) GM $= +\infty $ dB or $-\infty$ dB represent absolute stable / unstable nature .
 Method 2
-j
-=
-S-1 Put S
-and find range of 
-
-
-
-=
-=
-+
-S-2 (
-)
-(
-)
-(
-):
-T s
-j
-TR j
-jT
-j
-Rationalize
-I
-j=
-(
-)
-0
-IT
-
-S-3
-Possible
-pc
-(
-)
-=
-= -
-
-
-S-4 validity
-Realand+ve
-(
-(
-)
-)
-TR j
-ve
-pc
-pc
-1
-=
-
-=
-.
-G M
-S-5
-,
-(
-)
-T j
-M
-PC
-M
-is invalid \to same procedure as Method 1.
-Note : If
-pc
-Note: G.M cannot be 0 or  in ratio
-C.L.T.F
-O.L.T.F
-GM(dB)
-PM in degree
-Stable unstable
-Min phase system
-+ve (dB)
-+ve in degree
--ve(dB)
--ve in degree
-Stable unstable
-Non Minimum
-+ve(dB)
-+ve in dgree
-Type -A
--ve(dB)
--ve in degree
-Stable unstable
-Non Minimum
--ve (dB)
--ve in degree
-Type - B
-+ve(dB)
-+ve in degree
-Mathematical calculation of phase Margin-
+S-1 Put S $= $ j $\omega$ and find range of $\omega$
+S-2 T (s $= $ j $\omega$ ) $= $ TR (j $\omega$ ) $+ $ jT $_I$(j $\omega$ ):Rationalize
+S-3 T $_I$(j $\omega =$) 0 Possible $\omega_{pc} $
+S-4 validity $\omega_{pc}=($ Realand+ve $) $(TR( j $\omega_{pc}$) $= -$ ve)
+S-5 T (j $\omega_{PC}$) $= $ M, G M. $= $ M1
+Note : If $\omega_{pc}$ is invalid $\to$ same procedure as Method 1.
+Note: G.M cannot be 0 or $\infty$ in ratio
+C.L.T.F O.L.T.F GM(dB) PM in degree
+Stable unstable Min phase system +ve (dB) +ve in degree
+-ve(dB) -ve in degree
+Stable unstable Non Minimum +ve(dB) +ve in dgree
+$Type -A$ -ve(dB) -ve in degree
+Stable unstable Non Minimum -ve (dB) -ve in degree
+$Type - B$ +ve(dB) +ve in degree
+$Mathematical calculation of phase Margin-$
 Given T(S)
-j
-=
-S-1 S
-and range of 
-T j= passible : gain crossover frequency (
-
-S - 2 (
-)
-1
-)
-gc
-S-3 Validity : \to Real and +ve
-T j
-
-+
-0
-S-4 P.M =
-(
-) 180
-gc
+S-1 S $= $ j $\omega$ and range of $\omega$
+S - 2 T (j $\omega =$) 1 passible : gain crossover frequency ($\omega_g$ c)
+S-3 Validity : $\omega \to$ Real and +ve
+S-4 P.M = $\angle $ T (j$\omega_{gc}$) $+$ 180 $^0$
 Note :
-
-(1) Changes in
-pc
-(2) Change gain margin
-Introduction of Transportation log
-
-remain same
-(1)
-gc
+(1) Changes in $\omega_{pc} $
+(2) Change gain margin Introduction of Transportation log
+(1) $\omega_{gc}$ remain same
 (2) PM changes
-(3) PM , so stability 
+(3) PM , so stability
 Shortcut for G.M
-=
-( )
-( )
-( )
-T S
-G S H S
-\to
-+
-( )
-( )
-, ( )
-( ),
-G S H S
-K G S H S
-So that roots of 1
-( )
-( )
-KG S H S
-➢ Let K Multiplied in
-represents Marginal Stability
+T ( S) $= $ G ( S )H ( S)
+➢ Let K Multiplied in G ( S )H ( S) $\to $ K , G ( S )H ( S), So that roots of 1$+ $ KG ( S )H ( S) represents Marginal Stability
 ➢ S-1 from Routh table
-S-2
-ODD Row
-LAST Row
-G.M
-+-
-/
-Invalid \to
-\to
-Invalid
-Invalid \to
-\to
-valid
-finite
-\to
-\to
-Valid
-Invalid
-finite
-\to
-\to
-Valid
-valid
-Absured case
-S-3
-Valid Odd Rows :
-=
-
-\to
-K
-GM
-AE
-Odd row = 0 , K= +ve , A.E roots are non repeated on j axis then
-in ratio and roots of
-1
-PC
-S-4
-Valid last Row :
+S-2 ODD Row LAST Row G.M
+Invalid $\to $ Invalid $\to+\infty -\infty$ /
+Invalid $\to $ valid $\to$ finite
+Valid $\to $ Invalid $\to$ finite
+Valid $\to $ valid $\to$ Absured case
+S-3 Valid Odd Rows :
+Odd row = 0 , K= +ve , A.E roots are non repeated on j $\omega$ axis then K $_1= $ GM in ratio and roots of AE $\to\omega_{PC}$
+S-4 Valid last Row :
 Last Row = 0
-= +
-\to 
-
-0
-K
-ve
-K
+K $= +$ ve $\to $ 0 K $\infty$
 G.M and P.M from Nyquist
-exist]
-
-
-=
-
-= -
-[Nyq plot must cross -ve real axis \to
-0
-G.M
-(1)
-?
-(
-)
-180
-T j
-pc
-pc
-1
-1
-=
-=
-.
-G M
-(2)
-T j
-
-(
-)
-length on negative real axis tiee
-PC
-PC
-Phase Margin -
-
-
-\to
-=
-(
-)
-1
-T j
-(i)
-gc
-gc
- exist .
-Nyquist plot intersects unity radius circles then
-gc
-T j
-= 
-+
-0
-(ii)
-(
-) 180
-PM
-ge
-T j
-
-\to
-(
-)
-from+ve real axis
-gc
+G.M (1) $\omega_{pc}= $? $\angle $ T (j$\omega $ ) $= -$ 180 $^0[Nyq plot must cross -ve real axis\to\omega_{pc}$ exist]
+(2) G M. $= $ T (j $\omega$ 1 $_{PC}$) $= $ length on negative real axis tiee1 $\omega_{PC}$
+$Phase Margin -$
+(i) $\omega_{gc}\to $ T (j$\omega_{gc}$) $= $ 1
+Nyquist plot intersects unity radius circles then $\omega_{gc}$ exist .
+(ii) PM $= \angle $ T (j$\omega_{ge}$) $+$ 180 $^0$
+$\angle $ T (j$\omega_{gc}$) $\to$ from+ve real axis
 For OLS : Min phase
-G.M (in dB)
-PM in degree
-C.L.S
-=
-
-
-K
-K
-+
-+ve (dB)
-Stable
-0
-ve
-pc
-gc
-1
-=
-
-
-K
-K
-0 (dB)
-M.S
-0
-0
-pc
-gc
-2
-
-
-=
-K
-K
--
-- ve (dB)
-Unstable
-0
-ve
-pc
-gc
-3
-
+G.M (in dB) PM in degree C.L.S
+K $= $ K $_1\omega_{pc}\omega_{gc}^{+ve (dB)}+$ ve $^{0Stable}$
+K $= $ K $_2\omega_{pc}\omega_{gc}^{0 (dB)}$ 0 $_{}^0_{}^{M.S}$
+K $= $ K $_3\omega_{pc}\omega_{gc}^{- ve (dB)}-$ ve $^{0Unstable}$
+$\rho \rho \rho$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p068_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p070_fig_1.png}\end{center}
 
 \subsection*{6.1. Introduction}
-\to
-( )
-u t
-Single I/P single output Input
-1/
-RC
-=
-=
-( )
-, .
-0
-H s
-I C
-+
-1/
-s
-RC
-( )
-1
-1
-dy t
-+
-=
-\to
-( )
-( )
-y t
-u t
-initial condition not zero
-dt
-RC
-RC
-=
-\to
-( )
-( )
-y t
-x t
-stable variable (A parameter across memory element)
-1
-( )
-dy t
-=
-( )
-x t
-1
-dt
--
-1
-1
-\to
-=
-+
-State equation
-( )
-( )
-( )
-x t
-x t
-u t
-1
-1
-RC
-RC
-=
-( )
-( )
-y t
-x t
-1
-
+Single I/P single output Input $\to$ u (t )
+H ( s) $= $ s1/$+$ 1/RCRC, I C. $= $ 0
+dydt (t ) $+ $ RC1 y (t ) $= $ RC1 u (t ) $\to$ initial condition not zero
+y (t ) $= $ x $_1 $(t ) $\to$ stable variable (A parameter across memory element)
+dydt (t ) $= $ x $_1 $(t )
+x $_1 $(t ) $= $ RC $-$ 1 x $_1 $(t ) $+ $ RC1 u (t ) $\to$ State equation
+y (t ) $= $ x $_1 $(t )
 Output equation
--
-
-
-
-
-1
-1
-
-
-
-
-=
-+
-( )
-( )
-( )
-x t
-x t
-u t
-
-
-
-
-1
-X
-X
-RC
-RC
-
-
-
-
-X
-X
-
-
-
-
-=
-+
-( )
-[1]
-( )
-[0] [ ( )]
-y t
-x t
-u t
-1
-X
-X
-X
+x $_1 $(t ) $_X= $ RC $-$ 1 $_X $ x (t ) $_X+ $ RC1 $_X$ u (t )
+y (t ) $_X= $[1] x $_1 $(t ) $_X+$[0] $_X$[u (t )]
 State Model of above system
-
-
-
-=
-+
-( )
-[ ][ ( )] [ ][ ( )] Mathematical Representating of a physical system
-x t
-A x t
-B u t
-
-=
-+
-[ ( )]
-[ ][ ( )] [ ][ ( )]
-y t
-C x t
-D u t
-
+[ yx ( (t t )]) $==$[[C A ][][ xx ( (t t )])] $++$[[ D B ][][ u u ( (t t )])] Mathematical Representating of a physical system
 For MIMO System
 State Equation
-
-
-
-
-
-
-
-
-( )
-( )
-( )
-x t
-x t
-u t
-1
-1
-1
-
-
-
-
-
-
-
-
-( )
-( )
-( )
-x t
-x t
-u t
-A
-B
-
-
-
-
-
-
-
-
-=
-+
-2
-2
-2
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-( )
-( )
-( )
-x t
-x t
-u t
-
-
-
-
-
-
-
-
-n
-n
-l
-
-
-
-
-
-n n
-n l
-1
-1
-1
-n
-n
-l
+x $_1 $(t ) x $_1 $(t ) u $_1 $(t )
+x $_2 $(t ) $= $ A x $_2 $(t ) $+ $ B u $_2 $(t )
+x $_n $(t ) $_{n\times1n\timesn}$ x $_n $(t ) $_{n\times1n\timesl}$ u $_l $(t ) $_{l\times1}$
 Output Equation
-
-
-
-
-
-
-
-
-
-( )
-( )
-( )
-y t
-x t
-u t
-1
-1
-1
-
-
-
-
-
-
-
-
-
-( )
-( )
-( )
-y t
-x t
-u t
-C
-D
-
-
-
-
-
-
-
-
-
-=
-+
-0
-2
-2
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-( )
-( )
-( )
-y t
-x t
-u t
-
-
-
-
-
-
-
-
-
-n
-n
-l
-
-
-
-
-
-n n
-m l
-1
-1
-1
-m
-n
-l
-
-
-
-
-
-
-
-
-=
-+
-( )
-( )
-( )
-x t
-A
-x t
-B
-u t
-
-
-
-
-
-1
-1
-1
-n
-n n
-n
-n l
-l
-
-
-
-
-=
-+
-( )
-[ ]
-( )
-[ ]
-[ ( )]
-y t
-C
-x t
-D
-u t
-
-
-
-1
-m n
-m l
-l
-
-
-1
-1
-m
-n
+y $_1 $(t ) x $_1 $(t ) u $_1 $(t )
+y $_0 $(t ) $= $ C x $_2 $(t ) $+ $ D u $_2 $(t )
+y $_n $(t ) $_{m\times1n\timesn}$ x $_n $(t ) $_{n\times1m\timesl}$ u $_l $(t ) $_{l\times1}$
+x (t ) $_{n\times1}= $ A $_{n\timesn}$ x (t ) $_{n\times1}+ $ B $_{n\timesl}$ u (t ) $_{l\times1}$
+y (t ) $_{m\times1}= $[C ]$_{m\timesn}$ x (t ) $_{n\times1}+ $[ D]$_{m\timesl}$[u (t )]$_{l\times1}$
 State Model Representation from DE
-3
-2
-( )
-3
-( )
-6
-( )
-d y t
-d y t
-dy t
-+
-+
-+
-=
-7 ( )
-6 ( )
-y t
-u t
-3
-2
-dt
-dt
-dt
-\to
-\to
-output,
-input
-y
-2
-( )
-d y t
-=
-( )
-( )
-y t
-x t
-=
-=
-=
-=
-Let
-,
-( )
-( )
-( ),
-( )
-( )
-dy t
-x t
-xi t
-x t
-x t
-1
-2
-3
-2
-2
-dt
-3
-( )
-d y t
-=
-( )
-x t
-3
-3
-dt
+d $^3 $ dty$_3 $(t ) $+ $ 3ddt $^2 $ y$_2 $(t ) $+ $ 6dydt (t ) $+ $ 7 y (t ) $= $ 6u (t )
+y $\to $ output, $\mu \to$ input
+Let y( ) t $= $ x $_1 $( )t, dy (t ) $= $ x $_2 $(t ) $= $ xi (t ), $^{d2}_{dt}^y_2^{(t)}= $ x $_3 $(t ) $= $ x $_2 $(t )
+d $^3 $ dty $_3 $(t ) $= $ x $_3 $(t )
 Then solve question
-
-
-
-
-
-
-( )
-( )
-x t
-x
-x t
-1
-1
-1
-
-
-
-
-
-
-
-
-=
-+
-=
-+
-( )
-( )
-and
-( )
-[ ]
-( )
-( )
-x t
-A
-x
-B u t
-y t
-C
-x t
-Du t
-
-
-
-
-
-
-2
-2
-2
-
-
-
-
-
-
-( )
-( )
-x t
-x
-x t
-
-
-
-
-
-
-3
-3
-3
+x $_1 $(t ) x $_1$ x $_1 $(t )
+x $_2 $(t ) $= $ A x $_2+ $ B u (t ) and y (t ) $= $[C ] x $_2 $(t ) $+ $ Du (t )
+x $_3 $(t ) x $_3$ x $_3 $(t )
 From Transfer function
-+
-+
-+
-3
-2
-(
-)
-b c d
-c s
-c s
-c
-=
-Let T.F is T(S)
-a
-3
-2
-1
-0
-+
-+
-+
-+
-4
-3
-2
-s
-a s
-a s
-a s
-3
-2
-1
-0
-Case 1 :
-Controllable canonical from
-
-
-
-
-
-
-x
-x
-
-0
-1
-0
-0
-0
-1
-1
-
-
-
-
-
-
-
-x
-x
-0
-0
-1
-0
-0 ( )
-
-
-
-
-
-
-
-=
-+
-2
-2
-u
-
-
-
-
-
-
-
-0
-0
-0
-1
-x
-x
-0
-3
-3
-
-
-
-
-
-
-
--
--
--
--
-a
-a
-a
-a
-0
-x
-x
-
-
-
-
-
-
-
-0
-1
-2
-3
-4
-4
-
-
-x
-1
-
-
-x
-
-
-=
-+
-2
-[ ]
-[
-]
-[0][ ]
-y
-C C C C
-u
-
-
-0
-1
-2
-3
-x
-3
-
-
-x
-
-
-4
+Let T.F is T(S) $= $ sb $_4$( $+$ c d $^3$ a s $_3^3_3++$ c $^2 $ as $_2 ^2$ s $_2++$ c s $^1$ a s $_1++$ c $^0$ a)$_0 $
+Case 1 : Controllable canonical from
+x $_1$ 0 1 0 0 x $_1$ 0
+xx $_3^2= $ 00 00 01 01 xx $_3^2+ $ 00 (u )
+x $_4-$ a $_0- $ a $_1- $ a $_2- $ a $_3$ x $_4$ 0
+x $_1$
+[ y] $= $[C $_0 $ C $_1 $ C $_2 $ C $_3$] xx $_3^2+$[0][u ]
+x $_4$
 Note :
-r
-D
-1.
-No of state variable = Highest order of
-r
-D should be 1.
-2.
-Coefficient of highest order of
+1. No of state variable = Highest order of D $^r $
+2. Coefficient of highest order of D $^r$ should be 1.
 Case 2 : Observable canonical from
 X = AX + BU
 Y = CX + DU
-=
-=
-=
-T
-T
-T
-[ ]
-[ ]
-, [ ]
-[ ]
-,[ ]
-[ ]
-A
-A
-B
-C
-C
-B
-OCF
-CCF
-OCF
-CCF
-OCF
-CCF
+[ A]$_{OCF}= $[ A]$^T_{CCF}$, [ B]$_{OCF}= $[C ]$^T_{CCF}$,[C ]$_{OCF}= $[ B]$^T_{CCF}$
 Case 3 : Diagonal canonical form
-b
-b
-b
-b
-=
-+
-+
-+
-3
-( )
-T S
-1
-2
-4
-+
-+
-+
-+
-(
-)
-(
-)
-(
-)
-(
-)
-s
-p
-s
-p
-s
-p
-s
-p
-1
-2
-3
-4
-=
--
-[ ]
-[
-,
-,
-,
-]
-C
-m m m m
-
-
-
-
-0
-0
-0
-p
-K
-1
-2
-3
-4
-1
-1
-
-
-
-
-=
--
-b
-K m
-0
-0
-0
-p
-K
-
-
-
-
-1
-1
-1
-2
-2
-= 
-[ ]
-A
-B
-=
-
-
-
--
-b
-K m
-0
-0
-0
-p
-K
-2
-2
-2
-3
-3
-
-
-
-
-=
-b
-K m
--
-0
-0
-0
-p
-K
-
-
-
-
-3
-3
-3
-4
-4
-=
-b
-K m
-4
-4
-4
+T ( S) $= $(s $+$ b $^1$ p $_1$) $+ $(s $+$ b $^2$ p $_2$) $+ $(s $+$ b $^3$ p $_3$) $+ $(s $+$ b $^4$ p $_4$)
+$- $ p $_1$ 0 0 0 K $_1$[C ] $= $[m $_1 $,m $_2 $,m $_3 $,m $_4$]
+A $=$ 00 0 $- $ p $^2$ 0 $- $ p $_3$ 00 [ B] KK $_3^2$ bb $^1_2== $ KK m $_2^1 $ m$^1_2$
+0 0 0 $- $ p $_4$ K $_4$ b $_3= $ K $_3 $ m$_3$
+b $_4= $ K $_4 $ m$_4$
 Case 4 : Jordan Canonical form
 Extension of D.C.F when poles are repeated.
-b
-b
-b
-b
-=
-+
-+
-+
-3
-( )
-T S
-1
-2
-4
-+
-+
-+
-+
-2
-3
-4
-(
-)
-(
-)
-(
-)
-(
-)
-s
-p
-s
-p
-s
-p
-s
-p
-1
-1
-1
-2
--
-
-
-0
-0
-0
-p
-1
-
-
--
-0
-0
-0
-p
-
-
-= 
-1
-[ ]
-A
-Jordan Block
-
--
-0
-0
-0
-p
-1
-
-
-0
-0
-0
-p
-
-
-2
+T ( S) $= $(s $+$ b $^1$ p $_1$) $+ $(s $+$ b $^2$ p $_1$)2 $+ $(s $+$ b $^3$ p $_1$)3 $+ $(s $+$ b $^4$ p $_2$)4
+$- $ p $_1$ 0 0 0
+[ A] $=$ 00 0 $- $ p $^1$ 0 $- $ p $_1$ 00 Jordan Block
+0 0 0 p $_2$
 From S.F.G
 1. Summing Node
 2. Take off Node
 3. Potential of a node
-=
-+
-+
-N
-a x
-a x
-a x
-1 1
-2
-2
-3 3
-=
-Z
-a N
-4
+N $= $ a x $_{11}+ $ a $_2 $ x $_2+ $ a $_3 _{}$ x $_3$
+Z $= $ a $_4 $ N
 4. Integrator Block
 5. Integrator SFG
 No of integrator = No of state variable
 Important :
-
-
--
--
--
-1
-1
-=
--
-+
--
-( )
-[
-] [
-(0 )]
-[
-] [ ][ ( )]
-X S
-SI
-A
-X
-SI
-A
-B U S
-Solution of state variable
-Solution of stateVariabledue
-due to non zero I.C
-toinput.
-State Transition Matrix - (S.T.M)
-]-
--
-
-1
-(a)
-S.T.M in S-domain =
-n
-[
-SI
-A
-n
-AT
-
-(b)
-S.T.M in time domain =
-[ (t)] or [e
-]
-nxn
-A]-
-L.T
-1
-
-⎯⎯\to
--
-[ (t)]
-[ST
-
-n n
+X ( S) $= $[SI $- $ A]$^{-} ^1 $[X(0$^{-} $)]$+ $[SI $- $ A]$^{-} ^1$[ B][ U ( S)]
+Solution of state variable Solution of stateVariabledue
+due to non zero I.C toinput.
+$State Transition Matrix - (S.T.M)$
+(a) S.T.M in S-domain = [SI $- $ A]$^{-1}$ n $\times$ n
+(b) S.T.M in time domain = [$\phi $ (t)] or [e$^{AT}$]$_{nxn}$
+[$\phi $ (t)]$_{n\timesn}\leftarrow ⎯⎯\to^{L.T}$[ST $- $ A]$^{-1}$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p071_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p073_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p073_fig_2.png}\end{center}
@@ -9136,1098 +1542,131 @@ n n
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p074_fig_3.png}\end{center}
 
 \subsection*{6.1.2. Properties of STM}
-At
-= 
-[
-] [ ( )]
-e
-t
-Ao
-= 
-=
-[
-] [ (0)] [ ]
-e
-I
-(1)
-nxn
-
-
-
-
-At
-de
-
-=
-
-
-(2)
-( )
-A
-
-
-nxn
-dt
-
-
-
-
-
-
-=
-0
-t
-
-
--
-
-
-1
--
-= 
-(
-)
-( )
-t
-t
-(3)
-
-
-
-
-
-
-+
-= 
-
-(
-)
-( )
-( )
-t
-t
-t
-t
-(4)
-1
-2
-1
-2
-K t
-
-
-
-
-
-= 
-( )
-(
-)
-Kt
-(5)
-
-
-
-=
-A x t
-(a)
-Homogeneous State equation
-( )
-[ ][ ( )]
-X t
-
-
--
-
-
-
-1
--
-
-
-=
--
-Sol.
-( )
-(0 )
-X s
-SI
-A
-X
-
-
--
--
-
-
-
-1
-AT
-=
-= 
-( )
-(0 ) or [ ( )] [ ( )][ (0 )]
-x t
-e
-x
-x t
-t
-x
-
-
-
-
-
--
-
-
-1
-
-=
--
-( )
-t
-ILT
-SI
-A
-
-=
-+
-B u t
-(b)
-Non Homogeneous state equation
-( )
-[ ][ ( )] [ ][ ( )]
-X t
-A x t
-
-
-=
-+
-BU
-X
-AX
-
-
--
-1
-
-
--
-
-=
--
-+
-Sol.
-( )
-(0 )
-[ ( )]*[ ][ ( )]
-X S
-SI
-A
-x
-t
-B u t
-
-
+[e $^{At}$] $= $[$\phi$ ( )]t
+(1) [e $^{Ao}$] $= $[$\phi $ (0)] $=$[ I]$_{nxn}$
+(2) dedt $^{At}_{t=0}= $( A)$_{nxn}$
+(3) $\phi -$(t) $= \phi^{-1}$( )t
+(4) $\phi $ (t$_1+ $ t $_2$) $= \phi_1 $( )t $\phi_2$( )t
+(5) $\phi^K $( )t $= \phi$ (Kt)
+(a) Homogeneous State equation X (t )$= $[ A][ x( t )]
+Sol. X ( s) $= $ SI $- $ A $^{-1}$ X(0 $^{-} $)
+x t( ) $= $ e $^{AT}$ x(0 $^{-} ^1$) or [ x t( )] $= $[$\phi $ ( )][t x(0$^{-} $)]
+$\phi $ ( )t $= $ ILT SI $- $ A $^{-1}$
+(b) Non Homogeneous state equation X (t )$= $[ A][ x( t )] $+$[ B][ u (t )]
+X $= $ AX $+ $ BU
+Sol. X ( S) $= $ SI $- $ A $^{-1}$ x(0 $^{-}$) $+ $[$\phi$ (t )]*[ B ][u (t )]
 Solution of y(t)
-=
-+
-[ ( )]
-[ ][
-( )] [ ][ ( )]
-y t
-C X t
-D u t
-
-
-=
-+
-D U S
-( )
-[ ][ ( )] [ ][ ( )]
-Y S
-C X S
-
-
--
--
-
-
-
-
-1
-1
--
-=
--
-+
--
-+
-D U S
-[ ( )]
-[ ]
-[ (0 )]
-[ ][ ( )]
-[ ][ ( )]
-Y S
-C
-SI
-A
-x
-SI
-A
-B U S
-
-
--
-
-
-
-1
--
--
-1
-=
--
-+
--
-+
-[ ( )]
-[ ]
-[ (0 )]
-[
-] [ ] [ ] [ ( )]
-Y S
-C SI
-A
-x
-C SI
-A
-B
-D
-U S
-Zero State Response
-Zero Input Response
+[ y (t )] $= $[C ][X (t )] $+$[ D][ u (t )]
+Y ( S) $=$[C ][ X ( S)] $+$[ D][ U ( S )]
+[Y ( S)] $=$[C ] SI $- $ A $^{-1}$[ x(0 $^{-} $)] $+ $ SI $- $ A $^{-1}$[ B][ U ( S)] $+$[ D][ U ( S )]
+[Y ( S)] $= $[C ] SI $- $ A $^{-1}$[ x(0 $^{-} $)] $+ $ C [SI $- $ A]$^{-} ^1 $[ B] $+$[ D] [U ( S)]
+Zero Input Response Zero State Response
 Total Response
 For 2 Input 2 Output
-
-
-
-
-Y
-U
-1
-1
-and
-
-
-
-
-Y
-U
-
-
-
-
-2
-2
+YY $^1_2$ and UU $^1_2$
 For 1 Input and 1 Output
-( )
-Y S
-
-
-
-
--
-1
-
-=
--
-+
-[ ]
-[ ] [ ]
-C SI
-A
-B
-D
-
-( )
-U S
-
-=
--
-(0 )
-0
-x
-
-
-=
--
-=
-=
-[
-]
-Poles of the system
-eigen values of matrix A
-SI
-A
-( )
-D S
--
-+
--
-[ ]
-[
-][ ] [ ]
-C adj SI
-A B
-D SI
-A
-( )
-Y S
-=
--
-( )
-U S
-SI
-A
+Y ( S) $= $[C ] SI $- $ A $^{-1}$[ B] $+$[ D]
+U ( S)
+x(0 $^{-} $)$= $ 0
+[SI $- $ A] $= $ Poles of the system $= $ eigen values of matrix A $= $ D ( S)
+UY (( S S)) $= $[C ]adj[ SI $- $ ASI][ $- $ B]A $+$[ D] SI $- $ A
 Controllability and observability
-=
-+
-X
-AX
-BU
-DU
-=
-+
-Y
-CX
-2
-A\to
-Square matrix
+YX $_2== $ CXAX $++ $ BUDU
+A $\to$ Square matrix
 Method 1
 Kalman Test
-- 
-Controllability
-Square
-
-
--
-
-
-2
-1
-n
-=
------
-(1)
-:
-:
-:
-Q
-B AB A B
-A
-B
-
-
-C
-Rectangular
-(
-)
-
-=
-\to
-(2)
-:Rectangular,
-( )
-Controllable
-Q
-Q
-A
-C
-C
-(
-)
-
-
-\to
-( )
-Uncontrollable
-Q
-A
-C
-- 
-Observability
-(
-)
--
-
-
-1
-n
-
-
-(
-)
-2
-T
-T
-T
-T
-T
-T
-= 
-(1)
-:
-:
-............
-Q
-C
-A C
-AT
-C
-A
-C
-
-0
-
-
-(2)
-0 :Square
-Q
-=
-0 Non observable
-Q
-0
-
-0
-observable
-Q
-0
-(
-)
-
-=
-\to
-(3)
-:Rectangular,
-( )
-Observable
-Q
-Q
-A
-0
-C
-(
-)
-
-
-\to
-( )
-Not observable
-Q
-A
-C
+$• $ Controllability
+(1) Q $_C= $ B : AB : A $^2 $ B: $-----$ A $^{n-1}$ B RectangularSquare
+(2) Q $_C$:Rectangular, $\rho($ Q $_C) =\rho$ ( A) $\to$ Controllable
+$\rho($ Q $_C)\rho$ ( A) $\to$ Uncontrollable
+$• $ Observability
+$^{(1)Q}$ 0 $^{=CT:ATCT:}(^{AT})^{2CT............}(^{AT})^{n-1CT}$
+(2) Q $_0 $:Square
+Q $_0= $ 0 Non observable
+Q $_0\neq$ 0 observable
+(3) Q $_C$:Rectangular, $\rho($ Q $_0) =\rho$ ( A) $\to$ Observable
+$\rho($ Q $_C)\rho$ ( A) $\to$ Not observable
 Method 2
 If A is diagonal Matrix with distinct diagonal
-
-
-
-
-b
-b
-0
-0
-0
-d
-11
-12
-1
-
-
-
-
-b
-b
-0
-0
-0
-d
-
-
-
-
-21
-22
-2
-=
-+
-⎯⎯\to
-They should not be all zero (Controllable)
-X
-X
-
-
-
-
-:
-:
-0
-0
-0
-d
-3
-
-
-
-
-b
-b
-0
-0
-0
-d
-
-
-
-
-1
-2
-n
-n
-4
-
-n n
-----
-
-
-C
-C
-C
-11
-12
-1
-n
-=
-+
-[ ]
-Y
-X
-U
-
-
-----
-C
-C
-C
-
-
-21
-22
-2
-n
+d $_1$ 0 0 0 b $_{11}$ b $_{12}$
+X $= $ 00 d0 $^2$ d0 $_3$ 00 X $+ $ b $^{21}$: b $^{22}$: $⎯⎯\to$ They should not be all zero (Controllable)
+0 0 0 d $_{4n\timesn}$ b $_{n1}$ b $_{n2}$
+Y $= $ CC $^{11}_{21}$ CC $^{12}_{22}-------- $ CC $^1_2^n_n$ X $+ $[ ]U
 They should not be all zero (observable)
 Method 3
 Gilbert Test
 Upper Triangular Matrix
-- 
-UTM having Jordan block
-- 
-Jordan block is used when E.V are repeated
-
-
-d
-a
-a
-1
-1
-2
-
-
-0
-d
-a
-
-
-2
-3
-
-
-0
-0
-d
-
-
-3
-⎯⎯\to
-They all Should not be zero
+$• $ UTM having Jordan block
+$• $ Jordan block is used when E.V are repeated
+d $_1$ a $_1$ a $_2$
+0 d $_2$ a $_3$
+0 0 d $_{3⎯⎯\toThey all Should notbe zero}$
 Lower Triangular Matrix
-0
-0
-d
-1
-0
-a
-d
-1
-2
-a
-a
-d
+d $_1$ 0 0
+a $_1$ d $_2$ 0
+a a d
 Method 4
-- 
-Controllable Canonical form
-
-
-0
-1
-0
-0
-
-
-=
-=
-0
-0
-1
-0
-A
-B
-
-
-
-
--
--
--
-a
-a
-a
-b
-
-
-
-0
-1
-2
-- 
-O.C.F
--
-
-
-0
-0
-a
-0
-
-
-=
--
-=
-[ ]
-1
-0
-[ ]
-[ ,
-0,
-0]
-A
-a
-C
-C
-
-
-1
-
-
--
-0
-1
-a
-
-
-2
-
+$• $ Controllable Canonical form
+0 1 0 0
+A $= $ 0 0 1 0 $= $ B
+$-$ a $_0-$ a $_1-$ a $_2$ b
+$• $ O.C.F
+0 0 $-$ a $_0$
+[ A] $= $ 1 0 $-$ a $_1$[C ] $= $[C , 0, 0]
+0 1 $-$ a $_2$
+$\rho \rho \rho$
 
 \subsection*{7.1. Introduction}
 (1) Phase lead compensator
-=
-R C
-T
-1 1
-(
-)
-+
-1
-R
-SR C
-2
-1 1
-=
-( )
-T S
-
-
-SR C
-1 1
-+
-+
-1
-R
-R
-
-
-1
-2
-+
-R
-R
-
-
-1
-2
-(
-)
-
-+
-1
-ST
-R
-1
-2
-=
-
-=
-
-( )
-1
-1
-T S
-+ 
-
-+
-1
-S T
-R
-R
-1
-2
-1
-= -
-Pole,
-T
-S
-1
-= -
-Zero,
-T
-S
+T $= $ R C $_{11} $
+T ( S) $= $ R $_2($ 1 $+ $ SR C $_{11})$
+R1 $+ $ R2 1 $+ $ RSR C $_1+^1$ R $^1_2$
+T ( S) $= \alpha $ 1$(+$ 1 $+$ S $\alpha $ STT$) \alpha $ 1 1 $\alpha = $ R $_1$ R $+_2$ R $_2$ 1
+Pole, S $= -\alpha$ 1T
+Zero, S $= - $ T1
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p078_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p078_fig_2.png}\end{center}
 
 \subsection*{7.1.1. Zero Dominant Compensator}
-(
-)
--
--
-1
-1
-=
-
--
-
-T
-Phase
-tan
-(
-)
-tan
-T
-d
-=
-Max. value of phase,
-( )
-0
-
-d
--
-1
-1
-=
-
-=
-Max
-tan
-max
-
-
-2
-T
--
-1
-
-= +
-sin
-max
-1
-- 
-Behave as HPF
-- 
-Decrease gain of system
-- 
-Increase steady state error
-
-
-- 
-,
-gc BW
-Increase
-- 
-Increase P.M, improve relative stability
-Mr decreases
-- 
-
-Increase
-% Mp decreases
-- 
-n increases, ts decreases
-- 
-Improve or reduces the transient region
-- 
-Increase the speed of system
+Phase $\phi = $ tan $^{-1}$($\omega $ T) $- $ tan $^{-1}(\alpha \omega$ T $) $
+Max. value of phase, dd $\omega\phi \omega =$( ) 0
+Max $\leftarrow \omega = $ T 1 $\alpha$ tan $\phi $ max $= $ 12 $-\alpha\alpha$
+sin $\phi_{max}= $ 11 $+\alpha-\alpha$
+$• $ Behave as HPF
+$• $ Decrease gain of system
+$• $ Increase steady state error
+$• $ Increase $\omega_{gc} $,BW
+$• $ Increase P.M, improve relative stability
+$• $ Increase $\xi$ % Mp decreasesMr decreases
+$• \omega$ n increases, ts decreases
+$• $ Improve or reduces the transient region
+$• $ Increase the speed of system
 Phase log Compensator
-+
-1
-SR C
-1 1
-= +
-( )
-T S
-+
-1
-(
-)
-SC R
-R
-1
-1
-2
-
-
-+
-1
-ST
-= 
-( )
-T S
-
-+
-1
-ST
-
-
-+
--
--
-R
-R
-1
-1
-1
-2
-=
-=
-
-=
-,
-,
-1,
-S
-T
-R C
-1 1
-
-T
-T
-R
-1
-- 
-Pole dominant
--
--
-1
-1
-=
--
-
-- 
-tan
-tan
-T
-T
-1
-- 
-
-=
-m
-
-T
-
-
--
-1
-
-=
-
-- 
-sin
-1
-
-
-m
-+
-1
-
-
-- 
-LPF
-- 
-Gain remains constant
-- 
-
-\to
-- 
-B.W reduced
-Reduces
-gc
-Reduces P.M \to Relative stability decrease
-- 
-\to
-
-
-- 
-and
-M
-M
-p
-r
-\to
-
-- 
-,
-st
-n
-- 
-Increases transient region, speed of operation decreases.
-Lead - Log Compensator
-+
-+
-(1
-)
-(1
-)
-ST
-ST
-1
-1
-=
-( )
-.
-T S
-+
-+
-(1
-) (1
-)
-ST
-ST
-2
-2
-=
-=
-R C
-'
-'
-T
-R C
-T
-1
-1
-2
-2
-1
-1
-+
-R
-'
-'
-= R
-R
-2
-1
-2
-=
-+
-R
-R
-'
-R
-1
-2
-1
-
-T
-T
-1
-2
-➢
-B.P.F
-LAG - LEAD Compensator
-
-
-
-+
-
-+
-(1
-)
-(1
-)
-ST
-ST
-1
-1
-=
-
-
-( )
-T S
-
-
-
-T
-+
-+ 
-(1
-)
-(1
-)
-ST
-ST
-T
-
-
-
-1
-2
-
-T
-T
-2
-1 log
-- 
-Band Reject filter
+T ( S) $= $ 1 $+ $ SC1 $+_1 $ SR C(R $_1^1+^1$ R $_2$)
+T ( S) $=$ 11 $+\beta+ $ STST
+S $= \beta-$ T1, $-$ T1, $\beta = $ R $^1$ R $+_1$ R $^2$ 1, T $= $ R C $_{11}$
+$• $ Pole dominant
+$• \phi = $ tan $^{-1}\omega -$ T tan $^{-1}\beta \omega$ T
+$• \omega $ m $= $ T 1 $\beta$
+$• $ sin $\phi_m= $ 11 $+\beta-\beta\beta$ 1
+$• $ LPF
+$• $ Gain remains constant
+$• $
+$• $ Reduces $\omega_{gc}\to$ B.W reduced
+$• $ Reduces P.M $\to$ Relative stability decrease
+$• \xi \to $ M$_p $ and M$_r$
+$• \xi \omega \to $ , $_n $ t$_s$
+$• $ Increases transient region, speed of operation decreases.
+$Lead - Log Compensator$
+T ( S) $= $(1 $\alpha +$(1 $+\alpha$ STST $_2^1$)) .(1(1 $+\beta+ $ STST $^1_2$))
+T $_1= $ R C $_{12}$ T $_2= $ R $_1 $'C $_1 $'
+$\alpha = $ R $_1$ R $+^2$ R $_2\beta = $ R $^1$'R $+_1$ R' $^2$'
+T $_1$ T $_2 $
+➢ B.P.F
+$LAG - LEAD Compensator$
+T ( S) $= $(1(1 $+\beta+ $ STST)) $\times\alpha $ (1(1$+ \alpha+ $ STST)) T1 $_1$ T1 $_2 $
+T $_2$ T $_{1log}$
+$• $ Band Reject filter
 Controllers
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p079_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p079_fig_2.png}\end{center}
@@ -10237,361 +1676,71 @@ Controllers
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p080_fig_3.png}\end{center}
 
 \subsection*{7.2. Proportional Controller}
-( )
-Y S
-( ) =
-K
-T.F of controller:
-P
-X S
+T.F of controller: YX (( S S)) $= $ K $_P$
 H (S) = 1
-2
-
-n
-=
-( )
-G S
-(
-)
-+ 
-2
-S S
-n
-
-'
-= 
-=
-, '
-K
-n
-n
-p
-K
-p
-
-
-
-2
-A
-=
-e
-
-
-ss
-
-K
-
-
-p
-n
+G ( S) $= $ S $($ S $+\omega $ 2$^{2n}\xi \omega_n)$
+$\omega = \omega_n $' $_n $ K$_p $, $\xi =$' $\xi $ K$_p$
+e $_{ss}= $ KA $_p\omega$ 2 $\xi_n$
 Effects
-
-e reduces if
-1
-K
-(1)
-ss
-P
-=
-=
-
-constont,
-constant, stability same
-st
-(2)
-n
-
-
-
-
-
-
-,%
-,
-,
-M
-t
-(3)
-P
-d
-r
+(1) e $_{ss}$ reduces if K $_P$ 1
+(2) $\xi \omega_n= $ constont,t $_s= $ constant, stability same
+(3) $\xi $ ,%M$_P $,$\omega_d $,t$_r$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p081_fig_1.png}\end{center}
 
 \subsection*{7.2.1. Integral Controller 1st order}
-K
-( )
-Y S
-=
-=
-i
-T.F
-S
-( )
-X S
-- 
-Increases type of system by 1
-- 
-e for same input becomes 0.
-ss
-st
-1 order CLS to M.S
-\to
-- 
-It makes
-nd
-2
-orderCLS to unstable
+T.F $= $ YX (( S S)) $= $ KS $^i $
+$• $ Increases type of system by 1
+$• $ e $_{ss}$ for same input becomes 0.
+$• $ It makes $\to $ 2$_{nd}$ 1 $^{st} $ orderCLS to unstableorder CLS to M.S
 Proportional Integral Controller
-K
-( )
-Y S
-( ) =
-+
-i
-K
-P
-X S
-S
-K
-( )
-Y S
-( ) = +
-=
-i
-1
-1
-K
-If
-P
-X S
-S
-\to
-\to
-\to
-
-
-No. of oscillations
-st
-n
-
-
-Sluggish
-Transiend regionbecomespronounced
+YX (( S S)) $= $ K $_P+ $ KS $^i$
+If K $_P=$ 1 YX (( S S)) $= $ 1 $+ $ KS $^i$
+$\to\xi \omega_n\to $ t$_s\to$ No. of oscillations
+Sluggish $\leftarrow$ Transiend regionbecomespronounced
 Derivative Controller
-- 
-Derivative Controller reduces type of system by 1
-
-- 
-e
-for same input
-ss
-- 
-Transient region reduced
-Proportional Derivative Controller (P -D)
-Y
-=
-=
-+
-⎯⎯⎯\to +
-1
-K
-1
-K
-K S
-K S
-P
-P
-d
-d
-X
-It reduces %
-, ,
-M
-t t
-- 
-P
-s
-r
-- 
-It improves: relative stability and transient region
+$• $ Derivative Controller reduces type of system by 1
+$• $ e $_{ss}$ for same input
+$• $ Transient region reduced
+$Proportional Derivative Controller (P -D)$
+Y $_{K=1}$
+X $= $ K $_P+ $ K $_d $ S $⎯⎯⎯\to +^P $ 1 K $_d$ S
+$• $ It reduces %MP, t s,t r
+$• $ It improves: relative stability and transient region
 PID Controller
-K
-Transfer function =
-+
-+
-i
-K
-SK
-P
-D
-S
-- 
-e
-Improves stability and decreases
-ss
-- 
-e
-Increases type and decreases
-ss
+Transfer function $= $ K $_P+ $ KS $^i+ $ SK $_D$
+$• $ Improves stability and decreases e $_{ss} $
+$• $ Increases type and decreases e $_{ss} $
 Mathematical Modelling
-Mechanical system ⎯\to Electrical system
+Mechanical system $\leftarrow ⎯\to$ Electrical system
 Translational System (Mass Damper System)
-(1)
-Mass
-(2)
-Damper
-d
-(
-)
-(
-)
-=
--
-=
--
-F
-B
-x
-x
-B v
-v
-2
-1
-2
-1
-dt
-(3)
-Spring
+(1) Mass
+(2) Damper
+F $= $ B dtd $($ x $_2- $ x $_1) = $ B $($ v $_2- $ v $_1)$
+(3) Spring
 Rotational System
-(1)
-Inertia
-2
-
-d
-=
-T
-J
-J : Moment of Inertia
-2
-dt
-(2)
-Damper
-
-
-
-
-d
-d
-(
-)
-=
--
-=
--
-T
-B
-B
-2
-1
-
-
-2
-1
-dt
-dt
-
-
-(3)
-Spring
-Force voltage - force Current
+(1) Inertia
+T $= $ J ddt $^2_2\theta$ J : Moment of Inertia
+(2) Damper
+T $= $ B $(\omega -\omega_{21}) = $ B ddt $\theta^2- $ ddt $\theta^1$
+(3) Spring
+$Force voltage - force Current$
 Given
 Network
 Force voltage Analogy
-= dQ
-dt
-I
-2
-1
-Ld Q
-RdQ
-=
-+
-+
-V
-Q
-2
-dt
-dt
-C
-2
-Md x
-Bdx
-=
-+
-+
-F
-K
-x
-2
-dt
-dt
-\to
-F
-V
-\to
-x
-Q
-\to
-⎯\to
-M
-L
-v
-I
-1
-\to
-K
-\to
-B
-R
-C
+I $= $ dQdt
+V $= $ Lddt $^2_2 $ Q $+ $ RdQdt $+ $ C1 Q
+F $= $ Mddt $_2^2 $ x $+ $ Bdxdt $+ $ K $_x$
+F $\to $ V x $\to$ Q
+MB $\to\to $ RL K $\to $ C1 v $\leftarrow ⎯\to$ I
 Force current Analogy
-= dQ
-dt
-V
-2
-1
-1
-d Q
-dQ
-=
-+
-+
-I
-C
-Q
-2
-dt
-R st
-L
-\to
-F
-I
-\to
-M
-C
-Voltage \to Velocity
-\to
-1/
-B
-R
-\to
-1/
-K
-L
-\to
-x
-Q
-
+V $= $ dQdt
+I $= $ C ddt $^2 $ Q$_2+ $ R1 dQst $+ $ L1 Q
+F $\to$ I
+M $\to$ C
+B $\to $ 1/R Voltage $\to$ Velocity
+K $\to$ 1/L
+x $\to$ Q
+$\rho \rho \rho$
 PW Mobile APP: https://smart.link/7wwosivoicgd4
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p081_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p082_fig_1.png}\end{center}
@@ -10604,7 +1753,6 @@ PW Mobile APP: https://smart.link/7wwosivoicgd4
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p083_fig_6.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p084_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p084_fig_2.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p084_fig_5.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p084_fig_3.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/control-systems/p084_fig_4.png}\end{center}
 \end{document}

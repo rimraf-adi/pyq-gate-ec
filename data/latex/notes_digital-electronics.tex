@@ -14,38 +14,22 @@ performed in Boolean algebra.
 \subsection*{1.1. NOT Operation}
 Symbol:
 Fig. 1.1.
-NOT
-A
-⎯⎯⎯\to
-or
-A
-A
-(Complementation law)
-=
- Double complementation law
-and A
-A
+A $⎯⎯⎯\to^{NOT}$ A or A (Complementation law)
+and A $= $ A $\Rightarrow$ Double complementation law
 Truth table for NOT operation
-Input
-Output
-A
-Y = A
-0
-1
-1
-0
+Input Output
+A Y = A
+0 1
+1 0
 A NOT gate can be represented using switch whose circuit representation is shown in figure below.
 Fig. 1.2.
 A buffer is a basic logic gate that passes its input, unchanged, to its output. Its behaviour is the opposite of a NOT
 gate.
 The main purpose of a buffer is to regenerate the input, usually using a strong high and a strong low. Buffers are
 also used to increase the propagation delay of circuits by driving the large capacitive loads.
-Input
-Output
-0
-0
-1
-1
+Input Output
+0 0
+1 1
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p004_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p004_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p005_fig_1.png}\end{center}
@@ -54,55 +38,31 @@ Output
 Symbol:
 A.A = A, A.0 = 0, A.1 = A, AA = 0
 Truth table for AND operation:
-Input
-Output
-A
-B
-Y = AB
-0
-0
-0
-0
-1
-0
-1
-0
-0
-1
-1
-1
+Input Output
+A B Y = AB
+0 0 0
+0 1 0
+1 0 0
+1 1 1
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p005_fig_2.png}\end{center}
 
 \subsection*{1.1.3. OR Operation}
 Symbol:
-A + A = A, A + 0 = A, A + 1 = 1,
-= 1
-A+ A
+A + A = A, A + 0 = A, A + 1 = 1, A+ A = 1
 Truth table for OR operation:
-Input
-Output
-A
-B
-Y = A+B
-0
-0
-0
-0
-1
-1
-1
-0
-1
-1
-1
-1
+Input Output
+A B Y = A+B
+0 0 0
+0 1 1
+1 0 1
+1 1 1
 Example: Reduce the combinational logic circuit shown figure such that the desired output can be obtained using only one
 gate.
 Fig. 1.3.
 Solution:
 Fig. 1.4.
 P = A, Q = B, R = C
-S = A \cdot B \cdot C
+S = A $\cdot B \cdot C $
 V = U = ABC
 X = U + V + D
 = ABC + ABC + D
@@ -111,29 +71,19 @@ Fig. 1.5.
 Enable or Disable Input:
 Fig. 1.6.
 Enable:
-- 
-Allow a signal to pass when the control signal is HIGH.
-- 
-Prevent a signal from passing when the control signal is LOW.
+$• $ Allow a signal to pass when the control signal is HIGH.
+$• $ Prevent a signal from passing when the control signal is LOW.
 Disable:
-- 
-Prevent a signal from passing when the control signal is HIGH.
-- 
-Allow a signal to pass when the control signal is LOW.
-- 
-Enable and Disable Functions:
-- 
-AND and OR gates can both be used to enable or disable a transmitted waveform.
+$• $ Prevent a signal from passing when the control signal is HIGH.
+$• $ Allow a signal to pass when the control signal is LOW.
+$• $ Enable and Disable Functions:
+$• $ AND and OR gates can both be used to enable or disable a transmitted waveform.
 For a two input AND gate:
 For a two input OR gate:
-- 
-Control '0' disable
-- 
-Control '1' enable (Buffer)
-- 
-Control '0' enable (Buffer)
-- 
-Control '1' Always enable
+$• Control '0' disable$
+$• Control '1' enable (Buffer)$
+$• Control '0' enable (Buffer)$
+$• Control '1' Always enable$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p005_fig_3.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p006_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p006_fig_2.png}\end{center}
@@ -143,7 +93,6 @@ Control '1' Always enable
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p007_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p007_fig_3.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p007_fig_4.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p007_fig_5.png}\end{center}
 
 \subsection*{1.1.4. Switch Diagram for AND/OR gate}
 Fig. 1.7.
@@ -158,70 +107,36 @@ Fig. 1.8.
 (a) Commutative Law:
 The commutative law allows change in position of AND or OR variables. There are two commutative laws.
 A+ B = B + A
-A\times B = B\times A
+$A\times B = B\times A $
 (b) Associative Law:
 A+ B + C = A+ B + C
-A\times B \times C = A\times B\times C
+$A\times B \times C = A\timesB\times C$
 
 \subsection*{1.1.6. Circuit Diagram for AND/OR gate.}
 Fig. 1.9.
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p009_fig_1.png}\end{center}
 
 \subsection*{1.1.7. Switch Diagram for AND/OR Gate}
-The circuit shown below shows the switch representation
-The circuit shown below shows the switch representation
-of AND gate which is basically the series connection of
-of OR gate which is basically the parallel connection of
-switches A and B.
-switches A and B.
-Fig. 1.10.
-Fig. 1.11.
+The circuit shown below shows the switch representation The circuit shown below shows the switch representation
+of AND gate which is basically the series connection of of OR gate which is basically the parallel connection of
+switches A and B. switches A and B.
+Fig. 1.10. Fig. 1.11.
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p009_fig_3.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p009_fig_2.png}\end{center}
 
 \subsection*{1.1.8. Venn Diagram:}
-A
-Output
-A
-0
-1
-NOT
-1
-0
-A
-B
-Output
-0
-0
-0
-A.B
-0
-1
-0
-AND
-1
-0
-0
-1
-1
-1
-A
-B
-Output
-0
-0
-0
-OR
-A + B
-0
-1
-1
-1
-0
-1
-1
-1
-1
+A Output
+NOT A 0 1
+1 0
+A B Output
+0 0 0
+A.B 0 1 0
+AND 1 0 0
+1 1 1
+A B Output
+OR A + B 0 0 0 1 0 1
+1 0 1
+1 1 1
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p009_fig_4.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p009_fig_5.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p009_fig_6.png}\end{center}
@@ -229,44 +144,26 @@ A + B
 \subsection*{1.2. Logic Gates}
 Logic gates are the fundamental building blocks of digital systems.
 Types of logic gates: There are three basic logic gates, namely
-- 
-OR gate
-- 
-AND gate
-- 
-NOT gate
+$• $ OR gate
+$• $ AND gate
+$• $ NOT gate
 And other logic gates that are derived from these basic gates are:
-- 
-NAND gate
-- 
-NOR gate
-- 
-Exclusive OR gate
-- 
-Exclusive NOR gate
+$• $ NAND gate
+$• $ NOR gate
+$• $ Exclusive OR gate
+$• $ Exclusive NOR gate
 
 \subsection*{1.2.1. NAND gate:}
 The term NAND gate equivalent to AND gate followed by a NOT gate, implies NOT-AND
 Symbol:
 Fig. 1.12.
 Truth table of 2-input NAND gate.
-Input
-Output
-Y = AB
-A
-B
-0
-0
-1
-0
-1
-1
-1
-0
-1
-1
-1
-0
+Input Output
+A B Y = AB
+0 0 1
+0 1 1
+1 0 1
+1 1 0
 Switching and Circuit Diagram for NAND gate.
 Fig. 1.13.
 NAND gate acts as Universal Gate
@@ -281,23 +178,12 @@ All the logic gate functions can be created using only NAND gates. Therefore, it
 A NOR gate is equivalent to OR gate followed by a NOT gate.
 Symbol:
 Truth Table for 2-input NOR gate
-Input
-Output
-A
-B
-Y = A + B
-0
-0
-1
-0
-1
-0
-1
-0
-0
-1
-1
-0
+Input Output
+A B Y = A + B
+0 0 1
+0 1 0
+1 0 0
+1 1 0
 Switching and Circuit Diagram for NOR gate
 Fig. 1.15.
 NOR gate acts as Universal Gate.
@@ -311,50 +197,23 @@ All the logic gate functions can be created using only NOR gates. Therefore, it 
 \subsection*{1.2.3. XOR Gate}
 Symbol of two input XOR gate
 Truth table for 2-input XOR gate
-Input
-Output
-A
-B
-Y = A ⨁ B
-0
-0
-0
-0
-1
-1
-1
-0
-1
-1
-1
-0
+Input Output
+A B Y = A $⨁$ B
+0 0 0
+0 1 1
+1 0 1
+1 1 0
 XOR gate using AND, OR and NOT gate
 Switching diagram of XOR gate
 Truth Table:
-A
-B
-Y
-0
-0
-0
-0
-1
-1
-1
-0
-1
-1
-1
-0
-)(
-)
-(
-Y = A+ B
-A+ B
+A B Y
+0 0 0
+0 1 1
+1 0 1
+1 1 0
+Y = $($ A+ B $)($ A+ B $)$
 = AB + AB
-
-= A
-B
+= A $\oplus$ B
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p013_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p013_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p013_fig_3.png}\end{center}
@@ -362,77 +221,27 @@ B
 \subsection*{1.2.4. X-NOR gate:}
 Symbol for two input X-NOR gate
 Truth table for 2-input X-NOR gate
-Input
-Output
-A
-B
-Y = A ⨀ B
-0
-0
-1
-0
-1
-0
-1
-0
-0
-1
-1
-1
-
-=
-Y
-A
-B
-Boolean expression for EX-NOR gate is
+Input Output
+A B Y = A $⨀$ B
+0 0 1
+0 1 0
+1 0 0
+1 1 1
+Boolean expression for EX-NOR gate is Y = A $\oplus$ B
 Apply De-Morgan's theorem:
-= (
-)(
-)
-
-
-A
-B = AB + AB = AB AB
-A + B = AB + AB
-A + B
+$^{A\oplusB =AB + AB =AB\cdotAB=}(^{A + B})(^{A + B}) ^{=AB + AB}$
 The output of a two input EX-NOR gate is logic '1' when the inputs are same and a logic '0' when they are different.
 X-NOR gate using AND OR and NOT gate
 Switching Diagram of X-NOR gate
 Truth Table:
-A
-B
-Y
-0
-0
-1
-0
-1
-0
-1
-0
-0
-1
-1
-1
-=
-+
-+
-(
-) (
-)
-Y
-A
-B
-A
-B
-=
-+
-AB
-AB
-=
-
-A
-B
+A B Y
+0 0 1
+0 1 0
+1 0 0
+1 1 1
+Y $= $(A $+ $ B) (A $+ $ B)
+$= $ AB $+ $ AB
+$= $ A $\oplus$ B
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p014_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p014_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p014_fig_3.png}\end{center}
@@ -449,7 +258,6 @@ Here, t1 = t0 + 10 ns, t2 = t1 + 10ns, t3 = t2 + 10 ns.
 Solution: Let the output of G1 = X
 The output waveform will be as shown in figure below.
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p015_fig_1.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p015_fig_4.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p015_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p015_fig_3.png}\end{center}
 
@@ -463,23 +271,11 @@ assume.
 Axioms of Boolean Algebra:
 Axioms of Boolean algebra are a set of logical expressions that we accept without proof and upon which we can build a set of
 useful theorem.
-AND operator
-OR operator
-NOT operators
-Axioms 1:
-0.0 = 0
-0 + 0 = 0
-1 = 0
-Axioms 2:
-0.1 = 0
-0 + 1 = 1
-0 = 1
-Axioms 3:
-1.0 = 0
-1 + 0 = 1
-Axioms 4:
-1.1 = 1
-1 + 1 = 1
+AND operator OR operator NOT operators
+Axioms 1: 0.0 = 0 0 + 0 = 0 1 = 0
+Axioms 2: 0.1 = 0 0 + 1 = 1 0 = 1
+Axioms 3: 1.0 = 0 1 + 0 = 1
+Axioms 4: 1.1 = 1 1 + 1 = 1
 Logic operations: In Boolean Algebra all the algebraic function performed is logical. These actually represents logic
 operations. The AND, OR and NOT are the basic operations that are performed in Boolean Algebra. In addition to these
 operations, there are some derived operations such as NAND, NOR, EX-OR and EX-NOR that are also performed in Boolean
@@ -487,34 +283,15 @@ Algebra.
 
 \subsection*{1.1.1. NOT Operation}
 The NOT operation in Boolean algebra is similar to inversion in ordinary algebra
-=
-1: 0
-1
-=
-2 :1
-0
-=
-A
-1
-3 : if A = 0 then
+1: 0 $= $ 1
+2 :1 $= $ 0
+3 : if A = 0 then A $= $ 1
 4 : A = A (Double inversion)
 
 \subsection*{1.1.2. AND Operation}
-2:
-A (Identity law)
-
-=
-A 1
-3:
-A
-
-=
-A A
-
-=
-A A
-0
-4:
+2: A $\cdot $ 1 $= $ A (Identity law)
+3: A $\cdot $ A $= $ A
+4: A $\cdot $ A $= $ 0
 
 \subsection*{1.1.3. OR Operation}
 It is the logical operation that are performed by OR gate. The OR operation in Boolean Algebra is similar to addition in
@@ -533,130 +310,71 @@ The NOR operation in Boolean Algebra is performed by OR operation followed by NO
 OR operation is performed by NOR gate.
 
 \subsection*{2.2.1. Commutative Law}
-1.
-A + B = B + A
+1. A + B = B + A
 A + B + C = B + C + A = C + A + B = B + A + C
-2.
-AB = BA
-A BC = B CA = C AB = B AC
-Violation: Inhibition (1) for Example x/y (x but not y) is not commutative law it means x/y \neq y/x
+2. AB = BA
+A $\cdot $ BC = B $\cdot $ CA = C $\cdot $ AB = B $\cdot$ AC
+Violation: $Inhibition (1) for Example x/y (x but not y) is not commutative law it means x/y \neq y/x$
 
 \subsection*{2.2.2. Associative law:}
 This law arrows grouping of variables
-1.
-(A + B) + C = A + (B + C)
+1. (A + B) + C = A + (B + C)
 A + (B + C + D) = (A + B + C) + D
 = (A + B) + (C + D)
-2.
-(A B)C = A (B C)
-A (BCD) = (ABC) D
-A (BCD) = AB CD
+2. (A $\cdot $ B)C = A $\cdot $ (B $\cdot$ C)
+A (BCD) = (ABC) $\cdot$ D
+A (BCD) = AB $\cdot$ CD
 Note:- NAND and NOR gates are not Associative
 
 \subsection*{2.2.3. Distributive Law}
-1:
-A(B + C) = AB + AC
+1: A(B + C) = AB + AC
 A + BC = (A + B) (A + C)
 2. 2.4. Redundant Literal Rule
 1. A + AB = A + B
-(
-)
-2.
-A A + B = AB
+2. A $($ A + B $) $ = AB
 
 \subsection*{2.2.5. Idempotent Law}
-1.
-A A= A
-2.
-A + A = A
+1. A $\cdot$ A= A
+2. A + A = A
 
 \subsection*{2.2.6. Absorption Law}
-1.
-A + AB = A
-2.
-A(A + B) = A
+1. A + AB = A
+2. A(A + B) = A
 
 \subsection*{2.2.7. Involutionary Law}
 The law that for any variable A.
-A = (A')' = A
+A $= (A')' = A$
 
 \subsection*{2.2.8. Consensus theorem:}
 There are two consensus theorems
 AB + AC + BC = AB + AC
-)(
-)(
-)(
-)
-(
-)
-(
-A + C
-A + B
-A + C
-B + C = A + B
+$($ A + B $)($ A + C $)($ B + C $) $= $($ A + B $)($ A + C $) $
 
 \subsection*{2.3. De-Morgan's theorem:}
-De-Morgan's theorem represents two of the most important rules of Boolean algebra.
+$De-Morgan's theorem represents two of the most important rules of Boolean algebra.$
 I. A.B = A + B
 II. A+B = A.B
 The above two laws can be extended for 'n' variables as,
-A .A .A ... + A = A + A + ...A and
-A + A + ... + A = A .A ...A
-1
-2
-n
-1
-2
-n
-1
-2
-3
-1
-2
-n
-n
+A .A $_{12} $.A $_3 $... + A $_n $= A1 + A 2 + ...A n and A $_1 $+ A $_2 $+ ... + A $_n$= A .A1 2 ...An
 
 \subsection*{2.3.1 Duality theorem:}
 Duality Theorem states that,
 (a) Change each OR sign by an AND sign and vice versa.
 (b) Compliment any '0' or '1' appearing in expression
 (c) Keep literals as it is.
-n
-2
-2
-Note: With n variables, maximum possible distinct logic function =
-+
-AB
-AB then find its complement.
-Example : If a function is given as f =
-Solution : Given f = (
-)
-AB + A B
-
-Complement of f = AB + AB = AB AB
-(
-)(
-)
-A + B
-= A + B
+Note: With n variables, maximum possible distinct logic function = 2 $^{2n}$
+Example : If a function is given as f = AB $+ $ AB then find its complement.
+Solution : Given f = $($ AB + A B $) $
+Complement of f = AB + AB = AB $\cdot$ AB
+= $($ A + B $)($ A + B $) $
 = AA + AB + BA + BB = AB + AB
 Example : Show that
 AB + BC + AC = AC + BC
 Solution : LHS = AB + BC + AC
-(
-)
-(
-)
-(
-)
-= AB C + C + BC A + A + A B + B C
+= AB $($ C + C $) $+ BC $($ A + A $) $+ A $($ B + B $) $ C
 = ABC + ABC + ABC + ABC + ABC + ABC
 = ABC + ABC + ABC + ABC
-(
-)
-(
-)
-= AC B + B + BC A + A = AC + BC
+= AC $($ B + B $) $+ BC $($ A + A $) $= AC + BC
 = RHS
 
 \subsection*{2.4. Minimization of Boolean function:}
@@ -678,67 +396,31 @@ The literal means the Binary variable either in complementary or in uncompliment
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p019_fig_1.png}\end{center}
 
 \subsection*{2.4.1. Minimization of Boolean function using k-map}
-- 
-Using K-map: The Boolean function can be simplified Algebraically but being not a symmetric method, we can never
+$• $ Using K-map: The Boolean function can be simplified Algebraically but being not a symmetric method, we can never
 be sure that whether the minimal expression obtained is the real minimal or not.
-- 
-Karnaugh Map (k-map): A k-map is a graphical representation of Boolean expression, A two variable k-map will
-have four cell or squares 3-variable k-map will have 8-cells, n-variable k-map will have 2n cells.
+$• $ Karnaugh Map (k-map): A k-map is a graphical representation of Boolean expression, A two variable k-map will
+have four cell or squares 3-variable k-map will have 8-cells, n-variable k-map will have 2 $^n$ cells.
 Note: Adjacent cells differ by 1 bit to maintain adjacently property gray code sequence is used in k-maps (Any two adjacent
 cells will differ by only one bit)
 Min terms & Max terms:
-n-binary variable have 2n possible combinations.
-1.
-2.
-Min term is a product term, it contains all the variables either complementary or un complementary form for that
-combination the function output must be '1'.
-- 
-Max term is a sum term, it contains all the variables either complementary or uncomplimentary form for that
-combination the function output must be '0'.
+1. n-binary variable have 2 $^n$ possible combinations.
+2. Min term is a product term, it contains all the variables either complementary or un complementary form for that
+$combination the function output must be '1'.$
+$• $ Max term is a sum term, it contains all the variables either complementary or uncomplimentary form for that
+$combination the function output must be '0'.$
 For two variable
-x
-y
-Min terms
-Max terms
-=
-0
-0
-m
-x y
-= x + y
-M
-0
-0
-m = x y
-M = x + y
-0
-1
-1
-1
-m = x y
-= x + y
-1
-0
-M
-2
-2
-1
-1
-m = x y
-M = x + y
-3
-3
-- 
-In min terms we assigns '1' to each uncomplemented variables and '0' to each complemented variable.
-- 
-In Max terms we assign '0' to each uncomplemented variable and '1' to each complemented variables.
+x y Min terms Max terms
+0 0 m $_0= $ x y M $_0$= x + y
+0 1 m $_1 $= x y M $_1$= x + y
+1 0 m $_2 $= x y M $_2$= x + y
+1 1 m $_3 $= x y M $_3$= x + y
+$• In min terms we assigns '1' to each uncomplemented variables and '0' to each complemented variable.$
+$• In Max terms we assign '0' to each uncomplemented variable and '1' to each complemented variables.$
 
 \subsection*{2.5. Representation of Boolean Functions}
 Any Boolean expression can be expressed in two forms
-- 
-Sum of Product form (SOP)
-- 
-Product of Sum form (POS)
+$• $ Sum of Product form (SOP)
+$• $ Product of Sum form (POS)
 
 \subsection*{2.5.1. SOP Form}
 The SOP expression usually takes the forms of two or more variables OR together.
@@ -746,82 +428,36 @@ Y = ABC + AB + AC
 Y = AB + BC
 SOP forms are used to write logical expression for the output becoming logic '1'.
 Example:
-Input (3-variables)
-Output (Y)
-A
-B
-C
-Y
-0
-0
-0
-0
-0
-0
-1
-0
-0
-1
-0
-0
-0
-1
-1
-1
-1
-0
-0
-0
-1
-0
-1
-1
-1
-1
-0
-1
-1
-1
-1
-1
-∴
-Notation of SOP expression is:
-f(A, B, C) = \Sigma m(3, 5, 6, 7)
+Input (3-variables) Output (Y)
+A B C Y
+0 0 0 0
+0 0 1 0
+0 1 0 0
+0 1 1 1
+1 0 0 0
+1 0 1 1
+1 1 0 1
+1 1 1 1
+$∴ $ Notation of SOP expression is:
+f(A, B, C $) = \Sigma$ m(3, 5, 6, 7)
 Y = m3 + m5 + m6 + m7
-= ABC + ABC + ABC + ABC
-Y
-Also,
+Also, Y = ABC + ABC + ABC + ABC
 
 \subsection*{2.5.2. POS Form}
 The POS expression usually takes the form of two or more OR variables within parentheses, ANDed with two or more such
 terms.
-(
-)(
-)
-Example:
-A+B+C
-BC+D
-Y =
+$^{Example:Y =}(^{A+B+C})(^{BC+D})$
 Each individual term in standard POS form is called maxterm.
 POS forms are used to write logical expression for output be coming logic '0'.
-we get f(A, B, C) = \pi M(0, 1, 2, 4)
+$we get f(A, B, C) = \pi M(0, 1, 2, 4)$
 Y = M0.M1.M2.M4
-)(
-)(
-)(
-)
-(
-= A + B + C
-A + B + C
-A + B + C
-A + B + C
-Y
-∴ We can also conclude from Table 2 and from above equations:
-if Y = \Sigma m(3, 5, 6, 7) or Y = \pi M(0, 1, 2, 4)
+$^{Y=}(^{A + B + C})(^{A + B + C})(^{A + B + C})(^{A + B + C})$
+$∴$ We can also conclude from Table 2 and from above equations:
+$if Y = \Sigma m(3, 5, 6, 7) or Y = \pi M(0, 1, 2, 4)$
 
 \subsection*{2.6. Karnaugh Map (K-MAP)}
 The K-map is a graphical method which provides a systematic method for simplifying the Boolean expressions. In n variable
-K-map, there are 2n cells.
+K-map, there are 2 $^n$ cells.
 
 \subsection*{2.6.1. Two variable K-map}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p022_fig_1.png}\end{center}
@@ -830,169 +466,50 @@ K-map, there are 2n cells.
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p022_fig_2.png}\end{center}
 
 \subsection*{2.6.3. Four Variable K-map}
-(C+D)
-(C+D)
-(C+D)
-(C+D)
-(CD)(CD)(CD)(CD)
-AB00 01
-CD
-00
-01
-11
-10
-11
-10
-AB
-AB
-M0 M1
-M3 M2
-
-
-m0
-m1
-m3 m2
-(AB)
-00
-(A+B)
-00
-
-M6
-M7
-M5
-M4
-(A+B)
-01
-
-m6
-m7
-m5
-m4
-(AB)
-01
-M12 M13 M15 M14
-m12 m13 m15 m14
-
-
-(AB)
-11
-(A+B)
-11
-m10
-m11
-m9
-m8
-M10
-M11
-M9
-M8
-
-
-(AB)
-10
-(A+B)
-10
-For SOP
-For POS
+(CD)(CD)(CD)(CD) (C+D) (C+D) (C+D) (C+D)
+ABCD00 01 11 10 ABAB00 01 11 10
+(AB) $\leftarrow $ 00 m$_0 $ m$_1 $ m$_3 $ m $_2$(A+B) $\leftarrow$ 00 M0 M1 M3 M2
+(AB) $\leftarrow $ 01 m$_4 $ m$_5 $ m$_7 $ m$_6 $(A+B) $\leftarrow $ 01 M$_4 $ M$_5 $ M$_7 $ M$_6$
+(AB) $\leftarrow $ 11 m12 m13 m15 m14 (A+B) $\leftarrow$ 11 M12 M13 M15 M14
+(AB) $\leftarrow $ 10 m$_8 $ m$_9 $ m$_{11}$ m $_{10}$(A+B) $\leftarrow$ 10 M8 M9 M11 M10
+For SOP For POS
 
 \subsection*{2.6.4. Five variable K-map}
-- 
-32 cells
-- 
-32 Minterms (Maxterms)
+$• $ 32 cells
+$• $ 32 Minterms (Maxterms)
 Here, we have f(A, B, C, D, E)
-For A = 0
-For A = 1
-DE
-DEDE DE DE DE
-DEDE DE DE
-BC
-BC
-m0 m1 m3 m2
-M0 M1 M3 M2
-BC
-BC
-m4 m5 m7 m6
-M4 M5 M7 M6
-BC
-BC
-m12m13m15 m14
-M14
-M15
-M13
-M12
-BC
-BC
-M8 M9 M11M10
-m8 m9 m11 m10
-BC
-BC
-(From 0 - 16)
-(From 16 - 31)
+For A = 0 For A = 1
+BCDEDEDE DE DE BCDEDE DE DE DE
+BC m $_0 $ m $_1 $ m $_3 $ m $_2$ BC M $_0 $ M $_1 $ M $_3 $ M $_2$
+BC m4 m5 m7 m6 BC M $_4 $ M $_5 $ M $_7 $ M $_6$
+BC m12m13m15 m14 BC M12M13M15M14
+BC m $_8 $ m $_9 $ m $_{11}$ m $_{10}$ BC M8 M9 M11M10
+(From 0 - 16) (From 16 - 31)
 (For Sop)
 
 \subsection*{2.7. Simplification Rules}
 1. Construct the K-map and place 1's in those cells corresponding to the 1's in the truth table. Place the 0's in the other cells.
-2.
-Examine the map for adjacent 1's and loop those 1's which are not adjacent to any other 1's. These are called isolated 1's.
-3.
-Next, look for those 1's which are adjacent to only one other 1. Loop any pair containing such a 1.
-4.
-Loop any octet even if it contains some 1's that have already been looped.
-5.
-Loop any quad that contains one or more 1's which have not already been looped, making sure to use the minimum number
+2. Examine the map for adjacent 1's and loop those 1's which are not adjacent to any other 1's. These are called isolated 1's.
+3. Next, look for those 1's which are adjacent to only one other 1. Loop any pair containing such a 1.
+4. Loop any octet even if it contains some 1's that have already been looped.
+5. Loop any quad that contains one or more 1's which have not already been looped, making sure to use the minimum number
 of loops.
-6.
-Form the OR sum of all the terms generated by each loop.
+6. Form the OR sum of all the terms generated by each loop.
 Example: Simply a four variable logic function using K-map
-f(A, B, C, D) = \Sigma m(0, 1, 2, 4, 5, 6, 8, 9, 12, 13, 14) also implement the simplified expression with AND-OR logic.
+f $(A, B, C, D) = \Sigma$ m(0, 1, 2, 4, 5, 6, 8, 9, 12, 13, 14) also implement the simplified expression with AND-OR logic.
 Solution:
-CD CD
-CD
-CD
-CD 00
-01
-11
-10
-AB
- 
-1
-1
-1
-0
-\to Quad II
-\to
-Quad II
- 
-1
-1
-1
-0
-\to Quad I
-1
-1
-1
- 
-0
-1
-1
-0
- 
-
+CD CD CD CD
+ABCD 00 01 11 10
+Quad II $\to\leftarrow $ 1 1 0 1 $\to$ Quad II
+$\leftarrow$ 1 1 0 1
+$\leftarrow $ 1 1 0 1 $\to$ Quad I
+$\leftarrow$ 1 1 0
 Quad I
 Octet
-= C +
-A D
-+
-BD
-f
-
-
-
-∴
-octet quad - II
-quad - I
-\Rightarrow Gate implementation:
+f = C + A D + BD
+$∴ $
+octet quad - II quad - I
+$\Rightarrow$ Gate implementation:
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p023_fig_1.png}\end{center}
 
 \subsection*{2.8. Redundant Group}
@@ -1003,14 +520,12 @@ group has to be eliminated, because it increases the no of gates required.
 \subsection*{2.9. Don't Care Condition}
 The combinations for which the values of the expression are not specified are called don't care conditions.
 Example: Simply the given equation in part (i) and (ii)
-(i)
-In terms of SOP. and don't care conditions
-f (A, B, C, D) = \Sigma m(1, 3, 7, 11, 15) + d(0, 2, 5)
+(i) In terms of SOP. and don't care conditions
+f (A, B, C, D $) = \Sigma$ m(1, 3, 7, 11, 15) + d(0, 2, 5)
 (ii) In terms of POS and don't care conditions.
-f(A, B, C, D) = \pi M(4, 5, 6, 7, 8, 12) + d(1, 2, 3, 9, 11, 14)
+f(A, B, C, D $) = \pi$ M(4, 5, 6, 7, 8, 12) + d(1, 2, 3, 9, 11, 14)
 Solution:
-(i)
-(ii)
+(i) (ii)
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p024_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p024_fig_3.png}\end{center}
 
@@ -1022,11 +537,11 @@ Prime implicant is a smallest possible product term of the given function,
 
 \subsection*{2.10.3. Essential Prime Implicants (EPI)}
 EPI is a prime implicant it must cover at least one minterms, which is not covered by other PI.
-Example: Reduce the expression using mapping F = \Sigma m(2, 3, 6, 7, 8, 10, 11, 13, 14)
+Example: Reduce the expression using mapping F $= \Sigma$ m(2, 3, 6, 7, 8, 10, 11, 13, 14)
 Solution :
 F = ABCD + ABD + AC + BC + CD
-Example : Reduce the following expression using k-map and identify PI's and EPI
-F = \Sigma m(0, 1, 2, 3, 6, 7, 13, 15)
+Example : $Reduce the following expression using k-map and identify PI's and EPI$
+F $= \Sigma$ m(0, 1, 2, 3, 6, 7, 13, 15)
 Solution :
 EPI = AB, AC, ABD
 PI = BCD
@@ -1034,20 +549,20 @@ Minimal F = AB + AC + ABD
 Example: Given the following Karnaugh map, which one of the following represents the
 minimal sum of products of the map.
 A. xy + yz
-B. \omega x y + xy + xz
-C. \omega x + y z+xy
+B. $\omega x $ y + xy + xz
+C. $\omega x + y z+xy $
 D. xy + y
 Solution :
 = xy + y z
-
+$\rho \rho \rho$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p025_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p025_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p025_fig_4.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p025_fig_3.png}\end{center}
 
 \subsection*{3.1. Combinational Circuits}
-The combinational circuit has 'n' input variables and 'm' output variables. Since, the number of input variables is n, there are
-2n possible combinations of bits at the input. Each output can be expressed in terms of input variables by a Boolean expression.
+$The combinational circuit has '$ n $' input variables and '$ m $' output variables. Since, the number of input variables is$ n, there are
+2 $^n$ possible combinations of bits at the input. Each output can be expressed in terms of input variables by a Boolean expression.
 Fig. 3.1. Block diagram of a Combinational Circuit
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p026_fig_1.png}\end{center}
 
@@ -1061,44 +576,15 @@ of two single bit numbers. This circuit has two outputs namely carry (C) and sum
 Fig. 3.2. Block Diagram of a 2-bit Half Adder
 The truth table of half adder: where A and B are the inputs and sum and carry
 Table 1: Truth Table of Half Adder
-Inputs
-Outputs
-A
-B
-Sum (S)
-Carry (C)
-0
-0
-0
-0
-0
-1
-1
-0
-1
-0
-1
-0
-1
-1
-0
-1
-K-map simplification for Carry and Sum: Boolean expressions for the sum (S) and carry (C) outputs from K - maps:
-(
-)
-=
-+
-=
-
-Sum,
-S
-AB AB
-A
-B
-=
-Carry,
-C
-AB
+Inputs Outputs
+A B Sum (S) Carry (C)
+0 0 0 0
+0 1 1 0
+1 0 1 0
+1 1 0 1
+$K-map simplification for Carry and Sum:Boolean expressions for the sum (S) and carry (C) outputs from K - maps:$
+Sum, S $= $ AB $+ $ AB $= ($ A $\oplus $ B$)$
+Carry, C $= $ AB
 Logic Diagram:
 Fig. 3.3. Logic Diagram of Half Adder
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p026_fig_2.png}\end{center}
@@ -1112,137 +598,24 @@ consider A and B as two 1-bit inputs & Cin is a carry generated from the previou
 Fig. 3.4. Block Diagram of a Full Adder
 The Truth Table for Full Adder is given as:
 Table: Truth Table for Full Adder
-Inputs
-Outputs
-A
-B
-Cin
-Sum (S)
-Carry Cout
-0
-0
-0
-0
-0
-0
-0
-1
-1
-0
-0
-1
-0
-1
-0
-0
-1
-1
-0
-1
-1
-0
-0
-1
-0
-1
-0
-1
-0
-1
-1
-1
-0
-0
-1
-1
-1
-1
-1
-1
-K - map Simplification for Carry and Sum:
+Inputs Outputs
+A B Cin Sum (S) Carry Cout
+0 0 0 0 0
+0 0 1 1 0
+0 1 0 1 0
+0 1 1 0 1
+1 0 0 1 0
+1 0 1 0 1
+1 1 0 0 1
+1 1 1 1 1
+$K - map Simplification for Carry and Sum:$
 Fig. 3.5.
 Simplified Boolean expressions for the sum (S) and carry (Cout) output from K-maps is
-(
-)
-(
-)
-=
-+
-+
-+
-=
-+
-+
-+
-Sum,
-S
-ABC
-ABC
-ABC
-ABC
-C
-AB
-AB
-C
-AB
-AB
-in
-in
-in
-in
-in
-in
-(
-)
-(
-)
-=
-+
-
-C
-A
-B
-C
-A
-B
-in
-in
-(
-)
-(
-)
-=
-
-+
-
-C
-A
-B
-C
-A
-B
-in
-in
-=
-
-
-Sum,
-S
-C
-A
-B
-in
-=
-+
-+
-Carry,
-C
-AB
-AC
-BC
-out
-in
-in
+$^{Sum,S=ABC}_{in}^{+ABC}_{in}^{+ABC}_{in}^{+ABC}_{in}^{=C}_{in}(^{AB+AB})^{+C}_{in}(^{AB+AB})$
+$= $ C $_{in}($ A B $)+ $ C $_{in}($ A $\oplus $ B$)$
+$^{=C}$ in $(^{A\oplusB}) ^{+C}$ in $(^{A\oplusB})$
+Sum, S $= $ C $_{in}\oplus$ A $\oplus$ B
+Carry, C $_{out}= $ AB $+ $ AC $_{in}+ $ BC $_{in}$
 Logic Diagram:
 We can realize logic diagram of a full adder using gates as shown in below figure:
 Fig. 3.6. Logic Diagram of Full Adder
@@ -1261,39 +634,17 @@ Fig. 3.7.
 A half subtractor is a combinational logic circuit, which performs the subtraction of two 1-bit numbers. It subtracts one binary
 digit from another to produce a DIFFERENCE output and a BORROW output.
 Fig. 3.8. Block diagram of a half subtractor
-The truth table of half - subtractor, where A, B are the inputs, and difference (D) and borrow (B) are the outputs.
-Table: Truth table of Half - Subtractor
-Inputs
-Outputs
-A
-B
-D
-Bout
-0
-0
-0
-0
-0
-1
-1
-1
-1
-0
-1
-0
-1
-1
-0
-0
-K - map Simplification for Difference and Borrow:
-
-Difference,
-D = AB+AB= A
-B
-Borrow,
-B
-= AB
-out
+$The truth table of half - subtractor$, where A, B are the inputs, and difference (D) and borrow (B) are the outputs.
+$Table: Truth table of Half - Subtractor$
+Inputs Outputs
+A B D Bout
+0 0 0 0
+0 1 1 1
+1 0 1 0
+1 1 0 0
+$K - map Simplification for Difference and Borrow:$
+Difference, D = AB+AB= A $\oplus$ B
+Borrow, B $_{out}$= AB
 Logic Diagram:
 Fig. 3.9. Logic Diagram of a Half subtractor
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p029_fig_2.png}\end{center}
@@ -1305,89 +656,22 @@ A full subtractor performs subtraction operation on two bits, a minuend and a su
 Fig. 3.10. Block Diagram of a Full subtractor
 Truth table of Full subtractor:
 ble: Truth table of Full subtractor
-Inputs
-Outputs
-A
-B
-Bin
-D
-Bout
-0
-0
-0
-0
-0
-0
-0
-1
-1
-1
-0
-1
-0
-1
-1
-0
-1
-1
-0
-1
-1
-0
-0
-1
-0
-1
-0
-1
-0
-0
-1
-1
-0
-0
-0
-1
-1
-1
-1
-1
-K - map simplification for Difference and Borrow:
-Difference,
-D = ABB +ABB +ABB +ABB
-in
-in
-in
-in
-(
-)
-(
-)
-= B
-AB+AB +B
-AB+AB
-in
-in
-(
-)
-(
-)
-= B
-AÅB +B
-AÅB
-in
-in
-
-
-D = A
-B
-B
-in
-Borrow,
-B = AB+AB +BB
-in
-in
-in
+Inputs Outputs
+A B Bin D Bout
+0 0 0 0 0
+0 0 1 1 1
+0 1 0 1 1
+0 1 1 0 1
+1 0 0 1 0
+1 0 1 0 0
+1 1 0 0 0
+1 1 1 1 1
+$K - map simplification for Difference and Borrow: $
+Difference, D = ABB $_{in} $+ABB $_{in} $+ABB $_{in} $+ABB $_{in}$
+= B $_{in}($ AB+AB $) $+B $_{in}($ AB+AB $)$
+$^{= B}$ in $(^{AÅB}) ^{+B}$ in $(^{AÅB})$
+D = A $\oplus $ B $\oplus $ B$_{in}$
+Borrow, B $_{in} $= AB+AB $_{in} $+BB $_{in}$
 Logic Diagram
 Fig. 3.11. Logic Diagram of a Full Subtractor
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p030_fig_2.png}\end{center}
@@ -1412,25 +696,25 @@ simultaneously and also generates the carry in bits for all the stages simultane
 process is based on the two additional functions of the full adder called the carry generate and carry propagate functions.
 
 \subsection*{3.5.1. Carry Generation}
-Carry is generated only if both the input bits are 1, that is, if both the bits A and B are 1's, a carry has to be generated in
+$Carry is generated only if both the input bits are 1, that is, if both the bits A and B are 1's, a carry has to be generated in$
 this stage regardless of whether the input carry Cin is a 0 or a 1. Let G as the carry generation function,
-G = A  B
-Consider the present bit as the nth, then
-Gn = AnBn
-Fig. 3.13. Carry Look - ahead Generator Circuit
+G = A $\cdot$ B
+Consider the present bit as the n $^{th}$, then
+Gn = An $\cdot$ Bn
+$Fig. 3.13. Carry Look - ahead Generator Circuit$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p032_fig_1.png}\end{center}
 
 \subsection*{3.5.2. Carry Propagation}
 A carry is propagated if any one of the two input bits A or B is 1. If both A and B are 0, a carry will never be propagated.
-On the other hand, if both A and B are 1, then will not propagate the carry but will generate the carry. Let P as the carry -
+$On the other hand, if both A and B are 1, then will not propagate the carry but will generate the carry. Let P as the carry -$
 propagation function, then
-Pn = An  Bn
+Pn = An $\oplus$ Bn
 
 \subsection*{3.5.3. Look ahead Expressions}
-Let nth bit adder, the sum (S) and the carry out (C) for the nth bit may be expressed in terms of the carry generation
+Let n $^{th}$ bit adder, the sum (S) and the carry out (C) for the n $^{th}$ bit may be expressed in terms of the carry generation
 function (G) and the carry propagation function (P) as
-Sn = Pn  Cn
-Cn+1 = Gn + PnCn
+Sn = Pn $\oplus$ Cn
+Cn+1 = Gn + Pn $\cdot$ Cn
 Fig. 3.14. 4-bit Full Adder with a look Ahead Carry Generator
 Example: A full adder can be realized using half adder? Explain it in detail.
 Solution: A full adder realization using half adder is given by:
@@ -1447,77 +731,29 @@ Fig. 3.16. Block diagram of digital comparator
 The 1-bit comparator is a combinational logic circuit with two inputs A and B and three outputs namely A < B, A= B and
 A > B.
 Table : Truth Table of a 1-bit Comparator
-Inputs
-Outputs
-A
-B
-X (A < B) Y (A = B) Z (A > B)
-0
-0
-0
-1
-0
-0
-1
-1
-0
-0
-1
-0
-0
-0
-1
-1
-1
-0
-1
-0
+Inputs Outputs
+A B X (A < B) Y (A = B) Z (A > B)
+0 0 0 1 0
+0 1 1 0 0
+1 0 0 0 1
+1 1 0 1 0
 Design of 1-bit Magnitude Comparator: We can write the expressions for the three outputs as under:
-For (A < B),
-X = A B
-0
-0
-(
-)
-
-For A = B ,
-Y = A B +A B = A
-B
-0
-0
-0
-0
-0
-0
-(
-)
-For A > B ,
-Z = A B
-0
-0
+For (A < B), X = A $_0 $ B$_0$
+For $($ A = B $)$, Y = A $_0 $ B$_0 $+A $_0 $ B$_0 $= A $_0\oplus$ B $_0$
+For $($ A > B $)$, Z = A $_0 $ B$_0$
 Logic Diagram of 1-bit Comparator:
 Fig. 3.17. Logic Diagram of 1-bit Comparator
 Example: The circuit shown in given figure is:
 Fig. 3.18.
 Solution: From the logic circuit shown in the figure, we obtain the following results,
 X = AB
-Y = (AB)(AB) = AB + AB = A
-B
+Y = (AB)(AB) = AB + AB = A B
 Z = AB
 So, we obtain the truth table for the above function as shown below.
 From truth table, we deduce the following results.
-It
-A > B,
-then
-x = 1
-It
-A = B,
-the
-y = 1
-It
-A < B,
-then
-z = 1
+It A > B, then x = 1
+It A = B, the y = 1
+It A < B, then z = 1
 Therefore, it is a comparator circuit.
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p033_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p034_fig_1.png}\end{center}
@@ -1527,64 +763,34 @@ Therefore, it is a comparator circuit.
 \subsection*{3.7. Multiplexer}
 A multiplexer, abbreviated as MUX, is a digital switch which selects one of the many inputs to a single output. A number of
 control lines determine which input data is to be routed to the output. If there are n select lines, then the number of maximum
-possible input lines is 2n and the multiplexer is referred to as a 2n-to-1 multiplexer or 2n \times 1 multiplexer.
-Fig. 3.19. Block diagram of a 2n to 1 multiplexer
-3.7.1. 2 \times 1 MUX
-A 2 to 1 multiplexer has 2 inputs. Since 2 = 21, this multiplexer will have one control (select) line. It has two data inputs I0 and
+possible input lines is 2 $^n$ and the multiplexer is referred to as a 2 $^n-to-1 multiplexer or 2^n\times 1 multiplexer.$
+Fig. 3.19. Block diagram of a 2 $^n$ to 1 multiplexer
+$3.7.1. 2 \times 1 MUX$
+A 2 to 1 multiplexer has 2 inputs. Since 2 = 2 $^1$, this multiplexer will have one control (select) line. It has two data inputs I0 and
 I1, one select input S, and one output.
 Fig. 3.20. Schematic block diagram of 2:1 Multiplexer
 The truth table of this MUX is given below,
-Select Line
-Output
-(S)
-Y
-0
-I0
-1
-I1
+Select Line Output
+(S) Y
+0 I0
+1 I1
 Thus, the SOP expression for the output Y is,
-=
-+
-Y
-I S
-I S
-0
-0
-1 0
+Y $= $ I $_0 $ S0 $+ $ I S $_{10}$
 Realization of a 2:1 MUX using Logic Gates:
 Fig. 3.21. Logic Diagram of a 2 x 1 Multiplexer
-2.7.2. 4 \times 1 MUX
+$2.7.2. 4 \times 1 MUX$
 A 4-to-1 multiplexer has 4 inputs and two select lines, where I0 to I3 are the four inputs to the multiplexer, and S0 and S1 are
 the select lines.
 Fig. 3.22. Schematic block diagram of 4 x 1 MUX
 Truth Table of a 4-to-1 Multiplexer
-Select Inputs
-Output
-S1
-S0
-Y
-0
-0
-I0
-0
-1
-I1
-1
-0
-I2
-1
-1
-I3
+Select Inputs Output
+S1 S0 Y
+0 0 I0
+0 1 I1
+1 0 I2
+1 1 I3
 Output Y for a 4-input multiplexer is
-Y = I S S + I S S + I S S + I S S
-1 0
-1
-0
-0
-1
-0
-2 1
-3 1 0
+Y = I $_0 $ S S1 0 + I S S $_1$ 1 $_0 $+ I $_2 $ S S$_1 $ 0 + I$_3 $ S S $_{10} $
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p035_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p035_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p035_fig_3.png}\end{center}
@@ -1592,28 +798,20 @@ Y = I S S + I S S + I S S + I S S
 
 \subsection*{3.8. Implementation of Higher Order Mux Using Lower Order MUX}
 The methods for implementing higher order MUX using lower order MUX are
-Step 1: If 2n is the number of input lines in the available lower order multiplexer and 2N is the number of input lines in the
+Step 1: If 2 $^n$ is the number of input lines in the available lower order multiplexer and 2 $^N$ is the number of input lines in the
 desired multiplexer, then the number of lower order multiplexers required to construct the desired multiplexer circuit
-would be 2N - n.
+would be 2 $^N- n.$
 Step 2: From the knowledge of the number of selection inputs of the available multiplexer and that of the desired multiplexer,
 connect the less significant bits of the selection inputs of the desired multiplexer to the selection inputs of the available
 multiplexer.
 Step 3: The most significant bits of the selection inputs of the desired multiplexer circuit are used to enable or disable the
 individual multiplexers so that their outputs when OR produce the final output.
 Example: In realization of 32 : 1 MUX using 2 : 1 MUX, the required number of 2 : 1 MUX is ?
-Solution: In realization of 2n : 1 MUX using 2 : 1 MUX, the required number of 2 : 1 MUX is 2n -1, since, we have to realize
+Solution: In realization of 2 $^n$ : 1 MUX using 2 : 1 MUX, the required number of 2 : 1 MUX is 2 $^n$ -1, since, we have to realize
 32 : 1 MUX, so we have
 n = 5
 Hence, the required number of 2 : 1 MUX is
-5
-n
--=
--=
-2
-1
-2
-1
-31
+2 $^n-=$ 1 2 $^5-=$ 1 31
 
 \subsection*{3.9. Applications of Multiplexers}
 1. It is used as a data selector to select one out of many data inputs.
@@ -1624,47 +822,33 @@ n
 
 \subsection*{3.10. Demultiplexer}
 The demultiplexer is a combinational logic circuit that performs the reverse operation of a multiplexer. The demultiplexer has
-one input line and m output lines. Again m = 2n, so it requires n select lines. A demultiplexer with one input and m output is
+one input line and m output lines. Again m = 2 $^n$, so it requires n select lines. A demultiplexer with one input and m output is
 called a 1-to-m demultiplexer.
 Fig. 3.23. Block Diagram of m-output Demultiplexer
-The demultiplexer has one input line and m output lines. Again m = 2n, so it requires n select lines. A demultiplexer with one
+The demultiplexer has one input line and m output lines. Again m = 2 $^n$, so it requires n select lines. A demultiplexer with one
 input and m outputs is called a 1-to-m demultiplexer.
-3.10.1. 1 \times 2 Demultiplexer
-A 1 to 2 demultiplexer has one input and two outputs. Since 2 = 2 \times 1, it requires only one control (select) line.
+$3.10.1. 1 \times 2 Demultiplexer$
+$A 1 to 2 demultiplexer has one input and two outputs. Since 2 = 2 \times 1, it requires only one control (select) line.$
 Fig. 3.24. Logic Diagram of 1 x 2 De-MUX
 Truth table of a 1-to-2 demultiplexer
 Table: Truth table of a 1-to-2 demultiplexer
-Input Select input
-Output
-S
-S0
-Y1
-Y0
-D
-0
-0
-D
-D
-1
-D
-0
+Input Select input Output
+S S0 Y1 Y0
+D 0 0 D
+D 1 D 0
 Thus, the Boolean expressions for the outputs can be written as
 Realization of a 1 x 2 Demultiplexer using Logic Gates:
-Fig. 3.25. Logic Diagram of 1 \times 2 Demultiplexer
+$Fig. 3.25. Logic Diagram of 1 \times 2 Demultiplexer$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p037_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p037_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p038_fig_1.png}\end{center}
 
 \subsection*{3.10.2. Applications of Demultiplexers}
 Demultiplexers are used in
-1.
-Data transmission
-2.
-Implementation of Boolean Functions
-3.
-Combinational logic circuit design
-4.
-Generate enable signals (enable one out of many). The application of enable signals in microprocessor systems are:
+1. Data transmission
+2. Implementation of Boolean Functions
+3. Combinational logic circuit design
+4. Generate enable signals (enable one out of many). The application of enable signals in microprocessor systems are:
 (a) Selecting different banks of memory
 (b) Selecting different input/output devices for data transfer
 (c) Enabling different functional units
@@ -1672,86 +856,35 @@ Generate enable signals (enable one out of many). The application of enable sign
 
 \subsection*{3.11. Comparison Between Multiplexer and Demultiplexer}
 Table : Comparison between Multiplexer and Demultiplexer
-S.No.
-Parameter of comparison
-Multiplexer
-Demultiplexer
-1.
-Type of logic circuit
-Combinational
-Combinational
-2.
-Number of data inputs
-m
-1
-3.
-Number of select inputs
-n
-N
-4.
-Number of data output
-1
-M
-m = 2n
-M = 2N
-5.
-Relation between input/output lines and select lines
-6.
-Operation principle
-Many to 1 or as data selector
-1 to many or data distributor
+S.No. Parameter of comparison Multiplexer Demultiplexer
+1. Type of logic circuit Combinational Combinational
+2. Number of data inputs m 1
+3. Number of select inputs n N
+4. Number of data output 1 M
+5. Relation between input/output lines and select lines m = 2 $^n $ M = 2 $^N $
+6. Operation principle Many to 1 or as data selector 1 to many or data distributor
 
 \subsection*{3.12. Decoder}
-A decoder is a combinational circuit that converts an n-bit binary input data into 2n output lines, such that each output line will
-be activated for only one of the possible combinations of inputs. Decoders are usually represented as n-to-2n line decoders,
-where n is the number of input lines and 2n is the number of maximum possible output lines.
-Fig. 3.26. Block Diagram of n-to-2n Decoder
-If there are some unused or 'don't care' combinations in the n-bit code, then there will be less than 2n output lines. In general,
-if n and m are respectively the numbers of input and output lines, then m \le 2n.
+A decoder is a combinational circuit that converts an n-bit binary input data into 2 $^n$ output lines, such that each output line will
+be activated for only one of the possible combinations of inputs. Decoders are usually represented as n-to-2 $^n$ line decoders,
+where n is the number of input lines and 2 $^n$ is the number of maximum possible output lines.
+Fig. 3.26. Block Diagram of n-to-2 $^n$ Decoder
+$If there are some unused or 'don't care' combinations in the n-bit code, then there will be less than 2n output lines. In general,$
+$if n and m are respectively the numbers of input and output lines, then m \le 2n.$
 3.12.1. 2 to 4 Line Decoder
 Consider a 2 to 4-line decoder, where A and B are two inputs whereas Y0 through Y3 are the four outputs.
 Fig. 3.27. Block Diagram of a 2 to 4 Line Decoder
 Truth Table of a 2 to 4 Line Decoder
 Table : Truth Table of a 2 to 4 Line Decoder
-Inputs
-Outputs
-A
-B
-Y0
-Y1
-Y2
-Y3
-0
-0
-1
-0
-0
-0
-0
-1
-0
-1
-0
-0
-1
-0
-0
-0
-1
-0
-1
-1
-0
-0
-0
-1
+Inputs Outputs
+A B Y0 Y1 Y2 Y3
+0 0 1 0 0 0
+0 1 0 1 0 0
+1 0 0 0 1 0
+1 1 0 0 0 1
 The Boolean expressions for the four outputs is given as:
-Y = AB and Y = AB
-0
-1
-Y = AB and Y = AB
-2
-3
+Y $_0 $= AB and Y $_1 $= AB
+Y $_2 $= AB and Y $_3 $= AB
 Realization of a 2 to 4 Line Decoder using Logic Gates
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p039_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p039_fig_2.png}\end{center}
@@ -1759,18 +892,15 @@ Realization of a 2 to 4 Line Decoder using Logic Gates
 
 \subsection*{3.12.2. Applications of Decoder}
 Some of important applications of decoder are as follows:
-1.
-When the decoder inputs come from a counter which is being continually pulsed, the decoder outputs will be activated
+1. When the decoder inputs come from a counter which is being continually pulsed, the decoder outputs will be activated
 sequentially. Hence, they can be used as timing or sequencing signals to turn devices on or off at specific times.
-2.
-Decoder are use in memory system of a computer where they respond to the address code generated by the microprocessor
+2. Decoder are use in memory system of a computer where they respond to the address code generated by the microprocessor
 to activate a particular memory location.
-3.
-They are also used in computers for selection of external devices that include printers, modems, scanners, internal disk
+3. They are also used in computers for selection of external devices that include printers, modems, scanners, internal disk
 drives, keyboard, video monitor etc.
 
 \subsection*{3.13. Encoders}
-An encoder is a combinational logic circuit that performs the inverse operation of a decoder. An encoder has 2n (or fewer) input
+An encoder is a combinational logic circuit that performs the inverse operation of a decoder. An encoder has 2 $^n$ (or fewer) input
 lines and n output lines.
 Fig. 3.29. Block Diagram of Encoder
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p040_fig_1.png}\end{center}
@@ -1779,107 +909,16 @@ Fig. 3.29. Block Diagram of Encoder
 Fig. 3.30. Octal to Binary Encoder
 Truth Table of an Octal to Binary Encoder:
 Table: Truth Table of an Octal to Binary Encoder
-Inputs
-Outputs
-D0
-D1
-D2
-D3
-D4
-D5
-D6
-D7
-A
-B
-C
-1
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-1
-0
-0
-0
-0
-0
-0
-0
-0
-1
-0
-0
-1
-0
-0
-0
-0
-0
-0
-1
-0
-0
-0
-0
-1
-0
-0
-0
-0
-0
-1
-1
-0
-0
-0
-0
-1
-0
-0
-0
-1
-0
-0
-0
-0
-0
-0
-0
-1
-0
-0
-1
-0
-1
-0
-0
-0
-0
-0
-0
-1
-0
-1
-1
-0
-0
-0
-0
-0
-0
-0
-0
-1
-1
-1
-1
+Inputs Outputs
+D0 D1 D2 D3 D4 D5 D6 D7 A B C
+1 0 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 1
+0 0 1 0 0 0 0 0 0 1 0
+0 0 0 1 0 0 0 0 0 1 1
+0 0 0 0 1 0 0 0 1 0 0
+0 0 0 0 0 1 0 0 1 0 1
+0 0 0 0 0 0 1 0 1 1 0
+0 0 0 0 0 0 0 1 1 1 1
 The logical expressions for the outputs as follows:
 A = D4 + D5 + D6 + D7
 B = D2 + D3 + D6 + D7
@@ -1895,172 +934,18 @@ This type of encoder has 10 inputs one for each decimal digit and 4 outputs corr
 Fig. 3.32. Block Diagram of a Decimal-to-BCD Encoder
 Truth Table of a Decimal to Binary Encoder:
 Table : Truth Table of a Decimal to Binary Encoder
-Input
-Output
-0
-1
-2
-3
-4
-5
-6
-7
-8
-9
-D0
-D1
-D2
-D3
-D4
-D5
-D6
-D7
-D8
-D9
-A
-B
-C
-D
-1
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-1
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-1
-0
-0
-1
-0
-0
-0
-0
-0
-0
-0
-0
-0
-1
-0
-0
-0
-0
-1
-0
-0
-0
-0
-0
-0
-0
-0
-1
-1
-0
-0
-0
-0
-1
-0
-0
-0
-0
-0
-0
-1
-0
-0
-0
-0
-0
-0
-0
-1
-0
-0
-0
-0
-0
-1
-0
-1
-0
-0
-0
-0
-0
-0
-1
-0
-0
-0
-0
-1
-1
-0
-0
-0
-0
-0
-0
-0
-0
-1
-0
-0
-0
-1
-1
-1
-0
-0
-0
-0
-0
-0
-0
-0
-1
-0
-1
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-1
-1
-0
-0
-1
+0 1 2 3 4 Input 5 6 7 8 9 Output
+D0 D1 D2 D3 D4 D5 D6 D7 D8 D9 A B C D
+1 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0 0 0 1
+0 0 1 0 0 0 0 0 0 0 0 0 1 0
+0 0 0 1 0 0 0 0 0 0 0 0 1 1
+0 0 0 0 1 0 0 0 0 0 0 1 0 0
+0 0 0 0 0 1 0 0 0 0 0 1 0 1
+0 0 0 0 0 0 1 0 0 0 0 1 1 0
+0 0 0 0 0 0 0 1 0 0 0 1 1 1
+0 0 0 0 0 0 0 0 1 0 1 0 0 0
+0 0 0 0 0 0 0 0 0 1 1 0 0 1
 Fig. 3.33. Logic Diagram of Decimal-to-BCD encoder
 The outputs of a decimal-to-BCD encoder:
 A = D8 + D9
@@ -2072,46 +957,15 @@ D = D1 + D3 + D5 + D7 + D9
 
 \subsection*{3.14.1. Truth Table of a Four Input Priority Encoder: (Taking LSB as priority)}
 Table: Truth Table of a Four Input Priority Encoder
-Inputs
-Outputs
-D0
-D1
-D2
-D3
-A
-B
-0
-0
-0
-0
-X
-X
-1
-0
-0
-0
-0
-0
-X
-1
-0
-0
-0
-1
-X
-X
-1
-0
-1
-0
-X
-X
-X
-1
-1
-1
+Inputs Outputs
+D0 D1 D2 D3 A B
+0 0 0 0 X X
+1 0 0 0 0 0
+X 1 0 0 0 1
+X X 1 0 1 0
+X X X 1 1 1
 According to the truth table, the higher the subscript number, the higher the priority of the input.
-The X's are don't care conditions indicating that the binary values they represent may be equal to 0 or 1.
+$The X's are don't care conditions indicating that the binary values they represent may be equal to 0 or 1.$
 
 \subsection*{3.15. Code Converters}
 A code converter is a combinational logic circuit which accepts the input information in one binary code, converts it and
@@ -2119,186 +973,28 @@ produces an output into another binary code.
 
 \subsection*{3.15.1. The truth table for 4-bit Binary and its Equivalent BCD}
 Table: Truth table for 4-bit Binary and its Equivalent BCD
-Binary Input
-BCD Output
-Decimal
-A
-B
-C
-D
-B4
-B3
-B2
-B1
-B0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-1
-0
-0
-0
-1
-0
-0
-0
-0
-1
-2
-0
-0
-1
-0
-0
-0
-0
-1
-0
-3
-0
-0
-1
-1
-0
-0
-0
-1
-1
-4
-0
-1
-0
-0
-0
-0
-1
-0
-0
-5
-0
-1
-0
-1
-0
-0
-1
-0
-1
-6
-0
-1
-1
-0
-0
-0
-1
-1
-0
-7
-0
-1
-1
-1
-0
-0
-1
-1
-1
-8
-1
-0
-0
-0
-0
-1
-0
-0
-0
-9
-1
-0
-0
-1
-0
-1
-0
-0
-1
-10
-1
-0
-1
-0
-1
-0
-0
-0
-0
-11
-1
-0
-1
-1
-1
-0
-0
-0
-1
-12
-1
-1
-0
-0
-1
-0
-0
-1
-0
-13
-1
-1
-0
-1
-1
-0
-0
-1
-1
-14
-1
-1
-1
-0
-1
-0
-1
-0
-0
-15
-1
-1
-1
-1
-1
-0
-1
-0
-1
+Decimal A Binary Input B C D B $_4 $ B $_3 $ BCD Output B $_2 $ B $_1 $ B $_0 $
+0 0 0 0 0 0 0 0 0 0
+1 0 0 0 1 0 0 0 0 1
+2 0 0 1 0 0 0 0 1 0
+3 0 0 1 1 0 0 0 1 1
+4 0 1 0 0 0 0 1 0 0
+5 0 1 0 1 0 0 1 0 1
+6 0 1 1 0 0 0 1 1 0
+7 0 1 1 1 0 0 1 1 1
+8 1 0 0 0 0 1 0 0 0
+9 1 0 0 1 0 1 0 0 1
+10 1 0 1 0 1 0 0 0 0
+11 1 0 1 1 1 0 0 0 1
+12 1 1 0 0 1 0 0 1 0
+13 1 1 0 1 1 0 0 1 1
+14 1 1 1 0 1 0 1 0 0
+15 1 1 1 1 1 0 1 0 1
 The minimized expression of outputs are as follows:
 B4 = AB + AC
-B = AC + ABC
-1
-B = AB + BC
-2
-B = ABC
-3
+B $_1 $= AC + ABC
+B $_2 $= AB + BC
+B $_3 $= ABC
 B0 = D
 .
 Fig. 3.34. Logic Diagram of a Binary-to-BCD Code Converter
@@ -2306,118 +1002,48 @@ Fig. 3.34. Logic Diagram of a Binary-to-BCD Code Converter
 
 \subsection*{3.16. Parity Generator}
 Parity generators are circuits that accept an (n-1) bit data stream and generate an extra bit that is transmitted with the bit stream.
-This extra bit is referred to as the parity bit. The parity added in binary message is such that the total number of 1's in the
+$This extra bit is referred to as the parity bit. The parity added in binary message is such that the total number of 1's in the$
 message can be either odd or even according to the type of parity used.
 
 \subsection*{3.16.1. Even Parity Generator}
-The even parity generator is a combinational logic circuit that generates the parity bit such that the number of 1's in the
-message becomes even. The parity bit is '1' if there are odd number of 1's in the data stream and the parity bit is '0' if there
-are even number of 1's in the data stream.
+$The even parity generator is a combinational logic circuit that generates the parity bit such that the number of 1's in the$
+$message becomes even. The parity bit is '1' if there are odd number of 1's in the data stream and the parity bit is '0' if there$
+$are even number of 1's in the data stream.$
 Truth table for 4-bit data with Even Parity:
 Table: Truth table for 4-bit data with Even Parity
-4-bit data
-Even Parity
-A
-B
-C
-D
-P
-0
-0
-0
-0
-0
-0
-0
-0
-1
-1
-0
-0
-1
-0
-1
-0
-0
-1
-1
-0
-0
-1
-0
-0
-1
-0
-1
-0
-1
-0
-0
-1
-1
-0
-0
-0
-1
-1
-1
-1
-1
-0
-0
-0
-1
-1
-0
-0
-1
-0
-1
-0
-1
-0
-0
-1
-0
-1
-1
-1
-1
-1
-0
-0
-0
-1
-1
-0
-1
-1
-1
-1
-1
-0
-1
-1
-1
-1
-1
-0
+4-bit data Even Parity
+A B C D P
+0 0 0 0 0
+0 0 0 1 1
+0 0 1 0 1
+0 0 1 1 0
+0 1 0 0 1
+0 1 0 1 0
+0 1 1 0 0
+0 1 1 1 1
+1 0 0 0 1
+1 0 0 1 0
+1 0 1 0 0
+1 0 1 1 1
+1 1 0 0 0
+1 1 0 1 1
+1 1 1 0 1
+1 1 1 1 0
 The minimized expression for even parity generator is
-P = A ⨁ B ⨁ C ⨁ D
+P = A $⨁$ B $⨁$ C $⨁$ D
 The logic diagram for the even parity generator is given as
 Fig. 3.35. Logic diagram of even parity generator
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p045_fig_1.png}\end{center}
 
 \subsection*{3.16.2. Odd Parity Generator}
-The odd parity generator is a combinational logic that generates the parity bit such that the number of 1's in the message
-becomes odd. The parity bit is '0' for odd number of 1's and '1' for even number of 1's in the bit stream.
-Example: A parity generation circuit required to generator on odd parity bit may use ————?
+$The odd parity generator is a combinational logic that generates the parity bit such that the number of 1's in the message$
+$becomes odd. The parity bit is '0' for odd number of 1's and '1' for even number of 1's in the bit stream.$
+Example: $A parity generation circuit required to generator on odd parity bit may use ————?$
 Solution: Odd parity generation circuit consists of combination of EX-OR and EX-NOR gates, whereas even priority generator
 consists only EX-OR gates.
 Fig. 3.36
-
 It is combination of EX-OR and EX-NOR gates.
-
+$\rho \rho \rho$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p045_fig_2.png}\end{center}
 
 \subsection*{4.1. Sequential Logic Circuits}
@@ -2436,28 +1062,11 @@ The sequential circuits which are not controlled by a clock are called asynchron
 in which events can take place any time the inputs are applied are called asynchronous sequential circuits.
 
 \subsection*{4.2. Difference Between Synchronous and Asynchronous Sequential Circuits}
-S.No.
-Synchronous Sequential Circuits
-Asynchronous Sequential Circuits
-In synchronous circuits, the change in input signals
-In asynchronous circuits, change in input signals can affect
-1.
-can affect memory elements upon activation of
-memory elements at any instant of time.
-clock signal.
-In synchronous circuits, memory elements are
-In asynchronous circuits, memory elements are either
-2.
-clocked FF's.
-unlocked FF's or time delay elements.
-The maximum operating speed of the clock depends
-Since the clock is not present, asynchronous circuits can
-3.
-on time delays involved.
-operate faster than synchronous circuits.
-4.
-They are easier to design.
-More difficult to design.
+S.No. Synchronous Sequential Circuits Asynchronous Sequential Circuits
+1. In synchronous circuits, the change in input signals can affect memory elements upon activation of clock signal. In asynchronous circuits, change in input signals can affect memory elements at any instant of time.
+2. In synchronous circuits, memory elements are $clocked FF's.$ In asynchronous circuits, memory elements are either $ unlocked FF's or time delay elements.$
+3. The maximum operating speed of the clock depends on time delays involved. Since the clock is not present, asynchronous circuits can operate faster than synchronous circuits.
+4. They are easier to design. More difficult to design.
 5.
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p047_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p047_fig_2.png}\end{center}
@@ -2467,7 +1076,7 @@ Flip-flop is an electronic circuit or device which is used to store a data in bi
 device and it can store either 1 or 0. Flip-flops is a sequential device that changes its output only when a clocking signal is
 changing. On the other hand, latch is a sequential device that checks all its inputs continuously and changes its outputs
 accordingly at any time independent of a clock signal. It refers to non-clocked flip-flops, because these flip-flops, because these
-flip-flops 'latch on' to a 1 or a 0 immediately upon receiving the input pulse.
+$flip-flops 'latch on' to a 1 or a 0 immediately upon receiving the input pulse. $
 
 \subsection*{4.3.1. General Block Diagram of a Latch or Flip-flop}
 Figure shown below is the general type of symbol used for a latch. In case of a flip-flop, a clock signal must be shown at input
@@ -2477,36 +1086,16 @@ Note: A flip-flop is said to be in HIGH state or logic 1 state or SET state when
 RESET state or CLEAR state when Q = 0.
 
 \subsection*{4.3.2. Difference between Latches and Flip-flops}
-S.No.
-Latch
-Flip-flop
+S.No. Latch Flip-flop
 A flip-flop is an electronic sequential logic circuit used to
-A latch is an electronic sequential logic circuit used to
-store information in a synchronous arrangement. It has
-1.
-store information in an asynchronous arrangement.
-two stable states and maintains its states for an indefinite
+1. A latch is an electronic sequential logic circuit used to store information in an asynchronous arrangement. store information in a synchronous arrangement. It has two stable states and maintains its states for an indefinite
 period until a clock pulse is applied.
-One latch can store one-bit information, but output state
-One flip-flop can store one-bit data, but output state
-2.
-changes only in response to data input.
-changes with clock pulse only.
-Latch is an asynchronous device and it has no clock input. Flip-flop has clock input and its output is synchronised
-3.
-with clock pulse.
-Latch holds a bit value and it remains constant until new
-Flip-flop holds a bit value and it remains constant until a
-4.
-inputs force it to change.
-clock pulse is received.
-Latches are level-sensitive, and the output tracks the input
-Flip-flops are edge sensitive. They can store the input
-5.
-when the level is high. Therefore, as long as the level is
-only when there is either a rising or falling edge of the
-logic level 1, the output can change if the input changes.
-clock.
+2. One latch can store one-bit information, but output state changes only in response to data input. One flip-flop can store one-bit data, but output state changes with clock pulse only.
+3. Latch is an asynchronous device and it has no clock input. Flip-flop has clock input and its output is synchronised with clock pulse.
+4. Latch holds a bit value and it remains constant until new inputs force it to change. Flip-flop holds a bit value and it remains constant until a clock pulse is received.
+Latches are level-sensitive, and the output tracks the input Flip-flops are edge sensitive. They can store the input
+5. when the level is high. Therefore, as long as the level is only when there is either a rising or falling edge of the
+logic level 1, the output can change if the input changes. clock.
 
 \subsection*{4.4. Latch}
 A latch is a type of bistable logic device or multivibrator that is most often used in applications that require data storage. The
@@ -2520,63 +1109,20 @@ existing data must be temporarily stored, and hence the latches are placed betwe
 For the SR latch (S stands for set and R for reset). The logic circuit for SR latch is shown in figure below:
 Fig. 4.1. Logic circuit of SR latch.
 The state table for the SR latch is:
-Q+
-S
-R
-Q
-+
-Q
-0
-0
-0
-0
-1
-0
-0
-1
-1
-0
-0
-1
-0
-0
-1
-0
-1
-1
-0
-1
-1
-0
-0
-1
-0
-1
-0
-1
-1
-0
-1
-1
-0
-0
-1
-1
-1
-1
-0
-0
+S R Q Q $^{+} $ Q $^{+} $
+0 0 0 0 1
+0 0 1 1 0
+0 1 0 0 1
+0 1 1 0 1
+1 0 0 1 0
+1 0 1 1 0
+1 1 0 0 1
+1 1 1 0 0
 The symbol for SR Latch is:
 Fig. 4.2.
 Obtaining the characteristic equations of the NOR gate based latch are; we get
-= R \times S + R \times Q = R \times (S + Q) and
-= S \times R + S \times Q = S \times (S + Q)
-+
-+
-Q
-Q
-+
-Note: It must be noted that the complementing Q+ does not yield Q .
+Q $^{+}$= $ R \times S + R \times Q $= $ R \times (S + Q)$ and Q $^{+}$= $ S \times R + S \times Q $= $ S \times (S + Q) $
+Note: It must be noted that the complementing Q $^{+}$ does not yield Q $^{+} $.
 Hence, the truth table for SR latch is
 However, the forbidden state (S = R = 1) is considered a don't care state.
 Consider a Timing diagram for SR latch
@@ -2608,47 +1154,16 @@ Fig. 4.7. Symbol for clocked SR latch
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p050_fig_4.png}\end{center}
 
 \subsection*{4.4.4. Gated SR Latch or enable SR Latch or clocked SR Latch}
-Fig. 4.8. Logic diagram of clocked SR latch.
-Fig. 4.9.
+Fig. 4.8. Logic diagram of clocked SR latch. Fig. 4.9.
 The truth table of the gated SR latch based on a SR latch:
-Q+
-C
-J
-K
-Q
-Q
-O
-X
-X
-Q
-Q
-1
-0
-0
-Q
-1
-0
-1
-0
-1
-1
-1
-0
-1
-0
-1
-1
-1
-1
-1
+C J K Q Q $^{+} $
+O X X Q Q
+1 0 0 Q Q
+1 0 1 0 1
+1 1 0 1 0
+1 1 1 1 1
 The characteristic equation for SR flip-flop is given as
-= S + RQ
-+
-Q
-= Q
-= S + RQ
-n+1
-n
+Q $^{+}$= Q $_{n+1}$= S + RQ $_n$= S + RQ
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p051_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p051_fig_2.png}\end{center}
 
@@ -2664,8 +1179,7 @@ pulse.
 There are two type of edge-triggered flip-flops. The key to identify an edge-triggered flip-flop is by its logic symbol by
 small triangle inside the block at the clock input C. This triangle is called the dynamic input indicator.
 Positive edge triggered has no bubble at input C whereas negative edge triggered has bubble at input C.
-Fig. 4.10. Positive edge triggered flip-flop.
-Fig. 4.11. Negative edge-triggered flip-flop.
+Fig. 4.10. Positive edge triggered flip-flop. Fig. 4.11. Negative edge-triggered flip-flop.
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p051_fig_3.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p051_fig_4.png}\end{center}
 
@@ -2674,93 +1188,23 @@ JK Flip-flop (J as a set input and K as a reset input) is the most versatile of 
 The logic circuit of the gated JK flip-flop is shown in figure below:
 Fig. 4.12. Logic circuit diagram of clocked JK flip-flop.
 The state table for the JK flip-flop is given as
-Q+
-C
-J
-K
-Q
-O
-X
-X
-X
-Q
-1
-0
-0
-0
-0
-1
-0
-0
-1
-1
-1
-0
-1
-0
-0
-1
-0
-1
-1
-0
-1
-1
-0
-0
-1
-1
-1
-0
-1
-1
-1
-1
-1
-0
-1
-1
-1
-1
-1
-0
+C J K Q Q $^{+} $
+O X X X Q
+1 0 0 0 0
+1 0 0 1 1
+1 0 1 0 0
+1 0 1 1 0
+1 1 0 0 1
+1 1 0 1 1
+1 1 1 0 1
+1 1 1 1 0
 Hence, the truth table becomes,
-Q+
-Q+
-C
-S
-R
-Q
-0
-Q
-X
-X
-No change state
-0
-0
-Q
-1
-Q
- Reset
-1
-0
-1
-1
-0
-
-Set
-1
-1
-0
-0
-1
-
-1
-1
-1
-0
-Forbidden state
-0
+C S R Q $^{+}$ Q $^{+}$
+0 X X Q Q No change state
+1 0 0 Q Q
+1 0 1 0 1 $\Rightarrow$ Reset
+1 1 0 1 0 $\Rightarrow$ Set
+1 1 1 0 0 $\Rightarrow$ Forbidden state
 Note: The forbidden state, inherent to SR flip-flop is eliminated by adding two feedback loops such that the output becomes 1
 only if Q = 0 and reset to only if Q = 1.
 It should also be noted that when the inputs (J & K) are set to 1 and clock signal change to 1, then the feedback value of Q &
@@ -2768,19 +1212,7 @@ Q forced the flip-flop is toggle its value.
 (i.e. to switch its state to its logical complement) hence, to ensure this operation in smooth fashion, the pulse width of
 the clock must be smaller than the propagation delay of the flip-flop.
 The characteristic equation of the JK flip-flop
-+ =
-or Q
-JQ
-KQ
-+
-Q
-JQ
-KQ
-+ =
-+
-n 1
-n
-n
+Q $_{n+1} = $ JQ $_n+ $ KQ $_n$ or Q $^{+} = $ JQ $+ $ KQ
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p052_fig_1.png}\end{center}
 
 \subsection*{4.5.3. T-flip-flop}
@@ -2789,43 +1221,17 @@ state at every time a pulse is applied to the input T.
 The logic circuit of the gated T flip-flop is.
 Fig. 4.13.
 The state or characteristic table for T flip-flop is
-Q+
-C
-T
-Q
-O
-X
-X
-Q
-1
-0
-0
-0
-1
-0
-1
-1
-1
-1
-0
-1
-1
-1
-1
-0
+C T Q Q $^{+} $
+O X X Q
+1 0 0 0
+1 0 1 1
+1 1 0 1
+1 1 1 0
 As J = K = T, we obtain the characteristic equation as
-= T \times Q \times C + (T + C) \times Q
-+
-Q
+Q $^{+}$= $ T \times Q \times C + (T + C) \times Q $
 If C = 1, the characteristic the equation is reduced to
-
-+
-Q = T
-Q
-+
-= Q
-If C = 0,
-Q
+Q $^{+}$= T $\oplus$ Q
+If C = 0, Q $^{+}$= Q
 Hence, the truth table of the T-flip flop is given as
 Fig. 4.14.
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p053_fig_1.png}\end{center}
@@ -2837,14 +1243,10 @@ input.
 The logic symbol for D- flip-flop is given as
 Fig. 4.15.
 The truth table for D-flip-flop is
-Input
-Output
-D
-Qn+1
-0
-0
-1
-1
+Input Output
+D Qn+1
+0 0
+1 1
 The characteristic equation of D-flip-flop is:
 Qn+1 = D
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p054_fig_1.png}\end{center}
@@ -2907,17 +1309,8 @@ the flip flop settled either at 1 or 0 depending upon the pulse width of the clo
 race around condition.
 Fig. 4.21. Race Around Condition in JK Flip Flop
 To avoid Race Around condition:
-- 
-
-
-T
-T
-T
-pulse-width
-pd
-clock
-- 
-Master Slave flip flop
+$• $ T $_{pulse-width}$ T $_{pd}$ T $_{clock}$
+$• $ Master Slave flip flop
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p057_fig_1.png}\end{center}
 
 \subsection*{4.8.1. Master Slave Flip flop:}
@@ -2949,48 +1342,38 @@ Hence, registers can be classified into four categories depending upon the data 
 In serial-in, serial-out shift register, data input is in serial form and common clock pulse is applied to each of the flip-flop. After
 each clock pulse, data moves by one position. The output can be obtained in serial form, as shown in figure below:
 Fig. 4.23. SISO Shift Register
-- 
-It is the slowest shift register among all the shift registers.
-- 
-To store n-bits in a n-bit SISO register, then the minimum "n" clock pulses are required.
-- 
-To retrieve n-bits from a n-bit SISO register, then the minimum "(n-1)" clock pulses are required.
+$• $ It is the slowest shift register among all the shift registers.
+$• To store n-bits in a n-bit SISO register, then the minimum "n" clock pulses are required.$
+$• To retrieve n-bits from a n-bit SISO register, then the minimum "(n-1)" clock pulses are required.$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p058_fig_1.png}\end{center}
 
 \subsection*{4.10.2. SIPO (serial-in, parallel-out) Shift Register}
 In serial-in, parallel-out shift register, data is applied at the input of register in serial form and the output can be obtained in
 parallel form after the completely shifting of data in register. Figure below shows the serial input data, and then parallel output.
 Fig. 4.24. SIPO Shift Register
-- 
-To store n-bits in a n-bit SIPO register, the minimum "n" clock pulses are required.
-- 
-To retrieve n-bits from a n-bit SIPO register, there is no pulse required.
+$• To store n-bits in a n-bit SIPO register, the minimum "n" clock pulses are required.$
+$• $ To retrieve n-bits from a n-bit SIPO register, there is no pulse required.
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p058_fig_2.png}\end{center}
 
 \subsection*{4.10.3. PISO (parallel-in, serial out) Shift Register}
 In parallel-in, serial-out shift register, data is loaded into shift register in parallel form
 and the data output obtained will be serial form as shown in figure below:
-- 
-To store n-bit in a n-bit PISO register, a single clock pulse is required.
-- 
-To retrieve n-bit from n-bit PISO register, the minimum "(n-1)" clock pulses are
-required.
-Fig. 4.25. PISO shift register
+$• $ To store n-bit in a n-bit PISO register, a single clock pulse is required.
+$• To retrieve n-bit from n-bit PISO register, the minimum "(n-1)" clock pulses are$
+required. Fig. 4.25. PISO shift register
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p059_fig_3.png}\end{center}
 
 \subsection*{4.10.4. PIPO (parallel in, parallel out) Shift Register}
 In parallel-in, parallel-out shift register, data is loaded in parallel form and the data output obtained will be in parallel, as shown
 in figure below:
 Fig. 4.26. PIPO Shift Register
-- 
-To store n-bit in n-bit PIPO register, only a single clock pulse is required.
-- 
-To retrieve n-bits from n-bit PIPO register, no clock pulse is required.
+$• $ To store n-bit in n-bit PIPO register, only a single clock pulse is required.
+$• $ To retrieve n-bits from n-bit PIPO register, no clock pulse is required.
 Serial Input: The data in the serial form is applied at the serial input after clearing the flip-flops using CLR.
 The waveform of serial input shift register is shown below:
 Fig. 4.27.
 Parallel Input: Data can be entered in the parallel form making use of the pre-set inputs. Then after clearing the flip-
-flops, if the data lines are connected to the parallel lines and '1' is applied to the PRESET input.
+$flops, if the data lines are connected to the parallel lines and '1' is applied to the PRESET input.$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p059_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p059_fig_2.png}\end{center}
 
@@ -3008,7 +1391,7 @@ The most general shift register has the following capabilities:
 right.
 4. A shift-left control to enable the shift-left operation and the serial input and output lines associated with the shift left.
 5. A parallel-load control to enable a parallel transfer and the n input lines associated with the parallel transfer.
-6. "n" parallel output lines.
+$6. "n" parallel output lines.$
 7. A control state that leaves the information in the register unchanged in response to the clock.
 Other shift registers may have only some of the preceding functions, with at least one. shift operation. A register capable
 of shifting in one direction only is a unidirectional shift register. One that can shift in both directions is a bidirectional shift
@@ -3019,20 +1402,11 @@ Fig. 4.30. Logic Diagram of 4-bit Universal shift register
 The function for the Universal Shift Register is as follows:
 Mode Control
 Register Operation
-S1
-S0
-0
-0
-No change
-0
-1
-Shift right
-1
-0
-Shift left
-1
-1
-Parallel load
+S1 S0
+0 0 No change
+0 1 Shift right
+1 0 Shift left
+1 1 Parallel load
 Shift registers are often used to interface digital systems situated remotely from each other. For example, suppose it is
 necessary to transmit an n-bit quantity between two points. If the distance is far, it will be expensive to use n lines to transmit
 the its bits in parallel. It is more economical to use a single line and transmit the information serially, one bit at a time. The
@@ -3045,14 +1419,9 @@ conversion.
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p061_fig_1.png}\end{center}
 
 \subsection*{4.10.6. Applications of Shift Registers}
-(a) Delay line: A shift register can be used to introduce a delay (\Delta t) in signals
-1
-\Delta =
-\times
-t
-N
-f
-c
+(a) Delay line: $A shift register can be used to introduce a delay (\Delta t) in signals$
+$\Delta $ t = N $\times$ 1
+f $_c$
 Where N is number of stages & fc is the clock frequency.
 (b) Serial-to-parallel converter
 (c) Parallel-to-serial converter
@@ -3064,16 +1433,15 @@ Where N is number of stages & fc is the clock frequency.
 A circuit which is used for counting the numbers or pulses is known as counter. Counter is referred to as modulo-N (or divide
 by N), where the word modulo indicates the number of states in the counter.
 4.11.1. 3- Bit Binary Counter
-Consider a 3-bit binary counter which has total '8' number of states which require three flip-flops and Q2, Q1 and Q0 are the
+$Consider a 3-bit binary counter which has total '8' number of states which require three flip-flops and Q$ 2, Q1 and Q0 are the
 outputs of those flip-flops.
 The circuit diagram or logic circuit diagram for 3-bit binary counter,
 Fig. 4.31. A 3-bit Binary Counter
 The truth table for 3-bit binary counter is given as:
 Output waveforms of the above counter is:
 Fig. 4.32.
-The frequency 'f' of clock pulses for reliable operation of the counter is given as
-Where,
-N = number of flip-flops
+$The frequency '$ f $' of clock pulses for reliable operation of the counter is given as$
+Where, N = number of flip-flops
 tpd = propagation delay of one flip-flop.
 Ts = strobe pulse width.
 If during the operation of counter, if some pulses are falsely operated for short duration, known as spikes, which change
@@ -3084,38 +1452,17 @@ when flip-flops of the counter are in steady state.
 Example: In a 4-stage ripple counter, the propagation delay of a flip-flop is 50n sec. If the pulse width of the strobe is 30n
 sec. Find the maximum frequency at which the counter operator reliably.
 Solution: The maximum frequency is
-1
-=
-f
-t
-max
-+
-nt
-pd
-s
+fmax = nt $_{pd}$ 1+ t $_s $
 n = number of flip-flops or stage = 4
 tpd = propagation delay of each flip-flop = 50 nsec.
 ts = Strobe pulse width = 30 nsec
-1000
-1
-1000
-=
-MHz
-=
-=
-MHz
-f
-230
-max
--9
-(200 + 30)
-(4 \times 50 + 30) \times 10
+f $_{max}$= $(4 \times 50 + 30) \times 10 $ 1 $_{-9}$= (200 + 30)1000 MHz = 1000230 MHz
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p062_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p062_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p062_fig_3.png}\end{center}
 
 \subsection*{4.11.2. Modulo-6 Asynchronous Down Counter}
-Down counter is the counter which counters the values of pulses in descending order. Consider or Stable-8 counter (23 = 8),
+Down counter is the counter which counters the values of pulses in descending order. Consider or Stable-8 counter (2 $^3$ = 8),
 which uses three flip-flops.
 Fig. 4.33.
 1. Only sequential counter can be designed. Random counter cannot be designed.
@@ -3138,7 +1485,7 @@ applied to J through a two input AND gate.
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p064_fig_2.png}\end{center}
 
 \subsection*{4.12. Synchronous Counter}
-The ripple counters have the advantage of simplicity (only FLIP-FLOP's are required) but their speed is low because of ripple
+$The ripple counters have the advantage of simplicity (only FLIP-FLOP's are required) but their speed is low because of ripple$
 action. The maximum time is required when the output changes from 111....1 to 00....0 and this limits the frequency of operation
 of ripple counters.
 The speed of operation improves significantly if all the FLIP-FLOPS are clocked simultaneously. The resulting circuit
@@ -3146,10 +1493,10 @@ is known as a synchronous counter. Synchronous counters can be designed for any 
 The output Q0 of the least-significant FLIP-FLOP changes for every clock pulse. This can be achieved by using a T-type
 FLIP-FLOP with T0 = 1. The output Q0 changes whenever Q0 changes from 1 to 0. Therefore, if Q0 is connected to T input (T1)
 of the next FLIP-FLOP, Q1 will change from 1 to 0 (or 0 to 1) when Q0 = 1 (T1 = 1) and will remain unaffected when Q0 = T1
-= 0. Similarly, Q2 changes whenever Q1 and Q0 are both "1". This can be achieved by making the T-input (T2) of the most-
+= 0. Similarly, Q2 changes whenever Q1 and Q0 $are both "1". This can be achieved by making the T-input (T$ 2) of the most-
 significant FLIP-FLOP equal to Q1.Q0.
-In addition to FF's, synchronous counters require some gates also. JK FLIP-FLOPS are the most commonly used FLIP-
-FLOP's for the design of synchronous counters. In this, each FLIP-FLOP has two control inputs (J and K) and circuit is required
+$In addition to FF's, synchronous counters require some gates also. JK FLIP-FLOPS are the most commonly used FLIP-$
+$FLOP's for the design of synchronous counters. In this, each FLIP-FLOP has two control inputs (J and K) and circuit is required$
 to be designed for each control input. Many programmable logic devices (PLDs) used for the design of digital systems utilise
 D FLIP-FLOPS for their memory elements, therefore, counter design using D FLIP-FLOPS will be useful for programming
 inside a PLD. It has only one control input which makes its design simpler than the design using J-K FLIP-FLOPS.
@@ -3158,270 +1505,66 @@ Fig. 4.36. A 3-bit Synchronous Counter
 
 \subsection*{4.12.1. Synchronous Counter Design}
 Synchronous counters for any given count sequence and modulus can be designed in the following way:
-1.
-Find the number of FLIP-FLOPs required.
-2.
-Write the count sequence in the tabular form.
-3.
-Determine the FLIP-FLOP inputs which must be present for the desired next state from the present state using the
+1. Find the number of FLIP-FLOPs required.
+2. Write the count sequence in the tabular form.
+3. Determine the FLIP-FLOP inputs which must be present for the desired next state from the present state using the
 excitation table of the FLIP-FLOPS.
-4.
-Prepare K-map for each FLIP-FLOP input in terms of FLIP-FLOP outputs as the input variables.
-5.
-Simplify the K-maps and obtain the minimized expressions.
-6.
-Connect the circuit using FLIP-FLOPS and other gates corresponding to the minimized expressions.
+4. Prepare K-map for each FLIP-FLOP input in terms of FLIP-FLOP outputs as the input variables.
+5. Simplify the K-maps and obtain the minimized expressions.
+6. Connect the circuit using FLIP-FLOPS and other gates corresponding to the minimized expressions.
 Example: Design a 3-bit synchronous counter using JK Flip-Flops.
 Solution: The number of FLIP-FLOPs required is 3. Let the FLIP-FLOPs be FF0, FF1, FF2 and their inputs and outputs are
 given below:
-FLIP-FLOP
-Inputs
-Outputs
-FF0
-J0, K0
-Q0
-FF1
-J1, K1
-Q1
-FF2
-J2, K2
-Q2
+FLIP-FLOP Inputs Outputs
+FF0 J0, K0 Q0
+FF1 J1, K1 Q1
+FF2 J2, K2 Q2
 The count sequence and the required inputs of FLIP-FLOPs is shown below.
 FLIP-FLOP INPUTS
-Counter state
-FF0
-FF1
-FF2
-Q2
-Q1
-Q0
-J0
-K0
-J1
-K1
-J2
-K2
-0
-0
-0
-1
-X
-0
-X
-0
-X
-0
-0
-1
-X
-1
-1
-X
-0
-X
-0
-1
-0
-1
-X
-X
-0
-0
-X
-0
-1
-1
-X
-1
-x
-1
-1
-X
-1
-0
-0
-1
-X
-0
-X
-X
-0
-1
-0
-1
-X
-1
-1
-X
-X
-0
-1
-1
-0
-1
-X
-X
-0
-X
-0
-1
-1
-1
-x
-1
-X
-1
-x
-1
-0
-0
-0
+Counter state FF0 FF1 FF2
+Q2 Q1 Q0 J0 K0 J1 K1 J2 K2
+0 0 0 1 X 0 X 0 X
+0 0 1 X 1 1 X 0 X
+0 1 0 1 X X 0 0 X
+0 1 1 X 1 x 1 1 X
+1 0 0 1 X 0 X X 0
+1 0 1 X 1 1 X X 0
+1 1 0 1 X X 0 X 0
+1 1 1 x 1 X 1 x 1
+0 0 0
 Fig. 4.37. K-Maps of 3-bit Synchronous Counter
 Example:
-Design a natural binary sequence mod-8 synchronous counter using D FLIP—FLOPS.
+$Design a natural binary sequence mod-8 synchronous counter using D FLIP—FLOPS.$
 Solution:
-The number of FLIP-FLOPS required is 3. Let the FLIP—FLOPS be FF0, FF1 and FF2 with inputs D0, D1 and D2,
+$The number of FLIP-FLOPS required is 3. Let the FLIP—FLOPS be FF0, FF1 and FF2 with inputs D$ 0, D1 and D2,
 respectively. Their outputs are Q0, Q1, and Q2 respectively
-Counter State
-FLIP-FLOP inputs
-Q2
-Q1
-Q0
-D0
-D1
-D2
-0
-0
-0
-1
-0
-0
-0
-0
-1
-0
-1
-0
-0
-1
-0
-1
-1
-0
-0
-1
-1
-0
-0
-1
-1
-0
-0
-1
-0
-1
-1
-0
-1
-0
-1
-1
-1
-1
-0
-1
-1
-1
-1
-1
-1
-0
-0
-0
+Counter State FLIP-FLOP inputs
+Q2 Q1 Q0 D0 D1 D2
+0 0 0 1 0 0
+0 0 1 0 1 0
+0 1 0 1 1 0
+0 1 1 0 0 1
+1 0 0 1 0 1
+1 0 1 0 1 1
+1 1 0 1 1 1
+1 1 1 0 0 0
 Fig. 4.38. K-Maps for 8-bit Synchronous counter
-The K - maps for D0, D1 and D2 are given as,
+$The K - maps for D$ 0, D1 and D2 are given as,
 Fig. 4.39.
 The minimised expressions for D0, D1 and D2 are:
-=
-D
-Q
-0
-0
-=
-+
-D
-Q Q
-Q Q
-1
-1
-0
-1
-0
-=
-+
-=
-+
-+
-=
-+
-+
-(
-.
-)
-(
-)
-Q Q Q
-Q QQ
-D
-Q Q
-Q Q
-Q Q Q
-(
-)
-Q Q
-Q
-Q Q Q
-2
-0
-1
-2
-1
-0
-2
-2
-0
-2
-1
-2
-1
-0
-2
-0
-1
-2
-1
-0
-=
-
-.
-Q
-Q Q
-2
-1
-0
+D $_0= $ Q $_0$
+D $_1= $ Q Q $_{10}+ $ Q Q $_{10}$
+D $_2= $ Q Q $_{20}+ $ Q Q $_{21}+ $ Q Q Q $_{210}= $ Q $_2 $(Q $_0+ $ Q $_1$) $+ $ Q Q Q $_{210}= $ Q $_2 $(Q $_0 $.Q $_1$) $+ $ Q $_2 $(QQ $_{10}$)
+$=$ Q $_2\oplus$ Q $_1 $.Q $_0$
 The complete circuit of the synchronous counter using positive edge triggered D FLIP-FLOPs is shown in figure below as
 Fig. 4.40. 8-bit Synchronous Counter Circuit
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p066_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p066_fig_1.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p066_fig_4.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p066_fig_3.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p067_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p067_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p067_fig_3.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p068_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p068_fig_2.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p068_fig_3.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p068_fig_4.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p069_fig_1.png}\end{center}
 
 \subsection*{4.12.2 Synchronous Sequential Circuit Models}
@@ -3432,7 +1575,7 @@ In mealy model, the next of the function depends on present state as well as pre
 Moore Model
 In more model, the next state depends on the present state. The block diagram of a Moore model is given as
 Fig. 4.41.
-The systematic procedure for designing of clocked sequential circuit is based on the concept of 'state'. Hence the
+$The systematic procedure for designing of clocked sequential circuit is based on the concept of 'state'. Hence the$
 sequence of inputs, present & next states and output is represented by a state table or state diagram & if the procedure follows
 in the form of flow chart, it is known as algorithms state machine (ASM).
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p069_fig_2.png}\end{center}
@@ -3456,493 +1599,104 @@ Solution:
 A JK flip-flop has inputs (J & K) and one clock input (CLK) and the two output states (Q = 0 & Q = 1).
 Using the state table or characteristic table of the JK flip-flop, the state diagram is given as
 Fig. 4.43.
-
+$\rho \rho \rho$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p070_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p070_fig_2.png}\end{center}
 
 \subsection*{5.1.1. Base (Radix)}
 Total number of digit used in the system
-{Digit 0 - 9)
-{Digit - 0,1}
-{Digit 0 - 7} {digit 0 - 9, A - F}
+${Digit 0 - 9){Digit - 0,1}{Digit 0 - 7} {digit 0 - 9, A - F}$
 Fig. 5.1.
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p071_fig_1.png}\end{center}
 
 \subsection*{5.1.2. Decimal Number System}
-… 104
-103
-102
-101
-100
-10-1
-10-2
-10-3…
-… a4
-a3
-a2
-a1
-a0
-a-1
-a-2
-a-3 …
-ai \to Coefficient of decimal number system
-10i \to Weight of decimal number system
-Example: -
-(501.23)10
-102
-101 100
-10-1
-10-2
-5
-0
-1
-2
-3
-Base
-Digit
-2
-0, 1
-3
-0, 1, 2
-4
-0, 1, 2, 3
-5
-0, 1, 2, 3, 4
-6
-0, 1, 2, 3,4,5
-7
-0, 1, 2, 3, 4, 5, 6
-8
-0, 1, 2, 3, 4, 5, 6, 7
-9
-0, 1, 2, 3, 4, 5, 6, 7, 8
-10
-0, 1, 2, 3, 4, 5, 6, 7, 8, 9
-11
-0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A
-12
-0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B
-13
-0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C
-14
-0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D
-15
-0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E
-16
-0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F
+… 10 $^4 $ 10 $^3 $ 10 $^2 $ 10 $^1 $ 10 $^0 $ 10 $^{-1} $ 10 $^{-2} $ 10 $^{-3}$…
+… a4 a3 a2 a1 a0 a $-1 $ a $-2 $ a $-3$ …
+ai $\to$ Coefficient of decimal number system
+10 $^i\to$ Weight of decimal number system
+Example: - (501.23)10
+10 $^2 $ 10 $^1$ 10 $^0 $ 10 $^{-1} $ 10 $^{-2}$
+5 0 1 2 3
+Base Digit
+2 0, 1
+3 0, 1, 2
+4 0, 1, 2, 3
+5 0, 1, 2, 3, 4
+6 0, 1, 2, 3,4,5
+7 0, 1, 2, 3, 4, 5, 6
+8 0, 1, 2, 3, 4, 5, 6, 7
+9 0, 1, 2, 3, 4, 5, 6, 7, 8
+10 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+11 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A
+12 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B
+13 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C
+14 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D
+15 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E
+16 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F
 
 \subsection*{5.1.3 Binary Number System (Base (Radix) = 2)}
-… 24
-23
-22
-21
-20
-2-1
-2-2
-2-3 …
-… a4
-a3
-a2
-a1
-a0
-a-1
-a-2
-a-3 …
-2i \to Weight of Binary number system
-ai \to Coefficient of Binary number system {0, 1}
-Example:-
-(101.11)2
-22
-21
-20
-2-1
-2-2
-1
-0
-1
-1
-1
+… 2 $^4 $ 2 $^3 $ 2 $^2 $ 2 $^1 $ 2 $^0 $ 2 $^{-1} $ 2 $^{-2} $ 2 $^{-3}$ …
+… a4 a3 a2 a1 a0 a $-1 $ a $-2 $ a $-3$ …
+2 $^i \to$ Weight of Binary number system
+ai $^{}\to$ Coefficient of Binary number system {0, 1}
+Example:- (101.11)2
+2 $^2 $ 2 $^1 $ 2 $^0 $ 2 $^{-1} $ 2 $^{-2}$
+1 0 1 1 1
 
 \subsection*{5.1.4. Octal Number System (Base (Radix) = 8)}
-… 83
-82
-81
-80
-8-1
-8-2
-8-3…
-… a3
-a2
-a1
-a0
-a-1
-a-2
-a-3…
-8i \to Weight of Octal number system
-ai \to Coefficient of Octal number system {0 -7}
-Example:-
-(728.64)8
-82
-81
-80
-8-1
-8-2
-7
-2
-8
-6
-4
+… 8 $^3 $ 8 $^2 $ 8 $^1 $ 8 $^0 $ 8 $^{-1} $ 8 $^{-2} $ 8 $^{-3}$…
+… a3 a2 a1 a0 a $-1 $ a $-2 $ a $-3$…
+8 $^i \to$ Weight of Octal number system
+ai $^{}\to$ Coefficient of Octal number system {0 -7}
+Example:- (728.64)8
+8 $^2 $ 8 $^1 $ 8 $^0 $ 8 $^{-1} $ 8 $^{-2}$
+7 2 8 6 4
 
 \subsection*{5.1.5 Hexadecimal Number System (Base (Radix) = 16):}
-… 163
-162
-161
-160
-16-1
-16-2
-16-3…
-… a3
-a2
-a1
-a0
-a-1
-a-2
-a-3…
-16i \to Weight of Hexadecimal number system
-ai \to Coefficient of Hexadecimal number system {0 - 9, A-F}
+… 16 $^3 $ 16 $^2 $ 16 $^1 $ 16 $^0 $ 16 $^{-1} $ 16 $^{-2} $ 16 $^{-3}$…
+… a3 a2 a1 a0 a $-1 $ a $-2 $ a $-3$…
+16 $^i \to$ Weight of Hexadecimal number system
+ai $^{}\toCoefficient of Hexadecimal number system {0 - 9, A-F}$
 Example: (A2C.F)16
-162
-161 160
-16-1
-A
-2
-C
-F
+16 $^2 $ 16 $^1$ 16 $^0 $ 16 $^{-1} $
+A 2 C F
 
 \subsection*{5.1.6. In base conversion 2 key points are there:}
 (A) Any base to Decimal conversion
 (B) Decimal to any other base conversion
 (A) Any base to Decimal conversion:
-(
-) (
-)
-=
-.
-a
-a
-a
-a
-a
-a
--
--
-3
-2
-1
-0
-1
-2
-10
-(
-)
--
--
-3
-2
-1
-0
-1
-2
-
-+
-
-+
-
-+
-
-+
-
-+
-
-a
-r
-a
-r
-a
-r
-a
-r
-a
-r
-a
-r
--
--
-3
-2
-1
-0
-1
-2
-10
+$($ a $_3$ a $_2$ a $_1$ a $_0$. a $_{-1}$ a $_{-2}) =()_{10}$
+$(^a $ 3 $^{\timesr3+a}$ 2 $^{\timesr2+a}$ 1 $^{\timesr1+a}$ 0 $^{\timesr0+a}-$ 1 $^{\timesr-1+a}-$ 2 $^{\timesr-2})_{10}$
 Case (1) : Binary to Decimal conversion
-Ex.
-(1011.11)2 = ( )10
--
--
-
-
-3
-2
-1
-0
-1
-2
-
-
-+
-
-+
-
-+
-
-+
-
-+
-
-
-(1 2 )
-(0 2 )
-(1 2 )
-(1 2 )
-(1 2 )
-(1 2
-)
-
-
-10
-+ + + +
-+
-8 0 2 1 0.5 0.25
-
-
-(11.75)10
+Ex. (1011.11)2 = ( )10
+$\Rightarrow $ (1$\times $ 2$^3 $) $+ $(0 $\times $ 2$^2 $) $+ $(1 $\times$ 2 $^1 $) $+ $(1 $\times$ 2 $^0 $) $+ $(1 $\times$ 2 $^{-} ^1$) $+ $(1 $\times$ 2 $^{-2}$)
+$\Rightarrow $ 8 $+ $ 0 $+ $ 2 $+ $ 1 $+ $ 0.5 $+ $ 0.25 $_{10}$
+$\Rightarrow$ (11.75)10
 Case (2) : Octal to Decimal conversion
-Ex.
-(721.4)8 = ( )10
--
-
-
-
-2
-1
-0
-1
-
-+
-
-+
-
-+
-
-(7 8 )
-(2 8 )
-(1 8 )
-(4 8 )
-
-
+Ex. (721.4)8 = ( )10
+$\Rightarrow $ (7 $\times $ 8$^2 $) $+ $(2 $\times $ 8 )$^1+ $(1 $\times$ 8 $^0 $) $+ $(4 $\times $ 8$^{-} ^1$)
 10
-
-10
-+
-+ +
-448 16 1 0.5
-
-
-(465.5)10
+$\Rightarrow $ 448 $+$ 16 $+ $ 1 $+ $ 0.5 $_{10}$
+$\Rightarrow$ (465.5)10
 Case (3) : Hexadecimal to Decimal conversion
-Ex.
-(A2B.C)16 = ( )16
--
-
-
-
-2
-1
-0
-1
-
-+
-
-+
-
-+
-
-(
-16 )
-(2 16 )
-(
-16 )
-(
-16 )
-A
-B
-C
-
-
+Ex. (A2B.C)16 = ( )16
+$\Rightarrow $ (A$\times $ 16$^2 $) $+ $(2 $\times $ 16$^1 $) $+ $(B $\times$ 16 $^0 $) $+ $(C $\times $ 16$^{-} ^1$)
 10
--
-
-
-
-1
-
-+
-
-+
-
-+
-
-(10 256)
-(2 16)
-(11 1)
-(12 16 )
-
-
+$\Rightarrow $ (10 $\times $ 256) $+ $(2 $\times $ 16) $+ $(11 $\times $ 1) $+ $(12 $\times $ 16$^{-} ^1$)
 10
-
-10
-+
-+
-+
-2560 32 11 0.75
-
-
-(2603.75)10
+$\Rightarrow $ 2560 $+ $ 32 $+$ 11 $+ $ 0.75 $_{10}$
+$\Rightarrow$ (2603.75)10
 Case (4) : Base 5 to Decimal conversion
-Ex.
-(432.22)5 = ( )10
--
--
-
-
-
-2
-1
-0
-1
-2
-
-+
-
-+
-
-+
-
-+
-
-(4 5 )
-(3 5 )
-(2 5 )
-(2 5 )
-(2 5
-)
-
-
+Ex. (432.22)5 = ( )10
+$\Rightarrow $ (4 $\times $ 5$^2 $) $+ $(3 $\times $ 5$^1 $) $+ $(2 $\times $ 5$^0 $) $+ $(2 $\times $ 5$^{-} ^1 $) $+ $(2 $\times $ 5$^{-2}$)
 10
-
-10
-+
-+ +
-+
-100 15 2 0.4 0.08
-
-
-(117.48)10
+$\Rightarrow $ 100 $+$ 15 $+ $ 2 $+ $ 0.4 $+ $ 0.08 $_{10}$
+$\Rightarrow$ (117.48)10
 (B) Decimal to any other Base conversion
-
-=
-
-0
-a
-a
-a
-r
-x
-x
-x
--
--
--
--
--
-1
-2
-3
-0
-1
-2
-
-=
-
-0
-x
-x
-r
-x
-x
-x
--
--
--
--
-1
-2
-1
-3
-4
-
-=
-
-0
-x
-x
-r
-x
-x
-x
--
--
--
--
-3
-4
-2
-5
-6
-(
-)
-(
-)
-
-=
-
-a a a a
-a a
-a
-b b b b
-x x x
--
--
--
-3 2 1 0
-1
-2
-3
-3 2 1 0
-0 1 2
-10
-r
+0 $\cdot $ a$_{-1}$ a $_{-2}$ a $_{-3}\times =$ r x $_0\cdot$ x $_{-1}$ x $_{-2}$
+0 $\cdot $ x$_{-1}$ x $_{-2}\times =$ r x $_1\cdot$ x $_{-3}$ x $_{-4}$
+0 $\cdot $ x$_{-3}$ x $_{-4}\times =$ r x $_2\cdot$ x $_{-5}$ x $_{-6}$
+$($ a $_3 _{}$ a $_2 _{}$ a $_1 _{}$ a $_0\cdot$ a $_{-} _1$ a $_{-2}$ a $_{-3})_{10}=($ b $_3 _{}$ b $_2 _{}$ b b $_{10}\cdot$ x $_0 _{}$ x $_1 _{}$ x $_2)_r$
 Case (1) : Decimal to Binary Base conversion.
 Ex.
 Case (2) : Decimal to Octal Base conversion.
@@ -3956,131 +1710,51 @@ Ex.
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p074_fig_3.png}\end{center}
 
 \subsection*{5.2. Some Special Case}
-Case (1):
-Binary to Octal base conversion
+Case (1): Binary to Octal base conversion
 Example: (10110111)2 = ( )8
-Octal \to means base 8
-8 = 23
+Octal $\to$ means base 8
+8 = 2 $^3 $
 Every three digits of binary represent one digit of octal
-010
-110
-111
-2
-6
-7
+010 110 111
+2 6 7
 Hence (10110111)2 = (267)8
-Case (2):
-Binary to Hexadecimal base conversion
+Case (2): Binary to Hexadecimal base conversion
 Example: (1011011)2 = ( )16
-Hexadecimal \to means base 16
-16 = 24
+Hexadecimal $\to$ means base 16
+16 = 2 $^4 $
 Every four digits of binary represent one digit of Hexadecimal.
 0101 1011
-5
-11(B)
+5 11(B)
 Hence (1011011)2 = (5B)16
 
 \subsection*{5.1.2. BCD (Binary Coded Decimal)}
-- 
-In this each digit of the decimal number is represented by its four-bit binary equivalent. It is also called natural BCD
+$• $ In this each digit of the decimal number is represented by its four-bit binary equivalent. It is also called natural BCD
 or 8421 code. It is weighted code.
-- 
-Excess - 3 Code: This is an non weighted binary code used for decimal digits. Its code assignment is obtained from
+$• Excess - 3 Code: $ This is an non weighted binary code used for decimal digits. Its code assignment is obtained from
 the corresponding value of BCD after the addition of 3.
-- 
-BCO (Binary Coded Octal): In this each digit of the Octal number is represented by its three-bit binary equivalent.
-- 
-BCH (Binary Coded Hexadecimal): In this each digit of the hexadecimal number is represented by its four bit binary
+$• $ BCO (Binary Coded Octal): In this each digit of the Octal number is represented by its three-bit binary equivalent.
+$• $ BCH (Binary Coded Hexadecimal): In this each digit of the hexadecimal number is represented by its four bit binary
 equivalent.
-Decimal
-BCD 8421
-Excess - 3
-Octal digits
-BCO
-Hexadecimal
-BCH
-Digits
-Digits
-0
-0000
-0011
-0
-000
-0
-0000
-1
-0001
-0100
-1
-001
-1
-0001
-2
-0010
-0101
-2
-010
-2
-0010
-3
-0011
-0110
-3
-011
-3
-0011
-4
-0100
-0111
-4
-100
-4
-0100
-5
-0101
-1000
-5
-101
-5
-0101
-6
-0110
-1001
-6
-110
-6
-0110
-7
-0111
-1010
-7
-111
-7
-0111
-8
-1000
-1011
-8
-1000
-9
-1001
-1100
-9
-1001
-A
-1010
-B
-1011
-C
-1100
-D
-1101
-E
-1110
-F
-1111
-Don't care values or unused states in BCD code are 1010, 1011, 1100, 1101, 1110, 1111.
-Don't care values or unused states in excess - 3 code are 0000, 0001, 0010, 1101, 1110, 1111.
+Decimal BCD 8421 $Excess - 3$ Octal digits BCO Hexadecimal BCH
+Digits Digits
+0 0000 0011 0 000 0 0000
+1 0001 0100 1 001 1 0001
+2 0010 0101 2 010 2 0010
+3 0011 0110 3 011 3 0011
+4 0100 0111 4 100 4 0100
+5 0101 1000 5 101 5 0101
+6 0110 1001 6 110 6 0110
+7 0111 1010 7 111 7 0111
+8 1000 1011 8 1000
+9 1001 1100 9 1001
+A 1010
+B 1011
+C 1100
+D 1101
+E 1110
+F 1111
+$Don't care values or unused states in BCD code are 1010, 1011, 1100, 1101, 1110, 1111.$
+$Don't care values or unused states in excess - 3 code are 0000, 0001, 0010, 1101, 1110, 1111.$
 The binary equivalent of a given decimal number is not equivalent to its BCD value.
 Example: 2510 = 110012.
 The BCD equivalent of decimal number 25 = 00100101 from the above example the BCD value of a given decimal number is
@@ -4093,49 +1767,31 @@ The BCH (Binary Coded Hexadecimal) value of a given hexadecimal number is exactl
 Example: 2516 = 3710 = 1001012
 The BCH value of hexadecimal number 2516 = 00100101.
 From this example the above statement is true.
-Binary
-Octal
-Decimal
-Hexadecimal
-Complement
-r =2
-r = 8
-r = 10
-r = 16
-(r - 1)'s
-1's
-7's
-9's
-15's
-r's Complement
-2's
-8's
-10's
-16's
+Binary Octal Decimal Hexadecimal
+Complement r =2 r = 8 r = 10 r = 16
+$(r - 1)'s1's7's9's15's$
+$r's Complement2's8's10's16's$
 Example: Add the two Binary numbers 1011012.
 Augned 101101
 addend 100111
 1111
-Sum
-1010100
+Sum 1010100
 Example: Subtract the Binary number 1001112 from 1011012.
 Minuend : 101101
 Subtracted: 100111
 Difference: 000110
 Example: Multiple the Binary number 10112 from 1012.
 Multiplicand: 1011
-Multiplier:
-X101
+Multiplier: X101
 1011
 0000
 1011
 +
-Product:
-110111
+Product: 110111
 While storing the signed binary numbers in the internal registers of a digital computer} most significant bit position is always
 reserved for sign bit and the remaining bits are used for magnitude.
 Fig. 5.2.
-When the binary number is positive, the sign is represented by '0'. When the number is negative, the sign is represented by ' 1'.
+$When the binary number is positive, the sign is represented by '0'. When the number is negative, the sign is represented by ' 1'.$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p077_fig_1.png}\end{center}
 
 \subsection*{5.2.2. Fixed-Point Representation and Floating-Point Representation;}
@@ -4151,328 +1807,97 @@ The floating-point representation uses a second register to store a number that 
 the first register.
 Positive numbers are stored in the registers of digital computer in sign magnitude form only.
 Negative number can be represented in one of three possible ways.
-1. Signed - magnitude representation.
-2. Signed - 1's complement representation.
-3. Signed - 2's complement representation.
-Example: +9
--9
-Signed - magnitude 0 0001001 (a) 1 000 1001 signed - magnitude
-(b) 1 111 0110 signed - 1's complement
-(c) 1 111 0111 signed - 2's complement
-The 2's complement of a given binary number can be formed by leaving all least significant zeros and the first non-zero digit
-unchanged, and then replacing 1's by 0's and 0's by 1's in all other higher significant digits.
-Example: The 2's complement of 100110002 is 01101000.
-Subtraction using 2's complement: Represent the negative number in signed 2's complement from, add the two numbers,
+$1. Signed - magnitude representation.$
+$2. Signed - 1's complement representation.$
+$3. Signed - 2's complement representation.$
+Example: +9 $-9$
+$Signed - magnitude 0 0001001 (a) 1 000 1001 signed - magnitude$
+$(b) 1 111 0110 signed - 1's complement$
+$(c) 1 111 0111 signed - 2's complement$
+$The 2's complement of a given binary number can be formed by leaving all least significant zeros and the first non-zero digit$
+$unchanged, and then replacing 1's by 0's and 0's by 1's in all other higher significant digits.$
+Example: $The 2's complement of 10011000$ 2 is 01101000.
+$Subtraction using 2's complement: Represent the negative number in signed 2's complement from, add the two numbers,$
 including their sign bit, and discard any carry out of the most significant bit.
-Since negative numbers are represented in 2's compliment form, negative results also obtained in signed 2's compliment
+$Since negative numbers are represented in 2's compliment form, negative results also obtained in signed 2's compliment$
 form.
-Example: 1's complement:
-+ 6 0000110
-- 6 1111001
-+ 6 0000110
-- 6 1111001
-+ 9 0001001
-+ 9 0001001
-- 9 1110110
-- 9 1110110
-+ 15 0001111
-+3 (i) 0000010
-- 3 1111100
-- 15 (1) 1101111
-Carry + 1
-Carry + 1
-+ 3 0000011
-1110000
-carry
-carry
-The advantage of signed 2's complement representation over the signed 1's compliment from (and the signed - magnitude
+Example: $1's complement:$
++ 6 0000110 $- 6 1111001 $ + 6 0000110 $- 6 1111001$
++ 9 0001001 + 9 0001001 $- 9 1110110- 9 1110110$
++ 15 0001111 +3 (i) 0000010 $- 3 1111100- 15 (1) 1101111$
+Carry + 1 Carry + 1
++ 3 0000011 1110000
+carry carry
+$The advantage of signed 2's complement representation over the signed 1's compliment from (and the signed - magnitude$
 form) is that it contains only one type of zero.
-The general form of floating - point number is mre. Where M = Mantissa, r = base, e = exponent.
-Example: + 0.3574 \times 105.
+$The general form of floating - point number is mr^e$. Where M = Mantissa, r = base, e = exponent.
+Example: $+ 0.3574 \times 10^5$.
 The mantissa can be a fixed point fraction or fixed point integer.
 Normalization: Getting non-zero digit in the most significant digit position of the mantissa is called Normalization.
-- 
-If the floating point number is normalized, more number of significant digits can be stored, as a result accuracy can be
+$• $ If the floating point number is normalized, more number of significant digits can be stored, as a result accuracy can be
 improved.
-- 
-A zero cannot be normalized because it does not contain a non-zero digit. The hexadecimal code is widely used in
+$• $ A zero cannot be normalized because it does not contain a non-zero digit. The hexadecimal code is widely used in
 digital systems because it is very convenient to enter binary data in a digital system using hexcode.
-- 
-The parity of a digital word is used for detecting error in digital transmission. Hollerith code is used for punched card
+$• $ The parity of a digital word is used for detecting error in digital transmission. Hollerith code is used for punched card
 data.
-- 
-In weighted codes, each position of the number has specific weight. The decimal value of a weighted code number is
+$• $ In weighted codes, each position of the number has specific weight. The decimal value of a weighted code number is
 the algebraic sum of the weights of those positions in which 1's appears.
-- 
-Most frequently used weighted codes are 8421, 2421 code, 5211 code and 8421 code.
-- 
-Reflective Code: A code is called reflective or self-complimenting, if the code for 9 is the compliment for the code
-for 0, code for 8 is the compliment from 1 and so on. 2421, 842′1′, 5211 are examples for reflected codes.
-- 
-Sequential Code: A code is called sequential, if each successive code-is one binary number greater than its preceding
+$• $ Most frequently used weighted codes are 8421, 2421 code, 5211 code and 8421 code.
+$• $ Reflective Code: A code is called reflective or self-complimenting, if the code for 9 is the compliment for the code
+for 0, code for 8 is the compliment from 1 and so on. $2421, 842^{′}1^{′}, 5211$ are examples for reflected codes.
+$• $ Sequential Code: A code is called sequential, if each successive code-is one binary number greater than its preceding
 code.
 Example: 8421
-
+$\rho \rho \rho$
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p077_fig_2.png}\end{center}
 
 \subsection*{6.1. Basic concept}
 Fig. 6.1.
 (i) Resolution/Step-Size
-- 
-Smallest change in analog output due to change in digital input
-
-
-Step-size
-
-% Resolution =
-100
-
-
-Full-Scale value
-
-
-
-
-1
-
-% Resolution =
-100
-
-
-n
--
-
-
-2
-1
-Note: Analog output = (Resolution or Step - size) \times Decimal equivalent of binary input)
+$• $ Smallest change in analog output due to change in digital input
+% Resolution = Full-Scale valueStep-size $\times$ 100
+% Resolution = 2 $_n$ 1 $-$ 1 $\times$ 100
+Note: $Analog output = (Resolution or Step - size) \times Decimal equivalent of binary input)$
 (ii) Accuracy
-- 
-It is specified in terms of full-scale error expressed as a percentage of full-scale output.
-- 
-Full-scale Error is the deviation of actual output from linear curve.
+$• $ It is specified in terms of full-scale error expressed as a percentage of full-scale output.
+$• $ Full-scale Error is the deviation of actual output from linear curve.
 Fig. 6.2.
 General tip to find resolution, Put LSB = 1 and other bits = 0.
 The analog o/p obtained is resolution.
-
-
-1
-=
-
-% Full-scale Error
-(% Resolution)
-
-
-
-
+% Full-scale Error $= $ 1 $\times$ (% Resolution)
 2
 (iii) Off-set Voltage
-- 
-Output of DAC at zero input is off-set voltage
-- 
-It occurs due to non-idealist of op-amp.
+$• $ Output of DAC at zero input is off-set voltage
+$• $ It occurs due to non-idealist of op-amp.
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p079_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p079_fig_2.png}\end{center}
 
 \subsection*{6.2. Types of DAC}
 (i) Weighted Resistor DAC
 Fig. 6.3.
-- 
-Superposition Theorem is used to calculate output voltage
-- 
-Output voltage
-
-
-
-
-R
-V
-f
-Ref
-=
-Resolution
-Decimal equivalent of binary input
-V
-
-
-
-
-out
--
-1
-n
-R
-
-
-2
-
-
-
-
+$• $ Superposition Theorem is used to calculate output voltage
+$• $ Output voltage
+V $_{out}$= 2V $_n^{Ref}_{-1}$ Resolution RR $^f\times$ Decimal equivalent of binary input
 Where, n = no of bits of digital input
-
-
-
-
-R
-V
-f
-Ref
-Resolution =
-
-
-Resolution,
-
-
-2 -
-1
-n
-R
-
-
-
-
-
-
-
-
-
-
-R
-V
-f
--
-1
-n
-Ref
-= -
-- 
-(2
-)
-V
-
-
-Full-Scale voltage,
-
-
-FSD
--
-1
-n
-R
-
-
-2
-
-
-
-
+Resolution, Resolution = 2V $_n^{Ref}_{-1}$ RR $^f$
+$• $ Full-Scale voltage, V $_{FSD}= - $ 2V $_n^{Ref}_{-1}$ RR $^f$(2 $^{n-1}$)
 (ii) Accuracy R-2R Ladder network
 (a) Non-Inverting configuration
-
-
-
-
-R
-V
-f
-Ref
-+
-
-V
-=
-Resolution 1
-Decimal equivalent of binaryinput
-
-
-
-
-out
-n
-R
-
-
-2
-
-
-
-
-1
+V $_{out}$= V2 $^{Ref}_n$ Resolution 1 $+ $ RR $_1^f\times$ Decimal equivalent of binaryinput
 Problem Solving Tip:
-- 
-Remember to simplify the ladder network using Thevenin Theorem is the circuit is modified. For modified circuit,
+$• $ Remember to simplify the ladder network using Thevenin Theorem is the circuit is modified. For modified circuit,
 above formula will fail.
 (b) Inverting configuration
 Fig. 6.5.
-
-
-
-
-R
--
-V
-f
-Ref
-+
-
-=
-Resolution 1
-Decimal equivalent of binaryinput
-V
-
-
-
-
-out
-+
-n
-R
-R
-
-
-2
-
-
-
-
-1
+V $_{out}$= $-$ V2 $^{Ref}_n$ Resolution 1 $+ $ RR $+^f$ R $_1\times$ Decimal equivalent of binaryinput
 Problem Solving Tip
-- 
-Simplify ladder network using Thevenin Theorem and use virtual ground concept.
+$• $ Simplify ladder network using Thevenin Theorem and use virtual ground concept.
 (iii) Current switched R-2R Ladder Network
-
-
-
-
-R
--
-V
-f
-Ref
-
-out =
-Resolution
-Decimal equivalent of binaryinput
-V
-
-
-
-
-n
-R
-
-
-2
-
-
-
-
+V $_{out} $= $-$ V2 $^{Ref}_n$ Resolution RR $^f\times$ Decimal equivalent of binaryinput
 Problem Solving Tip
-- 
-Use KCl and CDR to calculate total current 'I'.
-- 
-Calculate equivalent resistance across VRef.
-Output voltage is obtained as [volt = -I Rf]
+$• Use KCl and CDR to calculate total current '$ I $'.$
+$• $ Calculate equivalent resistance across VRef.
+$Output voltage is obtained as [volt = -$ I Rf]
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p080_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p080_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p081_fig_1.png}\end{center}
@@ -4480,277 +1905,84 @@ Output voltage is obtained as [volt = -I Rf]
 
 \subsection*{6.4. Basic concept}
 (i) Counter-Type ADC/Ramp-Type ADC
-- 
-It is the time for which capacitor acquires the charge supplied by source.
+$• $ It is the time for which capacitor acquires the charge supplied by source.
 Fig. 6.7.
 Important Points:
-- 
-Round-up count is greater than actual count.
-- 
-Error in quantized output is positive
-- 
-Total conversion time = TCLK \times Decimal equivalent of binary.
-- 
-Maximum conversion Time = (2n -1) TCLK .
+$• $ Round-up count is greater than actual count.
+$• $ Error in quantized output is positive
+$• $ Total conversion time = TCLK $\times Decimal equivalent of binary$.
+$• $ Maximum conversion Time = (2 $^{n-1}$) TCLK .
 where, n = No. of bits of counter.
-- 
-Minimum conversion time = TCLK.
-- 
-Average conversion Time = (2n -1) TCLK.
-- 
-Conversion time is directly proportional to analog input.
-
-
-V
-T
-=
-1
-a
-1
-
-
-V
-T
-
-
-2
-2
-a
+$• $ Minimum conversion time = TCLK.
+$• $ Average conversion Time = (2 $^{n-1}$) TCLK.
+$• $ Conversion time is directly proportional to analog input.
+VV $_a^{a1}_2= $ TT $^1_2$
 Working
 Initially, counter o/p = 0, DAC o/p = 0, VRef. = 0
-- 
-If Va > VRef., V1 = +Vsat (logic '1')
-X = 1\cdot CLK = CLK, counter starts counting.
+$• $ If Va > VRef., V1 = +Vsat $(logic '1')$
+X $= 1\cdot CLK = CLK, counter starts counting.$
 Counter keeps on counting until Va < VRef.
-- 
-If Va < VRef., V1 = -Vsat (logic '0')
-X = 0\cdot CLK = 0, counter stops counting (const.)
-- 
-Counter enables latch such that counter o/p enters latch and clears counter o/p (set to 0)
+$• $ If Va < VRef., V1 $= -$ Vsat $(logic '0')$
+X $= 0\cdot CLK = 0, counter stops counting (const.)$
+$• $ Counter enables latch such that counter o/p enters latch and clears counter o/p (set to 0)
 Output is obtained via latch.
-[Quantized analog = Resolution \times Decimal equivalent of binary]
+$[Quantized analog = Resolution \times Decimal equivalent of binary]$
 (ii) Successive Approximation Register ADC
 Fig. 6.8.
-SOC \to Start of Conversion
-EOC \to End of Conversion
+SOC $\to Start of Conversion$
+EOC $\to End of Conversion$
 Working
-- 
-If Va > VRef., SAR will set current bit at clock pulse.
-- 
-If Va > VRef., SAR will reset previous bit and set current bit at clock pulse.
-- 
-SAR continues to work until all bits are accessed one by one and once it happen, SAR makes EOC signal high to
+$• $ If Va > VRef., SAR will set current bit at clock pulse.
+$• $ If Va > VRef., SAR will reset previous bit and set current bit at clock pulse.
+$• $ SAR continues to work until all bits are accessed one by one and once it happen, SAR makes EOC signal high to
 indicate end of conversion.
-5
-1
-=
-e.g. - Va = 3.5 V, VRef. = 5V, 4-bit ADC Resolution of DA =
-4
-3
--
-2
-1
-1
-=
-
-=
-
-8
-2.67
-V
-V
-TCLK \to o/p = 1000
-Ref.
-a
-3
-1
-=
-
-=
-
-12
-4
-V
-V
-2TCLK \to o/p = 1100
-Ref.
-a
-3
-1 10
-=
-
-=
-
-3.33
-V
-V
-3TCLK \to o/p = 1010
-Ref.
-a
-3
-1
-=
-
-=
-
-11
-3.67
-V
-V
-4TCLK \to o/p = 1011
-Ref.
-a
-3
+$e.g. -$ Va = 3.5 V, VRef. = 5V, 4-bit ADC Resolution of DA = 2 $_4$ 5 $-$ 1 $= $ 13
+TCLK $\to o/p = 1000 $ V$_{Ref.}= $ 13 $\times $ 8 $= $ 2.67 V $_a$
+2TCLK $\to o/p = 1100 $ V$_{Ref.}= $ 13 $\times $ 12 $= $ 4 V $_a$
+3TCLK $\to o/p = 1010 $ V$_{Ref.}= $ 13 $\times $ 10 $= $ 3.33 V $_a$
+4TCLK $\to o/p = 1011 $ V$_{Ref.}= $ 13 $\times $ 11 $= $ 3.67 V $_a$
 Final output = 1010
 Important Points:
-Total conversion time = n \times TCLK
+Total conversion time = n $\times T$ CLK
 Where, n = No. of bits in SAR
-- 
-Conversion time is independent of analog input
-- 
-Conversion time is directly proportional to no. of bits in SAR.
+$• $ Conversion time is independent of analog input
+$• $ Conversion time is directly proportional to no. of bits in SAR.
 (iii) Flash Type ADC
 Fig. 6.9.
 Important Points:
-- 
-It is the fastest ADC and doesn't require DAC.
-- 
-Conversion time is due to PIPO register.
-- 
-Conversion time is = TCLK + tpd
-Where, tpd = Propagation delay of combinational circuit
-- 
-No. of registers required = 2n
-- 
-No. of comparators required = 2n -1
+$• $ It is the fastest ADC $and doesn't require DAC.$
+$• $ Conversion time is due to PIPO register.
+$• $ Conversion time is = TCLK + $\Delta$ tpd
+Where, $\Delta$ tpd = Propagation delay of combinational circuit
+$• $ No. of registers required = 2 $^n $
+$• $ No. of comparators required = 2 $^n-1$
 Where, n = No. of bits of priority encoder
 (iv) Dual Slope Integrating Type ADC
 Fig. 6.10.
 Working
 Initially, counter and FE are cleared.
 S = 0, Vin = Va
-V
-a
-= -
-
-
-=
-0
-logic '1'
-V
-t
-V
-cut
-1
-RC
-X = 1\cdot CLK = CLK, counter starts counting.
--
-V
-a
-=
-=
-At t = 0,
-V
-t
-0, count = 0000
-out
-RC
--
-V
-a
-=
-
-At t = 15 TCLK,
-V
-0, count =1111
-t
-out
-RC
--
-V
-a
-=
--
--
-At t = 16 TCLK, = T1
-V
-T
-1, count = 0000 MSB provides
-edge triggering to
-ve
-T
-FF
-out
-RC
-Q = S = 1, Vin = -VRef.
-T
-T
--
-V
-V
-1
-2
-Ref
-a
-+
-
-
-V
-dt
-dt
-=
-out
-RC
-RC
-0
-T
-1
-Counter keeps on counting until Vout \to 0+
-Such that V1 = logic '0' X = 0, CLK = 0
+V $_{cut}= - $ RCV $^a$ t 0 $\Rightarrow $ V$_1= $ logic '1'
+X $= 1\cdot CLK = CLK, counter starts counting.$
+At t = 0, V $_{out}= -$ RCV $^a$ t $= $ 0, count = 0000
+At t = 15 TCLK, V $_{out}= -$ RCV $^a$ t 0, count =1111
+At t = 16 TCLK, = T1 V $_{out}= -$ RCV $^a$ T $_1$, count = 0000 MSB provides $-$ ve edge triggering toT $- $ FF
+Q = S = 1, Vin $= -$ VRef.
+Vout $= ^T_0\int^1-$ RCV $^a$ dt $+ ^T_T\int_1^2 $ VRC$^{Ref}$ dt
+Counter keeps on counting until Vout $\to 0^{+}$
+Such that V1 $= logic '$ 0 $'$ X = 0, CLK = 0
 Fig. 6.11.
 Important Points:
-- 
-It is the most accurate ADC.
-- 
-It is the slowest ADC
-
-
-V
-n
-a
-=
-+
-- 
-T
-2
-1
-T
-Total conversion time, 2
-
-
-CLK
-V
-
-
-Ref.
-- 
-Maximum conversion time, T2 max, = 2n +1 TCLK
-- 
-Minimum conversion time, T2 min, = 2n TCLK
-Necessary condition for successful conversion, 
-
-- 
-
-V
-V
-Ref.
-a
+$• $ It is the most accurate ADC.
+$• $ It is the slowest ADC
+$• $ Total conversion time, T $_2= $ 2 $^n$ 1 $+ $ VV $_{Ref.}^a$ T $_{CLK}$
+$• $ Maximum conversion time, T2 max, = 2 $^{n+1} $ TCLK
+$• $ Minimum conversion time, T2 min, = 2 $^n$ TCLK
+$• $ Necessary condition for successful conversion, V $_a\le$ V $_{Ref.}$
 Note:
-- 
-Speed of ADC'S \to Flash - Type < SAR - Type > Dual Slope Integrating Type
-- 
-Speed of Ramp - Type ADC depends on analog input.
-
+$• Speed of ADC'S \to Flash - Type < SAR - Type > Dual Slope Integrating Type$
+$• Speed of Ramp - Type ADC depends on analog input.$
+$\rho \rho \rho$
 For more questions, kindly visit the library section: Link for web: https://smart.link/sdfez8ejd80if
 PW Mobile APP: https://smart.link/7wwosivoicgd4
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p082_fig_1.png}\end{center}
@@ -4758,6 +1990,5 @@ PW Mobile APP: https://smart.link/7wwosivoicgd4
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p084_fig_1.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p084_fig_2.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p085_fig_1.png}\end{center}
-\begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p085_fig_3.png}\end{center}
 \begin{center}\includegraphics[width=0.65\linewidth]{../../public/diagrams/notes/digital-electronics/p085_fig_2.png}\end{center}
 \end{document}
