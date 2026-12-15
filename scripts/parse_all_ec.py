@@ -358,10 +358,11 @@ def extract_page_items(page: fitz.Page, two_col: bool) -> list[dict]:
                 "spans": l["spans"], "plain": l["plain"],
             })
 
-    # Reconstruct fractions
+    # Reconstruct fractions using frac_bars, and overlines (\overline{...}) for bars with only spans below
     consumed = set()
+    used_bars = set()
     frac_synthetics = []
-    for bx0, by0, bx1, by1 in frac_bars:
+    for b_idx, (bx0, by0, bx1, by1) in enumerate(frac_bars):
         bcol = 0 if (not two_col or (bx0 + bx1) / 2 < pw / 2) else 1
         num_lines, den_lines = [], []
         for idx, rl in enumerate(raw_lines):
@@ -376,10 +377,11 @@ def extract_page_items(page: fitz.Page, two_col: bool) -> list[dict]:
             elif by1 - 3 <= rl["y0"] <= by1 + 15 and rl["y1"] > by1:
                 den_lines.append((idx, rl))
         if num_lines and den_lines:
+            used_bars.add(b_idx)
             num_lines.sort(key=lambda x: x[1]["x0"])
             den_lines.sort(key=lambda x: x[1]["x0"])
-            num_txt = " ".join(spans_to_latex(x[1]["spans"]).strip("$") for x in num_lines).strip()
-            den_txt = " ".join(spans_to_latex(x[1]["spans"]).strip("$") for x in den_lines).strip()
+            num_txt = " ".join(spans_to_latex(x[1]["spans"]).replace("$", "") for x in num_lines).strip()
+            den_txt = " ".join(spans_to_latex(x[1]["spans"]).replace("$", "") for x in den_lines).strip()
             for idx, _ in num_lines + den_lines:
                 consumed.add(idx)
             frac_synthetics.append({
@@ -388,6 +390,46 @@ def extract_page_items(page: fitz.Page, two_col: bool) -> list[dict]:
                 "spans": [{"text": rf"\frac{{{num_txt}}}{{{den_txt}}}", "size": 10.9, "y": by0 + 2, "bbox": (bx0, by0, bx1, by1), "is_math": True, "font": "NewTXMI"}],
                 "plain": f"({num_txt})/({den_txt})",
             })
+
+    # Overline detection for remaining bars (e.g. Boolean \overline{B})
+    for b_idx, (bx0, by0, bx1, by1) in enumerate(frac_bars):
+        if b_idx in used_bars:
+            continue
+        bcol = 0 if (not two_col or (bx0 + bx1) / 2 < pw / 2) else 1
+        for idx, rl in enumerate(raw_lines):
+            if idx in consumed or rl["col"] != bcol:
+                continue
+            if not (rl["y0"] - 4.0 <= by0 <= rl["y0"] + 4.0):
+                continue
+            if rl["x1"] < bx0 - 2 or rl["x0"] > bx1 + 2:
+                continue
+            # Find spans inside rl covered horizontally by [bx0 - 2.5, bx1 + 2.5]
+            new_spans = []
+            covered = []
+            for s in rl["spans"]:
+                sx0, sy0, sx1, sy1 = s["bbox"]
+                if s["text"].strip() and sx0 >= bx0 - 2.5 and sx1 <= bx1 + 2.5 and (sy0 - 3.5 <= by0 <= sy0 + 4.0):
+                    covered.append(s)
+                else:
+                    if covered:
+                        inner = "".join(cs["text"] for cs in covered).strip()
+                        new_spans.append({
+                            **covered[0],
+                            "text": rf"\overline{{{inner}}}",
+                            "bbox": (covered[0]["bbox"][0], covered[0]["bbox"][1], covered[-1]["bbox"][2], covered[-1]["bbox"][3]),
+                            "is_math": True,
+                        })
+                        covered = []
+                    new_spans.append(s)
+            if covered:
+                inner = "".join(cs["text"] for cs in covered).strip()
+                new_spans.append({
+                    **covered[0],
+                    "text": rf"\overline{{{inner}}}",
+                    "bbox": (covered[0]["bbox"][0], covered[0]["bbox"][1], covered[-1]["bbox"][2], covered[-1]["bbox"][3]),
+                    "is_math": True,
+                })
+            rl["spans"] = new_spans
 
     active_lines = [rl for idx, rl in enumerate(raw_lines) if idx not in consumed] + frac_synthetics
     # Sort by (col, baseline_y, x0) using y1 (bottom) as proxy for baseline, or cy
