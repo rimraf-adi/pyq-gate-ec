@@ -92,6 +92,8 @@ export function TestSolver({
 }: TestSolverProps) {
   const [phase, setPhase] = useState<Phase>("setup");
   const [setupMode, setSetupMode] = useState<"year" | "custom" | "madeeasy">("year");
+  const [runMode, setRunMode] = useState<"final" | "practice">("final");
+  const [revealedPractice, setRevealedPractice] = useState<Record<string, boolean>>({});
   const [meYear, setMeYear] = useState<string>("gate_2026");
   const [meCategory, setMeCategory] = useState<string>("all");
   const [calcOpen, setCalcOpen] = useState(false);
@@ -274,7 +276,7 @@ export function TestSolver({
   }, [activeQs, responses, activeAttemptId, testTitle, totalDurationSec, remainingSec, persistAttempt]);
 
   useEffect(() => {
-    if (phase !== "running") return;
+    if (phase !== "running" || runMode === "practice") return;
     const t = setInterval(() => {
       setRemainingSec((s) => {
         if (s <= 1) {
@@ -302,7 +304,7 @@ export function TestSolver({
       }
     }, 1000);
     return () => clearInterval(t);
-  }, [phase, activeQs, curIdx, submitTest]);
+  }, [phase, runMode, activeQs, curIdx, submitTest]);
 
   const startTest = () => {
     if (pool.length === 0) return;
@@ -347,6 +349,7 @@ export function TestSolver({
     setCurIdx(0);
     setTotalDurationSec(dur);
     setRemainingSec(dur);
+    setRevealedPractice({});
     setActiveAttemptId(`gate_${selectedGateYear}_${Date.now()}`);
     setPhase("running");
   };
@@ -492,6 +495,33 @@ export function TestSolver({
       {phase === "setup" && (
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
           <div className="space-y-4 lg:col-span-2">
+            {/* Practice Mode vs Final Test Mode */}
+            <div className="flex flex-wrap items-center justify-between gap-2 border border-neutral-200 bg-white px-4 py-2.5">
+              <span className="font-mono text-xs font-bold uppercase tracking-wider text-neutral-500">
+                Attempt Mode
+              </span>
+              <div className="flex border border-neutral-300">
+                <button
+                  type="button"
+                  onClick={() => setRunMode("final")}
+                  className={`cursor-pointer px-3 py-1 text-xs font-semibold ${
+                    runMode === "final" ? "bg-black text-white" : "bg-white text-neutral-600 hover:text-black"
+                  }`}
+                >
+                  Final Test Mode (Timed)
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setRunMode("practice")}
+                  className={`cursor-pointer border-l border-neutral-300 px-3 py-1 text-xs font-semibold ${
+                    runMode === "practice" ? "bg-black text-white" : "bg-white text-neutral-600 hover:text-black"
+                  }`}
+                >
+                  Practice Mode (Live Solutions)
+                </button>
+              </div>
+            </div>
+
             {/* Mode Switcher: Year-wise vs Made Easy vs Custom */}
             <div className="grid grid-cols-3 border border-neutral-300 bg-white">
               <button
@@ -960,7 +990,7 @@ export function TestSolver({
                 </button>
                 <div className="flex items-center gap-2 border border-black px-3 py-1 font-mono text-sm font-bold text-black">
                   <Clock className="h-4 w-4" />
-                  {formatTimer(remainingSec)}
+                  {runMode === "practice" ? "PRACTICE" : formatTimer(remainingSec)}
                 </div>
               </div>
             </div>
@@ -1065,6 +1095,21 @@ export function TestSolver({
                 >
                   Clear
                 </button>
+                {runMode === "practice" && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setRevealedPractice((prev) => ({ ...prev, [curQ.uid]: !prev[curQ.uid] }))
+                    }
+                    className={`cursor-pointer border px-3 py-1.5 text-xs font-semibold ${
+                      revealedPractice[curQ.uid]
+                        ? "border-black bg-black text-white"
+                        : "border-black bg-white text-black hover:bg-neutral-100"
+                    }`}
+                  >
+                    {revealedPractice[curQ.uid] ? "Hide Solution" : "Check & Show Solution"}
+                  </button>
+                )}
               </div>
               <div className="flex gap-2">
                 <button
@@ -1111,6 +1156,22 @@ export function TestSolver({
                 )}
               </div>
             </div>
+
+            {runMode === "practice" && revealedPractice[curQ.uid] && (
+              <div className="mt-4 border border-black bg-neutral-50 p-4 text-sm">
+                <div className="mb-1.5 flex items-center justify-between border-b border-neutral-200 pb-1 font-mono text-xs font-bold text-black">
+                  <span>SOLUTION (PRACTICE MODE)</span>
+                  {curQ.answer && <span>ANS: {curQ.answer}</span>}
+                </div>
+                {curQ.solution_latex ? (
+                  <LatexRenderer content={curQ.solution_latex} />
+                ) : (
+                  <p className="font-mono text-xs text-neutral-500">
+                    Solution not yet parsed for this question.
+                  </p>
+                )}
+              </div>
+            )}
           </div>
 
           <aside className="border border-neutral-200 bg-white p-4">
