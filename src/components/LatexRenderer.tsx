@@ -79,7 +79,14 @@ export function LatexRenderer({ content, className = "" }: LatexRendererProps) {
     <div className={`leading-relaxed whitespace-pre-wrap ${className}`}>
       {segments.map((seg, i) => {
         if (seg.type === "text") {
-          return <React.Fragment key={i}>{seg.value}</React.Fragment>;
+          const plain = seg.value
+            .replace(/\\_/g, "_")
+            .replace(/\\%/g, "%")
+            .replace(/\\&/g, "&")
+            .replace(/\\#/g, "#")
+            .replace(/\\\{/g, "{")
+            .replace(/\\\}/g, "}");
+          return <React.Fragment key={i}>{plain}</React.Fragment>;
         }
         if (seg.type === "image") {
           if (seg.inline) {
