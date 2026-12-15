@@ -18339,8 +18339,29 @@
     "marks": "2M",
     "page": 110,
     "diagrams": [],
-    "question_latex": "If a vector field $V $ is related to another vector field $ A $\nthrough $ V= \\nabla \\times  A $, which of the following is true?\nNote: $ C $ and $ S_C $ refer to any closed contour and any surface\nwhose boundary is $ C $.\n$\\oint  \\iint _CV\\cdot  dl=$ A.$_{SC}A\\cdot  ds $\n$\\oint  \\iint _CA\\cdot  dl=$ B.$_{SC}V\\cdot  ds $\n$\\oint  \\iint _C\\nabla \\times  V\\cdot  dl=$ C.$_{SC}\\nabla \\times  A\\cdot  ds $\n$\\oint  \\iint _C\\nabla \\times  A\\cdot  dl=$ D.$_{SC}V\\cdot  ds$",
-    "options": [],
+    "question_latex": "If a vector field $V $ is related to another vector field $ A $\nthrough $ V= \\nabla \\times  A $, which of the following is true?\nNote: $ C $ and $ S_C $ refer to any closed contour and any surface\nwhose boundary is $ C $.\n$\\oint  \\iint _CV\\cdot  dl=$",
+    "options": [
+      {
+        "label": "A",
+        "text": "$_{SC}A\\cdot  ds $\n$\\oint  \\iint _CA\\cdot  dl=$",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$_{SC}V\\cdot  ds $\n$\\oint  \\iint _C\\nabla \\times  V\\cdot  dl=$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$_{SC}\\nabla \\times  A\\cdot  ds $\n$\\oint  \\iint _C\\nabla \\times  A\\cdot  dl=$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$_{SC}V\\cdot  ds$",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Coordinate Geometry & Maxwell's Equation - Basics"
     ],
@@ -19429,7 +19450,7 @@
       },
       {
         "label": "D",
-        "text": "$ E= -$ 3ˆ$ y, H= +$ 4ˆ$ z $\nCommon Data Questions\nThe next 2 questions share the data below.\nStatement for Linked Answer Questions (Q2.13.1\nand Q2.13.2): A monochromatic plane wave of wavelength $\\lambda = $ 600 $ \\mu $ m is propagating in the direction as\n$ E_i $, $ E_r $ and $ E_t $ denote in-shown in the figure below.\ncident, reflected, and transmitted electric field vectors\nassociated with the wave.\n\nA monochromatic plane wave of wavelength $ \\lambda = $ 600 $\\mu $ m\nis propagating in the direction as shown in the figure below.\n$ E_i $, $ E_r $ and $ E_t $ denote the incident, reflected and transmitted\nelectric field vectors associated with the wave.\nThe angle of incidence $ \\theta _i $ and the expression for $ E_i $ are\n$_{-j}\\pi \\times $ 10 $^4(x+ z)$\n$\\sqrt{2}$ A. 60 $^\\circ $ and $ E^o $\n3 $($ ˆ$ a_x-$ˆ$ a_z)e $ V/m\n$\\sqrt{2}$\n$_{-j}\\pi \\times $ 10 $^4z $\nB. 45 $^{^\\circ }$ and $ E^o $ 3 $($ ˆ$ a_x+ $ˆ$ a_z)e $\nV/m $\\sqrt{2}$\n$_{-j}\\pi \\times $ 10 $^4(x+ z)$\n$\\sqrt{2}$ C. 45 $^\\circ $ and $ E^o $\n3 $($ ˆ$ a_x-$ˆ$ a_z)e $ V/m\n$\\sqrt{2}$\n\n$_{-j}\\pi \\times $ 10 $^4z $\nD. 60 $^{^\\circ }$ and $ E^o $ 3 $($ ˆ$ a_x-$ˆ$ a_z)e $\nV/m $\\sqrt{2}$",
+        "text": "$ E= -$ 3ˆ$ y, H= +$ 4ˆ$ z $",
         "diagram": null
       }
     ],
@@ -19495,8 +19516,29 @@
     "marks": "2M",
     "page": 117,
     "diagrams": [],
-    "question_latex": "The expression for $E_r $ is\n$_{-j}\\pi \\times $ 10 $^4(x-z)$\n$\\sqrt{2}$ A. $-$ 0.23 $ E^o $\n3 $($ ˆ$ a_x+ $ˆ$ a_z)e $ V/m\n$\\sqrt{2}$\n$\\frac{_j\\pi \\times  10 ^4z}{( ˆ a_x+ ˆ a_z)e 3 V/m}$ B. $-Eo $\n$\\sqrt{2}$\n$_{-j}\\pi \\times $ 10 $^4(x-z)$\nC. 0.44 $ E^o $ 3 $($ ˆ$ a_x+ $ˆ$ a_z)e $\nV/m $\\sqrt{2}$\n$_{-j}\\pi \\times $ 10 $^4(x+ z)$\nD. $ E^o $ 3 $($ ˆ$ a_x+ $ˆ$ a_z)e $\nV/m $\\sqrt{2}$",
-    "options": [],
+    "question_latex": "The expression for $E_r $ is\n$_{-j}\\pi \\times $ 10 $^4(x-z)$\n$\\sqrt{2}$",
+    "options": [
+      {
+        "label": "A",
+        "text": "$-$ 0.23 $ E^o $\n3 $($ ˆ$ a_x+ $ˆ$ a_z)e $ V/m\n$\\sqrt{2}$\n$\\frac{_j\\pi \\times  10 ^4z}{( ˆ a_x+ ˆ a_z)e 3 V/m}$",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$-Eo $\n$\\sqrt{2}$\n$_{-j}\\pi \\times $ 10 $^4(x-z)$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "0.44 $ E^o $ 3 $($ ˆ$ a_x+ $ˆ$ a_z)e $\nV/m $\\sqrt{2}$\n$_{-j}\\pi \\times $ 10 $^4(x+ z)$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$ E^o $ 3 $($ ˆ$ a_x+ $ˆ$ a_z)e $\nV/m $\\sqrt{2}$",
+        "diagram": null
+      }
+    ],
     "topics": [
       "EM Waves"
     ],
@@ -22536,12 +22578,22 @@
     "options": [
       {
         "label": "A",
-        "text": "B.\n$\\frac{2 1}{- 1 2}$\n$-$ 3 $\\frac{2 2 ]|||||]}{- 1 3}\\frac{1}{- 3 4}$\n$]|||||] [|||||[ ]|||||][|||||[$\nD.C.\n$\\frac{3 2}{3} \\frac{4 1}{4}$\n3 4",
+        "text": "B.\n$\\frac{2 1}{- 1 2}$\n$-$ 3 $\\frac{2 2 ]|||||]}{- 1 3}\\frac{1}{- 3 4}$\n$]|||||] [|||||[ ]|||||][|||||[$",
         "diagram": null
       },
       {
         "label": "B",
-        "text": "$-$ 5A.$ -j $ 7 C. $ j $ 5 D. 5\n5 7 7 7\nCommon Data Questions\nThe next 2 questions share the data below.\nCommon Data for Questions(Q3.06.1 and Q3.06.2) :\nA 30 Volts a battery with zero source resistance is connected to a co-axial line of characteristic impedance of\n50 $ \\Omega $ at $ t=$ 0 seconds and terminated in an unknown resistive load. The line length is such that it takes 400 $ \\mu $ s\nfor an electromagnetic wave to travel from source end\nto load end and vice-versa. At $ t= $ 400 $\\mu $ s, the voltage\nat the load end is found to be 40 Volts.",
+        "text": "$-$ 5A.$ -j $ 7",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$ j $ 5",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "C.\n$\\frac{3 2}{3} \\frac{4 1}{4}$\n3 4",
         "diagram": null
       }
     ],
@@ -22714,7 +22766,7 @@
       },
       {
         "label": "D",
-        "text": "constant reflection coefficient circles\nCommon Data Questions\nThe next 2 questions share the data below.\nCommon Data for Questions (Q3.05.2 and Q3.05.3):\nVoltage standing wave pattern in a lossless transmission\nline with characteristic impedance 50 $ \\Omega $ and a resistive\nload is shown in the figure.",
+        "text": "constant reflection coefficient circles",
         "diagram": null
       }
     ],
@@ -28209,8 +28261,29 @@
     "marks": "2M",
     "page": 23,
     "diagrams": [],
-    "question_latex": "For $ t>$ 0, the output voltage $ V_c(t) $ is\n$\\sqrt{3  t}$\n$\\frac{- 1 .t}{e 2 -e} -$\n$© $ 2 $\n$\\sqrt{} $ A.$\\frac{2}{3}$\n$ \\neg $\n$\\frac{- 1 .t}{te 2}$\n$\\sqrt{} $ B.$\\frac{2}{3}$\n$\\sqrt{} !$\n$\\frac{- 1 .t}{e 2 cos} $ 3\n$\\sqrt{} $ C.$\\frac{2}{3} $ 2 $ t $\n$\\sqrt{} !$\n$\\frac{- 1 .t}{e 2 sin} $ 3\n$\\sqrt{} $ D.$\\frac{2}{3} $ 2 $ t",
-    "options": [],
+    "question_latex": "For $ t>$ 0, the output voltage $ V_c(t) $ is\n$\\sqrt{3  t}$\n$\\frac{- 1 .t}{e 2 -e} -$\n$© $ 2 $\n$\\sqrt{}",
+    "options": [
+      {
+        "label": "A",
+        "text": "$\\frac{2}{3}$\n$ \\neg $\n$\\frac{- 1 .t}{te 2}$\n$\\sqrt{} $",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$\\frac{2}{3}$\n$\\sqrt{} !$\n$\\frac{- 1 .t}{e 2 cos} $ 3\n$\\sqrt{} $",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$\\frac{2}{3} $ 2 $ t $\n$\\sqrt{} !$\n$\\frac{- 1 .t}{e 2 sin} $ 3\n$\\sqrt{} $",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$\\frac{2}{3} $ 2  t",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Transient Analysis"
     ],
@@ -28250,8 +28323,29 @@
     "diagrams": [
       "/diagrams/network-theory/auto_network-theory_transient-analysis_Q2.08.3_q_1.png"
     ],
-    "question_latex": "The circuit shown in the figure is used to charge the capacitor $C $ alternately from two current sources as indicated.\nThe switches $ S $ 1 and $ S $ 2 are mechanically coupled and connected as follows :\nFor 2 $ nT\\le t< ($ 2 $ n+$ 1 $)T $, $(n= $ 0 $,$ 1 $,$ 2 $, . . . ) S_1 $ to $ P_1 $ and\n$ S $ 2 to $ P $ 2\nFor $($ 2 $ n+$ 1 $)T\\le t< ($ 2 $ n+$ 2 $)T $, $(n=$ 0 $,$ 1 $,$ 2 $, . . . ) S_1 $ to $ Q_1 $\nand $ S $ 2 to $ Q $ 2.\nAssume that the capacitor has zero initial charge. Given\nthat $ u(t) $ is a unit step function, the voltage $ V_C(t) $ across\nthe capacitor is given by\n$\\infty $\n$\\sum (-$ 1 $)^ntu(t-nT)$ A.\n$ n=$ 0\n$\\infty $\n$\\sum (-$ 1 $)^nu(t-nT)$ B. $ u(t) +$ 2\n$ n=$ 1\n$\\infty $\n$\\sum (-$ 1 $)^n(t-nT)u(t-nT)$ C. $ tu(t) +$ 2\n$ n=$ 1\n$\\infty $\n$\\sum  $ 0.5 $ -e^{-(t-2nT)} +$ 0.5 $ e^{-(t-2nT-T)}$ D.\n$ n=$ 0",
-    "options": [],
+    "question_latex": "The circuit shown in the figure is used to charge the capacitor $C $ alternately from two current sources as indicated.\nThe switches $ S $ 1 and $ S $ 2 are mechanically coupled and connected as follows :\nFor 2 $ nT\\le t< ($ 2 $ n+$ 1 $)T $, $(n= $ 0 $,$ 1 $,$ 2 $, . . . ) S_1 $ to $ P_1 $ and\n$ S $ 2 to $ P $ 2\nFor $($ 2 $ n+$ 1 $)T\\le t< ($ 2 $ n+$ 2 $)T $, $(n=$ 0 $,$ 1 $,$ 2 $, . . . ) S_1 $ to $ Q_1 $\nand $ S $ 2 to $ Q $ 2.\nAssume that the capacitor has zero initial charge. Given\nthat $ u(t) $ is a unit step function, the voltage $ V_C(t) $ across\nthe capacitor is given by\n$\\infty $\n$\\sum (-$ 1 $)^ntu(t-nT)$",
+    "options": [
+      {
+        "label": "A",
+        "text": "$ n=$ 0\n$\\infty $\n$\\sum (-$ 1 $)^nu(t-nT)$",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$ u(t) +$ 2\n$ n=$ 1\n$\\infty $\n$\\sum (-$ 1 $)^n(t-nT)u(t-nT)$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$ tu(t) +$ 2\n$ n=$ 1\n$\\infty $\n$\\sum  $ 0.5 $ -e^{-(t-2nT)} +$ 0.5 $ e^{-(t-2nT-T)}$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$ n=$ 0",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Transient Analysis"
     ],
@@ -28551,8 +28645,29 @@
     "marks": "2M",
     "page": 26,
     "diagrams": [],
-    "question_latex": "$I_1(s)$ and $ I_2(s)$ are the Laplace transforms of $ i_1(t)$ and $ i_2(t)$\nrespectively. The equations for the loop currents $ I_1(s)$ and\n$ I_2(s) $ for the circuit shown in the figure, after the switch is\nbrought from position 1 to position 2 at $ t=$ 0, are\n$ R+ Ls+ $ 1 $-Ls $\n$ V/sI_1(s)Cs $\n$=$ A.\n$ I_2(s) $ 0 $[|||||[]|||||]R+ $ 1 $-Ls $\n$ Cs $\n\n$ R+ Ls+ $ 1 $-Ls $\n$-V/sI_1(s)Cs $\n$=$ B.\n$ I_2(s) $ 0 $[|||||[]|||||]R+ $ 1 $-Ls $\n$ Cs $\n$ R+ Ls+ $ 1 $-Ls $\n$-V/sI_1(s)Cs $\n$=$ C.\n$ I_2(s) $ 0 $[|||||[]|||||]R+ Ls+ $ 1 $-Ls $\n$ Cs $\n$ R+ Ls+ $ 1 $-Ls $\n$ V/sI_1(s)Cs $\n$=$ D.\n$ I_2(s) $ 0 $[|||||[]|||||]R+ Ls+ $ 1 $-Ls $\n$ Cs$",
-    "options": [],
+    "question_latex": "$I_1(s)$ and $ I_2(s)$ are the Laplace transforms of $ i_1(t)$ and $ i_2(t)$\nrespectively. The equations for the loop currents $ I_1(s)$ and\n$ I_2(s) $ for the circuit shown in the figure, after the switch is\nbrought from position 1 to position 2 at $ t=$ 0, are\n$ R+ Ls+ $ 1 $-Ls $\n$ V/sI_1(s)Cs $\n$=$",
+    "options": [
+      {
+        "label": "A",
+        "text": "$ I_2(s) $ 0 $[|||||[]|||||]R+ $ 1 $-Ls $\n$ Cs $\n\n$ R+ Ls+ $ 1 $-Ls $\n$-V/sI_1(s)Cs $\n$=$",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$ I_2(s) $ 0 $[|||||[]|||||]R+ $ 1 $-Ls $\n$ Cs $\n$ R+ Ls+ $ 1 $-Ls $\n$-V/sI_1(s)Cs $\n$=$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$ I_2(s) $ 0 $[|||||[]|||||]R+ Ls+ $ 1 $-Ls $\n$ Cs $\n$ R+ Ls+ $ 1 $-Ls $\n$ V/sI_1(s)Cs $\n$=$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$ I_2(s) $ 0 $[|||||[]|||||]R+ Ls+ $ 1 $-Ls $\n$ Cs$",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Transient Analysis",
       "Laplace Transform"
@@ -32174,8 +32289,29 @@
     "diagrams": [
       "/diagrams/network-theory/auto_network-theory_ac-circuit-analysis_Q5.00.2_q_1.png"
     ],
-    "question_latex": "In Figure, the steady state output voltage corresponding to\nthe input voltage 3+ 4 sin 100t V is\n$\\sqrt{} $ A. 3 $ +\\frac{4}{\\sqrt{}}_2 $ sin $ ($ 100 $ t-^{\\pi}_4 ) $ V\n2 sin $ ($ 100 $ t-^{\\pi}$ B. 3 $ +$ 4 $_4 ) $ V\n$^{34}\\sqrt{} $ C.$_2 $ sin $ ($ 100 $ t+ ^{\\pi}$\n$_2 + _4 ) $ V\n\nD. 3 $ +$ 4 sin $ ($ 100 $ t-^{\\pi}_4 ) $ V",
-    "options": [],
+    "question_latex": "In Figure, the steady state output voltage corresponding to\nthe input voltage 3+ 4 sin 100t V is\n$\\sqrt{} $",
+    "options": [
+      {
+        "label": "A",
+        "text": "3 $ +\\frac{4}{\\sqrt{}}_2 $ sin $ ($ 100 $ t-^{\\pi}_4 ) $ V\n2 sin $ ($ 100 $ t-^{\\pi}$",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "3 $ +$ 4 $_4 ) $ V\n$^{34}\\sqrt{} $",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$_2 $ sin $ ($ 100 $ t+ ^{\\pi}$\n$_2 + _4 ) $ V",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "3 $ +$ 4 sin $ ($ 100 $ t-^{\\pi}_4 ) $ V",
+        "diagram": null
+      }
+    ],
     "topics": [
       "AC Circuit Analysis"
     ],
@@ -36047,7 +36183,7 @@
       },
       {
         "label": "D",
-        "text": "$ R>$ 4000 $ \\Omega $\nCommon Data Questions\nThe next 2 questions share the data below.\nCommon Data for Questions Q1.02.3 and Q1.02.4 :\nA triangular voltage waveform $ V_i(t) $ is applied at the\ninput to the circuit of figure. Assume the diodes to be\nideal.",
+        "text": "$ R>$ 4000 $ \\Omega $",
         "diagram": null
       }
     ],
@@ -36586,8 +36722,29 @@
     "diagrams": [
       "/diagrams/analog-electronics/auto_analog-electronics_mosfets_Q2.24.1_q_1.png"
     ],
-    "question_latex": "In the circuit below, assume that the long channel NMOS\ntransistor is biased in saturation. The small signal transconductance of the transistor is $g_m $. Neglect body effect, channel length modulation and intrinsic device capacitances. The small signal input impedance $ Z_{in}( j\\omega ) $ is\n_________.\n$-g_m $\n$+$ A.$\\frac{1}{j\\omega C_1} \\frac{1}{j\\omega C_L}$\n$ C_{1CL\\omega} $ 2 $+$\n$ g_m $\n$+$ B.$\\frac{1}{j\\omega C_1} \\frac{1}{j\\omega C_L}$\n$ C_{1CL\\omega} $ 2 $+$\n$+$ C.$\\frac{1}{j\\omega C_1} \\frac{1}{j\\omega C_L}$\n$-g_m $\nD. $\\frac{1}{j\\omega C  1  + j\\omega CL}C_{1CL\\omega} $ 2 $+$",
-    "options": [],
+    "question_latex": "In the circuit below, assume that the long channel NMOS\ntransistor is biased in saturation. The small signal transconductance of the transistor is $g_m $. Neglect body effect, channel length modulation and intrinsic device capacitances. The small signal input impedance $ Z_{in}( j\\omega ) $ is\n_________.\n$-g_m $\n$+$",
+    "options": [
+      {
+        "label": "A",
+        "text": "$\\frac{1}{j\\omega C_1} \\frac{1}{j\\omega C_L}$\n$ C_{1CL\\omega} $ 2 $+$\n$ g_m $\n$+$",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$\\frac{1}{j\\omega C_1} \\frac{1}{j\\omega C_L}$\n$ C_{1CL\\omega} $ 2 $+$\n$+$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$\\frac{1}{j\\omega C_1} \\frac{1}{j\\omega C_L}$\n$-g_m $",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$\\frac{1}{j\\omega C  1  + j\\omega CL}C_{1CL\\omega} $ 2 $+$",
+        "diagram": null
+      }
+    ],
     "topics": [
       "MOSFETs"
     ],
@@ -41536,13 +41693,18 @@
         "diagram": null
       },
       {
+        "label": "B",
+        "text": "2 V",
+        "diagram": null
+      },
+      {
         "label": "C",
         "text": "$+$ 1 V",
         "diagram": null
       },
       {
-        "label": "B",
-        "text": "2 V D. $+$ 15 V",
+        "label": "D",
+        "text": "$+$ 15 V",
         "diagram": null
       }
     ],
@@ -44552,7 +44714,7 @@
       },
       {
         "label": "D",
-        "text": "$I_C $ is less than or equal to $\\beta _{dc}I_B$\nCommon Data Questions\nThe next 3 questions share the data below.\nCommon Data for Questions 4.02.3, 4.02.4 and\n4.02.5:\nConsider the circuit in below figure. The op-amp used\nis ideal.",
+        "text": "$I_C $ is less than or equal to $\\beta _{dc}I_B$",
         "diagram": null
       }
     ],
@@ -45981,8 +46143,29 @@
     "marks": "1M",
     "page": 238,
     "diagrams": [],
-    "question_latex": "The Bandwidth of an $n $-stage tuned Amplifier, with each\nstage having a bandwidth of $ B $, is given by\n$\\sqrt{2 ^{1/n}- 1}$ A. $ B $ B. $ B $\nC.$ B \\sqrt{} $ D.$\\frac{B}{2 ^{1/n}- 1}\\sqrt{} n $\n$ n$",
-    "options": [],
+    "question_latex": "The Bandwidth of an $n $-stage tuned Amplifier, with each\nstage having a bandwidth of $ B $, is given by\n$\\sqrt{2 ^{1/n}- 1}$",
+    "options": [
+      {
+        "label": "A",
+        "text": "$ B $",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$ B $",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$ B \\sqrt{} $",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$\\frac{B}{2 ^{1/n}- 1}\\sqrt{} n $\n$ n$",
+        "diagram": null
+      }
+    ],
     "topics": [
       "BJTs"
     ],
@@ -46718,7 +46901,17 @@
       },
       {
         "label": "B",
-        "text": "$\\delta (t) =$\n0 otherwise\n\n$( t=$ 01\n$\\int ^{\\infty}$ C. $\\delta (t) =_{-\\infty}\\delta (t)dt=$ 1\notherwise and0\n$( t=$ 0 $\\infty $\n$\\int ^{\\infty}$ D. $\\delta (t) =_{-\\infty}\\delta (t)dt=$ 1\notherwise and0",
+        "text": "$\\delta (t) =$\n0 otherwise\n\n$( t=$ 01\n$\\int ^{\\infty}$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$\\delta (t) =_{-\\infty}\\delta (t)dt=$ 1\notherwise and0\n$( t=$ 0 $\\infty $\n$\\int ^{\\infty}$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$\\delta (t) =_{-\\infty}\\delta (t)dt=$ 1\notherwise and0",
         "diagram": null
       }
     ],
@@ -48919,8 +49112,29 @@
     "marks": "2M",
     "page": 24,
     "diagrams": [],
-    "question_latex": "The Fourier series representation of an impulses train denoted by\n$\\infty $\n$\\sum s(t) = \\delta (t-nT_0)$\n$ n=-\\infty $\nis given by\n$_{n=-\\infty}$ exp $(-^{j2\\pi nt}Í^{\\infty})$ A.$\\frac{1}{T  0}$\n$ T $ 0\n$_{n=-\\infty}$ exp $(-^{j\\pi nt}Í^{\\infty}$ B.$\\frac{1}{T  0}_{T0} )$\n$_{n=-\\infty}$ exp $( ^{j\\pi nt}Í^{\\infty}$ C.$\\frac{1}{T  0}_{T0} )$\n$_{n=-\\infty}$ exp $( ^{j2\\pi nt}Í^{\\infty})$ D.$\\frac{1}{T  0}$\n$ T$ 0",
-    "options": [],
+    "question_latex": "The Fourier series representation of an impulses train denoted by\n$\\infty $\n$\\sum s(t) = \\delta (t-nT_0)$\n$ n=-\\infty $\nis given by\n$_{n=-\\infty}$ exp $(-^{j2\\pi nt}Í^{\\infty})$",
+    "options": [
+      {
+        "label": "A",
+        "text": "$\\frac{1}{T  0}$\n$ T $ 0\n$_{n=-\\infty}$ exp $(-^{j\\pi nt}Í^{\\infty}$",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$\\frac{1}{T  0}_{T0} )$\n$_{n=-\\infty}$ exp $( ^{j\\pi nt}Í^{\\infty}$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$\\frac{1}{T  0}_{T0} )$\n$_{n=-\\infty}$ exp $( ^{j2\\pi nt}Í^{\\infty})$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$\\frac{1}{T  0}$\n$ T$ 0",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Continuous Time Fourier Series",
       "Fourier Transform"
@@ -49208,8 +49422,29 @@
     "marks": "1M",
     "page": 26,
     "diagrams": [],
-    "question_latex": "Consider a continuous-time, real-valued signal $f(t)$ whose\n$\\int ^{\\infty}$ Fourier transform $ F(\\omega ) =_{-\\infty}f(t)$ exp $(-j\\omega t)dt $ exists.\nWhich one of the following statements is always TRUE?\n$\\int ^{\\infty}$ A. $|F(\\omega )| \\le _{-\\infty}| f(t)|dt $\n$\\int ^{\\infty}$ B. $|F(\\omega )| >_{-\\infty}| f(t)|dt $\n$\\int ^{\\infty}$ C. $|F(\\omega )| \\le _{-\\infty}f(t)dt $\n$\\int ^{\\infty}$ D. $|F(\\omega )| \\ge _{-\\infty}f(t)dt$",
-    "options": [],
+    "question_latex": "Consider a continuous-time, real-valued signal $f(t)$ whose\n$\\int ^{\\infty}$ Fourier transform $ F(\\omega ) =_{-\\infty}f(t)$ exp $(-j\\omega t)dt $ exists.\nWhich one of the following statements is always TRUE?\n$\\int ^{\\infty}$",
+    "options": [
+      {
+        "label": "A",
+        "text": "$|F(\\omega )| \\le _{-\\infty}| f(t)|dt $\n$\\int ^{\\infty}$",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$|F(\\omega )| >_{-\\infty}| f(t)|dt $\n$\\int ^{\\infty}$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$|F(\\omega )| \\le _{-\\infty}f(t)dt $\n$\\int ^{\\infty}$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$|F(\\omega )| \\ge _{-\\infty}f(t)dt$",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Continuous Time Fourier Transform",
       "Fourier Transform"
@@ -49811,8 +50046,29 @@
     "marks": "2M",
     "page": 28,
     "diagrams": [],
-    "question_latex": "A network consisting of a finite number of linear resistor\n(R), inductor (L), and capacitor (C) elements, connected\nall in series or all in parallel, is excited with a source of the\nform\n3\n$\\sum a_k $ cos $(k\\omega _0t), wherea_k\\neq $ 0 $, \\omega _0 \\neq $ 0 $.$\n$ k=$ 1\n\nThe source has nonzero impedance. Which one of the\nfollowing is a possible form of the output measured across\na resistor in the network?\n$_{k=1} b_k $ cos $(k\\omega _0t+ \\varphi _k)$, where $ b_k\\neq a_k, \\forall k $ A. $Í^3 $\n$_{k=1} b_k $ cos $(k\\omega _0t+ \\varphi _k)$, where $ b_k\\neq $ 0 $, \\forall k $ B. $Í^4 $\n$_{k=1} a_k $ cos $(k\\omega _0t+ \\varphi _k)$ C. $Í^3 $\n$_{k=1} a_k $ cos $(k\\omega _0t+ \\varphi _k)$ D. $Í^2$",
-    "options": [],
+    "question_latex": "A network consisting of a finite number of linear resistor\n(R), inductor (L), and capacitor (C) elements, connected\nall in series or all in parallel, is excited with a source of the\nform\n3\n$\\sum a_k $ cos $(k\\omega _0t), wherea_k\\neq $ 0 $, \\omega _0 \\neq $ 0 $.$\n$ k=$ 1\n\nThe source has nonzero impedance. Which one of the\nfollowing is a possible form of the output measured across\na resistor in the network?\n$_{k=1} b_k $ cos $(k\\omega _0t+ \\varphi _k)$, where $ b_k\\neq a_k, \\forall k $",
+    "options": [
+      {
+        "label": "A",
+        "text": "$Í^3 $\n$_{k=1} b_k $ cos $(k\\omega _0t+ \\varphi _k)$, where $ b_k\\neq $ 0 $, \\forall k $",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$Í^4 $\n$_{k=1} a_k $ cos $(k\\omega _0t+ \\varphi _k)$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$Í^3 $\n$_{k=1} a_k $ cos $(k\\omega _0t+ \\varphi _k)$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$Í^2$",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Continuous Time Fourier Transform"
     ],
@@ -49897,8 +50153,29 @@
     "marks": "1M",
     "page": 29,
     "diagrams": [],
-    "question_latex": "$$ is ideally sampled at a sampling \nThe signal cos $$ 10 $\\pi t+_{4}^{\\pi} $\nfrequency of 15 Hz. The sampled signal is passed through a\n$$. Thefilter with impulse response \\frac{ sin }( \\pi t) {\\pi t} cos $$ 40 $\\pi t-^{\\pi}$\n2\nfilter output is\n$_2 $ cos $ $ 40 $\\pi t-^{\\pi}_4 $\n15 $$ A.\n$$ B.$\\frac{15 }{2}\\frac{sin }{}$( \\pi t) }{\\pi t}$ cos $$ 10 \\pi t+_{}^{\\pi}\n4\n_2  cos   10 \\pi t-^{\\pi}_4 \n15 $$ C.\n$$ D.\\frac{15 }{2}\\frac{sin }( \\pi t) {\\pi t} cos $$ 40 $\\pi t-^{\\pi}\n4",
-    "options": [],
+    "question_latex": "$$ is ideally sampled at a sampling \nThe signal cos $$ 10 $\\pi t+_{4}^{\\pi} $\nfrequency of 15 Hz. The sampled signal is passed through a\n$$. Thefilter with impulse response \\frac{ sin }( \\pi t) {\\pi t} cos $$ 40 $\\pi t-^{\\pi}$\n2\nfilter output is\n$_2 $ cos $ $ 40 $\\pi t-^{\\pi}_4 $\n15 ",
+    "options": [
+      {
+        "label": "A",
+        "text": "",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$\\frac{15 }{2}\\frac{sin }{}$( \\pi t) }{\\pi t}$ cos $$ 10 \\pi t+_{}^{\\pi}\n4\n_2  cos   10 \\pi t-^{\\pi}_4 \n15 $",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "\\frac{15 }{2}\\frac{sin }( \\pi t) {\\pi t} cos  40 \\pi t-^{\\pi}\n4",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Continuous Time Fourier Transform"
     ],
@@ -50308,8 +50585,29 @@
     "marks": "1M",
     "page": 30,
     "diagrams": [],
-    "question_latex": "Let $ x(t) \\leftrightarrow X( j\\omega )$ be Fourier Transform pair. The Fourier\nTransform of the signal $ x($ 5 $ t-$ 3 $) $ in terms of $ X( j\\omega ) $ is\ngiven as\n5 $ X $ 5 $ X $ A. $^1 $ B. $^{1-j3\\omega j3\\omega}_{5e5e}\\frac{ j\\omega  }{ j\\omega  5 } \\frac{ j\\omega  }{ j\\omega  5 }$\nC. $^1 $ D. $^{1-j3\\omega j3\\omega}_{5eX5e}X$\n5 5",
-    "options": [],
+    "question_latex": "Let $ x(t) \\leftrightarrow X( j\\omega )$ be Fourier Transform pair. The Fourier\nTransform of the signal $ x($ 5 $ t-$ 3 $) $ in terms of $ X( j\\omega ) $ is\ngiven as\n5 $ X $ 5 $ X $",
+    "options": [
+      {
+        "label": "A",
+        "text": "$^1 $",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$^{1-j3\\omega j3\\omega}_{5e5e}\\frac{ j\\omega  }{ j\\omega  5 } \\frac{ j\\omega  }{ j\\omega  5 }$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$^1 $",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$^{1-j3\\omega j3\\omega}_{5eX5e}X$\n5 5",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Continuous Time Fourier Transform",
       "Fourier Transform"
@@ -50384,8 +50682,29 @@
     "marks": "2M",
     "page": 30,
     "diagrams": [],
-    "question_latex": "For a signal $ x(t) $ the Fourier transform is $ X( f)$. Then the\ninverse Fourier transform of $ X($ 3 $ f+$ 2 $) $ is given by\n3 $^t $ 2 $^t $ A. $^1 $ B. $^1_3)e^{-j4\\pi}_2)e^{-j4\\pi}_2x( t_3x( t $\nC. 3 $ x($ 3 $ t)e^{-4j\\pi t}$ D.$ x($ 3 $ t+$ 2 $)$",
-    "options": [],
+    "question_latex": "For a signal $ x(t) $ the Fourier transform is $ X( f)$. Then the\ninverse Fourier transform of $ X($ 3 $ f+$ 2 $) $ is given by\n3 $^t $ 2 $^t $",
+    "options": [
+      {
+        "label": "A",
+        "text": "$^1 $",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$^1_3)e^{-j4\\pi}_2)e^{-j4\\pi}_2x( t_3x( t $",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "3 $ x($ 3 $ t)e^{-4j\\pi t}$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$ x($ 3 $ t+$ 2 $)$",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Continuous Time Fourier Transform",
       "Fourier Transform"
@@ -51863,7 +52182,12 @@
       },
       {
         "label": "B",
-        "text": "5\n$^1_5 ($ 1 $ -e^{-5t})u(t)$ C.\n$ $ 5 $ t^1 $ 1 $ -e-^1u(t)$",
+        "text": "5\n$^1_5 ($ 1 $ -e^{-5t})u(t)$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$ $ 5 $ t^1 $ 1 $ -e-^1u(t)$",
         "diagram": null
       },
       {
@@ -51888,8 +52212,29 @@
     "marks": "2M",
     "page": 38,
     "diagrams": [],
-    "question_latex": "Consider the function $f(t)$ having Laplace transform $ F(s) =$\n$ Re[s] >$ 0 The final value of $ f(t) $ would be $\\frac{\\omega  0}{s^2+\\omega ^2 A. 0 0}$\nB. 1\nC. $-$ 1 $ \\le f(\\infty ) \\le $ 1\nD. $\\infty $",
-    "options": [],
+    "question_latex": "Consider the function $f(t)$ having Laplace transform $ F(s) =$\n$ Re[s] >$ 0 The final value of $ f(t) $ would be \\frac{\\omega  0}{s^2+\\omega ^2",
+    "options": [
+      {
+        "label": "A",
+        "text": "$0 0$",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "1",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$-$ 1 $ \\le f(\\infty ) \\le $ 1",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$\\infty $",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Laplace Transform"
     ],
@@ -54509,8 +54854,29 @@
     "marks": "2M",
     "page": 52,
     "diagrams": [],
-    "question_latex": "${x(n)}$ is a real-valued periodic sequence with a\nperiod N.$ x(n) $ and $ X(k) $ form N-point. Discrete Fourier\nTransform (DFT) pairs. The DFT $ Y(k) $ of the sequence\n$Í^{N-1}y(n) = ^1_{r=0} x(r)x(n+ r) $ is\n$ N $\n$Í^{N-1}$ A.$ |X(k)|^2 $ B. $^1_{r=0} X(r)X^{*}(k+ r)$\n$ N $\n$Í^{N-1}$ C. $^1 $ D. 0 $_{r=0} X(r)X(k+ r)$\n$ N$",
-    "options": [],
+    "question_latex": "${x(n)}$ is a real-valued periodic sequence with a\nperiod N.$ x(n) $ and $ X(k) $ form N-point. Discrete Fourier\nTransform (DFT) pairs. The DFT $ Y(k) $ of the sequence\n$Í^{N-1}y(n) = ^1_{r=0} x(r)x(n+ r) $ is\n$ N $\n$Í^{N-1}$",
+    "options": [
+      {
+        "label": "A",
+        "text": "$ |X(k)|^2 $",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$^1_{r=0} X(r)X^{*}(k+ r)$\n$ N $\n$Í^{N-1}$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$^1 $",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "0 $_{r=0} X(r)X(k+ r)$\n$ N$",
+        "diagram": null
+      }
+    ],
     "topics": [
       "DTFT, DTFS, DFT & Miscellaneous",
       "Fourier Transform"
@@ -55115,12 +55481,17 @@
       },
       {
         "label": "B",
-        "text": "$ G = \\frac{G_{1G2}}{1 +G  1  G  2 +G  1  H  1}$\n$\\frac{G_{1G2}}{1 +G_{1G2H1}} $ D. $ G = \\frac{G_{1G2}}{1 +G  1  G  2 +G  1  G  2  H  1}$",
+        "text": "$ G = \\frac{G_{1G2}}{1 +G  1  G  2 +G  1  H  1}$\n$\\frac{G_{1G2}}{1 +G_{1G2H1}} $",
         "diagram": null
       },
       {
         "label": "C",
         "text": "$G =$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$ G = \\frac{G_{1G2}}{1 +G  1  G  2 +G  1  G  2  H  1}$",
         "diagram": null
       }
     ],
@@ -55236,7 +55607,12 @@
       },
       {
         "label": "B",
-        "text": "C. D.$\\frac{1}{s+ 1}\\frac{s+ 2}{s(s+ 1 )} \\frac{s+ 1}{s(s+ 2 )}$\n$ s^2$",
+        "text": "C.",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$\\frac{1}{s+ 1}\\frac{s+ 2}{s(s+ 1 )} \\frac{s+ 1}{s(s+ 2 )}$\n$ s^2$",
         "diagram": null
       }
     ],
@@ -56592,7 +56968,7 @@
       },
       {
         "label": "D",
-        "text": "Undamped\nCommon Data Questions\nThe next 3 questions share the data below.\nCommon data for Q3.00.1, Q3.00.2 and Q3.00.3\nThe block diagram of a feedback system is shown in\nthe figure.",
+        "text": "Undamped",
         "diagram": null
       }
     ],
@@ -58130,7 +58506,7 @@
       },
       {
         "label": "D",
-        "text": "2 $s^2 +$ 6 $ s+$ 5 $ -(s+$ 1 $)^2(s+$ 2 $) =$ 0\nCommon Data Questions\nThe next 2 questions share the data below.\nCommon data for Q4.98.2 and Q4.98.3\nThe characteristic equation of a feedback control system is $ s^4 +$ 20 $ s^3 +$ 15 $ s^2 +$ 2 $ s+ K=$ 0 $.$",
+        "text": "2 $s^2 +$ 6 $ s+$ 5 $ -(s+$ 1 $)^2(s+$ 2 $) =$ 0",
         "diagram": null
       }
     ],
@@ -58926,7 +59302,7 @@
       },
       {
         "label": "D",
-        "text": "if 0 $ \\le K<$ 1 or $ K>$ 5\nCommon Data Questions\nThe next 2 questions share the data below.\nCommon data for questions Q5.01.2 and Q5.01.3\nFor the feedback control system shown in the figure be-\n1\nlow, the process transfer function is $ G_p(s) =$\n$ s(s+$ 1 $) $,",
+        "text": "if 0 $ \\le K<$ 1 or $ K>$ 5",
         "diagram": null
       }
     ],
@@ -61179,8 +61555,29 @@
     "marks": "2M",
     "page": 173,
     "diagrams": [],
-    "question_latex": "The state equation of a second order system is\n$¤$ x $(t) = A $ x $(t), $ x $($ 0 $) $ is the initial condition.\nSuppose $ \\lambda $ 1 and $ \\lambda $ 2 are two distinct eigenvalues of $ A $ and v1\nand v $_2 $ are the corresponding eigenvectors. For constants\n$\\alpha $ 1 and $ \\alpha $ 2, the solution, x $(t)$, of the state equation is\n$_{i=1} \\alpha _ie^{\\lambda}i^t $ v $_{ii=1} \\alpha _ie^{2\\lambda}i^t $ v $_i $ A. $Í^2 $ B. $Í^2 $\n$_{i=1} \\alpha _ie^{3\\lambda}i^t $ v $_{ii=1} \\alpha _ie^{4\\lambda}i^t $ v $_i $ C. $Í^2 $ D. $Í^2$",
-    "options": [],
+    "question_latex": "The state equation of a second order system is\n$¤$ x $(t) = A $ x $(t), $ x $($ 0 $) $ is the initial condition.\nSuppose $ \\lambda $ 1 and $ \\lambda $ 2 are two distinct eigenvalues of $ A $ and v1\nand v $_2 $ are the corresponding eigenvectors. For constants\n$\\alpha $ 1 and $ \\alpha $ 2, the solution, x $(t)$, of the state equation is\n$_{i=1} \\alpha _ie^{\\lambda}i^t $ v $_{ii=1} \\alpha _ie^{2\\lambda}i^t $ v $_i $",
+    "options": [
+      {
+        "label": "A",
+        "text": "$Í^2 $",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$Í^2 $\n$_{i=1} \\alpha _ie^{3\\lambda}i^t $ v $_{ii=1} \\alpha _ie^{4\\lambda}i^t $ v $_i $",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$Í^2 $",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$Í^2$",
+        "diagram": null
+      }
+    ],
     "topics": [
       "State Space Analysis",
       "Eigenvalues & Eigenvectors"
@@ -61200,8 +61597,29 @@
     "diagrams": [
       "/diagrams/control-systems/auto_control-systems_state-space-analysis_Q9.20.1_q_1.png"
     ],
-    "question_latex": "For the given circuit, which one of the following is the\ncorrect state equation?\n$ v  i_1-$ 4 $ 044 $\n$+= A.\\frac{d v}{dt}$\n i i i_2- 2 - 440\n v  i_1- 4 $ 4 $-$ 44 $\n$+=$ B.$\\frac{d v}{dt}$\n$ i i i_2-$ 2440\n$ $ 4 $ v  i_1 $ 0 $-$ 44\n$+=$ C.$\\frac{d v}{dt}$\n$ i i i_2-$ 2 $-$ 444\n$ v  i_1-$ 4 $ 4 $-$ 40 $\n$+=$ D.$\\frac{d v}{dt}$\n$ i i i_2-$ 2 $- 404$",
-    "options": [],
+    "question_latex": "For the given circuit, which one of the following is the\ncorrect state equation?\n$ v  i_1-$ 4 $ 044 $\n+=",
+    "options": [
+      {
+        "label": "A",
+        "text": "\\frac{d v}{dt}$\n i i i_2- 2 - 440\n v  i_1- 4 $ 4 $-$ 44 $\n$+=",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$\\frac{d v}{dt}$\n$ i i i_2-$ 2440\n$ $ 4 $ v  i_1 $ 0 $-$ 44\n$+=$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$\\frac{d v}{dt}$\n$ i i i_2-$ 2 $-$ 444\n$ v  i_1-$ 4 $ 4 $-$ 40 $\n$+=$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$\\frac{d v}{dt}$\n$ i i i_2-$ 2 $- 404$",
+        "diagram": null
+      }
+    ],
     "topics": [
       "State Space Analysis"
     ],
@@ -61221,8 +61639,29 @@
     "marks": "2M",
     "page": 174,
     "diagrams": [],
-    "question_latex": "Let the state-space representation of an LTI system be\n$¤$ x $(t) = A $ x $(t)+Bu(t)$,$ y(t) = C $ x $(t)+du(t)$ where $ A, B, C $\nare matrices,$ d $ is a scalar,$ u(t) $ is the input to\n$^T $ the system, and $ y(t)$ is its output. Let $ B=$ 001\nand $ d= $ 0. Which one of the following options for $ A $ and\n$ C $ will ensure that the transfer function of this LTI system\nis\n$ H(s) = $?$\\frac{1}{s^3 + 3  s^2 + 2  s+ 1}$\n0 1 0\n$[||||[ ]||||]$\n$ $ A. $ A=$ and $ C=$ 001100\n$-$ 1 $-$ 2 $-$ 3\n0 1 0\n$[||||[ ]||||]$\n$ $ B. $ A=$ and $ C=$ 001100\n$-$ 3 $-$ 2 $-$ 1\n0 1 0\n$[||||[ ]||||]$\n$ $ C. $ A=$ and $ C=$ 001001\n$-$ 1 $-$ 2 $-$ 3\n0 1 0\n$[||||[ ]||||]$\n$ $ D. $ A=$ and $ C=$ 001001\n$-$ 3 $-$ 2 $-$ 1",
-    "options": [],
+    "question_latex": "Let the state-space representation of an LTI system be\n$¤$ x $(t) = A $ x $(t)+Bu(t)$,$ y(t) = C $ x $(t)+du(t)$ where $ A, B, C $\nare matrices,$ d $ is a scalar,$ u(t) $ is the input to\n$^T $ the system, and $ y(t)$ is its output. Let $ B=$ 001\nand $ d= $ 0. Which one of the following options for $ A $ and\n$ C $ will ensure that the transfer function of this LTI system\nis\n$ H(s) = $?$\\frac{1}{s^3 + 3  s^2 + 2  s+ 1}$\n0 1 0\n$[||||[ ]||||]$\n$ $",
+    "options": [
+      {
+        "label": "A",
+        "text": "$ A=$ and $ C=$ 001100\n$-$ 1 $-$ 2 $-$ 3\n0 1 0\n$[||||[ ]||||]$\n$ $",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$ A=$ and $ C=$ 001100\n$-$ 3 $-$ 2 $-$ 1\n0 1 0\n$[||||[ ]||||]$\n$ $",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$ A=$ and $ C=$ 001001\n$-$ 1 $-$ 2 $-$ 3\n0 1 0\n$[||||[ ]||||]$\n$ $",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$ A=$ and $ C=$ 001001\n$-$ 3 $-$ 2 $-$ 1",
+        "diagram": null
+      }
+    ],
     "topics": [
       "State Space Analysis",
       "State Space"
@@ -61471,7 +61910,7 @@
       },
       {
         "label": "D",
-        "text": "controllable and unobservable\nCommon Data Questions\nThe next 2 questions share the data below.\nAnswer Questions Q9.13.1 and Q9.13.2 using the following data.\nThe state diagram of a system is shown below. A\nsystem is described by the state-variable equations\n$¤$ X $ =$ AX $ +$ B $ u $; $ y=$ CX $ +$ D $ u$",
+        "text": "controllable and unobservable",
         "diagram": null
       }
     ],
@@ -61492,8 +61931,29 @@
     "marks": "2M",
     "page": 176,
     "diagrams": [],
-    "question_latex": "The state-variable equations of the system shown in the\nfigure above are\n$ -$ 1 $-$ 10\n$ u $ A. $¤$ X $ =$ X $ +$\n$-$ 11 1\n$ y= $ X $ + u-$ 11\n$ -$ 1 $-$ 10\n$ u $ B. $¤$ X $ =$ X $ +$\n$-$ 1 $-$ 1 1\n$ y= $ X $ + u-$ 1 $-$ 1\n$ -$ 1 $-$ 10\n$ u $ C. $¤$ X $ =$ X $ +$\n$-$ 1 $-$ 1 1\n$ y= $ X $ + u-$ 1 $-$ 1\n$ -$ 1 $-$ 1 $-$ 1\n$ u $ D. $¤$ X $ =$ X $ +$\n$-$ 10 1\n$ y= $ X $ + u-$ 11",
-    "options": [],
+    "question_latex": "The state-variable equations of the system shown in the\nfigure above are\n$ -$ 1 $-$ 10\n$ u $",
+    "options": [
+      {
+        "label": "A",
+        "text": "$¤$ X $ =$ X $ +$\n$-$ 11 1\n$ y= $ X $ + u-$ 11\n$ -$ 1 $-$ 10\n$ u $",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$¤$ X $ =$ X $ +$\n$-$ 1 $-$ 1 1\n$ y= $ X $ + u-$ 1 $-$ 1\n$ -$ 1 $-$ 10\n$ u $",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$¤$ X $ =$ X $ +$\n$-$ 1 $-$ 1 1\n$ y= $ X $ + u-$ 1 $-$ 1\n$ -$ 1 $-$ 1 $-$ 1\n$ u $",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$¤$ X $ =$ X $ +$\n$-$ 10 1\n$ y= $ X $ + u-$ 11",
+        "diagram": null
+      }
+    ],
     "topics": [
       "State Space Analysis"
     ],
@@ -61595,7 +62055,17 @@
       },
       {
         "label": "B",
-        "text": "$¤x= [-$ 2 $]x+ [$ 1 $]u $;\n$$ 1 \n xy=\n2\n - 2 $$ 10 \n$ x+$ C. $¤x= u $;\n$-$ 20 1\n$ y= [$ 1 2 $]x $\n$ $ 2 $$ 10 \n x+ D. ¤x= u ;\n0 2 1\n$$ 1 \n$ xy=$\n2\nCommon Data Questions\nThe next 2 questions share the data below.\nAnswer Questions Q9.10.1 and Q9.10.2 using the following data.",
+        "text": "$¤x= [-$ 2 $]x+ [$ 1 $]u $;\n$$ 1 \n xy=\n2\n - 2 $$ 10 \n$ x+$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$¤x= u $;\n$-$ 20 1\n$ y= [$ 1 2 $]x $\n$ $ 2  10 \n x+",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "¤x= u ;\n0 2 1\n$ 1 \n$ xy=\n2",
         "diagram": null
       }
     ],
@@ -61621,8 +62091,29 @@
     "marks": "2M",
     "page": 177,
     "diagrams": [],
-    "question_latex": "The state variable representation of the system can be\n$ $ 1 $ $ 01\n$ ux+$ A. $¤x=$\n$-$ 1 0 2\n$ xy=$ 0.50\n$ -$ 1 $$ 01 \n ux+ B. ¤x=\n- 1 0 2\n xy= 0 . 50\n  1   01\n ux+ C. ¤x=\n- 1 0 2\n xy= 0 . 50 . 5\n - 1 $$ 01 \n$ ux+$ D. $¤x=$\n$-$ 1 0 2\n$ xy=$ 0.50.5",
-    "options": [],
+    "question_latex": "The state variable representation of the system can be\n$ $ 1 $ $ 01\n$ ux+$",
+    "options": [
+      {
+        "label": "A",
+        "text": "$¤x=$\n$-$ 1 0 2\n$ xy=$ 0.50\n$ -$ 1  01 \n ux+",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "¤x=\n- 1 0 2\n xy= 0 . 50\n  1   01\n ux+",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "¤x=\n- 1 0 2\n xy= 0 . 50 . 5\n - 1 $ 01 \n$ ux+",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$¤x=$\n$-$ 1 0 2\n$ xy=$ 0.50.5",
+        "diagram": null
+      }
+    ],
     "topics": [
       "State Space Analysis"
     ],
@@ -61749,7 +62240,7 @@
       },
       {
         "label": "C",
-        "text": "D.$\\frac{10  s+ 10}{s^2 + 11  s+ 11} \\frac{1}{s^2 + s+ 1}$\nCommon Data Questions\nThe next 2 questions share the data below.\nAnswer Questions Q9.07.2 and Q9.07.3 using the following data.\nConsider a linear system whose state space representation is\n$¤$ x $(t) =$ Ax $(t).$\nIf the initial state vector of the system is\n$ $ 1 $$\n, x ( 0 ) =\n- 2\nthen the system response is\n e- 2  t \n$$\n$.$ x $(t) =$\n$-$ 2 $ e^{-2t}$\nIf the initial state vector of the system changes to\n$ $ 1 $$\n, x ( 0 ) =\n- 1\nthen the system response becomes\n e-t \n$$\n$.$ x $(t) =$\n$-e^{-t}$",
+        "text": "D.$\\frac{10  s+ 10}{s^2 + 11  s+ 11} \\frac{1}{s^2 + s+ 1}$",
         "diagram": null
       }
     ],
@@ -61770,8 +62261,29 @@
     "marks": "2M",
     "page": 178,
     "diagrams": [],
-    "question_latex": "The eigenvalue and eigenvector pairs $ (\\lambda _i, v_i)$ for the system\nare\n$ $ 1 $ $ 1 $ $\n$-$ 1 $, -$ 2 $,$ A.and\n$-$ 1 $-$ 2\n$ $ 1 $ $ 1 $ $\n$-$ 2 $, -$ 1 $,$ B.and\n$-$ 1 $-$ 2\n$ $ 1 $ $ 1 $ $\n$-$ 1 $, $ 2 $,$ C.and\n$-$ 1 $-$ 2\n$ $ 1 $ $ 1 $ $\n$-$ 2 $, $ 1 $,$ D.and\n$-$ 1 $-$ 2",
-    "options": [],
+    "question_latex": "The eigenvalue and eigenvector pairs $ (\\lambda _i, v_i)$ for the system\nare\n$ $ 1 $ $ 1 $ $\n$-$ 1 $, -$ 2 $,$",
+    "options": [
+      {
+        "label": "A",
+        "text": "and\n$-$ 1 $-$ 2\n$ $ 1 $ $ 1 $ $\n$-$ 2 $, -$ 1 $,$",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "and\n$-$ 1 $-$ 2\n$ $ 1 $ $ 1 $ $\n$-$ 1 $, $ 2 $,$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "and\n$-$ 1 $-$ 2\n$ $ 1 $ $ 1 $ $\n$-$ 2 $, $ 1 $,$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "and\n$-$ 1 $-$ 2",
+        "diagram": null
+      }
+    ],
     "topics": [
       "State Space Analysis",
       "Eigenvalues & Eigenvectors"
@@ -62012,7 +62524,7 @@
       },
       {
         "label": "D",
-        "text": "0 $, -$ 1 $, -$ 1\nCommon Data Questions\nThe next 3 questions share the data below.\nAnswer Questions Q9.00.1, Q9.00.2 and Q9.00.3 using the following data. These three questions together\ncarry a total of 5 marks.\n\nA certain linear, time-invariant system has the state and\noutput representation shown below:\n$  ¤x_1 x_1-$ 2 $ 11 $\n$ u+=$\n$¤x_{2x2}-$ 30 0\n$ x_1 $\n$ y=$ 1 1\n x_2 Q9.00.1 NAT 2000\nFind the eigenvalues (natural frequencies) of the system.",
+        "text": "0 $, -$ 1 $, -$ 1",
         "diagram": null
       }
     ],
@@ -62734,12 +63246,17 @@
       },
       {
         "label": "B",
-        "text": "$ s+$ 9.9 D. $ s+$ 6",
+        "text": "$ s+$ 9.9",
         "diagram": null
       },
       {
         "label": "C",
         "text": "$\\frac{s- 6}{s+ 8 . 33}$\n$ ss+$ 9.9 $ s+$ 3",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$ s+$ 6",
         "diagram": null
       }
     ],
@@ -62780,7 +63297,7 @@
       },
       {
         "label": "D",
-        "text": "larger transient overshoot\n\nCommon Data Questions\nThe next 3 questions share the data below.\nAnswer Questions Q10.02.1, Q10.02.2 and Q10.02.3\nusing the following data. These three questions together carry a total of 5 marks.\nA unity feedback system has the plant transfer function\n$G_p(s) = \\frac{1}{(s+ 1 )( 2  s+ 1 )}$",
+        "text": "larger transient overshoot",
         "diagram": null
       }
     ],
@@ -71920,13 +72437,18 @@
         "diagram": null
       },
       {
-        "label": "A",
-        "text": "2",
+        "label": "B",
+        "text": "3",
         "diagram": null
       },
       {
-        "label": "B",
-        "text": "3 C. 4 D. 5",
+        "label": "C",
+        "text": "4",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "5",
         "diagram": null
       }
     ],
@@ -75256,12 +75778,17 @@
       },
       {
         "label": "B",
-        "text": "1 C. 2 D. 1\n3 4 5 2",
+        "text": "1",
         "diagram": null
       },
       {
-        "label": "B",
-        "text": "1 C. 1 D. 25A. 75\n216 6 18 216",
+        "label": "C",
+        "text": "2",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "1\n3 4 5 2",
         "diagram": null
       }
     ],
@@ -88009,8 +88536,29 @@
     "diagrams": [
       "/diagrams/general-aptitude/auto_general-aptitude_2021-session-2-ae-ag-mn-pe-pi-tf-ey_Q21.2.2_q_1.png"
     ],
-    "question_latex": "The mirror image of the text PHYLAXIS about the x-axis\nis\nB.\nA.\nC.\nTwo identical cube shaped dice each with faces numbered\n1 to 6 are rolled simultaneously. The probability that an\neven number is rolled out on each dice is\nB. 1\nC. 1\nD. 1\nA. 1\n36 12 8 4",
-    "options": [],
+    "question_latex": "The mirror image of the text PHYLAXIS about the x-axis\nis\nB.",
+    "options": [
+      {
+        "label": "A",
+        "text": "C.\nTwo identical cube shaped dice each with faces numbered\n1 to 6 are rolled simultaneously. The probability that an\neven number is rolled out on each dice is",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "1",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "1",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "1\nA. 1\n36 12 8 4",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Spatial — Cubes & Nets"
     ],
@@ -89384,8 +89932,8 @@
         "diagram": null
       },
       {
-        "label": "A",
-        "text": "1 D.\n$\\frac{B. 1 \\sqrt{}}{3} \\frac{C. 1 \\sqrt{}}{2}$ 2 2",
+        "label": "D",
+        "text": "$\\frac{B. 1 \\sqrt{}}{3} \\frac{C. 1 \\sqrt{}}{2}$ 2 2",
         "diagram": null
       }
     ],
@@ -91741,8 +92289,29 @@
     "diagrams": [
       "/diagrams/general-aptitude/auto_general-aptitude_2020-session-4-ae-ag-ec-gg_Q20.4.8_q_1.png"
     ],
-    "question_latex": "A circle with centre O is shown in the figure. A rectangle\nPQRS of maximum possible area is inscribed in the circle.\nIf the radius of the circle is $ a $, then the area of the shaded\nportion is _____.\n$\\sqrt{2  a^2}$ A.$ \\pi a^2 -a^2 $ B.$ \\pi a^2 -$\nC.$ \\pi a^2 -$ 2 $ a^2 $ D.$ \\pi a^2 -$ 3 $ a^2$",
-    "options": [],
+    "question_latex": "A circle with centre O is shown in the figure. A rectangle\nPQRS of maximum possible area is inscribed in the circle.\nIf the radius of the circle is $ a $, then the area of the shaded\nportion is _____.\n$\\sqrt{2  a^2}$",
+    "options": [
+      {
+        "label": "A",
+        "text": "$ \\pi a^2 -a^2 $",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$ \\pi a^2 -$",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$ \\pi a^2 -$ 2 $ a^2 $",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$ \\pi a^2 -$ 3 $ a^2$",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Quant — Geometry & Mensuration"
     ],
@@ -92491,8 +93060,29 @@
     "diagrams": [
       "/diagrams/general-aptitude/auto_general-aptitude_2020-session-6-cs_Q20.6.8_q_1.png"
     ],
-    "question_latex": "The figure below shows an annular ring with outer and\ninner radii as $ b $ and $ a $, respectively. The annular space has\nbeen painted in the form of blue colour circles touching the\nouter and inner periphery of annular space. If maximum $ n $\nnumber of circles can be painted, then the unpainted area\navailable in annular space is _____.\n$(b^2 -a^2) -nh $ A. $\\pi $\n4 $(b-a)^2i $\n$(b^2 -a^2) -n(b-a)^2 $ B. $\\pi $\n$(b^2 -a^2) + nh $ C. $\\pi $\n4 $(b-a)^2i $\n$(b^2 -a^2) + n(b-a)^2 $ D. $\\pi $",
-    "options": [],
+    "question_latex": "The figure below shows an annular ring with outer and\ninner radii as $ b $ and $ a $, respectively. The annular space has\nbeen painted in the form of blue colour circles touching the\nouter and inner periphery of annular space. If maximum $ n $\nnumber of circles can be painted, then the unpainted area\navailable in annular space is _____.\n$(b^2 -a^2) -nh $",
+    "options": [
+      {
+        "label": "A",
+        "text": "$\\pi $\n4 $(b-a)^2i $\n$(b^2 -a^2) -n(b-a)^2 $",
+        "diagram": null
+      },
+      {
+        "label": "B",
+        "text": "$\\pi $\n$(b^2 -a^2) + nh $",
+        "diagram": null
+      },
+      {
+        "label": "C",
+        "text": "$\\pi $\n4 $(b-a)^2i $\n$(b^2 -a^2) + n(b-a)^2 $",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$\\pi $",
+        "diagram": null
+      }
+    ],
     "topics": [
       "Quant — Geometry & Mensuration"
     ],
@@ -119040,12 +119630,17 @@
       },
       {
         "label": "B",
-        "text": "1 D. $\\overline{A}$",
+        "text": "1",
         "diagram": null
       },
       {
         "label": "C",
         "text": "$A$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$\\overline{A}$",
         "diagram": null
       }
     ],
