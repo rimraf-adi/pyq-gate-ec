@@ -24055,32 +24055,9 @@
     "year": 2021,
     "marks": "2M",
     "page": 145,
-    "diagrams": [
-      "/diagrams/electromagnetic-fields-and-transmission-lines/auto_electromagnetic-fields-and-transmission-lines_antenna-antenna-array_Q5.21.1_q_1.png"
-    ],
+    "diagrams": [],
     "question_latex": "An antenna with a directive gain of 6 dB is radiating a total\npower of 16 kW. The amplitude of the electric field in\nfree space at a distance of 8 km from the antenna in the\ndirection of 6 dB gain (Rounded off to 3 decimal places) is\n$V/m.$",
-    "options": [
-      {
-        "label": "A",
-        "text": "0.75 $\\lambda$",
-        "diagram": null
-      },
-      {
-        "label": "B",
-        "text": "$\\lambda$",
-        "diagram": null
-      },
-      {
-        "label": "C",
-        "text": "0.25 $\\lambda$",
-        "diagram": null
-      },
-      {
-        "label": "D",
-        "text": "0.5 $\\lambda$",
-        "diagram": null
-      }
-    ],
+    "options": [],
     "topics": [
       "Antenna & Antenna Array",
       "Maxima & Minima",
@@ -24100,28 +24077,7 @@
     "page": 145,
     "diagrams": [],
     "question_latex": "Radiation resistance of a small dipole current element of\nlength $l $ at a frequency of 3 GHz is 3 $\\Omega $ . If the length\nis changed by 1%, then the percentage change in the radiation resistance, rounded off to two decimal places, is\n$\\%.$",
-    "options": [
-      {
-        "label": "A",
-        "text": "$\\theta=$ 90 $^{^\\circ }, \\varphi=$ 45 $^{^\\circ }$",
-        "diagram": null
-      },
-      {
-        "label": "B",
-        "text": "$\\theta=$ 45 $^{^\\circ }, \\varphi=$ 90 $^{^\\circ }$",
-        "diagram": null
-      },
-      {
-        "label": "C",
-        "text": "$\\theta=$ 90 $^{^\\circ }, \\varphi=$ 135 $^{^\\circ }$",
-        "diagram": null
-      },
-      {
-        "label": "D",
-        "text": "$\\theta=$ 45 $^{^\\circ }, \\varphi=$ 135 $^{^\\circ }$",
-        "diagram": null
-      }
-    ],
+    "options": [],
     "topics": [
       "Antenna & Antenna Array"
     ],
@@ -24208,28 +24164,7 @@
     "page": 146,
     "diagrams": [],
     "question_latex": "A radar operating at 5 GHz uses a common antenna for\ntransmission and reception. The antenna has a gain of\n150 and a aligned for maximum directional radiation and\nreception to a target 1 km away having radar cross-section\nof 3 m $^2 $. If it transmits 100 kW, then the received power\n$(in  \\mu  W) is .$\nMCQ 2016",
-    "options": [
-      {
-        "label": "A",
-        "text": "linear, circular (clockwise),$ -$ 5 dB",
-        "diagram": null
-      },
-      {
-        "label": "B",
-        "text": "circular (clockwise), linear,$ -$ 5 dB",
-        "diagram": null
-      },
-      {
-        "label": "C",
-        "text": "circular (clockwise), linear,$ -$ 3 dB",
-        "diagram": null
-      },
-      {
-        "label": "D",
-        "text": "circular (anticlockwise), linear,$ -$ 3 dB",
-        "diagram": null
-      }
-    ],
+    "options": [],
     "topics": [
       "Antenna & Antenna Array",
       "Antennas"
@@ -43287,28 +43222,7 @@
     "page": 238,
     "diagrams": [],
     "question_latex": "A Common Emitter transistor Amplifier has a collector current of 1.0 mA when its base current is 25 $ \\mu $ A at the room\ntemperature. $ It's input resistance (in k\\Omega $ is approximately\nequal to .",
-    "options": [
-      {
-        "label": "A",
-        "text": "increase with the increase in base width",
-        "diagram": null
-      },
-      {
-        "label": "B",
-        "text": "increase with the increase in emitter width",
-        "diagram": null
-      },
-      {
-        "label": "C",
-        "text": "increases with the increase in collector width",
-        "diagram": null
-      },
-      {
-        "label": "D",
-        "text": "increase with decrease in the base width",
-        "diagram": null
-      }
-    ],
+    "options": [],
     "topics": [
       "BJTs"
     ],
@@ -55587,18 +55501,7 @@
       "/diagrams/control-systems/auto_control-systems_polar-plot-frequency-response-of-2nd-order-systems_Q6.15.1_q_1.png"
     ],
     "question_latex": "The phase margin (in degrees) of the system\n$\\frac{10}{.}$\n$G(s) = s(s+ 10 )  is$",
-    "options": [
-      {
-        "label": "A",
-        "text": "first quadrant B. second quadrant",
-        "diagram": null
-      },
-      {
-        "label": "C",
-        "text": "third quadrant D. fourth quadrant",
-        "diagram": null
-      }
-    ],
+    "options": [],
     "topics": [
       "Polar Plot & Frequency Response of 2nd Order Systems"
     ],
@@ -57308,18 +57211,7 @@
     "page": 174,
     "diagrams": [],
     "question_latex": "Consider the state space realization\n$ 0 $ ¤x_1(t) x_1(t)$ 00 $\n$ u(t),+=$\n¤x_2(t) x_2(t)-90 45\nwith the initial condition x_1($ 0 $) 0\n$,=$\n$ x_2($ 0 $) $ 0\nwhere $ u(t) denotes the unit step function. The value of\\sqrt{}x_2 $\n$_2(t)$ is\n$t\\to \\infty  lim _1(t) + x^2 .$",
-    "options": [
-      {
-        "label": "A",
-        "text": "undamped (oscillatory) B. underdamped",
-        "diagram": null
-      },
-      {
-        "label": "C",
-        "text": "critically damped D. overdamped",
-        "diagram": null
-      }
-    ],
+    "options": [],
     "topics": [
       "State Space Analysis",
       "State Space"
@@ -113307,28 +113199,7 @@
     "page": 358,
     "diagrams": [],
     "question_latex": "The number of bytes required to represent the decimal\nnumber 1856357 in packed BCD (Binary Coded Decimal)\nform is .",
-    "options": [
-      {
-        "label": "A",
-        "text": "10000011",
-        "diagram": null
-      },
-      {
-        "label": "B",
-        "text": "00000111",
-        "diagram": null
-      },
-      {
-        "label": "C",
-        "text": "11111001",
-        "diagram": null
-      },
-      {
-        "label": "D",
-        "text": "111111001",
-        "diagram": null
-      }
-    ],
+    "options": [],
     "topics": [
       "Number Systems"
     ],
@@ -115911,28 +115782,7 @@
       "/diagrams/digital-electronics/auto_digital-electronics_sequential-circuits_Q5.21.1_q_2.png"
     ],
     "question_latex": "The propagation delay of the exclusive-OR (XOR) gate in\nthe circuit in the figure is 3 ns. The propagation delay of\nall the flip-flops is assumed to be zero. The clock (Clk)\nfrequency provided to the circuit is 500 MHz.\nStartingfromtheinitialvalueoftheflip-flopoutputs $Q_{2Q1Q0} =$\n1 1 1 with $ D_2 =$ 1, the minimum number of triggering clock\nedges after which the flip-flop outputs $ Q_{2Q1Q0} $ becomes\n1 0 0 (in integer) is",
-    "options": [
-      {
-        "label": "A",
-        "text": "the sequence 01010 is detected.",
-        "diagram": null
-      },
-      {
-        "label": "B",
-        "text": "the sequence 01011 is detected.",
-        "diagram": null
-      },
-      {
-        "label": "C",
-        "text": "the sequence 01110 is detected.",
-        "diagram": null
-      },
-      {
-        "label": "D",
-        "text": "the sequence 01001 is detected.",
-        "diagram": null
-      }
-    ],
+    "options": [],
     "topics": [
       "Sequential Circuits",
       "Flip-Flops"
@@ -116161,28 +116011,7 @@
       "/diagrams/digital-electronics/auto_digital-electronics_sequential-circuits_Q5.17.3_q_2.png"
     ],
     "question_latex": "The state diagram of a finite state machine (FSM) designed\nto detect an overlapping sequence of three bits is shown in\nthe figure. The FSM has an input 'In' and an output 'Out'.\nThe initial state of the FSM is $S_0 $.\nIf the input sequence is 10101101001101, starting with the\nleft-most bit, then the number of times 'Out' will be 1 is",
-    "options": [
-      {
-        "label": "A",
-        "text": "$X =^{'} $ 1 $^{'},Y =^{'} $ 1 $^{'}$",
-        "diagram": null
-      },
-      {
-        "label": "B",
-        "text": "either $X =^{'} $ 1 $^{'},Y =^{'} $ 0 $^{'} $ or $X =^{'} $ 0 $^{'},Y =^{'} $ 1 $^{'}$",
-        "diagram": null
-      },
-      {
-        "label": "C",
-        "text": "either $X =^{'} $ 1 $^{'},Y =^{'} $ 1 $^{'} $ or $X =^{'} $ 0 $^{'},Y =^{'} $ 0 $^{'}$",
-        "diagram": null
-      },
-      {
-        "label": "D",
-        "text": "$X =^{'} $ 0 $^{'},Y =^{'} $ 0 $^{'}$",
-        "diagram": null
-      }
-    ],
+    "options": [],
     "topics": [
       "Sequential Circuits"
     ],
@@ -118123,28 +117952,7 @@
     "page": 389,
     "diagrams": [],
     "question_latex": "A ring oscillator consisting of 5 inverters is runnig at a\nfrequency of 1.0 MHz. The propagation delay per gate is\nn sec.",
-    "options": [
-      {
-        "label": "A",
-        "text": "ADCs and DACs",
-        "diagram": null
-      },
-      {
-        "label": "B",
-        "text": "shift-registers",
-        "diagram": null
-      },
-      {
-        "label": "C",
-        "text": "synchronous counters",
-        "diagram": null
-      },
-      {
-        "label": "D",
-        "text": "timers",
-        "diagram": null
-      }
-    ],
+    "options": [],
     "topics": [
       "Sequential Circuits",
       "Oscillators"
@@ -118550,28 +118358,7 @@
       "/diagrams/digital-electronics/auto_digital-electronics_adc-dac_Q6.21.1_q_1.png"
     ],
     "question_latex": "An 8-bit unipolar (all analog output values are positive)\ndigital-to-analog converter (DAC) has a full-scale voltage\nrange from 0 V to 7.68 V. If the digital input code is\n10010110 (the leftmost bit is MSB), then the analog output\nvoltage of the DAC (rounded off to one decimal place) is\nV.",
-    "options": [
-      {
-        "label": "A",
-        "text": "1 megasamples per second",
-        "diagram": null
-      },
-      {
-        "label": "B",
-        "text": "6 megasamples per second",
-        "diagram": null
-      },
-      {
-        "label": "C",
-        "text": "64 megasamples per second",
-        "diagram": null
-      },
-      {
-        "label": "D",
-        "text": "256 megasamples per second",
-        "diagram": null
-      }
-    ],
+    "options": [],
     "topics": [
       "ADC & DAC",
       "ADC/DAC"
@@ -119385,28 +119172,7 @@
       "/diagrams/digital-electronics/auto_digital-electronics_adc-dac_Q6.91.1_q_3.png"
     ],
     "question_latex": "Asignal has frequency components from 300 Hz to 1.8 kHz.\nThe minimum possible rate at which the signal has to be\nsampled is kHz",
-    "options": [
-      {
-        "label": "A",
-        "text": "Both (i) and (ii)",
-        "diagram": null
-      },
-      {
-        "label": "B",
-        "text": "Both (i) and (iii)",
-        "diagram": null
-      },
-      {
-        "label": "C",
-        "text": "Only (iii)",
-        "diagram": null
-      },
-      {
-        "label": "D",
-        "text": "Only (ii)",
-        "diagram": null
-      }
-    ],
+    "options": [],
     "topics": [
       "ADC & DAC",
       "ADC/DAC"
@@ -121198,28 +120964,7 @@
     "page": 410,
     "diagrams": [],
     "question_latex": "A machine has a 32-bit architecture with 1-word long instructions. It has 24 registers and supports an instruction\nset of size 40. Each instruction has five distinct fields,\nnamely opcode, two source register identifiers, one destination register identifier, and an immediate value. Assuming that the immediate operand is an unsigned integer, its\nmaximum value is",
-    "options": [
-      {
-        "label": "A",
-        "text": "$R_1 =$ 40H $,$\n$ R_2 =$ 30H $, R_3 =$ 25H",
-        "diagram": null
-      },
-      {
-        "label": "B",
-        "text": "$R_1 =$ 25H $,$\n$ R_2 =$ 30H $, R_3 =$ 40H",
-        "diagram": null
-      },
-      {
-        "label": "C",
-        "text": "$R_1 =$ 30H $,$\n$ R_2 =$ 40H $, R_3 =$ 25H",
-        "diagram": null
-      },
-      {
-        "label": "D",
-        "text": "$R_1 =$ 40H $,$\n$ R_2 =$ 25H $, R_3 =$ 30H",
-        "diagram": null
-      }
-    ],
+    "options": [],
     "topics": [
       "Computer Organization and Architecture"
     ],
@@ -121240,28 +120985,7 @@
     "page": 410,
     "diagrams": [],
     "question_latex": "In an 8085 microprocessor, the number of address lines\nrequired to access a 16 K byte memory bank is",
-    "options": [
-      {
-        "label": "A",
-        "text": "non-maskable and non-vectored",
-        "diagram": null
-      },
-      {
-        "label": "B",
-        "text": "maskable and non-vectored",
-        "diagram": null
-      },
-      {
-        "label": "C",
-        "text": "non-maskable and vectored",
-        "diagram": null
-      },
-      {
-        "label": "D",
-        "text": "maskable and vectored",
-        "diagram": null
-      }
-    ],
+    "options": [],
     "topics": [
       "Computer Organization and Architecture"
     ],
