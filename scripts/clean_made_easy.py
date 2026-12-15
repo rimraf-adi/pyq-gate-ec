@@ -17,25 +17,26 @@ def clean_me_text(s: str) -> str:
     s = s.replace("\\newline", "\n")
     s = s.replace("\\textbackslash", "\\")
     s = s.replace("\\dots", "...")
-    # Convert \textit{X}\textsubscript{Y} -> $X_{Y}$ and \textit{X}\textsuperscript{Y} -> $X^{Y}$
-    s = re.sub(
-        r"\\textit\{([^{}]*)\}\s*\\textsubscript\{([^{}]*)\}",
-        lambda m: f"${m.group(1).strip()}_{{{m.group(2).strip()}}}$",
-        s,
-    )
-    s = re.sub(
-        r"\\textit\{([^{}]*)\}\s*\\textsuperscript\{([^{}]*)\}",
-        lambda m: f"${m.group(1).strip()}^{{{m.group(2).strip()}}}$",
-        s,
-    )
-    # Standalone \textit{X}, \textbf{X}, \underline{X}, \textsubscript{X}, \textsuperscript{X}
-    s = re.sub(r"\\textit\{([^{}]*)\}", lambda m: f"${m.group(1).strip()}$", s)
-    s = re.sub(r"\\textbf\{([^{}]*)\}", lambda m: m.group(1), s)
-    s = re.sub(r"\\underline\{([^{}]*)\}", lambda m: m.group(1), s)
-    s = re.sub(r"\\textsubscript\{([^{}]*)\}", lambda m: f"$_{{{m.group(1).strip()}}}$", s)
-    s = re.sub(r"\\textsuperscript\{([^{}]*)\}", lambda m: f"$^{{{m.group(1).strip()}}}$", s)
-    # Merge adjacent $A$$_{B}$ -> $A_{B}$
-    s = re.sub(r"\$\$([_^])", r"\1", s)
+    # Run inner-first in a loop so nested braces like \textit{y \textsubscript{n}} resolve cleanly
+    for _ in range(4):
+        s = re.sub(
+            r"\\textit\{([^{}]*)\}\s*\\textsubscript\{([^{}]*)\}",
+            lambda m: f"${m.group(1).strip()}_{{{m.group(2).strip()}}}$",
+            s,
+        )
+        s = re.sub(
+            r"\\textit\{([^{}]*)\}\s*\\textsuperscript\{([^{}]*)\}",
+            lambda m: f"${m.group(1).strip()}^{{{m.group(2).strip()}}}$",
+            s,
+        )
+        s = re.sub(r"\\textsubscript\{([^{}]*)\}", lambda m: f"$_{{{m.group(1).strip()}}}$", s)
+        s = re.sub(r"\\textsuperscript\{([^{}]*)\}", lambda m: f"$^{{{m.group(1).strip()}}}$", s)
+        s = re.sub(r"\\textit\{([^{}]*)\}", lambda m: m.group(1).strip() if "$" in m.group(1) else f"${m.group(1).strip()}$", s)
+        s = re.sub(r"\\textbf\{([^{}]*)\}", lambda m: m.group(1), s)
+        s = re.sub(r"\\underline\{([^{}]*)\}", lambda m: m.group(1), s)
+    # Merge adjacent $y$$_{n}$ or $y _{n}$ -> $y_{n}$
+    s = re.sub(r"\$\s*\$([_^])", r"\1", s)
+    s = re.sub(r"\$\s+([_^])", r"\1", s)
     # Ensure spaces around $...$ when adjacent to word chars
     s = re.sub(r"([A-Za-z0-9])(\$[^$]+\$)", r"\1 \2", s)
     s = re.sub(r"(\$[^$]+\$)([A-Za-z0-9])", r"\1 \2", s)
