@@ -18000,7 +18000,7 @@
     "marks": "2M",
     "page": 108,
     "diagrams": [],
-    "question_latex": "In an electrostatic field, the electric displacement density\nvector, $D $, is given by\n$ D(x, y, z) = (x^3i+ y^3 j+ xy^2k) $ C/m $^2,$\nwhere $ i $, $ j $, $ k $ are the unit vectors along $ x $-axis, $ y $-axis, and\n$ z $-axis, respectively. Consider a cubical region $ R $ centered\nat the origin with each side of length 1 m, and vertices at\n$(\\pm $ 0.5 m $, \\pm $ 0.5 m $, \\pm $ 0.5 m $)$. The electric charge enclosed\nC (roundedoff to two decimalplaces).within  R  is\nMCQ 2022\nQ1.22.2 1M\nIn a circuit, there is a series connection of an ideal resistor and an ideal capacitor. The conduction current (in\nAmperes) through the resistor is 2 sin $(t+ \\pi /$ 2 $)$. The displacement current (in Amperes) through the capacitor is\nA. 2 sin (t)\nB. 2 sin $(t+ \\pi )$\nC. 2 sin $(t+ \\pi /$ 2 $)$\nD. 0",
+    "question_latex": "In an electrostatic field, the electric displacement density\nvector, $D $, is given by\n$ D(x, y, z) = (x^3i+ y^3 j+ xy^2k) $ C/m $^2,$\nwhere $ i $, $ j $, $ k $ are the unit vectors along $ x $-axis, $ y $-axis, and\n$ z $-axis, respectively. Consider a cubical region $ R $ centered\nat the origin with each side of length 1 m, and vertices at\n$(\\pm $ 0.5 m $, \\pm $ 0.5 m $, \\pm $ 0.5 m $)$. The electric charge enclosed\nC (roundedoff to two decimalplaces).within  R  is\nMCQ 2022",
     "options": [],
     "topics": [
       "Coordinate Geometry & Maxwell's Equation - Basics"
@@ -18138,7 +18138,7 @@
     "marks": "1M",
     "page": 109,
     "diagrams": [],
-    "question_latex": "Concentric spherical shells of radii 2 m, 4 m and 8 m carry\nuniform surface charge densities of 20 nC/m $^2 $, $-$ 4 nC/m $^2 $\nand $\\rho _s $, respectively. The value of $\\rho _s $(nC/m $^2 $)\nrequired to ensure that the electric flux density $ D= $ 0 at\nradius 10 m is NAT 2015\nQ1.15.1 2M\nA vector field $ D=$ 2 $\\rho ^2 $ˆ$ a_{\\rho}+ z $ˆ$ a_z $ exists inside a cylindrical\nregion enclosed by the surfaces $\\rho = $ 1, $ z= $ 0 and $ z= $ 5.\nLet $ S $ be the surface bounding this cylindrical\n$∯$ region. The surface integral of this field on $ S_SD\\cdot  ds $ is",
+    "question_latex": "Concentric spherical shells of radii 2 m, 4 m and 8 m carry\nuniform surface charge densities of 20 nC/m $^2 $, $-$ 4 nC/m $^2 $\nand $\\rho _s $, respectively. The value of $\\rho _s $(nC/m $^2 $)\nrequired to ensure that the electric flux density $ D= $ 0 at\nradius 10 m is NAT 2015",
     "options": [],
     "topics": [
       "Coordinate Geometry & Maxwell's Equation - Basics"
@@ -20525,7 +20525,7 @@
       },
       {
         "label": "D",
-        "text": "a good magnetic material\nQ2.91.1 2MMSQ1991\nThe electric field component of a uniform plane electromagnetic wave propagation in the Y-direction in a lossless\nmedium will satisfy the equation",
+        "text": "a good magnetic material",
         "diagram": null
       },
       {
@@ -21991,7 +21991,7 @@
     "options": [
       {
         "label": "A",
-        "text": "B.\n$\\frac{2 1}{- 1 2}$\n$-$ 3 $\\frac{2 2 ]|||||]}{- 1 3}\\frac{1}{- 3 4}$\n$]|||||] [|||||[ ]|||||][|||||[$\nD.C.\n$\\frac{3 2}{3} \\frac{4 1}{4}$\n3 4\nQ3.07.2 2MMCQ2007\nThe parallel branches of a 2-wire transmission line are\nterminated in 100 $\\Omega  $ and 200 $\\Omega  $ resistors as shown in the\nfigure. The characteristic impedance of the line is $ Z_0 =$\n50 $\\Omega  $ and each section has a length of $\\lambda /$ 4. The voltage\nreflection coefficient $ \\Gamma $ at the input is",
+        "text": "B.\n$\\frac{2 1}{- 1 2}$\n$-$ 3 $\\frac{2 2 ]|||||]}{- 1 3}\\frac{1}{- 3 4}$\n$]|||||] [|||||[ ]|||||][|||||[$\nD.C.\n$\\frac{3 2}{3} \\frac{4 1}{4}$\n3 4",
         "diagram": null
       },
       {
@@ -22794,7 +22794,7 @@
       },
       {
         "label": "D",
-        "text": "dependent on the characteristic impedance of the line\nQ3.89.1 2MMCQ1989\nA 50 $ \\Omega $ lossless transmission line has a pure reactance of\n$( j $ 100 $) \\Omega $ as its load. The VSWR in the line is",
+        "text": "dependent on the characteristic impedance of the line",
         "diagram": null
       },
       {
@@ -24016,24 +24016,27 @@
     "year": 2026,
     "marks": "1M",
     "page": 145,
-    "diagrams": [
-      "/diagrams/electromagnetic-fields-and-transmission-lines/auto_electromagnetic-fields-and-transmission-lines_antenna-antenna-array_Q5.26.1_q_1.png"
-    ],
-    "question_latex": "Consider the Friis' transmission equation,\n$ P_R= PTGTGR\\lambda ^2 $\n$($ 4 $\\pi D)^2 $\nwhere $ P_R $ and $ P_T $ are the received and the transmitted powers, respectively. $ G_T $ and $ G_R $ are the gain of transmitting\nand receiving antennas, respectively,$ D $ is the distance between the transmitting and receiving antennas, and $\\lambda $ is\nthe wavelength in free space. Given: $ G_T= G_R= $ 1.0,\n$\\lambda =$ 0.30 m and $ P_T= +$ 10 dBm. Choose the distance ($ D $),\nin km, from the following options at which the received\npower,$ P_R= -$ 90 dBm?",
+    "diagrams": [],
+    "question_latex": "Consider the Friis' transmission equation,\n$$P_R = \\frac{P_T G_T G_R \\lambda^2}{(4\\pi D)^2}$$\nwhere $P_R$ and $P_T$ are the received and the transmitted powers, respectively. $G_T$ and $G_R$ are the gain of transmitting and receiving antennas, respectively, $D$ is the distance between the transmitting and receiving antennas, and $\\lambda$ is the wavelength in free space. Given: $G_T = G_R = 1.0$, $\\lambda = 0.30\\text{ m}$ and $P_T = +10\\text{ dBm}$. Choose the distance ($D$), in km, from the following options at which the received power, $P_R = -90\\text{ dBm}$?",
     "options": [
       {
         "label": "A",
-        "text": "15 B. 15",
+        "text": "$\\frac{15}{4\\pi}$",
         "diagram": null
       },
       {
-        "label": "D",
-        "text": "3C. 75 $\\frac{4 \\pi}{2 \\pi}\\frac{2 \\pi}{4 \\pi}$\nQ5.21.1 2021 2MNAT\nAn antenna with a directive gain of 6 dB is radiating a total\npower of 16 kW. The amplitude of the electric field in\nfree space at a distance of 8 km from the antenna in the\ndirection of 6 dB gain (Rounded off to 3 decimal places) is\n$V/m.$\nQ5.20.1\nMCQ 2020 2M\nFor an infinitesimally small dipole in free space, the electric\nfield $ E_{\\theta}$ in the far field is proportional to $( e^{-jkr})$ sin $ \\theta $,\n$ r $\nwhere $ k= $ 2 $\\pi /\\lambda $. A vertical infinitesimally small electric\ndipole ($\\delta I≪\\lambda $) is placed at a distance $ h(h>$ 0 $) $ above an\ninfinite ideal conducting plane, as shown in the figure. The\nminimum value of $ h $, for which one of the maxima in the\nfar field radiation pattern occurs at $ \\theta =$ 60 $^{^\\circ }$, is\n\nB.$ \\lambda $ A. 0.75 $\\lambda $",
+        "label": "B",
+        "text": "$\\frac{15}{2\\pi}$",
         "diagram": null
       },
       {
         "label": "C",
-        "text": "0.25 $\\lambda  $ D. 0.5 $\\lambda $\nQ5.19.1 1MNAT2019\nRadiation resistance of a small dipole current element of\nlength $ l $ at a frequency of 3 GHz is 3 $ \\Omega $. If the length\nis changed by 1%, then the percentage change in the radiation resistance, rounded off to two decimal places, is\n$\\%.$\nQ5.17.1 MCQ\n2017 2M\nA half wavelength dipole is kept in the $ x $-$ y $ plane and oriented along 45 $^{^\\circ }$ from the $ x $-axis. Determine the direction\nof null in the radiation pattern for 0 $\\le \\varphi \\le \\pi $. Here the\nangle $\\theta ($ 0 $\\le \\theta \\le \\pi ) $ is measured from the $ z $-axis, and the\nangle $\\varphi ($ 0 $\\le \\theta \\le $ 2 $\\pi ) $ is measured from the $ x $-axis in the\n$ x $-$ y $ plane.\nA.$ \\theta =$ 90 $^{^\\circ }, \\varphi =$ 45 $^{^\\circ }$ B.$ \\theta =$ 45 $^{^\\circ }, \\varphi =$ 90 $^{^\\circ }$\nC.$ \\theta =$ 90 $^{^\\circ }, \\varphi =$ 135 $^{^\\circ }$ D.$ \\theta =$ 45 $^{^\\circ }, \\varphi =$ 135 $^{^\\circ }$",
+        "text": "$\\frac{3.75}{2\\pi}$",
+        "diagram": null
+      },
+      {
+        "label": "D",
+        "text": "$\\frac{3.75}{4\\pi}$",
         "diagram": null
       }
     ],
@@ -24204,7 +24207,7 @@
     "marks": "2M",
     "page": 146,
     "diagrams": [],
-    "question_latex": "A radar operating at 5 GHz uses a common antenna for\ntransmission and reception. The antenna has a gain of\n150 and a aligned for maximum directional radiation and\nreception to a target 1 km away having radar cross-section\nof 3 m $^2 $. If it transmits 100 kW, then the received power\n$(in  \\mu  W) is .$\nMCQ 2016\nQ5.16.3 2M\nThe electric field of a uniform plane wave travelling along\nthe negative $ z $-direction is given by the following equation:\n$ E^i_w= ($ ˆ$ a_x+ j $ˆ$ a_y)E_0e^{jkz}$\nThis wave is incident upon a receiving antenna placed at\nthe origin and whose radiated electric field towards the\nincident wave is given by the following equation:\n1\n$ Ea= ($ ˆ$ ax+$ 2 ˆ$ ay)E $ 1 $ re^{-jkr}$\nThe polarization of the incident wave, the polarization of\nthe antenna and losses due to polarization mismatch are,\nrespectively,",
+    "question_latex": "A radar operating at 5 GHz uses a common antenna for\ntransmission and reception. The antenna has a gain of\n150 and a aligned for maximum directional radiation and\nreception to a target 1 km away having radar cross-section\nof 3 m $^2 $. If it transmits 100 kW, then the received power\n$(in  \\mu  W) is .$\nMCQ 2016",
     "options": [
       {
         "label": "A",
@@ -25995,7 +25998,7 @@
     "options": [
       {
         "label": "A",
-        "text": "0.5 V B. 3.0 V C. 3.5 V D. 4.0 V\nQ1.98.2 1MMCQ1998\nThe nodal method of circuit analysis is based on",
+        "text": "0.5 V B. 3.0 V C. 3.5 V D. 4.0 V",
         "diagram": null
       },
       {
@@ -26366,7 +26369,7 @@
       "/diagrams/network-theory/auto_network-theory_transient-analysis_Q2.23.2_q_1.png",
       "/diagrams/network-theory/auto_network-theory_transient-analysis_Q2.23.2_q_2.png"
     ],
-    "question_latex": "The switch $S_1 $ was closed and $ S_2 $ was open for a long\nAt $ t= $ 0, switch $ S_1 $ is opened and $ S_2 $ is closed,time.\nsimultaneously. The value of $ i_c($ 0 $^{+})$, in amperes, is\nC. 0.2 D. 0.8B.$ -$ 1A. 1\nQ2.21.1 2MNAT2021\nThe circuit in the figure contains a current source driving\na load having an inductor and a resistor in series, with a\nshunt capacitor across the load. The ammeter is assumed\nto have zero resistance. The switch is closed at time,$ t=$ 0.\nInitially, when the switch is open, the capacitor is discharged and the ammeter reads zero ampere. After the\n\nswitch is closed, the ammeter reading keeps fluctuating\nfor some time till it settles to a final steady value. The\nmaximum ammeter reading that one will observe after the\nswitch is closed (Rounded off to two decimal places) is\n_____ A.",
+    "question_latex": "The switch $S_1 $ was closed and $ S_2 $ was open for a long\nAt $ t= $ 0, switch $ S_1 $ is opened and $ S_2 $ is closed,time.\nsimultaneously. The value of $ i_c($ 0 $^{+})$, in amperes, is\nC. 0.2 D. 0.8B.$ -$ 1A. 1",
     "options": [],
     "topics": [
       "Transient Analysis"
@@ -29142,7 +29145,7 @@
       },
       {
         "label": "C",
-        "text": "a capacitor of D. an inductor of\nQ5.20.1 2020 1MNAT\nThe current in the R-L circuit shown below is $i(t) =$\n10 $ cos($ 5 $ t-\\pi /$ 4 $)A$. The value of the inductor (rounded\noff to two decimal places) is _____ H.",
+        "text": "a capacitor of D. an inductor of",
         "diagram": null
       }
     ],
@@ -34561,7 +34564,7 @@
     "options": [
       {
         "label": "A",
-        "text": "1.2 k $\\Omega  $ B. 80 $ \\Omega  $ C. 50 $ \\Omega  $ D. 0 $ \\Omega $\nQ1.91.1 NAT 1991\nIn figure the input $ V_i $ is a 100 Hz triangular wave having a\npeak to peak amplitude of 2 volts and an average value of\nzero volts. Given that the diode is ideal, the average value\nof the output $ V$ 0 is .\n\nQ1.90.1 MSQ 1990\nFor the same a.c. voltage and load impedance, which of\nthe following statements about rectifier are correct?",
+        "text": "1.2 k $\\Omega  $ B. 80 $ \\Omega  $ C. 50 $ \\Omega  $ D. 0 $ \\Omega $",
         "diagram": null
       },
       {
@@ -34581,7 +34584,7 @@
       },
       {
         "label": "D",
-        "text": "Half wave rectifier will have a small sized transformer compared to full wave rectifier\nQ1.90.2 NAT 1990\nTwo ideal and identical (ideality factor $\\eta = $ 1) junction\ndiodes are connected in series as shown in figure.\nShow that\nexp $(eV_1/KT) +$ exp $(-eV_2/KT) =$ 2\nwhere $ V $ 1 and $ V $ 2 are the voltage drops across the diodes $ D $ 1\nand $ D_2 $.",
+        "text": "Half wave rectifier will have a small sized transformer compared to full wave rectifier",
         "diagram": null
       }
     ],
@@ -39198,7 +39201,7 @@
       "/diagrams/analog-electronics/auto_analog-electronics_operational-amplifier_Q3.01.3_q_1.png",
       "/diagrams/analog-electronics/auto_analog-electronics_operational-amplifier_Q3.01.3_q_2.png"
     ],
-    "question_latex": "In the given figure, assume the OP-AMPs to be ideal. The\noutput $ v $ 0 of the circuit is:\n$\\int ^t $ A. 10 cos $($ 100 $ t)$ B. 10\n$_0 $ cos $($ 100 $\\tau )d\\tau $\nD. 10 $^{-4} d $ C. 10 $^{-4} \\int ^t $\n$_0 $ cos $($ 100 $\\tau )d\\tau  dt $ cos $($ 100 $ t)$\nQ3.00.1 1MMCQ2000\nIn the circuit of below figure,$ V_o $ is\nA.$ -$ 1 V C.$ +$ 1 V D.$ +$ 15 VB. 2 V",
+    "question_latex": "In the given figure, assume the OP-AMPs to be ideal. The\noutput $ v $ 0 of the circuit is:\n$\\int ^t $ A. 10 cos $($ 100 $ t)$ B. 10\n$_0 $ cos $($ 100 $\\tau )d\\tau $\nD. 10 $^{-4} d $ C. 10 $^{-4} \\int ^t $\n$_0 $ cos $($ 100 $\\tau )d\\tau  dt $ cos $($ 100 $ t)$",
     "options": [],
     "topics": [
       "Operational Amplifier"
@@ -39616,7 +39619,7 @@
     "diagrams": [
       "/diagrams/analog-electronics/auto_analog-electronics_operational-amplifier_Q3.95.1_q_1.png"
     ],
-    "question_latex": "An OP-AMP is used as a zero-crossing detector. If the\nmaximum output available from the OP-AMP is $ \\pm $ 12 V $ p-$\n$ p $, and the slew rate of the OP-AMP is 12 V $/\\mu $ sec, then the\nmaximum frequency(in KHz) of the input signal that can\nbe applied without causing a reduction in the $ p-p $ output\nis _________.\nQ3.95.2 1MNAT1995\nIn the given circuit the given figure, if the voltage inputs\n$ V-$ and $ V+$ are to be amplified by the same amplification\nfactor, the value of R(in kilo ohms) should be",
+    "question_latex": "An OP-AMP is used as a zero-crossing detector. If the\nmaximum output available from the OP-AMP is $ \\pm $ 12 V $ p-$\n$ p $, and the slew rate of the OP-AMP is 12 V $/\\mu $ sec, then the\nmaximum frequency(in KHz) of the input signal that can\nbe applied without causing a reduction in the $ p-p $ output\nis _________.",
     "options": [],
     "topics": [
       "Operational Amplifier",
@@ -43265,7 +43268,7 @@
     "marks": "1M",
     "page": 238,
     "diagrams": [],
-    "question_latex": "An RC-Coupled Amplifier is assumed to have a single-pole\nlow frequency transfer function. The maximum lowercutoff frequency allowed for the amplifier to pass 50 Hz\nsquare wave with no more than 10% tilt is\nHz.\nQ4.95.4 Descriptive\n1995 1M\nAn amplifier has an open-loop gain of 100 and its lower\nand upper-cut-off frequencies are 100 Hz and 100 kHz respectively, a feedback network with a feedback factor of\n0.99 is connected to the amplifier. The new lower and\nupper-cut-off frequencies are at\n$\\frac{Hz and}{MHz.}$",
+    "question_latex": "An RC-Coupled Amplifier is assumed to have a single-pole\nlow frequency transfer function. The maximum lowercutoff frequency allowed for the amplifier to pass 50 Hz\nsquare wave with no more than 10% tilt is\nHz.",
     "options": [],
     "topics": [
       "BJTs"
@@ -43283,7 +43286,7 @@
     "marks": "1M",
     "page": 238,
     "diagrams": [],
-    "question_latex": "A Common Emitter transistor Amplifier has a collector current of 1.0 mA when its base current is 25 $ \\mu $ A at the room\ntemperature. $ It's input resistance (in k\\Omega $ is approximately\nequal to .\nQ4.94.2 Descriptive\n1994 1M\nIn order to reduce the harmonic distortion in an Amplifier\nits dynamic range has to be",
+    "question_latex": "A Common Emitter transistor Amplifier has a collector current of 1.0 mA when its base current is 25 $ \\mu $ A at the room\ntemperature. $ It's input resistance (in k\\Omega $ is approximately\nequal to .",
     "options": [
       {
         "label": "A",
@@ -47884,7 +47887,7 @@
       },
       {
         "label": "C",
-        "text": "cos $ \\omega _1t+$ sin $ \\omega _2t $ D. sin $ \\omega _1t+$ sin $ \\omega _2t $\nQ4.99.1 1MMCQ1999\nA signal $ x(t) $ has a Fourier transform $ X(\\omega )$. If $ x(t) $ is a\nreal and odd function of $ t $, then $ X(\\omega ) $ is",
+        "text": "cos $ \\omega _1t+$ sin $ \\omega _2t $ D. sin $ \\omega _1t+$ sin $ \\omega _2t $",
         "diagram": null
       },
       {
@@ -49523,7 +49526,7 @@
       },
       {
         "label": "D",
-        "text": "If $x[n] = \\alpha \\delta [n]$, where $\\delta [n] $ is the unit impulse\nand $\\alpha $ is a scalar, then the region of convergence\n(RoC) is the entire $ z $-plane\nQ6.24.1 1MMSQ2024\nFor a causal discrete-time LTI system with transfer\nfunction $ H(z) = \\frac{2  z^2+ 3}{(z+ ^1 _3 ) (z-^1}$\n$_{3)} $ which of the following\nstatements is/are true?",
+        "text": "If $x[n] = \\alpha \\delta [n]$, where $\\delta [n] $ is the unit impulse\nand $\\alpha $ is a scalar, then the region of convergence\n(RoC) is the entire $ z $-plane",
         "diagram": null
       },
       {
@@ -51006,7 +51009,7 @@
     "marks": "2M",
     "page": 51,
     "diagrams": [],
-    "question_latex": "$ \\pi n $\nbe a periodic signal withLet $ ex[n] =$ 1 $ +$ cos\n8\nperiod 16. Its DFS coefficients are defined by $ a_k=$\n$_8 kn $ for all $ k $. The value of the $Í^{15}\\frac{1}{16}$\ncoeffcients $ a $ 31 is $_{n=0} ex[n] exp  -j^{\\pi} .$\nNAT 2014 2M\nQ7.14.1\n.Consider a discrete time periodic signal x[n] = $ sin $^{\\pi n}$\n5\nLet $ a_k be the complex Fourier serier coefficients of x[n]$.\nThe coefficients ${a_k} are non- zero when k= Bm\\pm  1,\nwhere m isanyinteger. ThevalueofBis .",
+    "question_latex": "$ \\pi n $\nbe a periodic signal withLet $ ex[n] =$ 1 $ +$ cos\n8\nperiod 16. Its DFS coefficients are defined by $ a_k=$\n$_8 kn $ for all $ k $. The value of the $Í^{15}\\frac{1}{16}$\ncoeffcients $ a $ 31 is $_{n=0} ex[n] exp  -j^{\\pi} .$\nNAT 2014 2M",
     "options": [],
     "topics": [
       "DTFT, DTFS, DFT & Miscellaneous",
@@ -51725,7 +51728,7 @@
       "/diagrams/control-systems/auto_control-systems_block-diagram-and-signal-flow-graph_Q2.17.1_q_1.png",
       "/diagrams/control-systems/auto_control-systems_block-diagram-and-signal-flow-graph_Q2.17.1_q_2.png"
     ],
-    "question_latex": "For the system shown in the figure,$ Y(s)/X(s) =$\nQ2.16.1 1MMCQ2016\nThe block diagram of a feedback control system is shown\nin the figure. The overall closed-loop gain $ G $ of the system\nis\nA.$ G= $ B.$ G=\\frac{G_{1G2}}{1  + G_{1H1}} \\frac{G_{1G2}}{1  + G  1  G  2  + G  1  H  1}$\nD.$ G=$ C.$ G=\\frac{G_{1G2}}{1  + G_{1G2H1}} \\frac{G_{1G2}}{1  + G  1  G  2  + G  1  G  2  H  1}$",
+    "question_latex": "For the system shown in the figure,$ Y(s)/X(s) =$",
     "options": [],
     "topics": [
       "Block Diagram and Signal Flow Graph"
@@ -58697,7 +58700,7 @@
       },
       {
         "label": "D",
-        "text": "larger transient overshoot\n\nCommon Data Questions\nThe next 3 questions share the data below.\nAnswer Questions Q10.02.1, Q10.02.2 and Q10.02.3\nusing the following data. These three questions together carry a total of 5 marks.\nA unity feedback system has the plant transfer function\n$G_p(s) = \\frac{1}{(s+ 1 )( 2  s+ 1 )}$\nQ10.02.1 NAT 2002\nDetermine the frequency at which the plant has a phase lag\nof 90 $^{^\\circ }$.\nQ10.02.2 NAT 2002\nAn integral controller with transfer function\n$ G_c(s) = k $\n$ s $\nis placed in the feed-forward path of the feedback system.\nFind the value of $ k $ such that the compensated system has\nan open-loop gain margin of 2.5.\nQ10.02.3 NAT 2002\nDetermine the steady state errors of the compensated system to unit step and unit ramp inputs.\n\nQ10.01.2 NAT 2001\nWrite down the required characteristic equation for the system. Hence determine the PD controller transfer function\n$ G_0(s) $ when $ K=$ 1.",
+        "text": "larger transient overshoot\n\nCommon Data Questions\nThe next 3 questions share the data below.\nAnswer Questions Q10.02.1, Q10.02.2 and Q10.02.3\nusing the following data. These three questions together carry a total of 5 marks.\nA unity feedback system has the plant transfer function\n$G_p(s) = \\frac{1}{(s+ 1 )( 2  s+ 1 )}$",
         "diagram": null
       }
     ],
@@ -68174,7 +68177,7 @@
     "options": [
       {
         "label": "A",
-        "text": "Q26.2.3\nA school has 100 students distributed among ten standards,\nnumbered 1 to 10.\nBased on this, which one of the following statements\nis always correct?",
+        "text": "",
         "diagram": null
       },
       {
@@ -68610,7 +68613,7 @@
     "options": [
       {
         "label": "A",
-        "text": "10 B. 15 C. 20 D. 25\nQ26.3.5 1MMCQ2026\n'When the teacher is in the room, all students stand silently.'\nIf the above statement is true, which one of the following\nstatements is not necessarily true?",
+        "text": "10 B. 15 C. 20 D. 25",
         "diagram": null
       },
       {
@@ -71005,7 +71008,7 @@
     "options": [
       {
         "label": "A",
-        "text": "1 B. 1 C. 2 D. 1\n3 4 5 2\nQ25.1.8 2MMCQ2025\nA fair six-faced dice, with the faces labelled $'1', '2', '3',$\n'4', '5', and '6', is rolled thrice. What is the probability of\nrolling '6' exactly once?",
+        "text": "1 B. 1 C. 2 D. 1\n3 4 5 2",
         "diagram": null
       },
       {
@@ -73903,7 +73906,7 @@
     "options": [
       {
         "label": "A",
-        "text": "reprove B. praise C. reprise D. grieve\nQ24.2.2 1MMCQ2024\nFind the odd one out in the set:\n{19, 37, 21, 17, 23, 29, 31, 11}",
+        "text": "reprove B. praise C. reprise D. grieve",
         "diagram": null
       },
       {
@@ -74881,7 +74884,7 @@
       },
       {
         "label": "D",
-        "text": "(i) out, (ii) down, (iii) by, (iv) for\nQ24.4.7 2MMCQ2024\nSeven identical cylindrical chalk-sticks are fitted tightly in\na cylindrical container. The figure below shows the arrangement of the chalk-sticks inside the cylinder.\n\nThe length of the container is equal to the length of the\nchalk-sticks. The ratio of the occupied space to the empty\nspace of the container is",
+        "text": "(i) out, (ii) down, (iii) by, (iv) for",
         "diagram": null
       },
       {
@@ -79290,7 +79293,7 @@
       },
       {
         "label": "A",
-        "text": "across B. of C. between D. about\nQ23.8.2 1MMCQ2023\nKind: ______ :: Often: Seldom\n(By word meaning)",
+        "text": "across B. of C. between D. about",
         "diagram": null
       },
       {
@@ -79466,7 +79469,7 @@
       },
       {
         "label": "C",
-        "text": "Q23.8.6\nElvesland is a country that has peculiar beliefs and practices. They express almost all their emotions by gifting\nflowers. For instance, if anyone gifts a white flower to\nsomeone, then it is always taken to be a declaration of\n$one's $ love for that person.In a similar manner, the gifting\nof a yellow flower to someone often means that one is angry with that person.\nBased only on the information provided above, which one\nof the following sets of statement(s) can be logically inferred with certainty?\n\n(i) In Elvesland, one always declares one's love by gift-\ning a white flower.\n(ii) In Elvesland, all emotions are declared by gifting\nflowers.\n(iii) In Elvesland, sometimes one expresses $ one's $ anger\nby gifting a flower that is not yellow.\n(iv) In Elvesland, sometimes one expresses one's love by\ngifting a white flower.",
+        "text": "",
         "diagram": null
       },
       {
@@ -81385,7 +81388,7 @@
     "options": [
       {
         "label": "A",
-        "text": "2500 B. 3000 C. 4687 D. 8437\nQ22.5.8\nThe above frequency chart shows the frequency distribution of marks obtained by a set of students in an exam.\nFrom the data presented above, which one of the following\nis CORRECT?",
+        "text": "2500 B. 3000 C. 4687 D. 8437",
         "diagram": null
       },
       {
@@ -81473,7 +81476,7 @@
     "options": [
       {
         "label": "A",
-        "text": "4 B. 5 C. 6 D. 7\nQ22.5.10\nConsider a cube made by folding a single sheet of paper\nof appropriate shape. The interior faces of the cube are\nall blank. However, the exterior faces that are not visible\nin the given view may not be blank. Which one of the\nfollowing represents a possible unfolding of the cube?",
+        "text": "4 B. 5 C. 6 D. 7",
         "diagram": null
       },
       {
@@ -82617,7 +82620,7 @@
       },
       {
         "label": "A",
-        "text": "more easy B. much easy C. easiest D. easier\nQ21.1.2\nThe mirror image of the text about the x-axis is:",
+        "text": "more easy B. much easy C. easiest D. easier",
         "diagram": null
       },
       {
@@ -82972,7 +82975,7 @@
       },
       {
         "label": "C",
-        "text": "(ii) and (iv) D. (iii) and (iv)\n\nQ21.2.2\nThe mirror image of the text PHYLAXIS about the x-axis\nis\nB.A.",
+        "text": "(ii) and (iv) D. (iii) and (iv)",
         "diagram": null
       },
       {
@@ -83212,7 +83215,7 @@
       },
       {
         "label": "D",
-        "text": "All hockey players play football.\nQ21.2.9\n\nIn the figure shown above, PQRS is a square. The shaded\nportion is formed by the intersection of sectors of circles\nwith radius equal to the side of the square and centers at S\nand Q.\nThe probability that any point picked randomly within the\nsquare falls in the shaded area is ______",
+        "text": "All hockey players play football.",
         "diagram": null
       },
       {
@@ -83274,7 +83277,7 @@
       },
       {
         "label": "A",
-        "text": "whose B. which C. who D. whom\nQ21.3.2\nA transparent square sheet shown above is folded along the\ndotted line. The folded sheet will look like _____.",
+        "text": "whose B. which C. who D. whom",
         "diagram": null
       },
       {
@@ -83680,7 +83683,7 @@
     "options": [
       {
         "label": "A",
-        "text": "3 B. 7 C. 9 D. 11\nQ21.4.3\n\nThe least number of squares that must be added so that the\nline P-Q becomes the line of symmetry is ____",
+        "text": "3 B. 7 C. 9 D. 11",
         "diagram": null
       },
       {
@@ -83978,7 +83981,7 @@
       },
       {
         "label": "A",
-        "text": "21 B. 37 C. 50 D. 73\nQ21.5.2 1MMCQ2021\nA polygon is convex if, for every pair of points, P and Q\nbelonging to the polygon, the line segment PQ lies completely inside or on the polygon.\nWhich one of the following is NOT a convex polygon?",
+        "text": "21 B. 37 C. 50 D. 73",
         "diagram": null
       },
       {
@@ -84600,7 +84603,7 @@
     "options": [
       {
         "label": "A",
-        "text": "North B. East C. West D. South\nQ21.7.3\nIn the above figure, O is the center of the circle and, M and\nN lie on the circle.\nThe area of the right triangle MON is 50 $ cm^2 $.\nWhat is the area of the circle in $ cm^2$?",
+        "text": "North B. East C. West D. South",
         "diagram": null
       },
       {
@@ -84774,7 +84777,7 @@
       },
       {
         "label": "D",
-        "text": "Oxpeckers save the lives of poachers, rhinos save their\nown lives.\nQ21.7.7\n\nA jigsaw puzzle has 2 pieces. One of the pieces is shown\nabove. Which one of the given options for the missing\npiece when assembled will form a rectangle? The piece\ncan be moved, rotated or flipped to assemble with the above\npiece.\nB.A.",
+        "text": "Oxpeckers save the lives of poachers, rhinos save their\nown lives.",
         "diagram": null
       },
       {
@@ -85168,7 +85171,7 @@
     "options": [
       {
         "label": "A",
-        "text": "3/16 B. 45/236 C. 1/4 D. 3/4\nQ21.8.8\n\nThe ratio of the area of the inscribed circle to the area of\nthe circumscribed circle of an equilateral triangle is _____",
+        "text": "3/16 B. 45/236 C. 1/4 D. 3/4",
         "diagram": null
       },
       {
@@ -87554,7 +87557,7 @@
     "options": [
       {
         "label": "A",
-        "text": "RSPTQ B. SPRTQ C. QRSPT D. QTSPR\nQ20.7.8 2MMCQ2020\nInsert seven numbers between 2 and 34, such that the resulting sequence including 2 and 34 is an arithmetic progression. The sum of these inserted seven numbers is______.",
+        "text": "RSPTQ B. SPRTQ C. QRSPT D. QTSPR",
         "diagram": null
       },
       {
@@ -88214,7 +88217,7 @@
     "options": [
       {
         "label": "A",
-        "text": "collaring B. skirting C. tying D. belting\nQ19.1.6 2MMCQ2019\nUnder a certain legal system, prisoners are allowed to make\none statement. If their statement turns out to be true then\nthey are hanged. If the statement turns out to be false\nthen they are shot. One prisoner made a statement and the\njudge had no option but to set him free. Which one of the\nfollowing could be that statement?",
+        "text": "collaring B. skirting C. tying D. belting",
         "diagram": null
       },
       {
@@ -94528,7 +94531,7 @@
       },
       {
         "label": "D",
-        "text": "The identities of P, Q cannot be determined\nQ17.2.10 2MMCQ2017\nIn the graph below, the concentration of a particular pollutant in a lake is plotted over (alternate) days of a month in\nwinter (average temperature 10 $^{^\\circ }$ C) and a month in summer\n(average temperature 30 $^{^\\circ }$ C).\n\nConsider the following statements based on the data shown\nabove:\ni. Over the given months, the difference between the\nmaximum and the minimum pollutant concentrations is the same in both winter and summer.\nii. There are at least four days in the summer month\nsuch that the pollutant concentrations on those days\nare within 1 ppm of the pollutant concentrations on\nthe corresponding days in the winter month.\nWhich one of the following options is correct?",
+        "text": "The identities of P, Q cannot be determined",
         "diagram": null
       },
       {
@@ -101595,7 +101598,7 @@
       },
       {
         "label": "D",
-        "text": "Since the report lacked needed information, it would\nnot had been useful to them.\nQ15.6.7 2MMCQ2015\nIn a triangle $PQR $, $ PS $ is the angle bisector of $ \\angle QPR $ and\n$\\angle QPS=$ 60 $^{^\\circ }$. What is the length of $ PS$?",
+        "text": "Since the report lacked needed information, it would\nnot had been useful to them.",
         "diagram": null
       },
       {
@@ -104757,7 +104760,7 @@
     "options": [
       {
         "label": "A",
-        "text": "90 B. 100 C. 110 D. 120\n\nQ14.8.5\n$\\frac{MCQ 2014 1M}{\\sqrt{} 12  + \\sqrt{} 12  + \\sqrt{} 12  + . . . is}$\nThe value of",
+        "text": "90 B. 100 C. 110 D. 120",
         "diagram": null
       },
       {
@@ -104802,7 +104805,7 @@
       },
       {
         "label": "D",
-        "text": "Poland and Lithuania are on the route from Kaliningrad\nto the rest of Russia\nQ14.8.7 2MMCQ2014\nThe number of people diagnosed with dengue fever (contracted from the bite of a mosquito) in north India is twice\nthe number diagnosed last year. Municipal authorities have\nconcluded that measures to control the mosquito population have failed in this region.\nWhich one of the following statements, if true, does not\ncontradict this conclusion?",
+        "text": "Poland and Lithuania are on the route from Kaliningrad\nto the rest of Russia",
         "diagram": null
       },
       {
@@ -107183,7 +107186,7 @@
       },
       {
         "label": "C",
-        "text": "would like D. may like\nQ12.2.2 1MMCQ2012\nChoose the most appropriate alternative from the options\ngiven below to complete the following sentence:\nFood prices _____ again this month.",
+        "text": "would like D. may like",
         "diagram": null
       },
       {
@@ -108677,7 +108680,7 @@
       },
       {
         "label": "D",
-        "text": "A physically able baby needs to develop its full potential in order to respond to its environment.\nSession : 2 | Afternoon | 30/01/11\nQ11.2.1 1MMCQ2011\nChoose the word from the options given below that is most\nnearly opposite in meaning to the given word:\nDeference",
+        "text": "A physically able baby needs to develop its full potential in order to respond to its environment.\nSession : 2 | Afternoon | 30/01/11",
         "diagram": null
       },
       {
@@ -113032,7 +113035,7 @@
       },
       {
         "label": "D",
-        "text": "$W =Y = \\overline{Z}$\nQ2.01.1 NAT 2001\nEnter the logical values in a Karnaugh map for the output\n$ Y $.\nQ2.01.2 Descriptive 2001\nFor $ S_3 $ as MSB and $ Y(S $ 3 $, S $ 2 $, S $ 1 $, SS_0 $ 0 as LSB, write down the expression for $) = Í m($ 1 $,$ 5 $,$ 6 $,$ 7 $,$ 11 $,$ 12 $,$ 13 $,$ 15 $)$, with\n$ Y $ in sum-of-products form using the minimum number of\nterms.\nQ2.01.3 NAT 2001\nDraw the circuit for the digital logic boxes using four 2-\ninput NAND gates only for each of the boxes.\nQ2.00.1 NAT 2000\nEnter the logical values in the K-map in the format shown\nin Figure derive the minimal Boolean sum of products\nexpression whose output is zero when a majority of the\npumps fail.\n$ z \\overline{z}$\nQ2.00.2\nThe above expression is implemented using logic gates,\nand point $ P $ is the output of this circuit, as shown in Figure\n$ P $ is at 0 V when a majority of the pumps fails and is at\n5 V otherwise. Design a circuit to drive the LED using this\noutput. The current through the LED should be 10 mA and\nthe voltage drop across it is 1 V. Assume that $ P $ can source\nor sink 10 mA and a 5 V supply is available.\ncircuit, producing an output $ F $, which operates a relay.\nThe relay turns on when $ F(ABCD) = $ 1 for the following states of the inputs $(ABCD)$: $'0000', '0010',$\n$'0101', '0110', '1101' $ and $'1110'. $ States $'1000' $ and\n$'1001' $ do not occur, and for the remaining states, the\nrelay is off.\nQ2.99.1 NAT 1999\nMinimize $F $ with the help of a Karnaugh map.\nQ2.99.2 NAT 1999\nRealize it using a minimum number of 3-input NAND\ngates.",
+        "text": "$W =Y = \\overline{Z}$",
         "diagram": null
       }
     ],
@@ -115219,7 +115222,7 @@
       },
       {
         "label": "D",
-        "text": "all functions of 4 variables\nQ4.02.1 NAT 2002\nWrite down the output function in its canonical SOP and\nPOS forms.\nQ4.02.2 NAT 2002\nImplement the circuit using only two 2:1 multiplexers\nshown in Figure, where $S $ is the data-select line, $D_0 $ and\n$D_1 $ are the input data lines and $Y $ is the output lines. The\nfunction table for the multiplexer is given in Table 9.",
+        "text": "all functions of 4 variables",
         "diagram": null
       }
     ],
@@ -115300,7 +115303,7 @@
       },
       {
         "label": "D",
-        "text": "$C.(\\overline{A\\oplus B}) +C.(A \\oplus B)$\nQ4.00.1 NAT 2000\nWrite the truth table for sum ($ S $) and carry to the next\nstage ($ C_N $) in terms of the two bits ($ A $, $ B $) and carry from\nthe previous stage ($ C_p $). The truth table should be in the\nascending order of ($ A $, $ B $, $ C_p $), i.e. (000 $,$ 001 $,$ 010 $, . . . $ etc.).\nQ4.00.2 NAT 2000\nImplement $S $ and $C_N$ using 8-to-1 multiplexers.",
+        "text": "$C.(\\overline{A\\oplus B}) +C.(A \\oplus B)$",
         "diagram": null
       }
     ],
@@ -117559,7 +117562,7 @@
       },
       {
         "label": "D",
-        "text": "two AND gates\nQ5.02.1 NAT 2002\nWrite down the state table for the mod-5 counter.\nQ5.02.2 NAT 2002\nObtain simplified SOP expressions for the inputs $A_2 $, $ B_2 $,\n$ A_1 $, $ B_1 $, $ A_0 $ and $ B_0 $ in terms of $ Q_2 $, $ Q_1 $, $ Q_0 $ and their complements.\nQ5.02.3 NAT 2002\nHence, complete the circuit diagram for the mod-5 counter\nusing minimum number of 2-input NAND-gates only.",
+        "text": "two AND gates",
         "diagram": null
       }
     ],
@@ -117810,7 +117813,7 @@
       },
       {
         "label": "D",
-        "text": "$J - K $ Flip-Flop with inputs $X =K $ and $Y = J $\nQ5.99.1 NAT 1999\nFor this counter, the feedback connection is $ J_A=Q_B $.\nGive your answer in a tabular form showing the present\nstate $ Q_{A(n)}, Q_{B(n)}, Q_{C(n)}$, $ J-K $ inputs $(J_A, K_A, J_B, J_C, K)$\nand the next state $ Q_{A(n+1)}, Q_{B(n+1)}, Q_{C(n+1)}$.\nQ5.99.2 NAT 1999\nFrom the table, determine the modulus of the counter.",
+        "text": "$J - K $ Flip-Flop with inputs $X =K $ and $Y = J $",
         "diagram": null
       }
     ],
@@ -117853,7 +117856,7 @@
       },
       {
         "label": "D",
-        "text": "mod - 5 down counter\nQ5.98.1 NAT 1998\nWill the counter lockout if it happen to be in any one of the\nunused states?\nQ5.98.2 NAT 1998\nFind the maximum rate at which the counter will operate\nsatisfactorily.",
+        "text": "mod - 5 down counter",
         "diagram": null
       }
     ],
@@ -117938,7 +117941,7 @@
       },
       {
         "label": "D",
-        "text": "fixed at 1 and 0, respectively\nQ5.97.1 NAT 1997\nGive the sequence generate at $Q$ 0 till it repeats.\nQ5.97.2 NAT 1997\nWhat is the repetition rate of the generated sequence (in\nMHz)?",
+        "text": "fixed at 1 and 0, respectively",
         "diagram": null
       }
     ],
@@ -118328,7 +118331,7 @@
       },
       {
         "label": "D",
-        "text": "None of above\nQ5.87.1 NAT 1987\nDesign the necessary feedback logic for $T $ 1 and $T $ 0.\nQ5.87.2 NAT 1987\nRealize the feedback logic using inverters and 4-input multiplexers only. Use $Q_1 $ and $Q_0 $ as the control inputs of the\nmultiplexer with $Q$ 1 as the MSB.",
+        "text": "None of above",
         "diagram": null
       }
     ],
@@ -118966,7 +118969,7 @@
       },
       {
         "label": "D",
-        "text": "8\nQ6.01.1 NAT 2001\nDetermine the resolution of the ADC in V/bit, taken as the\nwidth of one of the 2 $^8 = $ 256 equal quantization intervals\nof the 0 to 8 V input range (give the answer to five decimal\nplaces).\nQ6.01.2 NAT 2001\nCalculate the mean squared quantization error.\nQ6.01.3 NAT 2001\nSuppose the ADC is counter controlled. The counter is\nup count and positive edge triggered with clock frequency\n1 MHz. What is the time taken in seconds to get a digital\nequivalent of 1.59 V?",
+        "text": "8",
         "diagram": null
       }
     ],
@@ -119400,7 +119403,7 @@
       },
       {
         "label": "D",
-        "text": "Only (ii)\nQ6.87.1 NAT 1987\nDraw the Karnaugh maps for $D_1 $ and $D_0 $ in terms of $C_2 $,\n$ C $ 1 and $ C $ 0\nQ6.87.2 NAT 1987\nObtain the minimal sum of products expressions for $ D_1 $\nand $ D_0 $.\nQ6.87.3 NAT 1987\nRealize the logic for $ D $ 1 and $ D$ 0 using 2-input NAND gates\nonly.\nQ6.87.4 NAT 1987\nFind the resolution of the A to D converter.",
+        "text": "Only (ii)",
         "diagram": null
       }
     ],
@@ -122763,7 +122766,7 @@
       },
       {
         "label": "D",
-        "text": "Both Carry flag and Zero flag will be set\nQ9.02.1 NAT 2002\nDetermine the total number of machine cycles required to\nexecute this routine till the JMP instruction is executed for\nthe first time.\nQ9.02.2 NAT 2002\nDetermine the time interval between two consecutiveMEMW\nsignals.\nQ9.02.3 NAT 2002\nIf the external logic controls the READY line so that three\nWAIT states are introduced in the I/O WRITE machine\ncycle, determine the time interval between two consecutive\nMEMW signals.",
+        "text": "Both Carry flag and Zero flag will be set",
         "diagram": null
       }
     ],
@@ -122919,7 +122922,7 @@
       },
       {
         "label": "D",
-        "text": "13\nQ9.99.1 NAT 1999\nWhat does the above program do?\nQ9.99.2 NAT 1999\nAt the end of the program, what will be\n(i) the contents of the registers A, B, C, H and L?\n(ii) the condition of the carry and zero flags?\n(iii) the contents of the memory locations 2000 H, 2001\nH, 2002 H and 2100H.",
+        "text": "13",
         "diagram": null
       }
     ],
