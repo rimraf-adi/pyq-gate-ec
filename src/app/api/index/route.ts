@@ -20,6 +20,8 @@ export async function POST(req: NextRequest) {
       difficulty?: "easy" | "medium" | "difficult" | null;
       note?: string;
       bookmarked?: boolean;
+      solved?: boolean;
+      solvedCorrect?: boolean;
     };
 
     if (!body.uid) {
@@ -40,10 +42,12 @@ export async function POST(req: NextRequest) {
         : {}),
       ...(body.note !== undefined ? { note: body.note } : {}),
       ...(body.bookmarked !== undefined ? { bookmarked: body.bookmarked } : {}),
+      ...(body.solved !== undefined ? { solved: body.solved } : {}),
+      ...(body.solvedCorrect !== undefined ? { solvedCorrect: body.solvedCorrect } : {}),
       updatedAt: new Date().toISOString(),
     };
 
-    if (!nextEntry.difficulty && !nextEntry.note && !nextEntry.bookmarked) {
+    if (!nextEntry.difficulty && !nextEntry.note && !nextEntry.bookmarked && !nextEntry.solved) {
       delete index[body.uid];
     } else {
       index[body.uid] = nextEntry;

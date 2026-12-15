@@ -75,6 +75,10 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
   const [editingNoteUid, setEditingNoteUid] = useState<string | null>(null);
   const [noteDraft, setNoteDraft] = useState("");
   const [openSolutions, setOpenSolutions] = useState<Record<string, boolean>>({});
+  const [draftAnswers, setDraftAnswers] = useState<Record<string, string>>({});
+  const [checkedFeedback, setCheckedFeedback] = useState<
+    Record<string, { correct: boolean | null; submitted: string }>
+  >({});
 
   const scopedBySource = useMemo(
     () => questions.filter((q) => (q.source ?? "pyq") === sourceTab),
@@ -122,6 +126,8 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
       const entry = indexMap[q.uid];
       if (diffFilter === "unindexed" && entry?.difficulty) return false;
       if (diffFilter === "bookmarked" && !entry?.bookmarked) return false;
+      if (diffFilter === "solved" && !entry?.solved) return false;
+      if (diffFilter === "unsolved" && entry?.solved) return false;
       if (
         (diffFilter === "easy" || diffFilter === "medium" || diffFilter === "difficult") &&
         entry?.difficulty !== diffFilter
@@ -172,7 +178,13 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
   const saveEntry = useCallback(
     async (
       uid: string,
-      patch: { difficulty?: Difficulty | null; note?: string; bookmarked?: boolean }
+      patch: {
+        difficulty?: Difficulty | null;
+        note?: string;
+        bookmarked?: boolean;
+        solved?: boolean;
+        solvedCorrect?: boolean;
+      }
     ) => {
       setSavingUid(uid);
       setIndexMap((prev) => {
@@ -186,10 +198,12 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
             : {}),
           ...(patch.note !== undefined ? { note: patch.note } : {}),
           ...(patch.bookmarked !== undefined ? { bookmarked: patch.bookmarked } : {}),
+          ...(patch.solved !== undefined ? { solved: patch.solved } : {}),
+          ...(patch.solvedCorrect !== undefined ? { solvedCorrect: patch.solvedCorrect } : {}),
           updatedAt: new Date().toISOString(),
         };
         const copy = { ...prev };
-        if (!next.difficulty && !next.note && !next.bookmarked) {
+        if (!next.difficulty && !next.note && !next.bookmarked && !next.solved) {
           delete copy[uid];
         } else {
           copy[uid] = next;
@@ -207,8 +221,41 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
         setSavingUid(null);
       }
     },
-    []
+    [profilesState.activeProfileId]
   );
+
+  const checkCardAnswer = (q: PyqQuestion) => {
+    const userAns = (draftAnswers[q.uid] ?? "").trim();
+    if (!userAns) return;
+    let isCorrect: boolean | null = null;
+    if (q.answer && q.answer.trim()) {
+      const keyAns = q.answer.trim();
+      if (q.type === "MCQ") {
+        isCorrect = userAns.toUpperCase() === keyAns.toUpperCase();
+      } else if (q.type === "MSQ") {
+        const u = userAns.split(",").map((x) => x.trim().toUpperCase()).filter(Boolean).sort().join(",");
+        const k = keyAns.split(",").map((x) => x.trim().toUpperCase()).filter(Boolean).sort().join(",");
+        isCorrect = u === k;
+      } else {
+        const uNum = Number(userAns);
+        const kNum = Number(keyAns);
+        if (Number.isFinite(uNum) && Number.isFinite(kNum)) {
+          isCorrect = Math.abs(uNum - kNum) <= 0.02 * Math.max(1, Math.abs(kNum));
+        } else {
+          isCorrect = userAns === keyAns;
+        }
+      }
+    }
+    setCheckedFeedback((prev) => ({
+      ...prev,
+      [q.uid]: { correct: isCorrect, submitted: userAns },
+    }));
+    setOpenSolutions((prev) => ({ ...prev, [q.uid]: true }));
+    void saveEntry(q.uid, {
+      solved: true,
+      ...(isCorrect !== null ? { solvedCorrect: isCorrect } : {}),
+    });
+  };
 
   useEffect(() => {
     if (stage !== "questions" || viewMode !== "focus" || filtered.length === 0) return;
@@ -408,6 +455,11 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
                 {DIFF_META[diff].label}
               </span>
             )}
+            {entry?.solved && (
+              <span className="border border-black bg-black px-2 py-0.5 font-mono text-[11px] font-bold text-white">
+                SOLVED ✓
+              </span>
+            )}
           </div>
 
           <div className="flex items-center gap-1.5">
@@ -478,28 +530,98 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
           </div>
         )}
 
-        {q.options && q.options.length > 0 && (
+        {q.options && q.options.length > 0 ? (
           <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-            {q.options.map((opt, idx) => (
-              <div
-                key={`${opt.label}-${idx}`}
-                className="flex items-start gap-2 border border-neutral-200 bg-neutral-50/50 px-3 py-2 text-sm"
-              >
-                <span className="mt-0.5 font-mono font-bold text-black">{opt.label}.</span>
-                <div className="min-w-0 flex-1">
-                  {opt.text && <LatexRenderer content={opt.text} />}
-                  {opt.diagram && (
-                    <img
-                      src={opt.diagram}
-                      alt={`${q.id} option ${opt.label}`}
-                      className="mt-1 max-h-40 w-auto border border-neutral-200 bg-white p-1"
-                    />
-                  )}
-                </div>
-              </div>
-            ))}
+            {q.options.map((opt, idx) => {
+              const curVal = draftAnswers[q.uid] ?? "";
+              const isSelected =
+                q.type === "MSQ"
+                  ? curVal.split(",").map((x) => x.trim()).includes(opt.label)
+                  : curVal === opt.label;
+              return (
+                <button
+                  key={`${opt.label}-${idx}`}
+                  type="button"
+                  onClick={() => {
+                    if (q.type === "MSQ") {
+                      const set = new Set(curVal.split(",").map((x) => x.trim()).filter(Boolean));
+                      if (set.has(opt.label)) set.delete(opt.label);
+                      else set.add(opt.label);
+                      setDraftAnswers((prev) => ({
+                        ...prev,
+                        [q.uid]: Array.from(set).sort().join(","),
+                      }));
+                    } else {
+                      setDraftAnswers((prev) => ({
+                        ...prev,
+                        [q.uid]: isSelected ? "" : opt.label,
+                      }));
+                    }
+                  }}
+                  className={`flex cursor-pointer items-start gap-2 border px-3 py-2 text-left text-sm transition ${
+                    isSelected
+                      ? "border-black bg-neutral-100 ring-1 ring-black"
+                      : "border-neutral-200 bg-neutral-50/50 hover:border-black"
+                  }`}
+                >
+                  <span
+                    className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center font-mono text-xs font-bold ${
+                      isSelected ? "bg-black text-white" : "text-black"
+                    }`}
+                  >
+                    {opt.label}.
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    {opt.text && <LatexRenderer content={opt.text} />}
+                    {opt.diagram && (
+                      <img
+                        src={opt.diagram}
+                        alt={`${q.id} option ${opt.label}`}
+                        className="mt-1 max-h-40 w-auto border border-neutral-200 bg-white p-1"
+                      />
+                    )}
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+        ) : (
+          <div className="mt-4 flex flex-wrap items-center gap-2">
+            <input
+              type="text"
+              value={draftAnswers[q.uid] ?? ""}
+              onChange={(e) =>
+                setDraftAnswers((prev) => ({ ...prev, [q.uid]: e.target.value }))
+              }
+              onKeyDown={(e) => {
+                if (e.key === "Enter") checkCardAnswer(q);
+              }}
+              placeholder="Enter numerical answer (NAT)..."
+              className="w-56 border border-neutral-300 bg-white px-3 py-1.5 font-mono text-xs text-black focus:border-black focus:outline-none"
+            />
           </div>
         )}
+
+        {/* Solve Controls & Instant Feedback */}
+        <div className="mt-3 flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            disabled={!(draftAnswers[q.uid] ?? "").trim()}
+            onClick={() => checkCardAnswer(q)}
+            className="cursor-pointer bg-black px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-neutral-800 disabled:cursor-not-allowed disabled:opacity-30"
+          >
+            Check Answer
+          </button>
+          {checkedFeedback[q.uid] && (
+            <span className="border border-black bg-neutral-50 px-2.5 py-1 font-mono text-xs font-bold text-black">
+              {checkedFeedback[q.uid].correct === true
+                ? "CORRECT ✓"
+                : checkedFeedback[q.uid].correct === false
+                ? `INCORRECT ✗ (ANS: ${q.answer})`
+                : "MARKED SOLVED ✓"}
+            </span>
+          )}
+        </div>
 
         <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-neutral-100 pt-2.5 text-xs text-neutral-500">
           {isEditingNote ? (
@@ -951,6 +1073,8 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
                 ["easy", "Easy"],
                 ["medium", "Medium"],
                 ["difficult", "Difficult"],
+                ["solved", "Solved"],
+                ["unsolved", "Unsolved"],
                 ["bookmarked", "Bookmarked"],
               ].map(([val, label]) => (
                 <button

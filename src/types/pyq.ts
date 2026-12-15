@@ -30,6 +30,8 @@ export interface IndexEntry {
   difficulty?: Difficulty;
   note?: string;
   bookmarked?: boolean;
+  solved?: boolean;
+  solvedCorrect?: boolean;
   updatedAt: string;
 }
 
