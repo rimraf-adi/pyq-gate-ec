@@ -119655,22 +119655,22 @@
     "options": [
       {
         "label": "A",
-        "text": "PQR +PQR +PQR",
+        "text": "$\\overline{P}\\overline{Q}R + \\overline{P}QR + P\\overline{Q}\\overline{R}$",
         "diagram": null
       },
       {
         "label": "B",
-        "text": "$(\\overline{P} +\\overline{Q} +R)(\\overline{P} +Q +R)(P +\\overline{Q} +\\overline{R})$",
+        "text": "$(\\overline{P} + \\overline{Q} + R)(\\overline{P} + Q + R)(P + \\overline{Q} + \\overline{R})$",
         "diagram": null
       },
       {
         "label": "C",
-        "text": "PQR +PQR +PQR",
+        "text": "$\\overline{P}\\overline{Q}R + \\overline{P}QR + P\\overline{Q}R$",
         "diagram": null
       },
       {
         "label": "D",
-        "text": "$(\\overline{P} +\\overline{Q} +R)(\\overline{P} +Q +R)(P +\\overline{Q} +R)$",
+        "text": "$(\\overline{P} + \\overline{Q} + R)(\\overline{P} + Q + R)(P + \\overline{Q} + R)$",
         "diagram": null
       }
     ],
@@ -119678,7 +119678,7 @@
       "Logic Families and Semiconductor Memories"
     ],
     "answer": "C",
-    "solution_latex": "From the given Programmable Logic Array (PLA) diagram, the cross marks ($\\times $ ) represent connected inputs for each product\nline feeding into the AND gates. Let us find the output of each AND gate from top to bottom:\n1. First AND gate output: Connected to $ P $, $ Q $, and $ R $.\nProduct term $_1 = PQR $\n2. Second AND gate output: Connected to $ P $, $ Q $, and $ R $.\nProduct term $_2 = PQR $\n3. Third AND gate output: Connected to $ P $, $ Q $, and $ R $.\nProduct term $_3 = PQR $\nThe OR gate combines these product terms to give the final Boolean function $ F $:\n$ F = PQR +PQR +PQR $\n(C)PQR +PQR +PQR\nKey Points\n• A Programmable Logic Array (PLA) consists of a programmable AND array followed by a programmable OR array.\n• Connections indicated by a cross symbol ($\\times$ ) behave as standard inputs to the corresponding logic gate.",
+    "solution_latex": "From the given Programmable Logic Array (PLA) diagram, the cross marks ($\\times$) represent connected inputs for each product line feeding into the AND gates:\n1. **First AND gate** (top): Connected to $\\overline{P}$, $\\overline{Q}$, and $R$ $\\Rightarrow$ Product term $_1 = \\overline{P}\\overline{Q}R$\n2. **Second AND gate** (middle): Connected to $\\overline{P}$, $Q$, and $R$ $\\Rightarrow$ Product term $_2 = \\overline{P}QR$\n3. **Third AND gate** (bottom): Connected to $P$, $\\overline{Q}$, and $R$ $\\Rightarrow$ Product term $_3 = P\\overline{Q}R$\n\nThe OR gate combines these product terms to give the final Boolean function:\n$$F = \\overline{P}\\overline{Q}R + \\overline{P}QR + P\\overline{Q}R$$\nHence, the correct option is **(C)**.",
     "solution_diagrams": [
       "/diagrams/digital-electronics/sol_logic-families-and-semiconductor-memories_Q7.17.1_1.png"
     ]
