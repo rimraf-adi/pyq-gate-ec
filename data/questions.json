@@ -9638,7 +9638,7 @@
     "year": 2003,
     "marks": 2,
     "page": 59,
-    "question_latex": "\\textbf{Common Data:} Let $m(t) = \\cos\\left[(4\\pi \\times 10^3)t\\right]$ be the message signal and $ c(t) = 5\\cos\\left[(2\\pi \\times 10^6)t\\right]$ be the carrier.\n\n$ c(t)$ and $ m(t)$ are used to generate an AM signal. The modulation index of the generated AM signal is $ 0.5 $. Then the quantity $$\\text{Total sideband power}$\n$\\text{Carrier power}$$ is",
+    "question_latex": "\\textbf{Common Data:} Let $m(t) = \\cos\\left[(4\\pi \\times 10^3)t\\right]$ be the message signal and $ c(t) = 5\\cos\\left[(2\\pi \\times 10^6)t\\right]$ be the carrier.\n\n$ c(t)$ and $ m(t)$ are used to generate an AM signal. The modulation index of the generated AM signal is $ 0.5 $. Then the quantity \\frac{\\text{Total sideband power}}{\\text{Carrier power}} is",
     "options": [
       {
         "label": "A",
