@@ -527,6 +527,9 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
             <Link href="/test" className="text-neutral-600 transition hover:text-black">
               Test Lab
             </Link>
+            <Link href="/indexed" className="text-neutral-600 transition hover:text-black">
+              Indexed ({stats.indexed})
+            </Link>
             <Link href="/notes" className="text-neutral-600 transition hover:text-black">
               Short Notes
             </Link>
@@ -1046,6 +1049,12 @@ export function PyqIndexer({ questions, initialIndex, initialProfilesState }: Py
           >
             <Play className="h-3.5 w-3.5" />
             Test Series
+          </Link>
+          <Link
+            href="/indexed"
+            className="border border-neutral-300 bg-white px-3 py-1.5 text-xs font-semibold text-black hover:border-black"
+          >
+            Indexed ({stats.indexed})
           </Link>
           <Link
             href="/notes"

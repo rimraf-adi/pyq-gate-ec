@@ -584,6 +584,12 @@ export function TestSolver({
             onProfileChange={(next) => void handleProfileChange(next)}
           />
           <Link
+            href="/indexed"
+            className="border border-neutral-300 bg-white px-3 py-1.5 text-xs font-semibold text-black hover:border-black"
+          >
+            Indexed
+          </Link>
+          <Link
             href="/notes"
             className="border border-neutral-300 bg-white px-3 py-1.5 text-xs font-semibold text-black hover:border-black"
           >
