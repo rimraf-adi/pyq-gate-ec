@@ -21,6 +21,11 @@ function preprocessLatex(raw: string): string {
     .replace(/\\end\{center\}/g, "")
     .replace(/\\raisebox\{[^}]*\}\{(\\includegraphics(?:\[[^\]]*\])?\{[^}]+\})\}/g, "$1")
     .replace(/\n{3,}/g, "\n\n")
+    // Unwrap hard PDF column line-wraps while preserving paragraphs, bullets, numbered lists, headings, and display math
+    .replace(
+      /([^\n])\n(?!\n|[•\-*]\s|\d+\.\s|[A-D]\.\s|Key Points|Mistakes|Method\s|Case\s|Path\s|\$\$|\\\[|\\begin|\\includegraphics)/g,
+      "$1 "
+    )
     .trim();
 }
 
